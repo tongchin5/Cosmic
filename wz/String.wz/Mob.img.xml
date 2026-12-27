@@ -4794,4 +4794,43 @@
   <imgdir name="2100108">
     <string name="name" value="Meerkat"/>
   </imgdir>
+  <imgdir name="9420514">
+    <string name="name" value="Berserkie"/>
+  </imgdir>
+  <imgdir name="9420515">
+    <string name="name" value="Veetron"/>
+  </imgdir>
+  <imgdir name="9420516">
+    <string name="name" value="Slygie"/>
+  </imgdir>
+  <imgdir name="9420517">
+    <string name="name" value="Petrifighter"/>
+  </imgdir>
+  <imgdir name="9420518">
+    <string name="name" value="Montrecer"/>
+  </imgdir>
+  <imgdir name="9420519">
+    <string name="name" value="Duku"/>
+  </imgdir>
+  <imgdir name="9420520">
+    <string name="name" value="Krexel"/>
+  </imgdir>
+  <imgdir name="9420521">
+    <string name="name" value="Krexel"/>
+  </imgdir>
+  <imgdir name="9420522">
+    <string name="name" value="Krexel"/>
+  </imgdir>
+  <imgdir name="9420523">
+    <string name="name" value="Bacal"/>
+  </imgdir>
+  <imgdir name="9420524">
+    <string name="name" value="Bacal"/>
+  </imgdir>
+  <imgdir name="9420525">
+    <string name="name" value="Gas Tank"/>
+  </imgdir>
+  <imgdir name="9420526">
+    <string name="name" value="Broken Wires"/>
+  </imgdir>
 </imgdir>

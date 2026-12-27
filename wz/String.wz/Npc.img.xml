@@ -36412,4 +36412,14 @@
     <string name="d0" value="Oh, hey. I managed to get this nice statue of myself, cool huh?"/>
     <string name="func" value="HeavenMS Developer"/>
   </imgdir>
+  <imgdir name="9270044">
+    <string name="name" value="Commando Jim"/>
+    <string name="n0" value="I&apos;m the leader of an Ulu patrol squad. Join us! Help us defeat all the monsters in Ulu City!"/>
+    <string name="n1" value="Great work defeating the Dukus. But it seems like there&apos;s something else going on...  "/>
+  </imgdir>
+  <imgdir name="9270045">
+    <string name="name" value="Commando Jim"/>
+    <string name="n0" value="I&apos;m the leader of an Ulu patrol squad. Join us! Help us defeat all the monsters in Ulu City!"/>
+    <string name="n1" value="Great work defeating the Dukus. But it seems like there&apos;s something else going on...  "/>
+  </imgdir>
 </imgdir>

@@ -17554,6 +17554,46 @@
       <string name="streetName" value="Malaysia"/>
       <string name="mapName" value="Longest Ride on ByeBye Station"/>
     </imgdir>
+    <imgdir name="541020000">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Ulu City Entrance"/>
+    </imgdir>
+    <imgdir name="541020100">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Ulu Estate I"/>
+    </imgdir>
+    <imgdir name="541020200">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Ulu Estate II"/>
+    </imgdir>
+    <imgdir name="541020300">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Ulu Estate III"/>
+    </imgdir>
+    <imgdir name="541020400">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Along Ulu City"/>
+    </imgdir>
+    <imgdir name="541020500">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Ulu City Center"/>
+    </imgdir>
+    <imgdir name="541020600">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Destroyed Park I"/>
+    </imgdir>
+    <imgdir name="541020610">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Destroyed Park II"/>
+    </imgdir>
+    <imgdir name="541020700">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Ruins of Krexel I"/>
+    </imgdir>
+    <imgdir name="541020800">
+      <string name="streetName" value="Singapore"/>
+      <string name="mapName" value="Ruins of Krexel II"/>
+    </imgdir>
   </imgdir>
   <imgdir name="event">
     <imgdir name="683000000">
