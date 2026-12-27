@@ -36682,4 +36682,16 @@
     <string name="name" value="Reuel"/>
     <string name="func" value="Alchemist of Life"/>
   </imgdir>
+  <imgdir name="9250030">
+    <string name="name" value="Limbo"/>
+    <string name="n0" value="Hmmm...your hair is not artistic enough. Let me change it for you."/>
+    <string name="n1" value="I may not be the best out there, but I will change it to a great new style."/>
+    <string name="func" value="Hair Salon Assistant"/>
+  </imgdir>
+  <imgdir name="9250049">
+    <string name="name" value="Wi"/>
+    <string name="n0" value="Don&apos;t you wish to change your hair to a beautiful style? Let me change it for you."/>
+    <string name="n1" value="I&apos;m the best hair stylist in the floating market you can trust."/>
+    <string name="func" value="Hair Salon Owner"/>
+  </imgdir>
 </imgdir>
