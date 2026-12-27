@@ -4899,4 +4899,10 @@
   <imgdir name="9400406">
     <string name="name" value="Kunoichi"/>
   </imgdir>
+  <imgdir name="5250004">
+    <string name="name" value="Chao"/>
+  </imgdir>
+  <imgdir name="5250007">
+    <string name="name" value="Ephenia"/>
+  </imgdir>
 </imgdir>

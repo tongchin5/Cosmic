@@ -66660,4 +66660,904 @@ I have another one right here, please take better care of it this time."/>
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="31200">
+    <imgdir name="0">
+      <string name="0" value="Hello! So, how&apos;s life? Anything exciting happening? No? Well, I could tell that just by looking at you. But fret not, I&apos;ve got something exciting for you... really exciting in fact, if you&apos;re interested."/>
+      <string name="1" value="Oh, you are? Fantabulous! After we assembled the Piece of Cracked Dimension, something utterly bizarre happened! As you know, the two towers that hold up Ludibrium, control the flow of time. However, the formation of the Piece of Cracked Dimension must have sent ripples throughout space and time, and caused one of the towers to malfunction. It&apos;s so bad, in fact, that we heard rumors of people slipping back through time there, to the past!"/>
+      <string name="2" value="Now, why am I telling you all this? Heh, no reason, really. I just enjoy seeing everyone mess around recklessly with the fabric of space and time. What&apos;s the worst that could happen, we all go ka-boom? Hahahaha... Now then, the #e#bBroken Gate of Time on the 101st Floor of Helios Tower#k#n is your ticket to the past. It&apos;s up to you if you want to use it, never know when the tower might start working properly again! Have fun now!"/>
+      <imgdir name="stop">
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="31201">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="Okay, tighten this screw, fix this... Oh, I just can&apos;t concentrate. Lemme think, lemme think...\r\n#L0##bEr, excuse me... This is my first time here. Where am I?#l\n#k"/>
+      <string name="1" value="Oh! ...That wasn&apos;t the problem at all! So, maybe if I fix this... Reconnect this to here... *Mumble mumble*\r\n#L0##b(Maybe she didn&apos;t hear you...) Um, excuse me...#l\n#k"/>
+      <string name="2" value="Eh? Oh, hey there, Kao. When did you get here?\r\n#L0##b(...Kao? What is she talking about...?) I just... I mean...#l\n#k"/>
+      <string name="3" value="Hey, Loha&apos;s been looking for you. She looked pretty upset, so you&apos;d better go find her.\r\n#L0##b(Loha? Who&apos;s that? This person isn&apos;t making any sense. Maybe if you talk to Loha, you can get some answers.) Right...where can I find Loha?#l\n#k"/>
+      <string name="4" value="What&apos;s wrong with you, Kao? #eLoha#n is in front of the #bClinic at the Camp#k. You know that. Now, get going. I am so busy... "/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="You should hurry. Come to think of it, Loha&apos;s been looking for you for awhile. I&apos;ve been so focused on fixing this thing, I lost track of time..."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="What? You&apos;re not going to go see Loha? Or are you trying to convince me that there&apos;s nothing wrong with you? Whatever."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="Kao! Where have you been?\r\n#L0##b(Again with the Kao... What&apos;s going on?) I, um, I came because Yuris told me...#l\n#k"/>
+      <string name="1" value="One second. Let me finish this first!"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="You haven&apos;t gone to see Loha? Hurry up! She&apos;s in front of the Clinic at Altaire Camp."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31202">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="Look what the snails dragged in! Where have you been? That baby&apos;s going to starve if you don&apos;t shape up and take this seriously.\r\n#L0##bI&apos;m sorry... I don&apos;t understand. I&apos;m new here...and I don&apos;t know who you are.#l\n#k"/>
+      <string name="1" value="This is no time for jokes, Kao! Find Tess, and go get the thing Sion needs.\r\n#L0##bI really don&apos;t understand! Who is Kao?#l\n#k"/>
+      <string name="2" value="I don&apos;t appreciate this at all, Kao. Go see Tess before I get really mad. Crawls with Balrog must be starving.\r\n#L0##b(Who do they think I am? Is there someone here that looks just like me?) Um...so...where is Tess?#l\n#k"/>
+      <string name="3" value="Where do you think Tess would be? She&apos;s next to the Barrier Stone! Hurry up!"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Hey Kao! Man, I&apos;m bored. I heard you talking to Loha. You really like messing with her, huh?"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Go talk to Tess and do your job! Quit slacking!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31203">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="Where did you learn to joke like that? That was hillarious.\r\n#L0##bRight... Um, who&apos;s Kao?#l\n#k"/>
+      <string name="1" value="Oh, come on, Kao! I already know your little trick. Now, what&apos;s with that bruise on your face? Did you run head-first into a snail or something?\r\n#L0##b(Wait, what? A bruise? Maybe I DO look different to these people...?) Ha, ha... Now you&apos;re messing with me, right?#l\n#k"/>
+      <string name="2" value="Okay, all joking aside...you have work to do.\r\n#L0##b(So, these people really think you I am Kao... Fine. I&apos;ll probably get more answers if I play along.) Right, uh, Loha looked pretty upset and told me to get her something Sion wanted... What was it, again?#l\n#k"/>
+      <string name="3" value="That&apos;s the spirit! It was...um...great, now I forgot, too. Wait, it was #e#b#t4000436##k#n! Sion asked for #t4000436#. #e#b200#k#n of them, actually."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I need to get back to my duties. Altaire Camp isn&apos;t going to guard itself, right? I can&apos;t leave, so you go get some. Go to #r#m300010000##k or #r#m300030000##k, and when you&apos;re done, take &apos;em straight to #eLoha#n. Good luck!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Um, this is YOUR job, you know. Jokes aside, you need to take this seriously."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you bring me what I need?"/>
+      <string name="1" value="What is wrong with you? I asked you to get something to make porridge for Crawls with Balrog. I can&apos;t make anything out of these shells!"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value=" Collect #b#e200 #t4000436##n#k items from #o4250000#s and take them to #r#eLoha#n#k."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Go get food for Crawls with Balrog as Loha requested. #e200 #t4000436##n items should do it!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31204">
+    <imgdir name="0">
+      <string name="0" value="Wow, you&apos;re just so good at wasting time, aren&apos;t you?"/>
+      <string name="1" value="Well, go find Athena Pierce. She was looking for you, and you don&apos;t want to keep her waiting."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Not going to ask who Athena Pierce is? Huh. Well, she must be at the Camp Conference Room. As for me, I&apos;ll find someone else to get food for the baby. Thanks for nothing."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Why? Afraid she&apos;s not going to appreciate your little joke? Well, come back when you&apos;re ready to face the music."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="Kao?\r\n#L0##bNo, not Kao... I came from the future...#l\n#k"/>
+      <string name="1" value="Ah. No need for details... It is plain to see that you are different."/>
+      <imgdir name="yes">
+        <string name="0" value="Could you give me a second?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Athena Pierce is at the Camp Conference Room. Just go see her."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31205">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="I cannot tell you what changes you, a traveler from another world, could make to our future, but we cannot concern ourselves with that.\r\n#L0##bSo, what period am I in? Is this Ellinia of the past?#l\n#k"/>
+      <string name="1" value="Ellinia? Is that what this place is called in the future? I cannot say. While Aran and the heroes fought against the Black Mage, I and a few remaining survivors took an airship and headed to Victoria Island. However, we were attacked by dragons en route, and crashed in this forest. I really know nothing more of this place...\r\n#L0##bWait, Aran and the heroes fought the Black Mage? Recently? Then...what happened?#l\n#k"/>
+      <string name="2" value="According to Perzen, they succeeded in sealing the Black Mage.\r\n#L0##bOh. Where I come from...#l\n#k"/>
+      <string name="3" value="Stop! Your world is our future. Knowing our future might change things for the worse... Right now, we need people to help explore and develop this place. Would you be willing to help us?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Thank you. Most of the young people are working outside of the camp, so Perzen is working on his Barrier Stone alone. Please see if he needs help."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I see. Return if you are inclined to help."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Athena Pierce sent you, yes? I have been waiting for you."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="You can find Perzen next to the Barrier Stone on the right side of Altaire Camp."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31206">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="My, my, don&apos;t you look familiar! Oh, but don&apos;t worry. Your secret&apos;s safe with me. No need to excite everyone here at the camp, eh?\r\n#L0##bSure, sure. But I have to ask... Who is Kao? Everyone talks like they know me...#l\n#k"/>
+      <string name="1" value="Kao&apos;s one of the fine folks who ended up here with us. You two look just alike. Kao&apos;s quite popular, so don&apos;t go ruining the reputation, all right?\r\n#L0##bSo...where is Kao?#l\n#k"/>
+      <string name="2" value="Well, that&apos;s the funny part. Kao disappeared suddenly, and then you showed up. I&apos;m sure nothing suspicious happened, though. You look trustworthy. Just like Kao!\r\n#L0##b(You want to ask more, but maybe it&apos;s better not to...)#l\n#k"/>
+      <string name="3" value="Would you help me?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="The Barrier Stone protects the camp from dark energy. There&apos;s a LOT of dark energy, though, so my barrier&apos;s getting weaker every day. I can reinforce the barrier with life energy from the monsters attacking us. Fight fire with fire, right? Get me 100 Forest Stones from the monsters in this forest, and we&apos;re set. "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Sure, sure. I know you&apos;ll help eventually. Just have to wait until you&apos;re in the right mood, right?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you bring them?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you so much. Your help has assured the safety of the whole camp. For today, anyway..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="Please bring me 100 Forest Stones. They&apos;re the extra-evil stones."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31207">
+    <imgdir name="0">
+      <string name="0" value="Oh...stressful situations like this make me crave something sweet! But to calm down, I need something sour! Can you help me?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I became friends with a fairy named Ellin some time ago. She&apos;s one of the original inhabitants of this forest.
+I think she could get me some fresh fruit! Something sweet AND sour, to satisfy my cravings! I need to work on this machine, so could you go talk to her on my behalf? She should be in #r#e#m300030100##k#n."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmm, you busy now?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="(Gotta save the forest...) What&apos;s up?"/>
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="Please hurry and ask Ellin where I can get some sweet and sour fruit! You can find Ellin in #e#m300030100##n."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31208">
+    <imgdir name="0">
+      <string name="0" value="Yuris? Oh, the machine-crazy one? What about her? What? Friends? With who? We just met once... Please... I have no time for this. Can&apos;t you see how worried I am?"/>
+      <string name="1" value="All right, all right. I will get you some sweet and sour fruit... But you have to help me with something."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I will give you some fruit if you bring me 50 Moss Snail Shells."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Nothing&apos;s free...especially in a place like this. You want fruit, I want help."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you bring me 50 Moss Snail Shells?"/>
+      <imgdir name="yes">
+        <string name="0" value="Hey, you came through. Give me a moment, then... That&apos;s such a weird craving..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="Where are the #t4000436#s? You can find Moss Snail Shells at #r#m300010000##k or on the #r#m300030000##k.
+"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31209">
+    <imgdir name="0">
+      <string name="0" value="Here, take these. You don&apos;t want to know how I get them out here. And be sure to give them to Yuris!"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Oh, and please...tell Yuris to mind her own business. We&apos;re not friends like that."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="What, now you&apos;re busy all of a sudden? I thought Yuris needed this fruit!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="Oh man...I&apos;m so close to getting this Airship off the ground!\r\n#L0##bHey! I brought you some sweet and sour fruit.#l\n#k"/>
+      <string name="1" value="Oh, yeah, that... I remember. I don&apos;t feel like eating it now, but I&apos;ll save it. Might want it later. Thanks anyway.\r\n#L0##b(What?! She wanted that so bad! What&apos;s her deal...?) Where will you go once the Airship is ready? #l\n#k"/>
+      <string name="2" value="Who cares? Away. More importantly, this ship needs a new name. Got any ideas?\r\n#L0##bHmm... Falcon? Enterprise? Pearl?#l\n#k"/>
+      <string name="3" value="Ha! Those are terrible! I&apos;m going to go with my original idea. We&apos;ll call her the &quot;Kyrin&quot;. Isn&apos;t that pretty? When my daughter is born, I&apos;m going to name her Kyrin. Oh...don&apos;t tell anyone I&apos;m pregnant, though."/>
+      <imgdir name="yes">
+        <string name="0" value="Anyway, thanks for the fruit. I should finish up the Airship. Oh, and go see #eAthena Pierce#n in the Camp Conference Room. She was looking for you."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Take these to Yuris now. Don&apos;t lose &apos;em!"/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="I want it! Want it so bad! Something juicy, sour, and sweet!"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="You lost the fruit I gave you, didn&apos;t you? I told you, it&apos;s really hard to get! You&apos;re lucky I found it. Take this to Yuris. And DON&apos;T LOSE IT!!"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31210">
+    <imgdir name="0">
+      <string name="0" value="Hey there, Kao. You can do me a favor, right?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="As you know, my duty is to keep Altaire Camp safe from the lurking horrors of this place, so I can&apos;t leave my post. However, I am in need of #bTree Trunks#k. Maybe about #b200#k of them? You will run into a lot of Tree Rods in #m300020000# and #m300020100#, so could you shop some up for me?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Kao, you&apos;ve changed! How could you turn down my request? I&apos;m...I&apos;m hurt."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you bring the #t4000438#s?"/>
+      <imgdir name="yes">
+        <string name="0" value="Wow, this is great, Kao. Thank you so much! I will take these to Loha. Maybe now she&apos;ll get off my back about helping out... Ahem, thanks again!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="You know what a #t4000438# looks like, right? Get them from the woodsy monsters in #m300020000# and #m300020100#."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31211">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="It rains too much in this forest. If the dragons hadn&apos;t attacked the Airship when they did...\r\n#L0##bYou look worried.#l\n#k"/>
+      <string name="1" value="I&apos;m wondering if we should start looking for another place to move to, such as a plain with better weather... Ephenia worries me, too.\r\n#L0##bWho&apos;s Ephenia?#l\n#k"/>
+      <string name="2" value="Ephenia is the ruler of the fairies in this forest. She&apos;s...not that friendly to us, you know. Oh...I guess you don&apos;t know. Well, forget I said anything. Anyway, do you think you can do me a favor?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="As you know, the young people are searching for new land for us to move to. One of them, #b#eShadrion#k#n, should be in the #rWestern Region of Mossy Tree Forest#k. Could you go find him and find out what the situation there is?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I guess this isn&apos;t a good time for you. Honestly, though, it isn&apos;t a good time for any of us."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Kao! Over here! What brought you all the way out here?"/>
+      <imgdir name="yes">
+        <string name="0" value="Oh, Athena Pierce sent you... I see. Give me a moment."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Go talk to #b#eShadrion#k#n in the #rWestern Region of Mossy Tree Forest#k."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31212">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="The forest is endless. I keep exploring...and it just keeps going. If we were to settle here, it would take years to cut down enough trees. Or we could just live in treehouses. Ha! Imagine that...\r\n#L0##bI see. I&apos;ll let Athena Pierce know.#l\n#k"/>
+      <string name="1" value="Hey, before you go, could you give me a hand? The forest is crawling with Tree Rods, and they&apos;ve kinda got me backed into a corner. I wanted Lohd to help me, but since he&apos;s not around...\r\n#L0##bLohd? Who&apos;s that?#l\n#k"/>
+      <string name="2" value="He&apos;s the most powerful... Oh, come on, Kao. Don&apos;t act like you don&apos;t know who Lohd is. Anyway, are you willing to help?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Okay, just take out some of the Tree Rods that show up in #m300020000# and #m300020100#. If you can eliminate #b#e999 Tree Rods#k#n and tell #eAthena Pierce#n about this place, we should be set."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Really? Wow. Thanks for nothing."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="How&apos;s the situation in Western Region?"/>
+      <imgdir name="yes">
+        <string name="0" value="So, the forest just keeps going. Where can we live, where we&apos;d be safe from all the dangers of this place?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Eliminate 999 Tree Rods and report back to Athena Pierce."/>
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="How&apos;s the situation in Western Region? I&apos;m sure Shadrion could use some help. He&apos;s still young."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31213">
+    <imgdir name="0">
+      <string name="0" value="I am curious about the land past the Mushroom Forest. That was the first place we thought of settling. I sent #b#eLohd#n#k to check the area again, so please see how he&apos;s doing."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Lohd might be near #r#m300020200##k. Oh, and stop by to see Loha on your way out."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="This isn&apos;t a good time for you? Then talk to me when you&apos;re ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh, Kao... Why are you here?"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="You haven&apos;t met Lohd? Go to #e#m300020200##k#n. You&apos;ll find him there."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31214">
+    <imgdir name="0">
+      <string name="0" value="I guess Athena Pierce was curious about this place. It&apos;s just as I expected...lots of low hills, and not so many trees. It would surely be easier to build a town here."/>
+      <string name="1" value="So, Kao. Are you still training? You hardly look any stronger than when I last saw you. I think you need a challenge."/>
+      <string name="2" value="Don&apos;t take it personally. Just prove your strength. You can take out the monsters in this area, right?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="How about you take out #b#e999 Mossy Mushrooms#k#n?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Eh? Where&apos;s your confidence? Where&apos;s your pride? Don&apos;t disappoint me, Kao."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Have you finished with the Mossy Mushrooms?"/>
+      <imgdir name="yes">
+        <string name="0" value="Not bad! But remember, you must be confident in yourself. Depend on your own strength. I respect Athena Pierce for what she&apos;s done, but we disagree on many things. You cannot follow someone blindly...you must remain true to your own convictions. I will go tell Athena Pierce myself, so you do what you must."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="Still not done? I worry about your future, Kao!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31215">
+    <imgdir name="0">
+      <string name="0" value="Kao! I&apos;ve got an easy request for you, all right? Go ask Sion in the Tent House if Crawls with Balrog liked the Snail Porridge. You might as well see if she needs anything else, too."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Then get going. Babies are very, very demanding, but she never complains. Sion is like an angel."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Do you need time to prepare yourself or something? I know she can be scary..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="Kao! You&apos;re just in time! I need help!\r\n#L0##bWhat&apos;s going on? Loha&apos;s sent me over...#l\n#k"/>
+      <string name="1" value="One second..."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="You haven&apos;t left yet? Quit being so lazy! I think it&apos;s time you stopped hanging out with Tess! "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31216">
+    <imgdir name="0">
+      <string name="0" value="Crawls with Balrog has high fever... Did the Snail Porridge cause this? I...I thought it was okay... What am I gonna do?"/>
+      <string name="1" value="His fever is really high, and he&apos;s starting to get rashes all over... Please, go get some medicine from Loha."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Hurry up! I need to make some ice packs."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="The baby&apos;s really really sick! Please hurry!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="What did Sion say? \r\nDid Crawls with Balrog like the Snail Porridge? I&apos;m sure he did...babies love snails, right?"/>
+      <string name="1" value="What? A high fever?"/>
+      <imgdir name="yes">
+        <string name="0" value="Wait, wait. Let me look for some medicine..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Hurry up and get some Fever Medicine from Loha."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31217">
+    <imgdir name="0">
+      <string name="0" value="Where did I put it? I thought I had some Fever Medicine... "/>
+      <string name="1" value="Ooh, maybe there was still some snail poison in the porridge... And I have no medicine! What should we do...? Umm, umm... Perzen might be able to help."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Hurry, hurry! Tell Perzen about Crawls with Balrog&apos;s symptoms, and ask how to reduce the fever."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="What are you doing? NOW is the time to be helpful! You&apos;re just going to leave the poor child like that?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="So, are you enjoying our little camp? It&apos;s dark, and quiet, and man-eating snails only break in occasionally...\r\n#L0##bThat&apos;s not important right now! Crawls with Balrog has a terrible fever, and we have no medicine for him!#l\n#k"/>
+      <string name="1" value="Right, okay, first, deep breath. Calm down, and explain the situation. Details are good.\r\n#L0##bOkay... Crawls with Balrog ate some Snail Porridge, and came down with a high fever soon after. He&apos;s breaking out in rashes, too. Since we have no medicine, I was hoping you could help.#l\n#k"/>
+      <string name="2" value="Were there any other symptoms? Like nausea, or...?\r\n#L0##bHmm... I don&apos;t recall anything like that.#l\n#k"/>
+      <string name="3" value="Please wait a moment."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Hurry! Ask Perzen about how to bring down his fever."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31218">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="I do know a way to neutralize the poison, but I will need some help. You will help me, will you not?\r\n#L0##bOf course! What can I do? And...can we afford to make Crawls with Balrog wait?#l\n#k"/>
+      <string name="1" value="Relax...Crawls with Balrog will not die this day. It is not his destiny.\r\n#L0##bHuh? Destiny?#l\n#k"/>
+      <string name="2" value=" Crawls with Balrog has a great future ahead of him. A little thing like a fever will not interfere with that.\r\n#L0##bHow could you know about the future, unless... Are you from the future too?!#l\n#k"/>
+      <string name="3" value="Heh... I can&apos;t tell you that. I can only say that each of us has a destiny laid before us. Now, we have to get little Crawls with Balrog healed up, don&apos;t we? I&apos;ll need some ingredients to make the medicine. Could you bring them to me?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Poison can be neutralized with another poison. Please eliminate Mossy Mushrooms and bring me #b#e200 #t4000437##n#k items. You should be find a lot of Mossy Mushrooms at #m300020200# or #m300020210#."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Looks like mushroom poison was the cause. We&apos;ll need an antidote to cure him, and I&apos;ll need your help to make it."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you gather the antidote ingredients?"/>
+      <imgdir name="yes">
+        <string name="0" value="Good job, but I&apos;ll have to save these for another time. Crawls with Balrog beat out the fever on his own! If you are still worried about him, go see for yourself."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="You haven&apos;t found the #bBlack Mushroom Spores#k yet? I need 200 of them for a potent antidote! You can find many Mossy Mushrooms at #m300020200# and #m300020210#."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31219">
+    <imgdir name="0">
+      <string name="0" value="Crawls with Balrog is okay now. He really is an amazing child, beating his fever like that. Thank you for helping us."/>
+      <string name="1" value="Since you&apos;re so kind...could I ask for one more favor?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="My soulmate Rius is exploring the western part of Mossy Tree Forest. He used to contact me every day, but I haven&apos;t heard from him in several days. I&apos;m sure he&apos;s fine, out there in the dark forest...with all the monsters...but I&apos;m a little nervous. Please find him and see if he&apos;s okay."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I see...you must be quite busy, helping everyone around camp."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Kao! Long time no see. What bring you to these parts? I thought you liked bumming around the camp! Ha!"/>
+      <string name="1" value="Hmm? Oh, Sion was worried about me, huh? Yeah, I got kinda caught up in my work..."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="I heard he was headed to the western side of Mossy Tree Forest. Please find #eRius#n for me. "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31220">
+    <imgdir name="0">
+      <string name="0" value="Initially, I thought it would be great to use these enchanted stones to protect the camp. However...I became very curious of how life energy gets trapped inside them."/>
+      <string name="1" value="I got so caught up in studying #o5250001# that I completely forgot about contacting Sion. Shame on me!"/>
+      <string name="2" value="Kao, do you think you could help me out?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Thanks. Bring me the Rubble from those Stone Bugs. With enough of them, I think I can figure out how these stones really work."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Look, this is important. If you don&apos;t want to do it for me...do it for Sion."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you bring me 200 #t4000439# items? Serious research calls for a lot of materials!"/>
+      <string name="1" value="This should be enough. And don&apos;t worry, I&apos;ll be taking these back to Altaire Camp, and studying them there. Don&apos;t want to worry Sion any more than I already have, huh? Thanks for your help, Kao. You should get back to camp, too."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I really need that #t4000439#, Kao. I just know there&apos;s some secret locked away inside..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31221">
+    <imgdir name="0">
+      <string name="0" value="Thanks for your help earlier. I set aside that antidote in case anyone else decides to poison themselves on local cooking. I have a new task I need your help with, though."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="You know what happened to Duru, right? After being wounded by a boar, he&apos;s been helping out by managing our supplies."/>
+        <string name="1" value="I honestly didn&apos;t believe him when he first told us about the giant boar, but since then, others claim to have seen it! #eKanderune#n at #b#e#m300010400##n#k has been investigating, and I&apos;d like you to find out what he&apos;s learned. If such a thing really exists, we must do something about it!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Are you too busy right now? You don&apos;t look busy..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Hello, Kao. What brings you all the way here? Boulder Mountain is quite dangerous, you know."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Go see #eKanderune#n at #b#e#m300010400##n#k."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31222">
+    <imgdir name="0">
+      <string name="0" value="So...even Loha has heard the rumors about that giant boar. I haven&apos;t seen it myself, but I&apos;ve tracked an unusually large animal to the caves near here. I just need to figure out which one is its den..."/>
+      <string name="1" value="Since you came all the way here, could you help me out?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="With so many people getting injured by the boars around here, I&apos;d like you to clear some of them out. It&apos;s nothing excessive...maybe 999 or so? I know you must be busy."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="You come all this way, and you just... Look, think it over, and come back, okay?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="A #o5250002# is a dangerous foe...have you cleared them out?"/>
+      <imgdir name="yes">
+        <string name="0" value="I had heard that you changed quite a bit... Looks like I heard right. Good job. I&apos;ll finish off the rest of the beasts here. Oh, there&apos;s one more thing..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="You just need to #b#eeliminate 999 #o5250002##n#k monsters. That&apos;s all!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31223">
+    <imgdir name="0">
+      <string name="0" value="With fewer monsters roaming about, I managed to find the cave where that giant boar lurks. It looks like Boulder Mountain Cave is connected to deeper, small caves. That&apos;s where you&apos;ll find that boar."/>
+      <string name="1" value="For the safety of the camp, we must defeat that beast. Kao, I could really use your help with this."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="All right. Enter the cave, eliminate #o5250004#, the giant boar, and collect 200 Tough Leathers from the #o5250002# monsters as well. Once Chao is put down, I fear the other boars may become more hostile. Be careful!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh. Maybe you haven&apos;t changed as much as I thought, Kao. It&apos;s a shame Lohd isn&apos;t here...he would take care of this in a flash..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you take care of Chao?"/>
+      <imgdir name="yes">
+        <string name="0" value="Is that its horn? Goodness, Kao...you really are something! You&apos;ve just ensured the safety of everyone that travels these mountains. Good work!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="Collect 200 #e#bTough Leathers#n#k from the #e#b#o5250002##n#k monsters and #e#b#o5250004##n#k, the giant boar, inside the cave and bring back #r#eChao&apos;s Tusk#n#k as a proof. Be careful! The monsters in the cave are extremely dangerous."/>
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="Collect 200 #e#bTough Leathers#n#k from the #e#b#o5250002##n#k monsters and #e#b#o5250004##n#k, the giant boar, inside the cave and bring back #r#eChao&apos;s Tusk#n#k as a proof. Be careful! The monsters in the cave are extremely dangerous."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31224">
+    <imgdir name="0">
+      <string name="0" value="We have to tell the whole camp that Chao has been defeated! Kao, go give them the good news!"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Oh, you&apos;ll probably need the proof that you defeated Chao. Take #t4000674# to Loha."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Are you getting shy? You did an amazing thing! Tell the world!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="What did Kanderune say? Did he learn anything about that giant monster?"/>
+      <imgdir name="yes">
+        <string name="0" value="What?! You defeated that monster? You?! Kao...you are AMAZING! I feel like you just grew up before my eyes. Great job, Kao...really great job."/>
+        <string name="1" value="Oh yeah, Yuris was looking for you. You should go see her."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Take #t4000674# to Loha and tell her she can relax a little, now that Chao has been defeated. You did a great job, Kao."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Did you learn anything about that giant monster at the Boulder Mountain Cave? Or did you forget all about it? Geez, Kao...Go ask Kanderune again."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Slow down, Kao. You dropped the tusk, didn&apos;t you? I know you&apos;re excited, but you need to be more careful. Now, take this to Loha."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31225">
+    <imgdir name="0">
+      <string name="0" value="Hello! Enjoying the weather? I&apos;m not! This humidity wreaks havoc on my machines! I hate it!"/>
+      <string name="1" value="I have a favor to ask of you, which I just KNOW you will do. After all, we are FRIENDS, aren&apos;t we?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="So I made this communication device. I know how it looks, but it&apos;s pretty handy! Anyway, I wanted to give this to my good friend Ellin. That way, whenever I&apos;m craving more fruit, I can contact her directly! Since this is a special gift, I want to make sure it&apos;s the right color. Could you ask Ellin what color she wants it to be?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Wait, but...no...you were supposed to say &apos;sure, no problem.&apos;"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="What is it now? Did you come to help protect the forest?"/>
+      <imgdir name="yes">
+        <string name="0" value="I thought I TOLD you, I&apos;m not so buddy-buddy with Yuris! And who cares about the color of some stupid mechanical junk! I have more important things to worry about."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value=" Please go ask Ellin what color she prefers. She&apos;s in the Deep Fairy Forest."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31226">
+    <imgdir name="0">
+      <string name="0" value="Look, I can&apos;t deal with this myself. Tell Athena Pierce! Her people are in just as much danger!"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Not too long ago, I saw a minion of the Black Mage here in the Fairy Forest. I knew the fairies had been acting weird lately, but I had no idea..."/>
+        <string name="1" value="Anyways, I followed that minion and overheard that Lady Epinea has joined forces with the Black Mage! She&apos;s planning to contaminate Victoria Island with poison, and eradicate all life here. Athena Pierce needs to know about this...and she needs to stop Lady Epinea."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="This is very very important. Talk to me again when your heart is ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ah, welcome. Thank you for helping us look for a new settlement earlier. But what brings you here this time? You don&apos;t look so well..."/>
+      <string name="1" value="You have something that you must tell me?"/>
+      <imgdir name="yes">
+        <string name="0" value="No...that&apos;s...impossible... She&apos;s the queen of fairies... How could she agree to such a thing?!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Give Athena Pierce this news NOW! We don&apos;t have a second to lose!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31227">
+    <imgdir name="0">
+      <string name="0" value="Then...what I saw back then was..."/>
+      <string name="1" value="No...that&apos;s impossible. Fairies have little love for humans, but they have no reason to join forces with the Black Mage."/>
+      <string name="2" value="I&apos;ll need a proof. As a fairy myself, I can&apos;t belive such an accusation so easily."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="No...that can&apos;t be..."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Does it really make sense that Epinea, the lady of the forest, has joined the Black Mage?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Lady Athena Pierce, you have noticed that Epinea has changed as well, yes? Please...do not deny your feelings."/>
+      <string name="1" value="You already knew that the poison was spreading from the Fairy Forest, didn&apos;t you? Morever, Jackie&apos;s story from her escape matches what Ellin said."/>
+      <string name="2" value="I&apos;m not the greatest prophet, but my prophecy also matches the current situation...\nIt&apos;s time to make a decision. If you cannot do this, I&apos;ll have to take a stand."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Do you really think Epinea joined the Black Mage...?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31228">
+    <imgdir name="0">
+      <string name="0" value="We must stop the poison from spreading through the forest. I humbly ask for your aid. You will help us, will you not?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Go to the Fairy Forest, and #b#eeliminate 999 #o5250005# monsters and 999 #o5250006# monsters#n#k. We cannot allow them to spread their poison further."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Please...this is the time for action, not reflection."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="How did it go?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you. It was an unfortunate necessity, but the poison&apos;s spread should be limited. However, there is still an important task to be done."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="It pains me to say it, but those fairies need to be dealt with. We cannot allow their poison to spread."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31229">
+    <imgdir name="0">
+      <string name="0" value=" This will be the last favor we ask of you.\nPlease go to the #r#eQueen&apos;s Hiding Place#n#k within the Fairy Forest and #b#edefeat Epinea#n#k. We cannot allow her to lead Victoria Island into ruin."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Beware, for Epinea has a potent charm ability. I will pray for your success... Our future lies in your hands."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I know it will be difficult, but this is necessary to safeguard our future. Let me know when you are ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Have you dealt with Epinea?"/>
+      <imgdir name="yes">
+        <string name="0" value="You have our thanks. The camp is safe, and Athena Pierce is very grateful for everything you have done. Please go see her as she wishes to give you a token of her gratitude."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Epinea is a dangerous opponent. The longer you wait, the tougher this becomes."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31232">
+    <imgdir name="0">
+      <string name="0" value="We are sincerely grateful for your aid. I hope this helps in your future adventures, even if just a little. Please, take care of yourself..."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I pray your future will be filled with blessings..."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I&apos;ll give you the #i1142363:# #t1142363# title whenever you wish."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
 </imgdir>

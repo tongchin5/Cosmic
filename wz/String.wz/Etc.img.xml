@@ -9859,5 +9859,21 @@
       <string name="name" value="The Seducer"/>
       <string name="desc" value="A seducing medicine that consists of interesting ingredients. Supposedly this will enable one to capture the heart of his or her crush."/>
     </imgdir>
+    <imgdir name="4000674">
+      <string name="name" value="Chao&apos;s Tusk"/>
+      <string name="desc" value="A sharp, solid tusk from Chao. A major step up for pointy tusks."/>
+    </imgdir>
+    <imgdir name="4033107">
+      <string name="name" value="Sweet and Sour Orange"/>
+      <string name="desc" value="A very sour orange. Yuris needs this."/>
+    </imgdir>
+    <imgdir name="4033108">
+      <string name="name" value="Chao&apos;s Tusk"/>
+      <string name="desc" value="A sharp, solid tusk from Chao. A major step up for pointy tusks."/>
+    </imgdir>
+    <imgdir name="4033109">
+      <string name="name" value="Forest Stone"/>
+      <string name="desc" value="A rock full of the energy of Ellin Forest."/>
+    </imgdir>
   </imgdir>
 </imgdir>

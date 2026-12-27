@@ -57984,4 +57984,316 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="31200">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="50000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31201">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="31202"/>
+      <int name="exp" value="50000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31202">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="31203"/>
+      <int name="exp" value="50000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31203">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="31204"/>
+      <int name="exp" value="250000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000436"/>
+          <int name="count" value="-200"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31204">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="100000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31205">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="19800"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31206">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="300000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4033109"/>
+          <int name="count" value="-100"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31207">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="31208"/>
+      <int name="exp" value="50000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31208">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="250000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000436"/>
+          <int name="count" value="-50"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31209">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4033107"/>
+          <int name="count" value="1"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="150000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4033107"/>
+          <int name="count" value="-1"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31210">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="350000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000438"/>
+          <int name="count" value="-200"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31211">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="150000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31212">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="500000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31213">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="31214"/>
+      <int name="exp" value="150000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31214">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="750000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31215">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="100000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31216">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="100000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31217">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="100000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31218">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="350000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000437"/>
+          <int name="count" value="-200"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31219">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="31220"/>
+      <int name="exp" value="150000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31220">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="500000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000439"/>
+          <int name="count" value="-200"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31221">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="31222"/>
+      <int name="exp" value="150000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31222">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="900000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31223">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000674"/>
+          <int name="count" value="-1"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="-200"/>
+          <int name="id" value="4000440"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31224">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4033108"/>
+          <int name="count" value="1"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="500000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4033108"/>
+          <int name="count" value="-1"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31225">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="200000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31226">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="150000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31227">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="31228"/>
+      <int name="exp" value="150000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31228">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1500000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31229">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31232">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1142363"/>
+          <int name="count" value="1"/>
+          <string name="potentialGrade" value="Normal"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
 </imgdir>

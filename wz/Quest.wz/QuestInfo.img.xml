@@ -24651,4 +24651,281 @@ This might be tricky... But I might as well try!"/>
     <string name="name" value="Lost Sack of Rice"/>
     <string name="3" value="Lung Tup gave me an extra Sack of Rice, I better be more careful this time."/>
   </imgdir>
+  <imgdir name="31200">
+    <string name="name" value="Invitation to Ellin Forest"/>
+    <int name="area" value="39"/>
+    <string name="0" value="According to Mr. Bouffon, due to the failure in the Ludibrium Clocktower, people can now travel back in time. He asked you if you&apos;re interested in time travel, and you answered that you are curious about Maple World of the past."/>
+    <string name="2" value="Travel to the past through the #bBroken Gate of Time at Helios Tower (101st Floor)#k."/>
+    <int name="autoStart" value="1"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="1" value="According to Mr. Bouffon, you can travel back in time through #bHelios Tower (101st Floor), Broken Gate of Time#k in Ludibrium. Try traveling back in time using the Broken Gate of Time."/>
+  </imgdir>
+  <imgdir name="31201">
+    <string name="name" value="Lush Forest"/>
+    <int name="area" value="39"/>
+    <string name="0" value=" You arrived in a lush forest after passing through the #bBroken Gate of Time#k. Is this the past? See if anyone can confirm where...or when...you are."/>
+    <string name="1" value="Yuris looked perfectly normal, but the more you talk to her, the stranger she seems. Maybe you should find someone easier to talk to. Try that #e#bLoha#k#n person whom Yuris mentioned."/>
+    <string name="2" value="Who is Kao? Everyone keeps mentioning that name..."/>
+  </imgdir>
+  <imgdir name="31202">
+    <string name="name" value="Unfamiliar Faces"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Loha called you Kao, as well. Who&apos;s this Kao person?
+Go talk to Loha again."/>
+    <string name="1" value="Loha told you to stop slacking off and go with Tess to get the item Sion wanted. Great...but who are Tess and Sion?
+Go talk to Tess next to the Altaire Barrier Stone on the left side of the camp.
+"/>
+    <string name="2" value="You went to see Tess, who protects the Altaire Barrier Stone."/>
+  </imgdir>
+  <imgdir name="31203">
+    <string name="name" value="Lazy Tess"/>
+    <int name="area" value="39"/>
+    <string name="1" value=" Defeat #o4250000#, collect #b200 #e#t4000436##n#k items, and deliver them to Loha.
+
+- You can find Mossy Snails in #e#m300010000##n or #e#m300030000##n.
+"/>
+    <string name="0" value="Go see Tess over by the Altaire Barrier Stone on the left side of the camp."/>
+    <string name="2" value="You defeated #o4250000#, collected 200 #t4000436# items, and delivered them to Loha."/>
+    <string name="demandSummary" value="#i4000436:# #t4000436:# #c4000436# / 200
+"/>
+  </imgdir>
+  <imgdir name="31204">
+    <string name="name" value="Another Me?"/>
+    <int name="area" value="39"/>
+    <string name="0" value="You collected 200 #t4000436# items from #o4250000#s and brought them to Loha, but that actually made Loha angrier. Tess might&apos;ve told you to get the wrong items."/>
+    <string name="1" value="Head over to Athena Pierce at the Altaire Camp Conference Room. She might be able to explain this whole situation and who Kao is."/>
+    <string name="2" value="You met Athena Pierce at the Altaire Camp Conference Room. She looks no different..."/>
+  </imgdir>
+  <imgdir name="31205">
+    <string name="name" value="Exploration Captain, Athena Pierce"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Ask Athena Pierce about the current situation."/>
+    <string name="1" value="You were able to learn about the situaion in Ellin Forest from Athena Pierce. She asked you to go help #e#bPerzen#k#n, the magician who created a Barrier Stone to protect Altaire Camp."/>
+    <string name="2" value="You met Perzen on the right side of Altaire Camp."/>
+  </imgdir>
+  <imgdir name="31206">
+    <string name="name" value="Perzen&apos;s Barrier"/>
+    <int name="area" value="39"/>
+    <string name="0" value="You must help Perzen protect Altaire Camp with his Barrier Stone. Go ask him how you can help."/>
+    <string name="1" value="To keep the Barrier Stone strong, you need to collect energy from the forest&apos;s living organisms.
+Collect energy from the monsters infesting the forest."/>
+    <string name="2" value="You gave Perzen the materials needed to strengthen the Barrier Stone. Continue to collect materials whenever time permits to help Perzen."/>
+    <string name="demandSummary" value="#i4033109:# #t4033109:# #c4033109# / 100"/>
+  </imgdir>
+  <imgdir name="31207">
+    <string name="name" value="Yuris&apos; Sudden Craving"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Yuris, the first elf you met in this place, has a request for you. Head over to Yuris."/>
+    <string name="1" value="Yuris wants to eat something sweet and sour. Apparently, her friend Ellin has some fresh fruit that will fit the bill.
+Go visit #eEllin#n in #r#e#m300030100##n#k and talk about Yuris&apos;s request. "/>
+    <string name="2" value="You met Ellin in #e#m300030100##n."/>
+  </imgdir>
+  <imgdir name="31208">
+    <string name="name" value="Ellin, the Forest Elf"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Do you really think you can get fresh fruit in this dark forest...?
+Regardless, go deliver Yuris&apos;s message to Ellin."/>
+    <string name="1" value="Ellin was surprised to hear Yuris&apos;s request, but she promised that she would give you some sweet and sour fruit if you get her 50 Moss Snail Shells.
+
+"/>
+    <string name="2" value="You brought Ellin 50 Moss Snail Shells."/>
+    <string name="demandSummary" value="#i4000436:# #t4000436:# #c4000436# / 50
+"/>
+  </imgdir>
+  <imgdir name="31209">
+    <string name="name" value="An Elven Surprise"/>
+    <int name="area" value="39"/>
+    <string name="0" value="You brought Ellin all 50 Moss Snail Shells. It&apos;s time to get some fruit from her."/>
+    <string name="1" value="Deliver the fresh Oranges to #eYuri#n. "/>
+    <string name="2" value="You delivered the fresh Oranges to Yuris.
+Yuris&apos;s pregnant, and her child&apos;s name will be Kyrin...
+Wait a minute! Could that be the same Kyrin?"/>
+    <string name="demandSummary" value="#i4033107:# #t4033107:# #c4033107# / 1
+"/>
+  </imgdir>
+  <imgdir name="31210">
+    <string name="name" value="Lazy, Lazy Tess"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Go see Tess by the Altaire Barrier Stone on the left side of the camp."/>
+    <string name="1" value="You must destroy Tree Rods and collect #e#b200 #t4000438##k#n items for the camp.
+You can find Tree Rods in #m300020000# and #m300020100#."/>
+    <string name="2" value=" You collected 200 of #t4000438# items and delivered them to Tess."/>
+    <string name="demandSummary" value="#i4000438:# #t4000438:# #c4000438# / 200
+"/>
+  </imgdir>
+  <imgdir name="31211">
+    <string name="name" value="Athena Pierce&apos;s Concerns"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Athena Pierce in the Altaire Camp Conference Room has something to tell you."/>
+    <string name="1" value="Go visit #b#eShadrion#k#n, who&apos;s investigating the Southern Region of Mossy Tree Forest, and ask about the situation there."/>
+    <string name="2" value="You met Shadrion at #m300020000# and asked about the situation there."/>
+  </imgdir>
+  <imgdir name="31212">
+    <string name="name" value="The Violent Forest"/>
+    <int name="area" value="39"/>
+    <string name="0" value="You met Shadrion at #m300020000# and heard about the situation there."/>
+    <string name="1" value="Help eliminate the furious Tree Rods and inform Athena Pierce of the South Forest situation."/>
+    <string name="2" value="You eliminated Tree Rods and notified Athena Pierce about the South Forest&apos;s situation.
+Turns out the forest is just as thick down there..."/>
+    <string name="demandSummary" value="#o4250001# #a312121#
+"/>
+  </imgdir>
+  <imgdir name="31213">
+    <string name="name" value="Town Planning"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Athena Pierce at Altaire Camp Conference Room has request for you. Go hear what she has to say."/>
+    <string name="1" value="Go ask #b#eLohd#k#n in the Mushroom Hill Entrance about the situation there."/>
+    <string name="2" value="You met Lohd at #m300020200# and asked about the situation there."/>
+  </imgdir>
+  <imgdir name="31214">
+    <string name="name" value="Lohd? Dark Lord?"/>
+    <int name="area" value="39"/>
+    <string name="0" value="You found Lohd at #m300020200# and asked him about the situation there. What could be the best site for their town?"/>
+    <string name="1" value="You must eliminate 999 Mossy Mushrooms and prove your strength to Lohd."/>
+    <string name="2" value="You eliminated a mess of Mossy Mushrooms as Lohd requested. Is Lohd thinking the same thing as Athena Pierce? And could this person have something to do with Dark Lord, shadowy master of Kerning City?"/>
+    <string name="demandSummary" value="#o5250000# #a312141#
+"/>
+  </imgdir>
+  <imgdir name="31215">
+    <string name="name" value="Lost Child"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Loha has a request. Make sure you listen carefully this time. Last time was awful."/>
+    <string name="1" value="Go ask Sion in the Tent House if Crawls with Balrog liked the Snail Porridge, and if there is anything else she needs."/>
+    <string name="2" value="You visited Sion and asked about little Crawls with Balrog."/>
+  </imgdir>
+  <imgdir name="31216">
+    <string name="name" value="High Fever"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Sion is clearly very worried about something. Go ask her what&apos;s going on."/>
+    <string name="1" value="Crawls with Balrog has a high fever. You must go explain his symptoms to Loha and get some medicine."/>
+    <string name="2" value="You told Loha that Crawls with Balrog has high fever."/>
+  </imgdir>
+  <imgdir name="31217">
+    <string name="name" value="Fever Medicine"/>
+    <int name="area" value="39"/>
+    <string name="0" value="You told Loha that Crawls with Balrog has high fever. Check with Loha again about the Fever Medicine."/>
+    <string name="1" value="Loha doesn&apos;t have any medicine at the moment, and asked you to see Perzen for some help.
+Explain the situation to Perzen and ask if he could make some Fever Medicine."/>
+    <string name="2" value="Explain the situation to Perzen and ask if he could make some Fever Medicine."/>
+  </imgdir>
+  <imgdir name="31218">
+    <string name="name" value="Child of Destiny"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Ask Perzen about a way to cure Crawls with Balrog."/>
+    <string name="1" value="Perzen asked you to bring some ingredients for making medicine."/>
+    <string name="2" value="You brought the ingredients to Perzen. Will the medicine it cure Crawls with Balrog?"/>
+    <string name="demandSummary" value="#i4000437:# #t4000437:# #c4000437# / 200
+"/>
+  </imgdir>
+  <imgdir name="31219">
+    <string name="name" value="Sion&apos;s Soulmate"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Go see Sion at the Tent House to see if Crawls with Balrog is really okay now."/>
+    <string name="1" value="You have to find out if Rius, Sion&apos;s soulmate, is okay.
+Go to the western side of the forest and look for #eRius#n."/>
+    <string name="2" value="You found Rius at #m300010200#, carefully studying a Stone Golem."/>
+  </imgdir>
+  <imgdir name="31220">
+    <string name="name" value="Source of Magic"/>
+    <int name="area" value="39"/>
+    <string name="0" value="You found Rius at #m300010200#, carefully studying a Stone Golem. Why would he be doing something like that?"/>
+    <string name="1" value="You must collect #b#e200 Stone Bug Rubbles#n#k for Rius.
+
+Stone Bugs can be found at #m300010100# and #m300010200#."/>
+    <string name="2" value="You brought 200 Stone Bug Rubbles to Rius, and he said that he&apos;ll continue his research back at camp, since Sion is so worried.
+Return to Altaire Camp."/>
+    <string name="demandSummary" value="#i4000439:# #t4000439:# #c4000439# / 200
+"/>
+  </imgdir>
+  <imgdir name="31221">
+    <string name="name" value="Big Boar Attack!"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Loha at the clinic in the camp has something to say."/>
+    <string name="1" value="Go see #eKanderune#n at #r#eBoulder Mountain Entrance#k#n, and see if he&apos;s learned anything about the giant boar."/>
+    <string name="2" value="You met up with Kanderune at Boulder Mountain Entrance."/>
+  </imgdir>
+  <imgdir name="31222">
+    <string name="name" value="Dangerous Rocky Mountain"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Meet up with Kanderune at Boulder Mountain Entrance and ask him about the giant boar."/>
+    <string name="1" value="You must eliminate #b#e999 #o5250002##n#k monsters here so that people can safely climb Boulder Moutain."/>
+    <string name="2" value="You eliminated 999 #o5250002# monsters. This area should be a bit safer now, right?"/>
+    <string name="demandSummary" value="#o5250002# #a312221#
+"/>
+  </imgdir>
+  <imgdir name="31223">
+    <string name="name" value="Boulder Mountain Menace"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Kanderune says he discovered something about the giant boar."/>
+    <string name="1" value="You must collect #e#b200 Tough Leather#n#k and obtain #e#bChao&apos;s Tusk#n#k from #e#b#o5250004##n#k, the giant boar inside the Boulder Mountain Cave."/>
+    <string name="2" value="You succeeded in collecting 200 Tough Leather and obtaining Chao&apos;s Tusk. Boulder Mountain should be safe to travel now!"/>
+    <string name="demandSummary" value="#i4000440:# #t4000440:# #c4000440# / 200
+#i4000674:# #t4000674:# #c4000674# / 1
+#o5250004# #a312231#"/>
+  </imgdir>
+  <imgdir name="31224">
+    <string name="name" value="Chao&apos;s Tusk"/>
+    <int name="area" value="39"/>
+    <string name="0" value="As a proof of defeating Chao, you brought Chao&apos;s Tusk to Kanderune. Looks like he has something to say."/>
+    <string name="1" value="Time to show everyone at camp that they need not worry about Chao. Take Chao&apos;s Tusk to #b#eLoha#n#k, and bring the goof news to the people at the camp."/>
+    <string name="2" value="You brought Chao&apos;s Tusk to Loha, proving your story. People can now pass through the Boulder Mountains safely."/>
+    <string name="demandSummary" value="#i4033108:# #t4033108:# #c4033108# / 1
+"/>
+  </imgdir>
+  <imgdir name="31225">
+    <string name="name" value="Yuris&apos; Communication Device"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Yuris at Altaire Camp is calling for you. What is it this time?"/>
+    <string name="1" value="You have to go ask #b#eEllin at #m300030100##n#k what color she wants the communication device to be. Something tells you that Ellin is not gong to like this...
+"/>
+    <string name="2" value="You went to go see Ellin at #m300030100#. Ellin did not care about your question, and instead had something to tell you."/>
+  </imgdir>
+  <imgdir name="31226">
+    <string name="name" value="Darkness Draws Near"/>
+    <int name="area" value="39"/>
+    <string name="0" value="Ellin in the #m300030100# has a serious look about her. That probably means she has a favor to ask."/>
+    <string name="1" value="There are fairies here who are conspiring with the Black Mage. I think they&apos;re planning something terrible for all of Victoria Island. I need you to get this news to Athena Pierce."/>
+    <string name="2" value="You told Athena Pierce about Ellin&apos;s discovery. She looks utterly shocked, and for good reason."/>
+  </imgdir>
+  <imgdir name="31227">
+    <string name="name" value="Unavoidable Fate"/>
+    <int name="area" value="39"/>
+    <string name="0" value="You told Athena Pierce about Ellin&apos;s discovery. She looks utterly shocked, and for good reason."/>
+    <string name="1" value="Perzen appeared while you were talking with Athena Pierce. See what he has to say."/>
+    <string name="2" value="Everything that Ellin said was true. For the sake of all living things on Victoria Island, you must eliminate the fairies."/>
+  </imgdir>
+  <imgdir name="31228">
+    <string name="name" value="Choosing Survival"/>
+    <int name="area" value="39"/>
+    <int name="resignBlocked" value="1"/>
+    <string name="1" value="You cannot let Victoria Island fall to the schemes of the Black Mage. You must defeat the fairies and stop the forest from being poisoned.
+
+"/>
+    <string name="demandSummary" value="#o5250005# #a312281#
+#o5250006# #a312282#
+"/>
+    <string name="0" value="Ephenia, the queen of the fairies, has joined forces with the Black Mage. You must stop her."/>
+    <string name="2" value="You eliminated 999 #o5250005# monsters and 999 #o5250006# monsters. That should limit the spread of poison...for now."/>
+  </imgdir>
+  <imgdir name="31229">
+    <string name="name" value="Lady of the Corrupted Forest"/>
+    <int name="area" value="39"/>
+    <string name="0" value="One task remains, to protect Victoria Island from the Black Mage&apos;s evil schemes. Go talk to Perzen for the details."/>
+    <string name="1" value="You must defeat Queen Ephenia, who is trying to eradicate all life on Victoria Island."/>
+    <string name="2" value="You defeated Ephenia and prevented Victoria Island from falling into the hands of the Black Mage."/>
+    <string name="demandSummary" value="#o5250007# #a312291#
+"/>
+  </imgdir>
+  <imgdir name="31232">
+    <string name="name" value="Title - Ellin Forest Guardian"/>
+    <int name="area" value="39"/>
+    <int name="medalCategory" value="2"/>
+    <int name="viewMedalItem" value="1142363"/>
+    <int name="autoStart" value="1"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="0" value="By defeating Ephenia, you have saved Victoria Island from disaster. Go see Athena Pierce at the Camp Conference Room obtain the #b&lt;Ellin Forest Guardian&gt;#k title.
+"/>
+    <string name="1" value="By defeating Ephenia, you have saved Victoria Island from disaster. Go see Athena Pierce at the Camp Conference Room obtain the #b&lt;Ellin Forest Guardian&gt;#k title."/>
+    <string name="2" value="In recognition of defeating Ephenia and saving Victoria Island, you received the #b&lt;Ellin Forest Guardian&gt;#k title."/>
+  </imgdir>
 </imgdir>

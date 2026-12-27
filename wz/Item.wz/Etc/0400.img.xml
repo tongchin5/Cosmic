@@ -12089,4 +12089,17 @@
       <int name="slotMax" value="200"/>
     </imgdir>
   </imgdir>
+  <imgdir name="04000674">
+    <imgdir name="info">
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="29">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <int name="price" value="180"/>
+      <int name="slotMax" value="200"/>
+      <int name="lv" value="110"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

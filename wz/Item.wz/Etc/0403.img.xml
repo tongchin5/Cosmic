@@ -14984,4 +14984,37 @@
       <int name="quest" value="1"/>
     </imgdir>
   </imgdir>
+  <imgdir name="04033107">
+    <imgdir name="info">
+      <canvas name="icon" width="26" height="25">
+        <vector name="origin" x="-3" y="25"/>
+      </canvas>
+      <canvas name="iconRaw" width="21" height="20">
+        <vector name="origin" x="-5" y="25"/>
+      </canvas>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04033108">
+    <imgdir name="info">
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="29">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04033109">
+    <imgdir name="info">
+      <canvas name="icon" width="34" height="34">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="34" height="34">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
 </imgdir>
