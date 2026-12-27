@@ -101,4 +101,16 @@
         <sqlFile path="db/tables/024-duey.sql"/>
     </changeSet>
 
+    <changeSet id="25" author="custom">
+        <sqlFile path="db/tables/025-spring-of-youth.sql"/>
+    </changeSet>
+
+    <changeSet id="26" author="custom">
+        <sqlFile path="db/tables/026-character-settings.sql"/>
+    </changeSet>
+
+    <changeSet id="27" author="custom">
+        <sqlFile path="db/tables/027-buyback.sql"/>
+    </changeSet>
+
 </databaseChangeLog>

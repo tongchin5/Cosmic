@@ -86,6 +86,7 @@ public final class CashOperationHandler extends AbstractPacketHandler {
 
                     if (action == 0x03) { // Item
                         if (ItemConstants.isCashStore(cItem.getItemId()) && chr.getLevel() < 16) {
+                            chr.dropMessage(1, "You must be level 16 or above to purchase Store Permits.");
                             c.enableCSActions();
                             return;
                         } else if (ItemConstants.isRateCoupon(cItem.getItemId()) && !YamlConfig.config.server.USE_SUPPLY_RATE_COUPONS) {
@@ -93,6 +94,14 @@ public final class CashOperationHandler extends AbstractPacketHandler {
                             c.enableCSActions();
                             return;
                         } else if (ItemConstants.isMapleLife(cItem.getItemId()) && chr.getLevel() < 30) {
+                            c.enableCSActions();
+                            return;
+                        } else if (cItem.getItemId() == ItemId.AP_RESET && chr.getLevel() < 50) {
+                            chr.dropMessage(1, "You must be level 50 or above to purchase AP Resets.");
+                            c.enableCSActions();
+                            return;
+                        } else if ((cItem.getItemId() == ItemId.GACHAPON_TICKET || cItem.getItemId() == ItemId.REMOTE_GACHAPON_TICKET) && chr.getLevel() < 50) {
+                            chr.dropMessage(1, "You must be level 50 or above to purchase Gachapon Tickets.");
                             c.enableCSActions();
                             return;
                         }

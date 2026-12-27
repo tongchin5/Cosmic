@@ -144,7 +144,7 @@
           <int name="x" value="75"/>
           <int name="pad" value="0"/>
           <int name="damage" value="5"/>
-          <int name="prop" value="11"/>
+          <int name="prop" value="51"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
@@ -154,7 +154,7 @@
           <int name="x" value="78"/>
           <int name="pad" value="0"/>
           <int name="damage" value="10"/>
-          <int name="prop" value="12"/>
+          <int name="prop" value="52"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
@@ -164,7 +164,7 @@
           <int name="x" value="81"/>
           <int name="pad" value="0"/>
           <int name="damage" value="15"/>
-          <int name="prop" value="13"/>
+          <int name="prop" value="53"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
@@ -174,7 +174,7 @@
           <int name="x" value="84"/>
           <int name="pad" value="11"/>
           <int name="damage" value="20"/>
-          <int name="prop" value="14"/>
+          <int name="prop" value="54"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
@@ -184,7 +184,7 @@
           <int name="x" value="87"/>
           <int name="pad" value="11"/>
           <int name="damage" value="25"/>
-          <int name="prop" value="15"/>
+          <int name="prop" value="55"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
@@ -194,7 +194,7 @@
           <int name="x" value="90"/>
           <int name="pad" value="11"/>
           <int name="damage" value="30"/>
-          <int name="prop" value="16"/>
+          <int name="prop" value="56"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
@@ -204,7 +204,7 @@
           <int name="x" value="93"/>
           <int name="pad" value="11"/>
           <int name="damage" value="35"/>
-          <int name="prop" value="17"/>
+          <int name="prop" value="57"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
@@ -214,7 +214,7 @@
           <int name="x" value="96"/>
           <int name="pad" value="12"/>
           <int name="damage" value="40"/>
-          <int name="prop" value="18"/>
+          <int name="prop" value="58"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
@@ -224,7 +224,7 @@
           <int name="x" value="99"/>
           <int name="pad" value="12"/>
           <int name="damage" value="45"/>
-          <int name="prop" value="19"/>
+          <int name="prop" value="59"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
@@ -234,7 +234,7 @@
           <int name="x" value="102"/>
           <int name="pad" value="12"/>
           <int name="damage" value="50"/>
-          <int name="prop" value="20"/>
+          <int name="prop" value="60"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
@@ -244,7 +244,7 @@
           <int name="x" value="105"/>
           <int name="pad" value="12"/>
           <int name="damage" value="55"/>
-          <int name="prop" value="21"/>
+          <int name="prop" value="61"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
@@ -254,7 +254,7 @@
           <int name="x" value="108"/>
           <int name="pad" value="13"/>
           <int name="damage" value="60"/>
-          <int name="prop" value="22"/>
+          <int name="prop" value="62"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
@@ -264,7 +264,7 @@
           <int name="x" value="111"/>
           <int name="pad" value="13"/>
           <int name="damage" value="65"/>
-          <int name="prop" value="23"/>
+          <int name="prop" value="63"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
@@ -274,7 +274,7 @@
           <int name="x" value="114"/>
           <int name="pad" value="13"/>
           <int name="damage" value="70"/>
-          <int name="prop" value="24"/>
+          <int name="prop" value="64"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
@@ -284,7 +284,7 @@
           <int name="x" value="117"/>
           <int name="pad" value="13"/>
           <int name="damage" value="75"/>
-          <int name="prop" value="25"/>
+          <int name="prop" value="65"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
@@ -294,7 +294,7 @@
           <int name="x" value="120"/>
           <int name="pad" value="14"/>
           <int name="damage" value="80"/>
-          <int name="prop" value="26"/>
+          <int name="prop" value="66"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
@@ -304,7 +304,7 @@
           <int name="x" value="123"/>
           <int name="pad" value="14"/>
           <int name="damage" value="85"/>
-          <int name="prop" value="27"/>
+          <int name="prop" value="67"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
@@ -314,7 +314,7 @@
           <int name="x" value="126"/>
           <int name="pad" value="14"/>
           <int name="damage" value="90"/>
-          <int name="prop" value="28"/>
+          <int name="prop" value="68"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
@@ -324,7 +324,7 @@
           <int name="x" value="129"/>
           <int name="pad" value="14"/>
           <int name="damage" value="95"/>
-          <int name="prop" value="29"/>
+          <int name="prop" value="69"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
@@ -334,7 +334,7 @@
           <int name="x" value="132"/>
           <int name="pad" value="15"/>
           <int name="damage" value="100"/>
-          <int name="prop" value="30"/>
+          <int name="prop" value="70"/>
         </imgdir>
         <imgdir name="21">
           <string name="hs" value="h21"/>
@@ -344,7 +344,7 @@
           <int name="x" value="135"/>
           <int name="pad" value="15"/>
           <int name="damage" value="105"/>
-          <int name="prop" value="31"/>
+          <int name="prop" value="71"/>
         </imgdir>
         <imgdir name="22">
           <string name="hs" value="h22"/>
@@ -354,7 +354,7 @@
           <int name="x" value="138"/>
           <int name="pad" value="15"/>
           <int name="damage" value="110"/>
-          <int name="prop" value="32"/>
+          <int name="prop" value="72"/>
         </imgdir>
         <imgdir name="23">
           <string name="hs" value="h23"/>
@@ -364,7 +364,7 @@
           <int name="x" value="141"/>
           <int name="pad" value="15"/>
           <int name="damage" value="115"/>
-          <int name="prop" value="33"/>
+          <int name="prop" value="73"/>
         </imgdir>
         <imgdir name="24">
           <string name="hs" value="h24"/>
@@ -374,7 +374,7 @@
           <int name="x" value="144"/>
           <int name="pad" value="16"/>
           <int name="damage" value="120"/>
-          <int name="prop" value="34"/>
+          <int name="prop" value="74"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
@@ -384,7 +384,7 @@
           <int name="x" value="147"/>
           <int name="pad" value="16"/>
           <int name="damage" value="125"/>
-          <int name="prop" value="35"/>
+          <int name="prop" value="75"/>
         </imgdir>
         <imgdir name="26">
           <string name="hs" value="h26"/>
@@ -394,7 +394,7 @@
           <int name="x" value="150"/>
           <int name="pad" value="16"/>
           <int name="damage" value="130"/>
-          <int name="prop" value="36"/>
+          <int name="prop" value="76"/>
         </imgdir>
         <imgdir name="27">
           <string name="hs" value="h27"/>
@@ -404,7 +404,7 @@
           <int name="x" value="153"/>
           <int name="pad" value="16"/>
           <int name="damage" value="135"/>
-          <int name="prop" value="37"/>
+          <int name="prop" value="77"/>
         </imgdir>
         <imgdir name="28">
           <string name="hs" value="h28"/>
@@ -414,7 +414,7 @@
           <int name="x" value="156"/>
           <int name="pad" value="17"/>
           <int name="damage" value="140"/>
-          <int name="prop" value="38"/>
+          <int name="prop" value="78"/>
         </imgdir>
         <imgdir name="29">
           <string name="hs" value="h29"/>
@@ -424,7 +424,7 @@
           <int name="x" value="159"/>
           <int name="pad" value="17"/>
           <int name="damage" value="145"/>
-          <int name="prop" value="39"/>
+          <int name="prop" value="79"/>
         </imgdir>
         <imgdir name="30">
           <string name="hs" value="h30"/>
@@ -434,7 +434,7 @@
           <int name="x" value="162"/>
           <int name="pad" value="17"/>
           <int name="damage" value="150"/>
-          <int name="prop" value="40"/>
+          <int name="prop" value="80"/>
         </imgdir>
         <imgdir name="31">
           <string name="hs" value="h31"/>
@@ -444,7 +444,7 @@
           <int name="x" value="165"/>
           <int name="pad" value="17"/>
           <int name="damage" value="155"/>
-          <int name="prop" value="41"/>
+          <int name="prop" value="81"/>
         </imgdir>
         <imgdir name="32">
           <string name="hs" value="h32"/>
@@ -454,7 +454,7 @@
           <int name="x" value="168"/>
           <int name="pad" value="18"/>
           <int name="damage" value="160"/>
-          <int name="prop" value="42"/>
+          <int name="prop" value="82"/>
         </imgdir>
         <imgdir name="33">
           <string name="hs" value="h33"/>
@@ -464,7 +464,7 @@
           <int name="x" value="171"/>
           <int name="pad" value="18"/>
           <int name="damage" value="165"/>
-          <int name="prop" value="43"/>
+          <int name="prop" value="83"/>
         </imgdir>
         <imgdir name="34">
           <string name="hs" value="h34"/>
@@ -474,7 +474,7 @@
           <int name="x" value="174"/>
           <int name="pad" value="18"/>
           <int name="damage" value="170"/>
-          <int name="prop" value="44"/>
+          <int name="prop" value="84"/>
         </imgdir>
         <imgdir name="35">
           <string name="hs" value="h35"/>
@@ -484,7 +484,7 @@
           <int name="x" value="177"/>
           <int name="pad" value="18"/>
           <int name="damage" value="175"/>
-          <int name="prop" value="45"/>
+          <int name="prop" value="85"/>
         </imgdir>
         <imgdir name="36">
           <string name="hs" value="h36"/>
@@ -494,7 +494,7 @@
           <int name="x" value="180"/>
           <int name="pad" value="19"/>
           <int name="damage" value="180"/>
-          <int name="prop" value="46"/>
+          <int name="prop" value="86"/>
         </imgdir>
         <imgdir name="37">
           <string name="hs" value="h37"/>
@@ -504,7 +504,7 @@
           <int name="x" value="183"/>
           <int name="pad" value="19"/>
           <int name="damage" value="185"/>
-          <int name="prop" value="47"/>
+          <int name="prop" value="87"/>
         </imgdir>
         <imgdir name="38">
           <string name="hs" value="h38"/>
@@ -514,7 +514,7 @@
           <int name="x" value="186"/>
           <int name="pad" value="19"/>
           <int name="damage" value="190"/>
-          <int name="prop" value="48"/>
+          <int name="prop" value="88"/>
         </imgdir>
         <imgdir name="39">
           <string name="hs" value="h39"/>
@@ -524,7 +524,7 @@
           <int name="x" value="189"/>
           <int name="pad" value="19"/>
           <int name="damage" value="195"/>
-          <int name="prop" value="49"/>
+          <int name="prop" value="89"/>
         </imgdir>
         <imgdir name="40">
           <string name="hs" value="h40"/>
@@ -534,7 +534,7 @@
           <int name="x" value="192"/>
           <int name="pad" value="20"/>
           <int name="damage" value="200"/>
-          <int name="prop" value="50"/>
+          <int name="prop" value="90"/>
         </imgdir>
       </imgdir>
       <imgdir name="effect">
@@ -1343,7 +1343,9 @@
           <int name="mdd" value="2"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="550"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
@@ -1355,7 +1357,9 @@
           <int name="mdd" value="4"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="540"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
@@ -1367,7 +1371,9 @@
           <int name="mdd" value="6"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="530"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
@@ -1379,7 +1385,9 @@
           <int name="mdd" value="8"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="520"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
@@ -1391,7 +1399,9 @@
           <int name="mdd" value="10"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="510"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
@@ -1403,7 +1413,9 @@
           <int name="mdd" value="12"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="500"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
@@ -1415,7 +1427,9 @@
           <int name="mdd" value="14"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="490"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
@@ -1427,7 +1441,9 @@
           <int name="mdd" value="16"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="480"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
@@ -1439,7 +1455,9 @@
           <int name="mdd" value="18"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="470"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
@@ -1451,7 +1469,9 @@
           <int name="mdd" value="20"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="460"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
@@ -1463,7 +1483,9 @@
           <int name="mdd" value="22"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="450"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
@@ -1475,7 +1497,9 @@
           <int name="mdd" value="24"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="440"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
@@ -1487,7 +1511,9 @@
           <int name="mdd" value="26"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="430"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
@@ -1499,7 +1525,9 @@
           <int name="mdd" value="28"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="420"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
@@ -1511,7 +1539,9 @@
           <int name="mdd" value="30"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="410"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
@@ -1523,7 +1553,9 @@
           <int name="mdd" value="32"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="400"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
@@ -1535,7 +1567,9 @@
           <int name="mdd" value="34"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="390"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
@@ -1547,7 +1581,9 @@
           <int name="mdd" value="36"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="380"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
@@ -1559,7 +1595,9 @@
           <int name="mdd" value="38"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="370"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
@@ -1571,7 +1609,9 @@
           <int name="mdd" value="40"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
-          <int name="cooltime" value="360"/>
+          <int name="cooltime" value="60"/>
+          <int name="itemCon" value="4006000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
       </imgdir>
     </imgdir>

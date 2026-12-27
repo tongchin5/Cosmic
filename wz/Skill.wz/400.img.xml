@@ -971,91 +971,91 @@
       <imgdir name="level">
         <imgdir name="1">
           <string name="hs" value="h1"/>
-          <int name="mpCon" value="8"/>
+          <int name="mpCon" value="6"/>
           <int name="damage" value="98"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
-          <int name="mpCon" value="8"/>
+          <int name="mpCon" value="6"/>
           <int name="damage" value="100"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
-          <int name="mpCon" value="8"/>
+          <int name="mpCon" value="6"/>
           <int name="damage" value="102"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
-          <int name="mpCon" value="8"/>
+          <int name="mpCon" value="6"/>
           <int name="damage" value="104"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
-          <int name="mpCon" value="9"/>
+          <int name="mpCon" value="7"/>
           <int name="damage" value="106"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
-          <int name="mpCon" value="9"/>
+          <int name="mpCon" value="7"/>
           <int name="damage" value="108"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
-          <int name="mpCon" value="9"/>
+          <int name="mpCon" value="7"/>
           <int name="damage" value="110"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
-          <int name="mpCon" value="10"/>
+          <int name="mpCon" value="8"/>
           <int name="damage" value="112"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
-          <int name="mpCon" value="10"/>
+          <int name="mpCon" value="8"/>
           <int name="damage" value="114"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
-          <int name="mpCon" value="10"/>
+          <int name="mpCon" value="9"/>
           <int name="damage" value="116"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
-          <int name="mpCon" value="11"/>
+          <int name="mpCon" value="9"/>
           <int name="damage" value="118"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
-          <int name="mpCon" value="11"/>
+          <int name="mpCon" value="10"/>
           <int name="damage" value="120"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
-          <int name="mpCon" value="11"/>
+          <int name="mpCon" value="10"/>
           <int name="damage" value="122"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
-          <int name="mpCon" value="12"/>
+          <int name="mpCon" value="11"/>
           <int name="damage" value="124"/>
           <int name="attackCount" value="2"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
-          <int name="mpCon" value="12"/>
+          <int name="mpCon" value="11"/>
           <int name="damage" value="126"/>
           <int name="attackCount" value="2"/>
         </imgdir>
@@ -1067,7 +1067,7 @@
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
-          <int name="mpCon" value="13"/>
+          <int name="mpCon" value="12"/>
           <int name="damage" value="130"/>
           <int name="attackCount" value="2"/>
         </imgdir>

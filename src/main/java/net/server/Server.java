@@ -38,6 +38,7 @@ import constants.net.OpcodeConstants;
 import constants.net.ServerConstants;
 import database.DatabaseMigrations;
 import database.note.NoteDao;
+import dev.maple.extension.api.HostRuntime;
 import net.ChannelDependencies;
 import net.PacketProcessor;
 import net.netty.LoginServer;
@@ -45,6 +46,15 @@ import net.packet.Packet;
 import net.server.channel.Channel;
 import net.server.coordinator.session.IpAddresses;
 import net.server.coordinator.session.SessionCoordinator;
+import net.server.extension.CosmicHostCharacterProvisioner;
+import net.server.extension.CosmicHostCommandRegistry;
+import net.server.extension.CosmicHostConfig;
+import net.server.extension.CosmicHostItemActions;
+import net.server.extension.CosmicHostMonsterDrops;
+import net.server.extension.CosmicHostRuntime;
+import net.server.extension.CosmicTradeParticipantRegistry;
+import net.server.extension.ExtensionLoader;
+import net.server.extension.InMemoryHostEventBus;
 import net.server.guild.Alliance;
 import net.server.guild.Guild;
 import net.server.guild.GuildCharacter;
@@ -64,6 +74,7 @@ import org.apache.logging.log4j.LogManager;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import server.CashShop.CashItemFactory;
+import server.CharacterSettings;
 import server.SkillbookInformationProvider;
 import server.ThreadManager;
 import server.TimerManager;
@@ -74,6 +85,7 @@ import service.NoteService;
 import tools.DatabaseConnection;
 import tools.Pair;
 
+import java.nio.file.Path;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -427,13 +439,15 @@ public class Server {
 
         log.info("Starting world {}", i);
 
-        int exprate = YamlConfig.config.worlds.get(i).exp_rate;
+        double exprate = YamlConfig.config.worlds.get(i).exp_rate;
         int mesorate = YamlConfig.config.worlds.get(i).meso_rate;
         int droprate = YamlConfig.config.worlds.get(i).drop_rate;
         int bossdroprate = YamlConfig.config.worlds.get(i).boss_drop_rate;
         int questrate = YamlConfig.config.worlds.get(i).quest_rate;
         int travelrate = YamlConfig.config.worlds.get(i).travel_rate;
         int fishingrate = YamlConfig.config.worlds.get(i).fishing_rate;
+        log.info("World {} rates: EXP {}x, meso {}x, drop {}x, boss drop {}x, quest {}x",
+                i, GameConstants.formatRate(exprate), mesorate, droprate, bossdroprate, questrate);
 
         int flag = YamlConfig.config.worlds.get(i).flag;
         String event_message = YamlConfig.config.worlds.get(i).event_message;
@@ -933,6 +947,19 @@ public class Server {
             }
         }
 
+        if (YamlConfig.config.server.EXTENSION_PLUGINS_ENABLED) {
+            HostRuntime runtime = new CosmicHostRuntime(
+                    new CosmicHostConfig(),
+                    new InMemoryHostEventBus(),
+                    new CosmicHostCommandRegistry(),
+                    new CosmicHostCharacterProvisioner(),
+                    new CosmicHostItemActions(),
+                    new CosmicHostMonsterDrops(),
+                    new CosmicTradeParticipantRegistry());
+            ExtensionLoader.getInstance().load(
+                    runtime, Path.of(YamlConfig.config.server.EXTENSION_PLUGINS_DIR));
+        }
+
         loginServer = initLoginServer(8484);
 
         log.info("Listening on port 8484");
@@ -946,6 +973,10 @@ public class Server {
 
         for (Channel ch : this.getAllChannels()) {
             ch.reloadEventScriptManager();
+        }
+
+        if (YamlConfig.config.server.EXTENSION_PLUGINS_ENABLED) {
+            ExtensionLoader.getInstance().notifyServerReady();
         }
     }
 
@@ -1313,6 +1344,22 @@ public class Server {
     public void broadcastMessage(int world, Packet packet) {
         for (Channel ch : getChannelsFromWorld(world)) {
             ch.broadcastPacket(packet);
+        }
+    }
+
+    public void broadcastMegaphone(int world, Packet packet) {
+        for (Channel ch : getChannelsFromWorld(world)) {
+            ch.broadcastMegaphone(packet);
+        }
+    }
+
+    public void broadcastGachapon(int world, Packet packet) {
+        for (Channel ch : getChannelsFromWorld(world)) {
+            for (Character chr : ch.getPlayerStorage().getAllCharacters()) {
+                if (chr.getMegaphoneSetting() == CharacterSettings.MEGAPHONE_ALL) {
+                    chr.sendPacket(packet);
+                }
+            }
         }
     }
 
@@ -1922,6 +1969,7 @@ public class Server {
         if (getWorlds() == null) {
             return;//already shutdown
         }
+        ExtensionLoader.getInstance().unloadAll();
         for (World w : getWorlds()) {
             w.shutdown();
         }

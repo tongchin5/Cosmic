@@ -178,7 +178,7 @@ public class CashShop {
                 item = new Item(itemId, (byte) 0, count, petid);
             }
 
-            if (ItemConstants.EXPIRING_ITEMS) {
+            if (ItemConstants.EXPIRING_ITEMS && ItemConstants.isExpiringCashItem(itemId)) {
                 if (period == 1) {
                     switch (itemId) {
                         case ItemId.DROP_COUPON_2X_4H,

@@ -24,3 +24,7 @@ database/docker-pg-db-data
 
 # macOS files
 .DS_Store
+
+# Extension plugin jars (keep directory)
+/plugins/*.jar
+!/plugins/.gitkeep

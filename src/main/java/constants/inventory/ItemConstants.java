@@ -21,6 +21,7 @@
 */
 package constants.inventory;
 
+import client.inventory.BodyPart;
 import client.inventory.InventoryType;
 import config.YamlConfig;
 import constants.id.ItemId;
@@ -161,6 +162,23 @@ public final class ItemConstants {
         return itemType == 5211 || itemType == 5360;
     }
 
+    // MapleRoyals: Cash Shop items are permanent except Everstones, Chalkboards, Store Permits (and where a duration is stated)
+    public static boolean isExpiringCashItem(int itemId) {
+        return isRateCoupon(itemId) || isCashStore(itemId) || itemId == ItemId.CHALKBOARD_1 || itemId == ItemId.CHALKBOARD_2;
+    }
+
+    // MapleRoyals: most Cash Shop items are tradeable, except Everstones, pets, Store Permits, Gachapon Tickets and Wedding Rings
+    public static boolean isCashTradeRestricted(int itemId) {
+        return isPet(itemId) || isCashStore(itemId)
+                || itemId == ItemId.GACHAPON_TICKET || itemId == ItemId.REMOTE_GACHAPON_TICKET
+                || itemId == ItemId.EVERSTONE
+                || isWeddingRingItem(itemId);
+    }
+
+    private static boolean isWeddingRingItem(int itemId) {
+        return ItemId.isWeddingRing(itemId) || (itemId >= ItemId.CARAT_RING_BASE && itemId <= ItemId.CARAT_RING_BASE + 11);
+    }
+
     public static boolean isExpCoupon(int couponId) {
         return couponId / 1000 == 5211;
     }
@@ -233,5 +251,56 @@ public final class ItemConstants {
 
     public static boolean isHair(int itemId) {
         return itemId >= 30000 && itemId < 35000;
+    }
+
+    public static int getItemPrefix(int itemId) {
+        return itemId / 10000;
+    }
+
+    public static int getEquipSlotType(int itemId) {
+        int itemPrefix = getItemPrefix(itemId);
+        if (isWeapon(itemId)) {
+            return BodyPart.WEAPON.getValue();
+        }
+        switch (itemPrefix) {
+            case 100:
+                return BodyPart.CAP.getValue();
+            case 101:
+                return BodyPart.FACE_ACCESSORY.getValue();
+            case 102:
+                return BodyPart.EYE_ACCESSORY.getValue();
+            case 103:
+                return BodyPart.EAR_ACCESSORY.getValue();
+            case 104:
+                return BodyPart.COAT.getValue();
+            case 105:
+                return BodyPart.LONGCOAT.getValue();
+            case 106:
+                return BodyPart.PANTS.getValue();
+            case 107:
+                return BodyPart.SHOES.getValue();
+            case 108:
+                return BodyPart.GLOVE.getValue();
+            case 109:
+            case 119:
+            case 134:
+                return BodyPart.SHIELD.getValue();
+            case 110:
+                return BodyPart.CAPE.getValue();
+            case 111:
+                return BodyPart.RING_1.getValue();
+            case 112:
+                return BodyPart.PENDANT.getValue();
+            case 113:
+                return BodyPart.BELT.getValue();
+            case 114:
+                return BodyPart.MEDAL.getValue();
+            case 115:
+                return BodyPart.SHOULDER.getValue();
+            case 118:
+                return BodyPart.BADGE.getValue();
+            default:
+                return 0;
+        }
     }
 }

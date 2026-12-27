@@ -24,8 +24,12 @@
 package client.command;
 
 import client.Client;
+import dev.maple.extension.api.HostRuntime;
+import client.command.commands.gm0.BossLogCommand;
+import client.command.commands.gm0.BuybackCommand;
 import client.command.commands.gm0.ChangeLanguageCommand;
 import client.command.commands.gm0.DisposeCommand;
+import client.command.commands.gm0.FindCommand;
 import client.command.commands.gm0.DropLimitCommand;
 import client.command.commands.gm0.EnableAuthCommand;
 import client.command.commands.gm0.EquipLvCommand;
@@ -40,6 +44,8 @@ import client.command.commands.gm0.RanksCommand;
 import client.command.commands.gm0.RatesCommand;
 import client.command.commands.gm0.ReadPointsCommand;
 import client.command.commands.gm0.ReportBugCommand;
+import client.command.commands.gm0.ServerTimeCommand;
+import client.command.commands.gm0.SettingCommand;
 import client.command.commands.gm0.ShowRatesCommand;
 import client.command.commands.gm0.StaffCommand;
 import client.command.commands.gm0.StatDexCommand;
@@ -48,6 +54,7 @@ import client.command.commands.gm0.StatLukCommand;
 import client.command.commands.gm0.StatStrCommand;
 import client.command.commands.gm0.TimeCommand;
 import client.command.commands.gm0.ToggleExpCommand;
+import client.command.commands.gm0.TradeCommand;
 import client.command.commands.gm0.UptimeCommand;
 import client.command.commands.gm1.BossHpCommand;
 import client.command.commands.gm1.BuffMeCommand;
@@ -151,6 +158,8 @@ import client.command.commands.gm3.TimerCommand;
 import client.command.commands.gm3.TimerMapCommand;
 import client.command.commands.gm3.ToggleCouponCommand;
 import client.command.commands.gm3.UnBanCommand;
+import net.server.extension.CosmicHostCommandRegistry;
+import net.server.extension.ExtensionLoader;
 import client.command.commands.gm4.BossDropRateCommand;
 import client.command.commands.gm4.CakeCommand;
 import client.command.commands.gm4.DropRateCommand;
@@ -223,7 +232,17 @@ public class CommandsExecutor {
     }
 
     public static boolean isCommand(Client client, String content) {
+        if (content.isEmpty()) {
+            return false;
+        }
         char heading = content.charAt(0);
+        if (heading == '~') {
+            return true;
+        }
+        if (heading == '/') {
+            String commandName = content.substring(1).split("[ ]", 2)[0].toLowerCase();
+            return getInstance().registeredCommands.containsKey(commandName);
+        }
         if (client.getPlayer().isGM()) {
             return heading == USER_HEADING || heading == GM_HEADING;
         }
@@ -273,6 +292,9 @@ public class CommandsExecutor {
 
         final Command command = registeredCommands.get(commandName);
         if (command == null) {
+            if (tryExtensionCommand(client, commandName, lowercaseParams)) {
+                return;
+            }
             client.getPlayer().yellowMessage("Command '" + commandName + "' is not available. See @commands for a list of available commands.");
             return;
         }
@@ -289,6 +311,30 @@ public class CommandsExecutor {
 
         command.execute(client, params);
         log.info("Chr {} used command {}", client.getPlayer().getName(), command.getClass().getSimpleName());
+    }
+
+    private boolean tryExtensionCommand(Client client, String commandName, String[] params) {
+        HostRuntime runtime = ExtensionLoader.getInstance().getRuntime();
+        if (runtime == null || !(runtime.commands() instanceof CosmicHostCommandRegistry registry)) {
+            return false;
+        }
+        CosmicHostCommandRegistry.RegisteredCommand registered = registry.get(commandName);
+        if (registered == null) {
+            return false;
+        }
+        if (client.getPlayer().gmLevel() < registered.level()) {
+            client.getPlayer().yellowMessage("You do not have permission to use this command.");
+            return true;
+        }
+        String[] args;
+        if (params.length > 0 && !params[0].isEmpty()) {
+            args = Arrays.copyOfRange(params, 0, params.length);
+        } else {
+            args = new String[]{};
+        }
+        registered.handler().handle(client.getPlayer().getId(), args);
+        log.info("Chr {} used command {}", client.getPlayer().getName(), "ext:" + commandName);
+        return true;
     }
 
     private void addCommandInfo(String name, Class<? extends Command> commandClass) {
@@ -340,7 +386,13 @@ public class CommandsExecutor {
     private void registerLv0Commands() {
         levelCommandsCursor = new Pair<>(new ArrayList<String>(), new ArrayList<String>());
 
-        addCommand(new String[]{"help", "commands"}, HelpCommand.class);
+        addCommand(new String[]{"help", "commands", "?"}, HelpCommand.class);
+        addCommand("find", FindCommand.class);
+        addCommand("trade", TradeCommand.class);
+        addCommand("servertime", ServerTimeCommand.class);
+        addCommand("setting", SettingCommand.class);
+        addCommand("buyback", BuybackCommand.class);
+        addCommand("bosslog", BossLogCommand.class);
         addCommand("droplimit", DropLimitCommand.class);
         addCommand("time", TimeCommand.class);
         addCommand("credits", StaffCommand.class);

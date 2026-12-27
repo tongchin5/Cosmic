@@ -33,8 +33,10 @@ import config.YamlConfig;
 import constants.game.GameConstants;
 import constants.id.ItemId;
 import constants.inventory.ItemConstants;
+import dev.maple.extension.api.event.ShopChatEvent;
 import net.AbstractPacketHandler;
 import net.packet.InPacket;
+import net.server.extension.HostHooks;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import server.ItemInformationProvider;
@@ -251,6 +253,11 @@ public final class PlayerInteractionHandler extends AbstractPacketHandler {
                     String desc = p.readString();
                     p.skip(3);
                     int itemId = p.readInt();
+                    if (ItemConstants.isCashStore(itemId) && chr.getLevel() < 16) {
+                        chr.dropMessage(1, "You must be level 16 or above to use Store Permits.");
+                        chr.sendPacket(PacketCreator.enableActions());
+                        return;
+                    }
                     if (chr.getInventory(InventoryType.CASH).countById(itemId) < 1) {
                         chr.sendPacket(PacketCreator.getMiniRoomError(6));
                         return;
@@ -326,20 +333,29 @@ public final class PlayerInteractionHandler extends AbstractPacketHandler {
                 }
             } else if (mode == Action.CHAT.getCode()) { // chat lol
                 HiredMerchant merchant = chr.getHiredMerchant();
+                String chatMsg = p.readString();
                 if (chr.getTrade() != null) {
-                    chr.getTrade().chat(p.readString());
+                    chr.getTrade().chat(chatMsg);
                 } else if (chr.getPlayerShop() != null) { //mini game
                     PlayerShop shop = chr.getPlayerShop();
                     if (shop != null) {
-                        shop.chat(c, p.readString());
+                        shop.chat(c, chatMsg);
+                        if (!HostHooks.isArtificial(chr)) {
+                            HostHooks.publish(new ShopChatEvent(
+                                    chr.getId(), shop.getObjectId(), shop.getMapId(), chatMsg));
+                        }
                     }
                 } else if (chr.getMiniGame() != null) {
                     MiniGame game = chr.getMiniGame();
                     if (game != null) {
-                        game.chat(c, p.readString());
+                        game.chat(c, chatMsg);
                     }
                 } else if (merchant != null) {
-                    merchant.sendMessage(chr, p.readString());
+                    merchant.sendMessage(chr, chatMsg);
+                    if (!HostHooks.isArtificial(chr)) {
+                        HostHooks.publish(new ShopChatEvent(
+                                chr.getId(), merchant.getObjectId(), merchant.getMapId(), chatMsg));
+                    }
                 }
             } else if (mode == Action.EXIT.getCode()) {
                 if (chr.getTrade() != null) {

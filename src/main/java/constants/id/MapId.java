@@ -278,4 +278,7 @@ public class MapId {
     public static final int CRIMSONWOOD_KEEP = 610020006;
     public static final int MU_LUNG_DOJO_HALL = 925020001;
     public static final int EXCLUSIVE_TRAINING_CENTER = 970030000;
+    public static final int ANT_TUNNEL_PARK = 105070001;
+    public static final int PATH_OF_TIME_HUB = 220050300;
+    public static final int SHARP_CLIFF_I = 211040300;
 }

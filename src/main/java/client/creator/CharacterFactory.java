@@ -38,15 +38,7 @@ import tools.PacketCreator;
 public abstract class CharacterFactory {
     private static final Logger log = LoggerFactory.getLogger(CharacterFactory.class);
 
-    protected synchronized static int createNewCharacter(Client c, String name, int face, int hair, int skin, int gender, CharacterFactoryRecipe recipe) {
-        if (YamlConfig.config.server.COLLECTIVE_CHARSLOT ? c.getAvailableCharacterSlots() <= 0 : c.getAvailableCharacterWorldSlots() <= 0) {
-            return -3;
-        }
-
-        if (!Character.canCreateChar(name)) {
-            return -1;
-        }
-
+    protected static Character prepareNewCharacter(Client c, String name, int face, int hair, int skin, int gender, CharacterFactoryRecipe recipe) {
         Character newCharacter = Character.getDefault(c);
         newCharacter.setWorld(c.getWorld());
         newCharacter.setSkinColor(SkinColor.getById(skin));
@@ -89,6 +81,22 @@ public abstract class CharacterFactory {
         }
 
         if (!MakeCharInfoValidator.isNewCharacterValid(newCharacter)) {
+            return null;
+        }
+        return newCharacter;
+    }
+
+    protected synchronized static int createNewCharacter(Client c, String name, int face, int hair, int skin, int gender, CharacterFactoryRecipe recipe) {
+        if (YamlConfig.config.server.COLLECTIVE_CHARSLOT ? c.getAvailableCharacterSlots() <= 0 : c.getAvailableCharacterWorldSlots() <= 0) {
+            return -3;
+        }
+
+        if (!Character.canCreateChar(name)) {
+            return -1;
+        }
+
+        Character newCharacter = prepareNewCharacter(c, name, face, hair, skin, gender, recipe);
+        if (newCharacter == null) {
             log.warn("Owner from account {} tried to packet edit in character creation", c.getAccountName());
             return -2;
         }

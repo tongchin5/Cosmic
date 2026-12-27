@@ -30,6 +30,11 @@ public enum WZFiles {
         return Path.of(DIRECTORY, fileName);
     }
 
+    /** Base file path used as a fallback when a localized WZ overlay lacks an asset. */
+    public Path getBaseFile() {
+        return getFile();
+    }
+
     public String getFilePath() {
         return getFile().toString();
     }

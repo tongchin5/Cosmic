@@ -73,6 +73,11 @@
 
     <dependencies>
         <dependency>
+            <groupId>dev.maple.extension</groupId>
+            <artifactId>extension-api</artifactId>
+            <version>0.3.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
             <groupId>com.esotericsoftware.yamlbeans</groupId>
             <artifactId>yamlbeans</artifactId>
             <version>${yamlbeans.version}</version>
@@ -206,6 +211,17 @@
                     <execution>
                         <id>default-jar</id>
                         <phase>none</phase>
+                    </execution>
+                    <!-- Thin jar for plugins compiling against host engine types. -->
+                    <execution>
+                        <id>thin-jar</id>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>jar</goal>
+                        </goals>
+                        <configuration>
+                            <classifier>thin</classifier>
+                        </configuration>
                     </execution>
                 </executions>
             </plugin>

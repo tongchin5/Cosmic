@@ -2,6 +2,7 @@ package net.server.task;
 
 import client.Character;
 import config.YamlConfig;
+import net.server.extension.HostHooks;
 import net.server.world.World;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -19,7 +20,7 @@ public class TimeoutTask extends BaseTask implements Runnable {
         long time = System.currentTimeMillis();
         Collection<Character> chars = wserv.getPlayerStorage().getAllCharacters();
         for (Character chr : chars) {
-            if (time - chr.getClient().getLastPacket() > YamlConfig.config.server.TIMEOUT_DURATION) {
+            if (!HostHooks.isArtificial(chr) && time - chr.getClient().getLastPacket() > YamlConfig.config.server.TIMEOUT_DURATION) {
                 log.info("Chr {} auto-disconnected due to inactivity", chr.getName());
                 chr.getClient().disconnect(true, chr.getCashShop().isOpened());
             }

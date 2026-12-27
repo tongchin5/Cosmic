@@ -1009,6 +1009,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
@@ -1016,6 +1017,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
@@ -1023,6 +1025,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
@@ -1030,6 +1033,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
@@ -1037,6 +1041,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
@@ -1044,6 +1049,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
@@ -1051,6 +1057,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
@@ -1058,6 +1065,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
@@ -1065,6 +1073,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
@@ -1072,6 +1081,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="15"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
@@ -1079,6 +1089,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
@@ -1086,6 +1097,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
@@ -1093,6 +1105,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
@@ -1100,6 +1113,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
@@ -1107,6 +1121,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
@@ -1114,6 +1129,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
@@ -1121,6 +1137,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
@@ -1128,6 +1145,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
@@ -1135,6 +1153,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
@@ -1142,6 +1161,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="20"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="21">
           <string name="hs" value="h21"/>
@@ -1149,6 +1169,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="22">
           <string name="hs" value="h22"/>
@@ -1156,6 +1177,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="23">
           <string name="hs" value="h23"/>
@@ -1163,6 +1185,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="24">
           <string name="hs" value="h24"/>
@@ -1170,6 +1193,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
@@ -1177,6 +1201,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="26">
           <string name="hs" value="h26"/>
@@ -1184,6 +1209,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="27">
           <string name="hs" value="h27"/>
@@ -1191,6 +1217,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="28">
           <string name="hs" value="h28"/>
@@ -1198,6 +1225,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="29">
           <string name="hs" value="h29"/>
@@ -1205,6 +1233,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
         <imgdir name="30">
           <string name="hs" value="h30"/>
@@ -1212,6 +1241,7 @@
           <int name="bulletConsume" value="200"/>
           <int name="mpCon" value="25"/>
           <int name="x" value="1"/>
+          <int name="cooltime" value="1"/>
         </imgdir>
       </imgdir>
       <imgdir name="effect">
@@ -1312,14 +1342,44 @@
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
-          <int name="mpCon" value="30"/>
+          <int name="mpCon" value="20"/>
           <int name="cooltime" value="420"/>
           <int name="time" value="1"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
-          <int name="mpCon" value="30"/>
+          <int name="mpCon" value="20"/>
           <int name="cooltime" value="360"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="6">
+          <string name="hs" value="h6"/>
+          <int name="mpCon" value="20"/>
+          <int name="cooltime" value="324"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="7">
+          <string name="hs" value="h7"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="288"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="8">
+          <string name="hs" value="h8"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="252"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="9">
+          <string name="hs" value="h9"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="216"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="10">
+          <string name="hs" value="h10"/>
+          <int name="mpCon" value="1"/>
+          <int name="cooltime" value="180"/>
           <int name="time" value="1"/>
         </imgdir>
       </imgdir>
@@ -1379,119 +1439,119 @@
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
-          <int name="prop" value="2"/>
+          <int name="prop" value="1"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
-          <int name="prop" value="3"/>
+          <int name="prop" value="2"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
-          <int name="prop" value="4"/>
+          <int name="prop" value="2"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
-          <int name="prop" value="5"/>
+          <int name="prop" value="3"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
-          <int name="prop" value="6"/>
+          <int name="prop" value="4"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
-          <int name="prop" value="7"/>
+          <int name="prop" value="5"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
-          <int name="prop" value="8"/>
+          <int name="prop" value="5"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
-          <int name="prop" value="9"/>
+          <int name="prop" value="6"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
-          <int name="prop" value="10"/>
+          <int name="prop" value="7"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
-          <int name="prop" value="11"/>
+          <int name="prop" value="7"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
-          <int name="prop" value="12"/>
+          <int name="prop" value="8"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
-          <int name="prop" value="13"/>
+          <int name="prop" value="9"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
-          <int name="prop" value="14"/>
+          <int name="prop" value="9"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
-          <int name="prop" value="15"/>
+          <int name="prop" value="10"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
-          <int name="prop" value="16"/>
+          <int name="prop" value="11"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
-          <int name="prop" value="17"/>
+          <int name="prop" value="11"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
-          <int name="prop" value="18"/>
+          <int name="prop" value="12"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
-          <int name="prop" value="19"/>
+          <int name="prop" value="13"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
-          <int name="prop" value="20"/>
+          <int name="prop" value="13"/>
         </imgdir>
         <imgdir name="21">
           <string name="hs" value="h21"/>
-          <int name="prop" value="21"/>
+          <int name="prop" value="14"/>
         </imgdir>
         <imgdir name="22">
           <string name="hs" value="h22"/>
-          <int name="prop" value="22"/>
+          <int name="prop" value="15"/>
         </imgdir>
         <imgdir name="23">
           <string name="hs" value="h23"/>
-          <int name="prop" value="23"/>
+          <int name="prop" value="15"/>
         </imgdir>
         <imgdir name="24">
           <string name="hs" value="h24"/>
-          <int name="prop" value="24"/>
+          <int name="prop" value="16"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
-          <int name="prop" value="25"/>
+          <int name="prop" value="17"/>
         </imgdir>
         <imgdir name="26">
           <string name="hs" value="h26"/>
-          <int name="prop" value="26"/>
+          <int name="prop" value="17"/>
         </imgdir>
         <imgdir name="27">
           <string name="hs" value="h27"/>
-          <int name="prop" value="27"/>
+          <int name="prop" value="18"/>
         </imgdir>
         <imgdir name="28">
           <string name="hs" value="h28"/>
-          <int name="prop" value="28"/>
+          <int name="prop" value="19"/>
         </imgdir>
         <imgdir name="29">
           <string name="hs" value="h29"/>
-          <int name="prop" value="29"/>
+          <int name="prop" value="19"/>
         </imgdir>
         <imgdir name="30">
           <string name="hs" value="h30"/>
-          <int name="prop" value="30"/>
+          <int name="prop" value="20"/>
         </imgdir>
       </imgdir>
       <imgdir name="special">

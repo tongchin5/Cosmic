@@ -44,6 +44,9 @@ import client.processor.npc.FredrickProcessor;
 import config.YamlConfig;
 import constants.game.ExpTable;
 import constants.game.GameConstants;
+import constants.game.JobAdvanceHp;
+import constants.game.MapRates;
+import constants.game.PartyExpBonus;
 import constants.id.ItemId;
 import constants.id.MapId;
 import constants.id.MobId;
@@ -100,6 +103,7 @@ import scripting.AbstractPlayerInteraction;
 import scripting.event.EventInstanceManager;
 import scripting.item.ItemScriptManager;
 import server.CashShop;
+import server.CharacterSettings;
 import server.ExpLogger;
 import server.ExpLogger.ExpLogRecord;
 import server.ItemInformationProvider;
@@ -221,8 +225,12 @@ public class Character extends AbstractCharacterObject {
     private int battleshipHp = 0;
     private int mesosTraded = 0;
     private int possibleReports = 10;
+    private BotTier botTier = BotTier.getDefaultTier();
     private int ariantPoints, dojoPoints, vanquisherStage, dojoStage, dojoEnergy, vanquisherKills;
-    private int expRate = 1, mesoRate = 1, dropRate = 1, expCoupon = 1, mesoCoupon = 1, dropCoupon = 1;
+    private double expRate = 1;
+    private int mesoRate = 1, dropRate = 1, expCoupon = 1, mesoCoupon = 1, dropCoupon = 1;
+    private volatile long lastPartyActivityTime;
+    private volatile int megaphoneSetting = -1;
     private int omokwins, omokties, omoklosses, matchcardwins, matchcardties, matchcardlosses;
     private int owlSearch;
     private long lastfametime, lastUsedCashItem, lastExpression = 0, lastHealed, lastDeathtime, jailExpiration = -1;
@@ -1199,11 +1207,21 @@ public class Character extends AbstractCharacterObject {
             addhp += Randomizer.rand(100, 150);
             addmp += Randomizer.rand(25, 50);
         } else if (job_ > 0 && job_ < 200) {    // 2nd~4th warrior
-            addhp += Randomizer.rand(300, 350);
+            int[] hpBoost = JobAdvanceHp.getBoostedHpRange(job.getId());
+            if (hpBoost != null) {
+                addhp += Randomizer.rand(hpBoost[0], hpBoost[1]);
+            } else {
+                addhp += Randomizer.rand(300, 350);
+            }
         } else if (job_ < 300) {                // 2nd~4th mage
             addmp += Randomizer.rand(450, 500);
         } else if (job_ > 0) {                  // 2nd~4th others
-            addhp += Randomizer.rand(300, 350);
+            int[] hpBoost = JobAdvanceHp.getBoostedHpRange(job.getId());
+            if (hpBoost != null) {
+                addhp += Randomizer.rand(hpBoost[0], hpBoost[1]);
+            } else {
+                addhp += Randomizer.rand(300, 350);
+            }
             addmp += Randomizer.rand(150, 200);
         }
         
@@ -3173,7 +3191,7 @@ public class Character extends AbstractCharacterObject {
 
                 if (YamlConfig.config.server.USE_EXP_GAIN_LOG) {
                     ExpLogRecord expLogRecord = new ExpLogger.ExpLogRecord(
-                        getWorldServer().getExpRate(),
+                        (int) Math.round(getWorldServer().getExpRate()),
                         expCoupon,
                         totalExpGained,
                         exp.get(),
@@ -4934,24 +4952,46 @@ public class Character extends AbstractCharacterObject {
         return YamlConfig.config.server.USE_ENFORCE_NOVICE_EXPRATE && isBeginnerJob() && level < 11;
     }
 
-    public int getExpRate() {
+    public void recordPartyActivity() {
+        this.lastPartyActivityTime = System.currentTimeMillis();
+    }
+
+    public boolean isPartyActive() {
+        return System.currentTimeMillis() - this.lastPartyActivityTime <= PartyExpBonus.ACTIVITY_TIMEOUT_MILLIS;
+    }
+
+    public int getMegaphoneSetting() {
+        int setting = this.megaphoneSetting;
+        if (setting < 0) {
+            setting = CharacterSettings.getMegaphoneSetting(id);
+            this.megaphoneSetting = setting;
+        }
+        return setting;
+    }
+
+    public void setMegaphoneSetting(int setting) {
+        this.megaphoneSetting = setting;
+        CharacterSettings.setMegaphoneSetting(id, setting);
+    }
+
+    public double getExpRate() {
         if (hasNoviceExpRate()) {   // base exp rate 1x for early levels idea thanks to Vcoc
             return 1;
         }
 
-        return expRate;
+        return MapRates.getMapExpRate(expRate, getWorldServer().getExpRate(), getMapId());
     }
 
     public int getCouponExpRate() {
         return expCoupon;
     }
 
-    public int getRawExpRate() {
+    public double getRawExpRate() {
         return expRate / (expCoupon * getWorldServer().getExpRate());
     }
 
     public int getDropRate() {
-        return dropRate;
+        return MapRates.getMapDropRate(dropRate, getWorldServer().getDropRate(), getMapId());
     }
 
     public int getCouponDropRate() {
@@ -4968,7 +5008,7 @@ public class Character extends AbstractCharacterObject {
     }
 
     public int getMesoRate() {
-        return mesoRate;
+        return MapRates.getMapMesoRate(mesoRate, getWorldServer().getMesoRate(), getMapId());
     }
 
     public int getCouponMesoRate() {
@@ -4979,18 +5019,20 @@ public class Character extends AbstractCharacterObject {
         return mesoRate / (mesoCoupon * getWorldServer().getMesoRate());
     }
 
-    public int getQuestExpRate() {
+    public double getQuestExpRate() {
         if (hasNoviceExpRate()) {
             return 1;
         }
 
         World w = getWorldServer();
-        return w.getExpRate() * w.getQuestRate();
+        double expRate = MapId.isMapleIsland(getMapId()) ? MapRates.MAPLE_ISLAND_EXP_RATE : w.getExpRate();
+        return expRate * w.getQuestRate();
     }
 
     public int getQuestMesoRate() {
         World w = getWorldServer();
-        return w.getMesoRate() * w.getQuestRate();
+        int mesoRate = MapId.isMapleIsland(getMapId()) ? MapRates.MAPLE_ISLAND_MESO_RATE : w.getMesoRate();
+        return mesoRate * w.getQuestRate();
     }
 
     public float getCardRate(int itemid) {
@@ -5102,6 +5144,10 @@ public class Character extends AbstractCharacterObject {
 
     public int getId() {
         return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     public static int getAccountIdByName(String name) {
@@ -7554,7 +7600,7 @@ public class Character extends AbstractCharacterObject {
         }
     }
 
-    private void setChair(int chair) {
+    public void setChair(int chair) {
         this.chair.set(chair);
     }
 
@@ -8062,6 +8108,37 @@ public class Character extends AbstractCharacterObject {
     }
 
     public final boolean insertNewChar(CharacterFactoryRecipe recipe) {
+        try (Connection con = DatabaseConnection.getConnection()) {
+            con.setAutoCommit(false);
+            con.setTransactionIsolation(Connection.TRANSACTION_READ_UNCOMMITTED);
+
+            try {
+                boolean inserted = insertNewChar(recipe, con);
+                if (inserted) {
+                    con.commit();
+                } else {
+                    con.rollback();
+                }
+                return inserted;
+            } catch (Exception e) {
+                con.rollback();
+                throw e;
+            } finally {
+                con.setTransactionIsolation(Connection.TRANSACTION_REPEATABLE_READ);
+                con.setAutoCommit(true);
+            }
+        } catch (Throwable t) {
+            log.error("Error creating chr {}, level: {}, job: {}", name, level, job.getId(), t);
+        }
+
+        return false;
+    }
+
+    /**
+     * Inserts this character using the caller's transaction. The caller owns
+     * commit/rollback and connection closing.
+     */
+    public final boolean insertNewChar(CharacterFactoryRecipe recipe, Connection con) throws SQLException {
         str = recipe.getStr();
         dex = recipe.getDex();
         int_ = recipe.getInt();
@@ -8088,13 +8165,6 @@ public class Character extends AbstractCharacterObject {
         }
 
         this.events.put("rescueGaga", new RescueGaga(0));
-
-
-        try (Connection con = DatabaseConnection.getConnection()) {
-            con.setAutoCommit(false);
-            con.setTransactionIsolation(Connection.TRANSACTION_READ_UNCOMMITTED);
-
-            try {
                 // Character info
                 try (PreparedStatement ps = con.prepareStatement("INSERT INTO characters (str, dex, luk, `int`, gm, skincolor, gender, job, hair, face, map, meso, spawnpoint, accountid, name, world, hp, mp, maxhp, maxmp, level, ap, sp) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", Statement.RETURN_GENERATED_KEYS)) {
                     ps.setInt(1, str);
@@ -8207,21 +8277,7 @@ public class Character extends AbstractCharacterObject {
                         ps.executeBatch();
                     }
                 }
-                
-                con.commit();
                 return true;
-            } catch (Exception e) {
-                con.rollback();
-                throw e;
-            } finally {
-                con.setTransactionIsolation(Connection.TRANSACTION_REPEATABLE_READ);
-                con.setAutoCommit(true);
-            }
-        } catch (Throwable t) {
-            log.error("Error creating chr {}, level: {}, job: {}", name, level, job.getId(), t);
-        }
-
-        return false;
     }
 
     public void saveCharToDB() {
@@ -10194,6 +10250,14 @@ public class Character extends AbstractCharacterObject {
         return loggedIn;
     }
 
+    public void setLoggedIn(boolean loggedIn) {
+        this.loggedIn = loggedIn;
+    }
+
+    public void markPresentInWorld() {
+        awayFromWorld.set(false);
+    }
+
     public void setMapId(int mapid) {
         this.mapid = mapid;
     }
@@ -10904,5 +10968,41 @@ public class Character extends AbstractCharacterObject {
 
     public void setChasing(boolean chasing) {
         this.chasing = chasing;
+    }
+
+    public void setTier(BotTier newTier) {
+        this.botTier = BotTier.TierManager.safeTierSet(this.botTier, newTier);
+    }
+
+    public BotTier getTier() {
+        return BotTier.TierManager.getSafeTier(botTier);
+    }
+
+    public int getTotalMoveSpeedStat() {
+        int total = 100;
+        for (Item item : getInventory(InventoryType.EQUIPPED)) {
+            if (item instanceof Equip equip) {
+                total += equip.getSpeed();
+            }
+        }
+        Integer speedBuff = getBuffedValue(BuffStat.SPEED);
+        if (speedBuff != null) {
+            total += speedBuff;
+        }
+        return Math.max(1, total);
+    }
+
+    public int getTotalJumpStat() {
+        int total = 100;
+        for (Item item : getInventory(InventoryType.EQUIPPED)) {
+            if (item instanceof Equip equip) {
+                total += equip.getJump();
+            }
+        }
+        Integer jumpBuff = getBuffedValue(BuffStat.JUMP);
+        if (jumpBuff != null) {
+            total += jumpBuff;
+        }
+        return Math.max(1, total);
     }
 }

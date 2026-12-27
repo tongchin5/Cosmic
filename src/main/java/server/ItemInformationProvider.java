@@ -1241,54 +1241,40 @@ public class ItemInformationProvider {
         return nEquip.copy();
     }
 
-    private static short getRandStat(short defaultValue, int maxRange) {
-        if (defaultValue == 0) {
-            return 0;
-        }
-        int lMaxRange = (int) Math.min(Math.ceil(defaultValue * 0.1), maxRange);
-        return (short) ((defaultValue - lMaxRange) + Math.floor(Randomizer.nextDouble() * (lMaxRange * 2 + 1)));
-    }
-
     public Equip randomizeStats(Equip equip) {
-        equip.setStr(getRandStat(equip.getStr(), 5));
-        equip.setDex(getRandStat(equip.getDex(), 5));
-        equip.setInt(getRandStat(equip.getInt(), 5));
-        equip.setLuk(getRandStat(equip.getLuk(), 5));
-        equip.setMatk(getRandStat(equip.getMatk(), 5));
-        equip.setWatk(getRandStat(equip.getWatk(), 5));
-        equip.setAcc(getRandStat(equip.getAcc(), 5));
-        equip.setAvoid(getRandStat(equip.getAvoid(), 5));
-        equip.setJump(getRandStat(equip.getJump(), 5));
-        equip.setSpeed(getRandStat(equip.getSpeed(), 5));
-        equip.setWdef(getRandStat(equip.getWdef(), 10));
-        equip.setMdef(getRandStat(equip.getMdef(), 10));
-        equip.setHp(getRandStat(equip.getHp(), 10));
-        equip.setMp(getRandStat(equip.getMp(), 10));
+        boolean godly = EquipStatRoller.rollGodly();
+        equip.setStr(EquipStatRoller.getRandStat(equip.getStr(), 5, godly));
+        equip.setDex(EquipStatRoller.getRandStat(equip.getDex(), 5, godly));
+        equip.setInt(EquipStatRoller.getRandStat(equip.getInt(), 5, godly));
+        equip.setLuk(EquipStatRoller.getRandStat(equip.getLuk(), 5, godly));
+        equip.setMatk(EquipStatRoller.getRandStat(equip.getMatk(), 5, godly));
+        equip.setWatk(EquipStatRoller.getRandStat(equip.getWatk(), 5, godly));
+        equip.setAcc(EquipStatRoller.getRandStat(equip.getAcc(), 5, godly));
+        equip.setAvoid(EquipStatRoller.getRandStat(equip.getAvoid(), 5, godly));
+        equip.setJump(EquipStatRoller.getRandStat(equip.getJump(), 5, godly));
+        equip.setSpeed(EquipStatRoller.getRandStat(equip.getSpeed(), 5, godly));
+        equip.setWdef(EquipStatRoller.getRandStat(equip.getWdef(), 10, godly));
+        equip.setMdef(EquipStatRoller.getRandStat(equip.getMdef(), 10, godly));
+        equip.setHp(EquipStatRoller.getRandStat(equip.getHp(), 10, godly));
+        equip.setMp(EquipStatRoller.getRandStat(equip.getMp(), 10, godly));
         return equip;
     }
 
-    private static short getRandUpgradedStat(short defaultValue, int maxRange) {
-        if (defaultValue == 0) {
-            return 0;
-        }
-        int lMaxRange = maxRange;
-        return (short) (defaultValue + Math.floor(Randomizer.nextDouble() * (lMaxRange + 1)));
-    }
-
     public Equip randomizeUpgradeStats(Equip equip) {
-        equip.setStr(getRandUpgradedStat(equip.getStr(), 2));
-        equip.setDex(getRandUpgradedStat(equip.getDex(), 2));
-        equip.setInt(getRandUpgradedStat(equip.getInt(), 2));
-        equip.setLuk(getRandUpgradedStat(equip.getLuk(), 2));
-        equip.setMatk(getRandUpgradedStat(equip.getMatk(), 2));
-        equip.setWatk(getRandUpgradedStat(equip.getWatk(), 2));
-        equip.setAcc(getRandUpgradedStat(equip.getAcc(), 2));
-        equip.setAvoid(getRandUpgradedStat(equip.getAvoid(), 2));
-        equip.setJump(getRandUpgradedStat(equip.getJump(), 2));
-        equip.setWdef(getRandUpgradedStat(equip.getWdef(), 5));
-        equip.setMdef(getRandUpgradedStat(equip.getMdef(), 5));
-        equip.setHp(getRandUpgradedStat(equip.getHp(), 5));
-        equip.setMp(getRandUpgradedStat(equip.getMp(), 5));
+        int bonus = EquipStatRoller.rollGodly() ? EquipStatRoller.GODLY_STAT_BONUS : 0;
+        equip.setStr(EquipStatRoller.getRandUpgradedStat(equip.getStr(), 2 + bonus));
+        equip.setDex(EquipStatRoller.getRandUpgradedStat(equip.getDex(), 2 + bonus));
+        equip.setInt(EquipStatRoller.getRandUpgradedStat(equip.getInt(), 2 + bonus));
+        equip.setLuk(EquipStatRoller.getRandUpgradedStat(equip.getLuk(), 2 + bonus));
+        equip.setMatk(EquipStatRoller.getRandUpgradedStat(equip.getMatk(), 2 + bonus));
+        equip.setWatk(EquipStatRoller.getRandUpgradedStat(equip.getWatk(), 2 + bonus));
+        equip.setAcc(EquipStatRoller.getRandUpgradedStat(equip.getAcc(), 2 + bonus));
+        equip.setAvoid(EquipStatRoller.getRandUpgradedStat(equip.getAvoid(), 2 + bonus));
+        equip.setJump(EquipStatRoller.getRandUpgradedStat(equip.getJump(), 2 + bonus));
+        equip.setWdef(EquipStatRoller.getRandUpgradedStat(equip.getWdef(), 5 + bonus));
+        equip.setMdef(EquipStatRoller.getRandUpgradedStat(equip.getMdef(), 5 + bonus));
+        equip.setHp(EquipStatRoller.getRandUpgradedStat(equip.getHp(), 5 + bonus));
+        equip.setMp(EquipStatRoller.getRandUpgradedStat(equip.getMp(), 5 + bonus));
         return equip;
     }
 
@@ -1736,7 +1722,7 @@ public class ItemInformationProvider {
 
     public boolean isUnmerchable(int itemId) {
         if (YamlConfig.config.server.USE_ENFORCE_UNMERCHABLE_CASH && isCash(itemId)) {
-            return true;
+            return ItemConstants.isCashTradeRestricted(itemId);
         }
 
         return YamlConfig.config.server.USE_ENFORCE_UNMERCHABLE_PET && ItemConstants.isPet(itemId);

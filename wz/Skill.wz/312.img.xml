@@ -2103,14 +2103,44 @@
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
-          <int name="mpCon" value="30"/>
+          <int name="mpCon" value="20"/>
           <int name="cooltime" value="420"/>
           <int name="time" value="1"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
-          <int name="mpCon" value="30"/>
+          <int name="mpCon" value="20"/>
           <int name="cooltime" value="360"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="6">
+          <string name="hs" value="h6"/>
+          <int name="mpCon" value="20"/>
+          <int name="cooltime" value="324"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="7">
+          <string name="hs" value="h7"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="288"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="8">
+          <string name="hs" value="h8"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="252"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="9">
+          <string name="hs" value="h9"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="216"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="10">
+          <string name="hs" value="h10"/>
+          <int name="mpCon" value="1"/>
+          <int name="cooltime" value="180"/>
           <int name="time" value="1"/>
         </imgdir>
       </imgdir>

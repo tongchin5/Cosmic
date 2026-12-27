@@ -26,6 +26,7 @@ import client.autoban.AutobanFactory;
 import constants.id.ItemId;
 import constants.id.NpcId;
 import constants.inventory.ItemConstants;
+import tools.PacketCreator;
 import net.AbstractPacketHandler;
 import net.packet.InPacket;
 import scripting.npc.NPCScriptManager;
@@ -49,6 +50,11 @@ public final class RemoteGachaponHandler extends AbstractPacketHandler {
         } else if (c.getPlayer().getInventory(ItemConstants.getInventoryType(ticket)).countById(ticket) < 1) {
             AutobanFactory.GENERAL.alert(c.getPlayer(), " Tried to use RemoteGachaponHandler without a ticket.");
             c.disconnect(false, false);
+            return;
+        }
+        if (c.getPlayer().getLevel() < 50) {
+            c.getPlayer().dropMessage(1, "You must be level 50 or above to use Gachapon Tickets.");
+            c.sendPacket(PacketCreator.enableActions());
             return;
         }
         int npcId = NpcId.GACHAPON_HENESYS;

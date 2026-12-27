@@ -533,7 +533,7 @@
       <imgdir name="level">
         <imgdir name="1">
           <string name="hs" value="h1"/>
-          <int name="mpCon" value="3"/>
+          <int name="mpCon" value="4"/>
           <int name="fixdamage" value="10"/>
           <imgdir name="ball">
             <canvas name="0" width="32" height="35">
@@ -577,10 +577,12 @@
               </canvas>
             </imgdir>
           </imgdir>
+          <int name="itemCon" value="4000019"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
-          <int name="mpCon" value="5"/>
+          <int name="mpCon" value="7"/>
           <int name="fixdamage" value="25"/>
           <imgdir name="ball">
             <canvas name="0" width="32" height="35">
@@ -624,10 +626,12 @@
               </canvas>
             </imgdir>
           </imgdir>
+          <int name="itemCon" value="4000000"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
-          <int name="mpCon" value="7"/>
+          <int name="mpCon" value="10"/>
           <int name="fixdamage" value="40"/>
           <imgdir name="ball">
             <canvas name="0" width="32" height="35">
@@ -671,6 +675,8 @@
               </canvas>
             </imgdir>
           </imgdir>
+          <int name="itemCon" value="4000016"/>
+          <int name="itemConNo" value="1"/>
         </imgdir>
       </imgdir>
     </imgdir>
@@ -1604,6 +1610,7 @@
           <int name="mdd" value="10"/>
           <int name="x" value="1"/>
           <string name="dateExpire" value="2009060800"/>
+          <int name="cooltime" value="2"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
@@ -1613,6 +1620,7 @@
           <int name="mdd" value="20"/>
           <int name="x" value="1"/>
           <string name="dateExpire" value="2009060800"/>
+          <int name="cooltime" value="2"/>
         </imgdir>
       </imgdir>
       <imgdir name="effect">

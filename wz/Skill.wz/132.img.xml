@@ -922,14 +922,44 @@
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
-          <int name="mpCon" value="30"/>
+          <int name="mpCon" value="20"/>
           <int name="cooltime" value="420"/>
           <int name="time" value="1"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
-          <int name="mpCon" value="30"/>
+          <int name="mpCon" value="20"/>
           <int name="cooltime" value="360"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="6">
+          <string name="hs" value="h6"/>
+          <int name="mpCon" value="20"/>
+          <int name="cooltime" value="324"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="7">
+          <string name="hs" value="h7"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="288"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="8">
+          <string name="hs" value="h8"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="252"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="9">
+          <string name="hs" value="h9"/>
+          <int name="mpCon" value="10"/>
+          <int name="cooltime" value="216"/>
+          <int name="time" value="1"/>
+        </imgdir>
+        <imgdir name="10">
+          <string name="hs" value="h10"/>
+          <int name="mpCon" value="1"/>
+          <int name="cooltime" value="180"/>
           <int name="time" value="1"/>
         </imgdir>
       </imgdir>
@@ -1151,7 +1181,7 @@
           <int name="time" value="100"/>
           <int name="pdd" value="100"/>
           <int name="mdd" value="100"/>
-          <int name="acc" value="25"/>
+          <int name="acc" value="24"/>
           <int name="eva" value="50"/>
           <int name="pad" value="3"/>
         </imgdir>
@@ -1161,7 +1191,7 @@
           <int name="time" value="100"/>
           <int name="pdd" value="100"/>
           <int name="mdd" value="100"/>
-          <int name="acc" value="25"/>
+          <int name="acc" value="28"/>
           <int name="eva" value="50"/>
           <int name="pad" value="6"/>
         </imgdir>
@@ -1171,7 +1201,7 @@
           <int name="time" value="100"/>
           <int name="pdd" value="100"/>
           <int name="mdd" value="100"/>
-          <int name="acc" value="25"/>
+          <int name="acc" value="32"/>
           <int name="eva" value="50"/>
           <int name="pad" value="9"/>
         </imgdir>
@@ -1181,17 +1211,17 @@
           <int name="time" value="100"/>
           <int name="pdd" value="100"/>
           <int name="mdd" value="100"/>
-          <int name="acc" value="25"/>
+          <int name="acc" value="36"/>
           <int name="eva" value="50"/>
           <int name="pad" value="12"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
           <int name="x" value="4"/>
-          <int name="time" value="99"/>
+          <int name="time" value="100"/>
           <int name="pdd" value="100"/>
           <int name="mdd" value="100"/>
-          <int name="acc" value="25"/>
+          <int name="acc" value="40"/>
           <int name="eva" value="50"/>
           <int name="pad" value="15"/>
         </imgdir>
@@ -1556,7 +1586,7 @@
           <string name="hs" value="h3"/>
           <int name="mpCon" value="102"/>
           <int name="time" value="780"/>
-          <int name="mastery" value="1"/>
+          <int name="mastery" value="2"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
@@ -2295,115 +2325,115 @@
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
-          <int name="x" value="985"/>
+          <int name="x" value="980"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
-          <int name="x" value="980"/>
+          <int name="x" value="975"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
-          <int name="x" value="975"/>
+          <int name="x" value="970"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
-          <int name="x" value="970"/>
+          <int name="x" value="960"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
-          <int name="x" value="965"/>
+          <int name="x" value="955"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
-          <int name="x" value="960"/>
+          <int name="x" value="950"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
-          <int name="x" value="955"/>
+          <int name="x" value="940"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
-          <int name="x" value="950"/>
+          <int name="x" value="935"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
-          <int name="x" value="945"/>
+          <int name="x" value="930"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
-          <int name="x" value="940"/>
+          <int name="x" value="920"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
-          <int name="x" value="935"/>
+          <int name="x" value="915"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
-          <int name="x" value="930"/>
+          <int name="x" value="910"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
-          <int name="x" value="925"/>
+          <int name="x" value="900"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
-          <int name="x" value="920"/>
+          <int name="x" value="895"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
-          <int name="x" value="915"/>
+          <int name="x" value="890"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
-          <int name="x" value="910"/>
+          <int name="x" value="880"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
-          <int name="x" value="905"/>
+          <int name="x" value="875"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
-          <int name="x" value="900"/>
+          <int name="x" value="870"/>
         </imgdir>
         <imgdir name="21">
           <string name="hs" value="h21"/>
-          <int name="x" value="895"/>
+          <int name="x" value="860"/>
         </imgdir>
         <imgdir name="22">
           <string name="hs" value="h22"/>
-          <int name="x" value="890"/>
+          <int name="x" value="855"/>
         </imgdir>
         <imgdir name="23">
           <string name="hs" value="h23"/>
-          <int name="x" value="885"/>
+          <int name="x" value="850"/>
         </imgdir>
         <imgdir name="24">
           <string name="hs" value="h24"/>
-          <int name="x" value="880"/>
+          <int name="x" value="840"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
-          <int name="x" value="875"/>
+          <int name="x" value="835"/>
         </imgdir>
         <imgdir name="26">
           <string name="hs" value="h26"/>
-          <int name="x" value="870"/>
+          <int name="x" value="830"/>
         </imgdir>
         <imgdir name="27">
           <string name="hs" value="h27"/>
-          <int name="x" value="865"/>
+          <int name="x" value="820"/>
         </imgdir>
         <imgdir name="28">
           <string name="hs" value="h28"/>
-          <int name="x" value="860"/>
+          <int name="x" value="815"/>
         </imgdir>
         <imgdir name="29">
           <string name="hs" value="h29"/>
-          <int name="x" value="855"/>
+          <int name="x" value="810"/>
         </imgdir>
         <imgdir name="30">
           <string name="hs" value="h30"/>
-          <int name="x" value="850"/>
+          <int name="x" value="800"/>
         </imgdir>
       </imgdir>
       <int name="masterLevel" value="10"/>
@@ -2550,27 +2580,27 @@
         <imgdir name="26">
           <string name="hs" value="h26"/>
           <int name="x" value="46"/>
-          <int name="damage" value="88"/>
+          <int name="damage" value="90"/>
         </imgdir>
         <imgdir name="27">
           <string name="hs" value="h27"/>
           <int name="x" value="47"/>
-          <int name="damage" value="91"/>
+          <int name="damage" value="95"/>
         </imgdir>
         <imgdir name="28">
           <string name="hs" value="h28"/>
           <int name="x" value="48"/>
-          <int name="damage" value="94"/>
+          <int name="damage" value="100"/>
         </imgdir>
         <imgdir name="29">
           <string name="hs" value="h29"/>
           <int name="x" value="49"/>
-          <int name="damage" value="97"/>
+          <int name="damage" value="105"/>
         </imgdir>
         <imgdir name="30">
           <string name="hs" value="h30"/>
           <int name="x" value="50"/>
-          <int name="damage" value="100"/>
+          <int name="damage" value="110"/>
         </imgdir>
       </imgdir>
       <imgdir name="effect">
@@ -2663,212 +2693,212 @@
         <imgdir name="1">
           <string name="hs" value="h1"/>
           <int name="mpCon" value="10"/>
-          <int name="prop" value="100"/>
+          <int name="prop" value="42"/>
           <int name="range" value="200"/>
-          <int name="mobCount" value="3"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
           <int name="mpCon" value="10"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="210"/>
-          <int name="mobCount" value="3"/>
+          <int name="prop" value="44"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
           <int name="mpCon" value="10"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="220"/>
-          <int name="mobCount" value="3"/>
+          <int name="prop" value="46"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
           <int name="mpCon" value="10"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="230"/>
-          <int name="mobCount" value="3"/>
+          <int name="prop" value="48"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
           <int name="mpCon" value="10"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="240"/>
-          <int name="mobCount" value="3"/>
+          <int name="prop" value="50"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
           <int name="mpCon" value="13"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="250"/>
-          <int name="mobCount" value="3"/>
+          <int name="prop" value="52"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
           <int name="mpCon" value="13"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="260"/>
-          <int name="mobCount" value="3"/>
+          <int name="prop" value="54"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
           <int name="mpCon" value="13"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="270"/>
-          <int name="mobCount" value="4"/>
+          <int name="prop" value="56"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
           <int name="mpCon" value="13"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="280"/>
-          <int name="mobCount" value="4"/>
+          <int name="prop" value="58"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
           <int name="mpCon" value="13"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="290"/>
-          <int name="mobCount" value="4"/>
+          <int name="prop" value="60"/>
+          <int name="range" value="200"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
           <int name="mpCon" value="18"/>
-          <int name="prop" value="100"/>
+          <int name="prop" value="62"/>
           <int name="range" value="300"/>
-          <int name="mobCount" value="4"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
           <int name="mpCon" value="18"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="310"/>
-          <int name="mobCount" value="4"/>
+          <int name="prop" value="64"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
           <int name="mpCon" value="18"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="320"/>
-          <int name="mobCount" value="4"/>
+          <int name="prop" value="66"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
           <int name="mpCon" value="18"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="330"/>
-          <int name="mobCount" value="4"/>
+          <int name="prop" value="68"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
           <int name="mpCon" value="18"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="340"/>
-          <int name="mobCount" value="5"/>
+          <int name="prop" value="70"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
           <int name="mpCon" value="21"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="350"/>
-          <int name="mobCount" value="5"/>
+          <int name="prop" value="72"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
           <int name="mpCon" value="21"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="360"/>
-          <int name="mobCount" value="5"/>
+          <int name="prop" value="74"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
           <int name="mpCon" value="21"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="370"/>
-          <int name="mobCount" value="5"/>
+          <int name="prop" value="76"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
           <int name="mpCon" value="21"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="380"/>
-          <int name="mobCount" value="5"/>
+          <int name="prop" value="78"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
           <int name="mpCon" value="21"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="390"/>
-          <int name="mobCount" value="5"/>
+          <int name="prop" value="80"/>
+          <int name="range" value="300"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="21">
           <string name="hs" value="h21"/>
           <int name="mpCon" value="26"/>
-          <int name="prop" value="100"/>
+          <int name="prop" value="82"/>
           <int name="range" value="400"/>
-          <int name="mobCount" value="5"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="22">
           <string name="hs" value="h22"/>
           <int name="mpCon" value="26"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="410"/>
+          <int name="prop" value="84"/>
+          <int name="range" value="400"/>
           <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="23">
           <string name="hs" value="h23"/>
           <int name="mpCon" value="26"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="420"/>
+          <int name="prop" value="86"/>
+          <int name="range" value="400"/>
           <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="24">
           <string name="hs" value="h24"/>
           <int name="mpCon" value="26"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="430"/>
+          <int name="prop" value="88"/>
+          <int name="range" value="400"/>
           <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
           <int name="mpCon" value="26"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="440"/>
+          <int name="prop" value="90"/>
+          <int name="range" value="400"/>
           <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="26">
           <string name="hs" value="h26"/>
           <int name="mpCon" value="25"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="450"/>
+          <int name="prop" value="92"/>
+          <int name="range" value="400"/>
           <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="27">
           <string name="hs" value="h27"/>
           <int name="mpCon" value="24"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="450"/>
+          <int name="prop" value="94"/>
+          <int name="range" value="400"/>
           <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="28">
           <string name="hs" value="h28"/>
           <int name="mpCon" value="23"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="450"/>
+          <int name="prop" value="96"/>
+          <int name="range" value="400"/>
           <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="29">
           <string name="hs" value="h29"/>
           <int name="mpCon" value="22"/>
-          <int name="prop" value="100"/>
-          <int name="range" value="450"/>
-          <int name="mobCount" value="7"/>
+          <int name="prop" value="98"/>
+          <int name="range" value="400"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
         <imgdir name="30">
           <string name="hs" value="h30"/>
           <int name="mpCon" value="21"/>
           <int name="prop" value="100"/>
-          <int name="range" value="450"/>
-          <int name="mobCount" value="7"/>
+          <int name="range" value="400"/>
+          <int name="mobCount" value="6"/>
         </imgdir>
       </imgdir>
       <imgdir name="effect">

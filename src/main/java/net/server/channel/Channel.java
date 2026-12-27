@@ -37,6 +37,7 @@ import net.server.world.World;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import scripting.event.EventScriptManager;
+import server.CharacterSettings;
 import server.TimerManager;
 import server.events.gm.Event;
 import server.expeditions.Expedition;
@@ -230,7 +231,7 @@ public final class Channel {
         closeChannelServices();
     }
 
-    private void closeAllMerchants() {
+    public void closeAllMerchants() {
         try {
             List<HiredMerchant> merchs;
 
@@ -285,6 +286,14 @@ public final class Channel {
 
     public int getChannelCapacity() {
         return (int) (Math.ceil(((float) players.getAllCharacters().size() / YamlConfig.config.server.CHANNEL_LOAD) * 800));
+    }
+
+    public void broadcastMegaphone(Packet packet) {
+        for (Character chr : getPlayerStorage().getAllCharacters()) {
+            if (chr.getMegaphoneSetting() != CharacterSettings.MEGAPHONE_NONE) {
+                chr.sendPacket(packet);
+            }
+        }
     }
 
     public void broadcastPacket(Packet packet) {

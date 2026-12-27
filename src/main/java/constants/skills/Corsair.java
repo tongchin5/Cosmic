@@ -36,4 +36,5 @@ public class Corsair {
     public static final int HYPNOTIZE = 5221009;
     public static final int SPEED_INFUSION = 5221010;
     public static final int BULLSEYE = 5220011;
+    public static final int HEROS_WILL = 5221010;
 }

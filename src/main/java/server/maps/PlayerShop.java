@@ -28,7 +28,9 @@ import client.inventory.InventoryType;
 import client.inventory.Item;
 import client.inventory.manipulator.InventoryManipulator;
 import client.inventory.manipulator.KarmaManipulator;
+import dev.maple.extension.api.event.PlayerShopVisitedEvent;
 import net.packet.Packet;
+import net.server.extension.HostHooks;
 import server.Trade;
 import tools.PacketCreator;
 import tools.Pair;
@@ -427,6 +429,20 @@ public class PlayerShop extends AbstractMapObject {
         broadcast(PacketCreator.getPlayerShopChat(c.getPlayer(), chat, s));
     }
 
+    public void chat(Character player, String chat) {
+        byte s = getVisitorSlot(player);
+
+        synchronized (chatLog) {
+            chatLog.add(new Pair<>(player, chat));
+            if (chatLog.size() > 25) {
+                chatLog.remove(0);
+            }
+            chatSlot.put(player.getId(), s);
+        }
+
+        broadcast(PacketCreator.getPlayerShopChat(player, chat, s));
+    }
+
     private void recoverChatLog() {
         synchronized (chatLog) {
             for (Pair<Character, String> it : chatLog) {
@@ -480,6 +496,12 @@ public class PlayerShop extends AbstractMapObject {
     public List<PlayerShopItem> getItems() {
         synchronized (items) {
             return Collections.unmodifiableList(items);
+        }
+    }
+
+    public void setItems(List<PlayerShopItem> premadeShop) {
+        synchronized (items) {
+            items.addAll(premadeShop);
         }
     }
 
@@ -545,6 +567,9 @@ public class PlayerShop extends AbstractMapObject {
             if (this.hasFreeSlot() && !this.isVisitor(chr)) {
                 this.addVisitor(chr);
                 chr.setPlayerShop(this);
+                if (!HostHooks.isArtificial(chr)) {
+                    HostHooks.publish(new PlayerShopVisitedEvent(getObjectId(), chr.getId()));
+                }
                 this.sendShop(chr.getClient());
 
                 return true;
@@ -575,6 +600,44 @@ public class PlayerShop extends AbstractMapObject {
     public List<SoldItem> getSold() {
         synchronized (sold) {
             return Collections.unmodifiableList(sold);
+        }
+    }
+
+    public boolean botBuy(Character fakechar, PlayerShopItem pItem, int itemPosition, short quantity) {
+        synchronized (items) {
+            visitorLock.lock();
+            try {
+                int price = (int) Math.min((float) pItem.getPrice() * quantity, Integer.MAX_VALUE);
+
+                if (!owner.canHoldMeso(price)) {
+                    fakechar.dropMessage(1, "Transaction failed since the shop owner can't hold any more mesos.");
+                    return false;
+                }
+
+                price -= Trade.getFee(price);
+                owner.gainMeso(price, true);
+
+                SoldItem soldItem = new SoldItem(fakechar.getName(), pItem.getItem().getItemId(), quantity, price);
+                owner.sendPacket(PacketCreator.getPlayerShopOwnerUpdate(soldItem, itemPosition));
+
+                synchronized (sold) {
+                    sold.add(soldItem);
+                }
+
+                pItem.setBundles((short) (pItem.getBundles() - quantity));
+                if (pItem.getBundles() < 1) {
+                    pItem.setDoesExist(false);
+                    if (++boughtnumber == items.size()) {
+                        owner.setPlayerShop(null);
+                        this.setOpen(false);
+                        this.closeShop();
+                        owner.dropMessage(1, "Your items are sold out, and therefore your shop is closed.");
+                    }
+                }
+                return true;
+            } finally {
+                visitorLock.unlock();
+            }
         }
     }
 

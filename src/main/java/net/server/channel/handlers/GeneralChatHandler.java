@@ -25,8 +25,10 @@ import client.Character;
 import client.Client;
 import client.autoban.AutobanFactory;
 import client.command.CommandsExecutor;
+import dev.maple.extension.api.event.CharacterChatEvent;
 import net.AbstractPacketHandler;
 import net.packet.InPacket;
+import net.server.extension.HostHooks;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import server.ChatLogger;
@@ -62,6 +64,9 @@ public final class GeneralChatHandler extends AbstractPacketHandler {
             if (!chr.isHidden()) {
                 chr.getMap().broadcastMessage(PacketCreator.getChatText(chr.getId(), s, chr.getWhiteChat(), show));
                 ChatLogger.log(c, "General", s);
+                if (!HostHooks.isArtificial(chr)) {
+                    HostHooks.publish(new CharacterChatEvent(chr.getId(), s));
+                }
             } else {
                 chr.getMap().broadcastGMMessage(PacketCreator.getChatText(chr.getId(), s, chr.getWhiteChat(), show));
                 ChatLogger.log(c, "GM General", s);

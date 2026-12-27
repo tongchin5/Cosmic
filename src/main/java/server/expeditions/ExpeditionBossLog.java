@@ -45,7 +45,7 @@ public class ExpeditionBossLog {
         ZAKUM(2, 1, false),
         HORNTAIL(2, 1, false),
         PINKBEAN(1, 1, false),
-        SCARGA(1, 1, false),
+        SCARGA(2, 1, false),
         PAPULATUS(2, 1, false);
 
         private final int entries;
@@ -89,6 +89,31 @@ public class ExpeditionBossLog {
             return null;
         }
 
+        public int getEntries() {
+            return entries;
+        }
+
+        public boolean isWeekly() {
+            return week;
+        }
+    }
+
+    public static int getBossLogEntryLimit(ExpeditionType type) {
+        BossLogEntry boss = BossLogEntry.getBossEntryByName(type.name());
+        return boss != null ? boss.entries : 0;
+    }
+
+    public static boolean isWeeklyBossLog(ExpeditionType type) {
+        BossLogEntry boss = BossLogEntry.getBossEntryByName(type.name());
+        return boss != null && boss.week;
+    }
+
+    public static int getRemainingBossLogEntries(int cid, ExpeditionType type) {
+        BossLogEntry boss = BossLogEntry.getBossEntryByName(type.name());
+        if (boss == null) {
+            return -1;
+        }
+        return Math.max(0, boss.entries - countPlayerEntries(cid, boss));
     }
 
     public static void resetBossLogTable() {

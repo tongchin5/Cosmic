@@ -10,6 +10,8 @@ var status;
 
 var common_heading = "@";
 var staff_heading = "!";
+var slashCommands = ["help", "commands", "?", "find", "trade"];
+var tildeCommands = ["servertime", "setting", "buyback", "bosslog"];
 
 var levels = ["Common", "Donator", "JrGM", "GM", "SuperGM", "Developer", "Admin"];
 var commands;
@@ -60,7 +62,16 @@ function action(mode, type, selection) {
 
             var sendStr = "The following commands are available for #b" + levels[selection] + "#k:\r\n\r\n";
             for (var i = 0; i < lvComm.size(); i++) {
-                sendStr += "  #L" + i + "# " + lvHead + lvComm.get(i) + " - " + lvDesc.get(i);
+                var cmdName = lvComm.get(i);
+                var cmdHead = lvHead;
+                if (selection < 2) {
+                    if (slashCommands.indexOf(cmdName) >= 0) {
+                        cmdHead = "/";
+                    } else if (tildeCommands.indexOf(cmdName) >= 0) {
+                        cmdHead = "~";
+                    }
+                }
+                sendStr += "  #L" + i + "# " + cmdHead + cmdName + " - " + lvDesc.get(i);
                 sendStr += "#l\r\n";
             }
 

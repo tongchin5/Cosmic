@@ -40,6 +40,13 @@ public class GameConstants {
 
     public static final int MAX_FIELD_MOB_DAMAGE = getMaxObstacleMobDamageFromWz() * 2;
 
+    public static String formatRate(double rate) {
+        if (rate == Math.rint(rate)) {
+            return String.valueOf((long) rate);
+        }
+        return String.valueOf(Math.round(rate * 100.0) / 100.0);
+    }
+
     public static int getPlayerBonusDropRate(int slot) {
         return (DROP_RATE_GAIN[slot]);
     }

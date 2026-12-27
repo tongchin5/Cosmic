@@ -19,6 +19,7 @@
 */
 package client.creator.novice;
 
+import client.Character;
 import client.Client;
 import client.Job;
 import client.creator.CharacterFactory;
@@ -32,6 +33,15 @@ import constants.id.MapId;
  */
 public class BeginnerCreator extends CharacterFactory {
 
+    public static final int DEFAULT_GENDER = 0;
+    public static final int DEFAULT_FACE = 20000;
+    public static final int DEFAULT_HAIR = 30000;
+    public static final int DEFAULT_SKIN = 0;
+    public static final int DEFAULT_TOP = 1040002;
+    public static final int DEFAULT_BOTTOM = 1060002;
+    public static final int DEFAULT_SHOES = 1072001;
+    public static final int DEFAULT_WEAPON = 1302000;
+
     private static CharacterFactoryRecipe createRecipe(Job job, int level, int map, int top, int bottom, int shoes, int weapon) {
         CharacterFactoryRecipe recipe = new CharacterFactoryRecipe(job, level, map, top, bottom, shoes, weapon);
         giveItem(recipe, ItemId.BEGINNERS_GUIDE, 1, InventoryType.ETC);
@@ -44,5 +54,15 @@ public class BeginnerCreator extends CharacterFactory {
 
     public static int createCharacter(Client c, String name, int face, int hair, int skin, int top, int bottom, int shoes, int weapon, int gender) {
         return createNewCharacter(c, name, face, hair, skin, gender, createRecipe(Job.BEGINNER, 1, MapId.MUSHROOM_TOWN, top, bottom, shoes, weapon));
+    }
+
+    public static CharacterFactoryRecipe createDefaultRecipe() {
+        return createRecipe(Job.BEGINNER, 1, MapId.MUSHROOM_TOWN,
+                DEFAULT_TOP, DEFAULT_BOTTOM, DEFAULT_SHOES, DEFAULT_WEAPON);
+    }
+
+    public static Character prepareProvisionedCharacter(Client client, String name) {
+        return prepareNewCharacter(client, name, DEFAULT_FACE, DEFAULT_HAIR,
+                DEFAULT_SKIN, DEFAULT_GENDER, createDefaultRecipe());
     }
 }

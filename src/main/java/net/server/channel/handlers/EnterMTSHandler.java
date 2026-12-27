@@ -26,6 +26,7 @@ import client.Client;
 import client.inventory.Equip;
 import client.inventory.Item;
 import config.YamlConfig;
+import constants.id.MapId;
 import net.AbstractPacketHandler;
 import net.packet.InPacket;
 import net.server.Server;
@@ -44,13 +45,14 @@ import java.util.List;
 
 
 public final class EnterMTSHandler extends AbstractPacketHandler {
+    private static final int FM_LAST_ROOM = MapId.FM_ENTRANCE + 22;
 
     @Override
     public void handlePacket(InPacket p, Client c) {
         Character chr = c.getPlayer();
 
         if (!YamlConfig.config.server.USE_MTS) {
-            c.sendPacket(PacketCreator.enableActions());
+            warpToFreeMarket(c, chr);
             return;
         }
 
@@ -170,6 +172,40 @@ public final class EnterMTSHandler extends AbstractPacketHandler {
         c.sendPacket(PacketCreator.sendMTS(items, 1, 0, 0, pages));
         c.sendPacket(PacketCreator.transferInventory(getTransfer(chr.getId())));
         c.sendPacket(PacketCreator.notYetSoldInv(getNotYetSold(chr.getId())));
+    }
+
+    static boolean isInFreeMarket(int mapId) {
+        return mapId >= MapId.FM_ENTRANCE && mapId <= FM_LAST_ROOM;
+    }
+
+    private void warpToFreeMarket(Client c, Character chr) {
+        if (isInFreeMarket(chr.getMapId())) {
+            c.sendPacket(PacketCreator.enableActions());
+            return;
+        }
+        if (chr.getEventInstance() != null) {
+            c.sendPacket(PacketCreator.serverNotice(5, "Entering Cash Shop or MTS are disabled when registered on an event."));
+            c.sendPacket(PacketCreator.enableActions());
+            return;
+        }
+        if (MiniDungeonInfo.isDungeonMap(chr.getMapId())) {
+            c.sendPacket(PacketCreator.serverNotice(5, "Changing channels or entering Cash Shop or MTS are disabled when inside a Mini-Dungeon."));
+            c.sendPacket(PacketCreator.enableActions());
+            return;
+        }
+        if (FieldLimit.CANNOTMIGRATE.check(chr.getMap().getFieldLimit())) {
+            chr.dropMessage(1, "You can't do it here in this map.");
+            c.sendPacket(PacketCreator.enableActions());
+            return;
+        }
+        if (!chr.isAlive()) {
+            c.sendPacket(PacketCreator.enableActions());
+            return;
+        }
+
+        chr.saveLocation("FREE_MARKET");
+        chr.changeMap(MapId.FM_ENTRANCE, "out00");
+        c.sendPacket(PacketCreator.enableActions());
     }
 
     private List<MTSItemInfo> getNotYetSold(int cid) {

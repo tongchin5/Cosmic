@@ -521,210 +521,210 @@
         <imgdir name="1">
           <string name="hs" value="h1"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="150"/>
+          <int name="damage" value="200"/>
           <int name="prop" value="32"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="171"/>
+          <int name="damage" value="221"/>
           <int name="prop" value="34"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="184"/>
+          <int name="damage" value="234"/>
           <int name="prop" value="36"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="194"/>
+          <int name="damage" value="244"/>
           <int name="prop" value="38"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="203"/>
+          <int name="damage" value="253"/>
           <int name="prop" value="40"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="212"/>
+          <int name="damage" value="262"/>
           <int name="prop" value="42"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="220"/>
+          <int name="damage" value="270"/>
           <int name="prop" value="44"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="228"/>
+          <int name="damage" value="278"/>
           <int name="prop" value="46"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="235"/>
+          <int name="damage" value="285"/>
           <int name="prop" value="48"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="242"/>
+          <int name="damage" value="292"/>
           <int name="prop" value="50"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="248"/>
+          <int name="damage" value="298"/>
           <int name="prop" value="52"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="255"/>
+          <int name="damage" value="305"/>
           <int name="prop" value="54"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="261"/>
+          <int name="damage" value="311"/>
           <int name="prop" value="56"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="267"/>
+          <int name="damage" value="317"/>
           <int name="prop" value="58"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="273"/>
+          <int name="damage" value="323"/>
           <int name="prop" value="60"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="279"/>
+          <int name="damage" value="329"/>
           <int name="prop" value="62"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="285"/>
+          <int name="damage" value="335"/>
           <int name="prop" value="64"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="290"/>
+          <int name="damage" value="340"/>
           <int name="prop" value="66"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="296"/>
+          <int name="damage" value="346"/>
           <int name="prop" value="68"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="301"/>
+          <int name="damage" value="351"/>
           <int name="prop" value="70"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="21">
           <string name="hs" value="h21"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="306"/>
+          <int name="damage" value="356"/>
           <int name="prop" value="72"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="22">
           <string name="hs" value="h22"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="311"/>
+          <int name="damage" value="361"/>
           <int name="prop" value="74"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="23">
           <string name="hs" value="h23"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="316"/>
+          <int name="damage" value="366"/>
           <int name="prop" value="76"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="24">
           <string name="hs" value="h24"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="321"/>
+          <int name="damage" value="371"/>
           <int name="prop" value="78"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="326"/>
+          <int name="damage" value="376"/>
           <int name="prop" value="80"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="26">
           <string name="hs" value="h26"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="331"/>
+          <int name="damage" value="381"/>
           <int name="prop" value="82"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="27">
           <string name="hs" value="h27"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="336"/>
+          <int name="damage" value="386"/>
           <int name="prop" value="84"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="28">
           <string name="hs" value="h28"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="341"/>
+          <int name="damage" value="391"/>
           <int name="prop" value="86"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="29">
           <string name="hs" value="h29"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="345"/>
+          <int name="damage" value="395"/>
           <int name="prop" value="88"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="30">
           <string name="hs" value="h30"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="350"/>
+          <int name="damage" value="400"/>
           <int name="prop" value="90"/>
           <int name="time" value="9"/>
         </imgdir>
@@ -1398,210 +1398,210 @@
         <imgdir name="1">
           <string name="hs" value="h1"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="150"/>
+          <int name="damage" value="170"/>
           <int name="prop" value="32"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="171"/>
+          <int name="damage" value="221"/>
           <int name="prop" value="34"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="184"/>
+          <int name="damage" value="234"/>
           <int name="prop" value="36"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="194"/>
+          <int name="damage" value="244"/>
           <int name="prop" value="38"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="203"/>
+          <int name="damage" value="253"/>
           <int name="prop" value="40"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="212"/>
+          <int name="damage" value="262"/>
           <int name="prop" value="42"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="220"/>
+          <int name="damage" value="270"/>
           <int name="prop" value="44"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="228"/>
+          <int name="damage" value="278"/>
           <int name="prop" value="46"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="235"/>
+          <int name="damage" value="285"/>
           <int name="prop" value="48"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
           <int name="mpCon" value="10"/>
-          <int name="damage" value="242"/>
+          <int name="damage" value="292"/>
           <int name="prop" value="50"/>
           <int name="time" value="5"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="248"/>
+          <int name="damage" value="298"/>
           <int name="prop" value="52"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="255"/>
+          <int name="damage" value="305"/>
           <int name="prop" value="54"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="261"/>
+          <int name="damage" value="311"/>
           <int name="prop" value="56"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="267"/>
+          <int name="damage" value="317"/>
           <int name="prop" value="58"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="273"/>
+          <int name="damage" value="323"/>
           <int name="prop" value="60"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="279"/>
+          <int name="damage" value="329"/>
           <int name="prop" value="62"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="285"/>
+          <int name="damage" value="335"/>
           <int name="prop" value="64"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="290"/>
+          <int name="damage" value="340"/>
           <int name="prop" value="66"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="296"/>
+          <int name="damage" value="346"/>
           <int name="prop" value="68"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
           <int name="mpCon" value="17"/>
-          <int name="damage" value="301"/>
+          <int name="damage" value="351"/>
           <int name="prop" value="70"/>
           <int name="time" value="7"/>
         </imgdir>
         <imgdir name="21">
           <string name="hs" value="h21"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="306"/>
+          <int name="damage" value="356"/>
           <int name="prop" value="72"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="22">
           <string name="hs" value="h22"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="311"/>
+          <int name="damage" value="361"/>
           <int name="prop" value="74"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="23">
           <string name="hs" value="h23"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="316"/>
+          <int name="damage" value="366"/>
           <int name="prop" value="76"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="24">
           <string name="hs" value="h24"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="321"/>
+          <int name="damage" value="371"/>
           <int name="prop" value="78"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="326"/>
+          <int name="damage" value="376"/>
           <int name="prop" value="80"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="26">
           <string name="hs" value="h26"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="331"/>
+          <int name="damage" value="381"/>
           <int name="prop" value="82"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="27">
           <string name="hs" value="h27"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="336"/>
+          <int name="damage" value="386"/>
           <int name="prop" value="84"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="28">
           <string name="hs" value="h28"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="341"/>
+          <int name="damage" value="391"/>
           <int name="prop" value="86"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="29">
           <string name="hs" value="h29"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="345"/>
+          <int name="damage" value="395"/>
           <int name="prop" value="88"/>
           <int name="time" value="9"/>
         </imgdir>
         <imgdir name="30">
           <string name="hs" value="h30"/>
           <int name="mpCon" value="24"/>
-          <int name="damage" value="350"/>
+          <int name="damage" value="400"/>
           <int name="prop" value="90"/>
           <int name="time" value="9"/>
         </imgdir>
@@ -4397,7 +4397,7 @@
           <int name="prop" value="64"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="7"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
@@ -4405,7 +4405,7 @@
           <int name="prop" value="68"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="7"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
@@ -4413,7 +4413,7 @@
           <int name="prop" value="72"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="8"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
@@ -4421,7 +4421,7 @@
           <int name="prop" value="76"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="8"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
@@ -4429,7 +4429,7 @@
           <int name="prop" value="80"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="8"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
@@ -4437,7 +4437,7 @@
           <int name="prop" value="84"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="9"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
@@ -4445,7 +4445,7 @@
           <int name="prop" value="88"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="9"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
@@ -4453,7 +4453,7 @@
           <int name="prop" value="92"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="9"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
@@ -4461,7 +4461,7 @@
           <int name="prop" value="96"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="9"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
@@ -4469,7 +4469,7 @@
           <int name="prop" value="100"/>
           <vector name="lt" x="-220" y="-120"/>
           <vector name="rb" x="220" y="120"/>
-          <int name="mobCount" value="6"/>
+          <int name="mobCount" value="10"/>
         </imgdir>
       </imgdir>
       <imgdir name="effect">

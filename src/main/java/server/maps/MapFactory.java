@@ -23,6 +23,10 @@ package server.maps;
 
 import constants.id.MapId;
 import provider.Data;
+import provider.DataDirectoryEntry;
+import provider.DataEntity;
+import provider.DataEntry;
+import provider.DataFileEntry;
 import provider.DataProvider;
 import provider.DataProviderFactory;
 import provider.DataTool;
@@ -158,6 +162,11 @@ public class MapFactory {
 
         map.setFieldLimit(DataTool.getInt(infoData.getChildByPath("fieldLimit"), 0));
         map.setMobInterval((short) DataTool.getInt(infoData.getChildByPath("createMobInterval"), 5000));
+        map.setSwim(DataTool.getInt(infoData.getChildByPath("swim"), 0) != 0);
+        Data footholdSpeedData = infoData.getChildByPath("fs");
+        if (footholdSpeedData != null) {
+            map.setFootholdSpeed(DataTool.getFloat(footholdSpeedData));
+        }
         PortalFactory portalFactory = new PortalFactory();
         for (Data portal : mapData.getChildByPath("portal")) {
             map.addPortal(portalFactory.makePortal(DataTool.getInt(portal.getChildByPath("pt")), portal));
@@ -204,6 +213,7 @@ public class MapFactory {
                     Foothold fh = new Foothold(new Point(x1, y1), new Point(x2, y2), Integer.parseInt(footHold.getName()));
                     fh.setPrev(DataTool.getInt(footHold.getChildByPath("prev")));
                     fh.setNext(DataTool.getInt(footHold.getChildByPath("next")));
+                    fh.setForbidFallDown(DataTool.getInt(footHold.getChildByPath("forbidFallDown"), 0) != 0);
                     if (fh.getX1() < lBound.x) {
                         lBound.x = fh.getX1();
                     }
@@ -225,6 +235,16 @@ public class MapFactory {
             fTree.insert(fh);
         }
         map.setFootholds(fTree);
+        Data ropeData = mapData.getChildByPath("ladderRope");
+        if (ropeData != null) {
+            for (Data rope : ropeData) {
+                int rx = DataTool.getInt(rope.getChildByPath("x"));
+                int ry1 = DataTool.getInt(rope.getChildByPath("y1"));
+                int ry2 = DataTool.getInt(rope.getChildByPath("y2"));
+                boolean ladder = DataTool.getInt(rope.getChildByPath("l"), 0) == 1;
+                map.addRope(new Rope(rx, ry1, ry2, ladder));
+            }
+        }
         if (mapData.getChildByPath("area") != null) {
             for (Data area : mapData.getChildByPath("area")) {
                 int x1 = DataTool.getInt(area.getChildByPath("x1"));
@@ -425,6 +445,70 @@ public class MapFactory {
             return DataTool.getString("streetName", nameData.getChildByPath(getMapStringName(mapid)), "");
         } catch (Exception e) {
             return "";
+        }
+    }
+
+    public static String getMapIdByLifeId(int lifeId) {
+        return resolveDir(mapSource.getRoot(), lifeId);
+    }
+
+    private static String resolveDir(DataEntry dataEntry, int lifeId) {
+        String mapId = null;
+        if (dataEntry instanceof DataFileEntry) {
+            mapId = resolveFile(dataEntry, lifeId);
+        } else if (dataEntry instanceof DataDirectoryEntry directory) {
+            for (DataFileEntry fileEntry : directory.getFiles()) {
+                mapId = resolveFile(fileEntry, lifeId);
+                if (mapId != null) {
+                    break;
+                }
+            }
+            if (mapId == null) {
+                for (DataDirectoryEntry subdirectory : directory.getSubdirectories()) {
+                    if (!subdirectory.getName().startsWith("Map")) {
+                        continue;
+                    }
+                    mapId = resolveDir(subdirectory, lifeId);
+                    if (mapId != null) {
+                        break;
+                    }
+                }
+            }
+        }
+        return mapId;
+    }
+
+    private static String resolveFile(DataEntity dataEntry, int lifeId) {
+        String mapId = null;
+        if (dataEntry instanceof DataFileEntry) {
+            StringBuilder pathBuilder = new StringBuilder();
+            resolvePath(dataEntry, pathBuilder);
+            pathBuilder.append(dataEntry.getName());
+            Data data = mapSource.getData(pathBuilder.toString());
+            String wzLifeId = resolveFile(data, lifeId);
+            if (wzLifeId != null) {
+                mapId = dataEntry.getName().substring(0, dataEntry.getName().length() - 4);
+            }
+        } else if (dataEntry instanceof Data data) {
+            Data life = data.getChildByPath("life");
+            if (life == null) {
+                return null;
+            }
+            for (Data child : life.getChildren()) {
+                String wzLifeId = DataTool.getString("id", child);
+                if (wzLifeId != null && Integer.parseInt(wzLifeId) == lifeId) {
+                    return wzLifeId;
+                }
+            }
+        }
+        return mapId;
+    }
+
+    private static void resolvePath(DataEntity dataEntry, StringBuilder pathBuilder) {
+        DataEntity parent = dataEntry.getParent();
+        if (parent != null && parent != mapSource.getRoot()) {
+            pathBuilder.insert(0, parent.getName() + "/");
+            resolvePath(parent, pathBuilder);
         }
     }
 

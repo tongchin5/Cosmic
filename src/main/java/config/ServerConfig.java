@@ -291,11 +291,26 @@ public class ServerConfig {
     //Event End Timestamp
     public long EVENT_END_TIMESTAMP;
 
-    //GM Security Configuration
+    // GM Security Configuration
     public int MINIMUM_GM_LEVEL_TO_TRADE;
     public int MINIMUM_GM_LEVEL_TO_USE_STORAGE;
     public int MINIMUM_GM_LEVEL_TO_USE_DUEY;
     public int MINIMUM_GM_LEVEL_TO_DROP;
+
+    // Extension runtime / SoloMapling plugin
+    public boolean EXTENSION_PLUGINS_ENABLED = true;
+    public String EXTENSION_PLUGINS_DIR = "plugins";
+    public boolean SOLOMAPLING_SPAWN_BOTS_ON_STARTUP = false;
+    public boolean SOLOMAPLING_COMPANIONS_ENABLED = false;
+    public String SOLOMAPLING_LANGUAGE = "";
+    public String SOLOMAPLING_POPULATION_CONFIG = "";
+    public boolean SOLOMAPLING_LLM_ENABLED = false;
+    public String SOLOMAPLING_LLM_API_KEY = "";
+    public String SOLOMAPLING_LLM_MODEL = "deepseek-v4-flash";
+    public int SOLOMAPLING_LLM_MAX_TOKENS = 80;
+    public int SOLOMAPLING_LLM_TIMEOUT_MS = 10000;
+    public int SOLOMAPLING_LLM_HISTORY_TURNS = 8;
+    public boolean SOLOMAPLING_LLM_FALLBACK_TO_YAML = true;
 
     //Custom NPC overrides. List of NPC IDs.
     public Map<String, String> NPCS_SCRIPTABLE = new HashMap<>();

@@ -29,10 +29,12 @@ import client.inventory.manipulator.InventoryManipulator;
 import client.inventory.manipulator.KarmaManipulator;
 import config.YamlConfig;
 import constants.game.GameConstants;
+import dev.maple.extension.api.event.TradeInviteEvent;
 import net.server.coordinator.world.InviteCoordinator;
 import net.server.coordinator.world.InviteCoordinator.InviteResult;
 import net.server.coordinator.world.InviteCoordinator.InviteResultType;
 import net.server.coordinator.world.InviteCoordinator.InviteType;
+import net.server.extension.HostHooks;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import tools.PacketCreator;
@@ -169,11 +171,11 @@ public class Trade {
         chr.sendPacket(PacketCreator.getTradeResult(number, result));
     }
 
-    private boolean isLocked() {
+    public boolean isLocked() {
         return locked.get();
     }
 
-    private int getMeso() {
+    public int getMeso() {
         return meso;
     }
 
@@ -196,6 +198,14 @@ public class Trade {
         }
     }
 
+    public void setMesoBot(int meso) {
+        this.meso = meso;
+        chr.sendPacket(PacketCreator.getTradeMesoSet((byte) 0, this.meso));
+        if (partner != null) {
+            partner.getChr().sendPacket(PacketCreator.getTradeMesoSet((byte) 1, this.meso));
+        }
+    }
+
     public boolean addItem(Item item) {
         synchronized (items) {
             if (items.size() > 9) {
@@ -210,6 +220,17 @@ public class Trade {
             items.add(item);
         }
 
+        return true;
+    }
+
+    public boolean swapItem(Item item) {
+        synchronized (items) {
+            if (items.size() > 9) {
+                return false;
+            }
+            items.removeIf(it -> it.getPosition() == item.getPosition());
+            items.add(item);
+        }
         return true;
     }
 
@@ -248,6 +269,9 @@ public class Trade {
     }
 
     private boolean fitsInInventory() {
+        if (HostHooks.tradeRelaxInventoryChecks(chr.getId())) {
+            return true;
+        }
         List<Pair<Item, InventoryType>> tradeItems = new LinkedList<>();
         for (Item item : exchangeItems) {
             tradeItems.add(new Pair<>(item, item.getInventoryType()));
@@ -352,8 +376,16 @@ public class Trade {
             }
 
             logTrade(local, partner);
-            local.completeTrade();
-            partner.completeTrade();
+            if (HostHooks.tradeOnExchangeSuccess(local.getChr().getId())) {
+                local.setCallbackSuccessfulTrade();
+            } else {
+                local.completeTrade();
+            }
+            if (HostHooks.tradeOnExchangeSuccess(partner.getChr().getId())) {
+                partner.setCallbackSuccessfulTrade();
+            } else {
+                partner.completeTrade();
+            }
 
             partner.getChr().setTrade(null);
             chr.setTrade(null);
@@ -483,6 +515,9 @@ public class Trade {
 
                 c1.sendPacket(PacketCreator.getTradeStart(c1.getClient(), c1.getTrade(), (byte) 0));
                 c2.sendPacket(PacketCreator.tradeInvite(c1));
+                if (HostHooks.isArtificial(c2)) {
+                    HostHooks.publish(new TradeInviteEvent(c2.getId(), c1.getId()));
+                }
             } else {
                 c1.message("The other player is already trading with someone else.");
                 cancelTrade(c1, TradeResult.NO_RESPONSE);
@@ -498,10 +533,12 @@ public class Trade {
         InviteResult inviteRes = InviteCoordinator.answerInvite(InviteType.TRADE, c1.getId(), c2.getId(), true);
 
         InviteResultType res = inviteRes.result;
-        if (res == InviteResultType.ACCEPTED) {
+        if (res == InviteResultType.ACCEPTED || HostHooks.tradeAutoAcceptVisit(c1.getId(), c2.getId())) {
             if (c1.getTrade() != null && c1.getTrade().getPartner() == c2.getTrade() && c2.getTrade() != null && c2.getTrade().getPartner() == c1.getTrade()) {
                 c2.sendPacket(PacketCreator.getTradePartnerAdd(c1));
-                c1.sendPacket(PacketCreator.getTradeStart(c1.getClient(), c1.getTrade(), (byte) 1));
+                if (!HostHooks.tradeSuppressPackets(c1.getId())) {
+                    c1.sendPacket(PacketCreator.getTradeStart(c1.getClient(), c1.getTrade(), (byte) 1));
+                }
                 c1.getTrade().setFullTrade(true);
                 c2.getTrade().setFullTrade(true);
             } else {
@@ -563,5 +600,21 @@ public class Trade {
             sj.add(String.format("%dx %s (%d)", item.getQuantity(), itemName, item.getItemId()));
         }
         return sj.toString();
+    }
+
+    public interface TradeResultCallback {
+        void onTradeResult(TradeResult result);
+    }
+
+    private TradeResultCallback callback;
+
+    public void setTradeResultCallback(TradeResultCallback callback) {
+        this.callback = callback;
+    }
+
+    private void setCallbackSuccessfulTrade() {
+        if (callback != null) {
+            callback.onTradeResult(TradeResult.SUCCESSFUL);
+        }
     }
 }

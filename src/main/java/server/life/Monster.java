@@ -31,6 +31,7 @@ import client.SkillFactory;
 import client.status.MonsterStatus;
 import client.status.MonsterStatusEffect;
 import config.YamlConfig;
+import constants.game.PartyExpBonus;
 import constants.id.MobId;
 import constants.skills.Crusader;
 import constants.skills.FPMage;
@@ -42,6 +43,7 @@ import constants.skills.Priest;
 import constants.skills.Shadower;
 import constants.skills.WhiteKnight;
 import net.packet.Packet;
+import net.server.extension.HostHooks;
 import net.server.channel.Channel;
 import net.server.coordinator.world.MonsterAggroCoordinator;
 import net.server.services.task.channel.MobAnimationService;
@@ -589,9 +591,22 @@ public class Monster extends AbstractLoadedLife {
         int membersSize = expMembers.size();
         float participationExp = partyDamage * expPerDmg;
 
+        for (Character mc : expMembers) {
+            if (isWhiteExpGain(mc, personalRatio, sdevRatio)) {
+                mc.recordPartyActivity();
+            }
+        }
+
+        int activeMembers = 0;
+        for (Character mc : expMembers) {
+            if (mc.isPartyActive()) {
+                activeMembers++;
+            }
+        }
+
         // thanks Crypter for reporting an insufficiency on party exp bonuses
         boolean hasPartySharers = membersSize > 1;
-        float partyBonusMod = hasPartySharers ? 0.05f * membersSize : 0.0f;
+        float partyBonusMod = hasPartySharers ? PartyExpBonus.getBonusMod(activeMembers) : 0.0f;
 
         for (Character mc : expMembers) {
             distributePlayerExperience(mc, participationExp, partyBonusMod, totalPartyLevel, mc == participationMvp, isWhiteExpGain(mc, personalRatio, sdevRatio), hasPartySharers);
@@ -729,7 +744,7 @@ public class Monster extends AbstractLoadedLife {
         if (attacker.isAlive()) {
             if (personalExp != null) {
                 personalExp *= getStatusExpMultiplier(attacker, hasPartySharers);
-                personalExp *= attacker.getExpRate();
+                personalExp = (float) (personalExp * attacker.getExpRate());
             } else {
                 personalExp = 0.0f;
             }
@@ -743,7 +758,7 @@ public class Monster extends AbstractLoadedLife {
 
             if (partyExp != null) {
                 partyExp *= getStatusExpMultiplier(attacker, hasPartySharers);
-                partyExp *= attacker.getExpRate();
+                partyExp = (float) (partyExp * attacker.getExpRate());
                 partyExp *= YamlConfig.config.server.PARTY_BONUS_EXP_RATE;
             } else {
                 partyExp = 0.0f;
@@ -751,8 +766,11 @@ public class Monster extends AbstractLoadedLife {
 
             int _partyExp = expValueToInteger(partyExp);
 
-            attacker.gainExp(_personalExp, _partyExp, true, false, white);
-            attacker.increaseEquipExp(_personalExp);
+            boolean artificial = HostHooks.isArtificial(attacker);
+            attacker.gainExp(_personalExp, _partyExp, !artificial, false, white);
+            if (!artificial) {
+                attacker.increaseEquipExp(_personalExp);
+            }
             attacker.raiseQuestMobCount(getId());
         }
     }
@@ -1841,7 +1859,7 @@ public class Monster extends AbstractLoadedLife {
         Character newControllerWithPuppet = null;
 
         for (Character chr : getMap().getAllPlayers()) {
-            if (!chr.isHidden()) {
+            if (!chr.isHidden() && !HostHooks.isArtificial(chr)) {
                 int ctrlMonsSize = chr.getNumControlledMonsters();
 
                 if (isCharacterPuppetInVicinity(chr)) {
@@ -1904,6 +1922,9 @@ public class Monster extends AbstractLoadedLife {
      * player controller.
      */
     public void aggroSwitchController(Character newController, boolean immediateAggro) {
+        if (newController != null && HostHooks.isArtificial(newController)) {
+            return;
+        }
         if (aggroUpdateLock.tryLock()) {
             try {
                 Character prevController = getController();

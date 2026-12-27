@@ -248,4 +248,74 @@ public abstract class AbstractMovementPacketHandler extends AbstractPacketHandle
             }
         }
     }
+
+    public static void updatePositionBot(InPacket p, AnimatedMapObject target, int yOffset) throws EmptyMovementException {
+        byte numCommands = p.readByte();
+        if (numCommands < 1) {
+            throw new EmptyMovementException(p);
+        }
+        for (byte i = 0; i < numCommands; i++) {
+            byte command = p.readByte();
+            switch (command) {
+                case 0: // normal move
+                case 5:
+                case 17: { // Float
+                    short xpos = p.readShort();
+                    short ypos = p.readShort();
+                    target.setPosition(new Point(xpos, ypos + yOffset));
+                    p.skip(6);
+                    byte newstate = p.readByte();
+                    target.setStance(newstate);
+                    p.readShort(); // duration
+                    break;
+                }
+                case 1:
+                case 2:
+                case 6:
+                case 12:
+                case 13:
+                case 16:
+                case 18:
+                case 19:
+                case 20:
+                case 22: {
+                    p.skip(4);
+                    byte newstate = p.readByte();
+                    target.setStance(newstate);
+                    p.readShort(); // duration
+                    break;
+                }
+                case 3:
+                case 4:
+                case 7:
+                case 8:
+                case 9:
+                case 11: {
+                    p.skip(8);
+                    byte newstate = p.readByte();
+                    target.setStance(newstate);
+                    break;
+                }
+                case 14:
+                    p.skip(9);
+                    break;
+                case 10:
+                    p.readByte();
+                    break;
+                case 15: {
+                    p.skip(12);
+                    byte newstate = p.readByte();
+                    target.setStance(newstate);
+                    p.readShort();
+                    break;
+                }
+                case 21:
+                    p.skip(3);
+                    break;
+                default:
+                    log.warn("Unhandled Case in bot movement: {}", command);
+                    throw new EmptyMovementException(p);
+            }
+        }
+    }
 }

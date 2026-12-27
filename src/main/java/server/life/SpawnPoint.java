@@ -22,6 +22,7 @@
 package server.life;
 
 import client.Character;
+import constants.game.BossRespawnTime;
 import net.server.Server;
 
 import java.awt.*;
@@ -32,6 +33,7 @@ import static java.util.concurrent.TimeUnit.SECONDS;
 public class SpawnPoint {
     private final int monster;
     private final int mobTime;
+    private final boolean boss;
     private final int team;
     private final int fh;
     private final int f;
@@ -46,6 +48,7 @@ public class SpawnPoint {
         this.monster = monster.getId();
         this.pos = new Point(pos);
         this.mobTime = mobTime;
+        this.boss = monster.isBoss();
         this.team = team;
         this.fh = monster.getFh();
         this.f = monster.getF();
@@ -89,7 +92,8 @@ public class SpawnPoint {
             public void monsterKilled(int aniTime) {
                 nextPossibleSpawn = Server.getInstance().getCurrentTime();
                 if (mobTime > 0) {
-                    nextPossibleSpawn += SECONDS.toMillis(mobTime);
+                    int respawnSeconds = boss ? BossRespawnTime.randomizeSeconds(mobTime) : mobTime;
+                    nextPossibleSpawn += SECONDS.toMillis(respawnSeconds);
                 } else {
                     nextPossibleSpawn += aniTime;
                 }

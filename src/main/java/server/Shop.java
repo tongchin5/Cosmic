@@ -201,12 +201,15 @@ public class Shop {
         Item item = c.getPlayer().getInventory(type).getItem(slot);
         if (canSell(item, quantity)) {
             quantity = getSellingQuantity(item, quantity);
+            Item refundItem = item.copy();
+            refundItem.setQuantity(quantity);
             InventoryManipulator.removeFromSlot(c, type, (byte) slot, quantity, false);
 
             ItemInformationProvider ii = ItemInformationProvider.getInstance();
             int recvMesos = ii.getPrice(item.getItemId(), quantity);
             if (recvMesos > 0) {
                 c.getPlayer().gainMeso(recvMesos, false);
+                BuybackService.recordSale(c.getPlayer(), refundItem);
             }
             c.sendPacket(PacketCreator.shopTransaction((byte) 0x8));
         } else {
@@ -294,6 +297,10 @@ public class Shop {
 
     public int getNpcId() {
         return npcId;
+    }
+
+    public List<ShopItem> getItems() {
+        return List.copyOf(items);
     }
 
     public int getId() {

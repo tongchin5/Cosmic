@@ -27,6 +27,7 @@ import client.Character;
 import client.Client;
 import client.command.Command;
 import config.YamlConfig;
+import constants.game.GameConstants;
 
 public class ShowRatesCommand extends Command {
     {
@@ -37,12 +38,12 @@ public class ShowRatesCommand extends Command {
     public void execute(Client c, String[] params) {
         Character player = c.getPlayer();
         String showMsg = "#eEXP RATE#n" + "\r\n";
-        showMsg += "World EXP Rate: #k" + c.getWorldServer().getExpRate() + "x#k" + "\r\n";
-        showMsg += "Player EXP Rate: #k" + player.getRawExpRate() + "x#k" + "\r\n";
+        showMsg += "World EXP Rate: #k" + GameConstants.formatRate(c.getWorldServer().getExpRate()) + "x#k" + "\r\n";
+        showMsg += "Player EXP Rate: #k" + GameConstants.formatRate(player.getRawExpRate()) + "x#k" + "\r\n";
         if (player.getCouponExpRate() != 1) {
             showMsg += "Coupon EXP Rate: #k" + player.getCouponExpRate() + "x#k" + "\r\n";
         }
-        showMsg += "EXP Rate: #e#b" + player.getExpRate() + "x#k#n" + (player.hasNoviceExpRate() ? " - novice rate" : "") + "\r\n";
+        showMsg += "EXP Rate: #e#b" + GameConstants.formatRate(player.getExpRate()) + "x#k#n" + (player.hasNoviceExpRate() ? " - novice rate" : "") + "\r\n";
 
         showMsg += "\r\n" + "#eMESO RATE#n" + "\r\n";
         showMsg += "World MESO Rate: #k" + c.getWorldServer().getMesoRate() + "x#k" + "\r\n";

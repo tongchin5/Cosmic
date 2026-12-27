@@ -119,7 +119,7 @@ public class World {
 
     private final int id;
     private int flag;
-    private int exprate;
+    private double exprate;
     private int droprate;
     private int bossdroprate;
     private int mesorate;
@@ -200,7 +200,7 @@ public class World {
     private ScheduledFuture<?> timeoutSchedule;
     private ScheduledFuture<?> hpDecSchedule;
 
-    public World(int world, int flag, String eventmsg, int exprate, int droprate, int bossdroprate, int mesorate, int questrate, int travelrate, int fishingrate) {
+    public World(int world, int flag, String eventmsg, double exprate, int droprate, int bossdroprate, int mesorate, int questrate, int travelrate, int fishingrate) {
         this.id = world;
         this.flag = flag;
         this.eventmsg = eventmsg;
@@ -356,11 +356,11 @@ public class World {
         return eventmsg;
     }
 
-    public int getExpRate() {
+    public double getExpRate() {
         return exprate;
     }
 
-    public void setExpRate(int exp) {
+    public void setExpRate(double exp) {
         Collection<Character> list = getPlayerStorage().getAllCharacters();
 
         for (Character chr : list) {

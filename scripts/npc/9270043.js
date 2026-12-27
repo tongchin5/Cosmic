@@ -25,6 +25,11 @@ var ids = [2000004, 2020012, 2000005, 2030007, 2022027, 2040001, 2041002, 204080
 var status = 0;
 
 function start() {
+    if (cm.getPlayer().getLevel() < 50) {
+        cm.sendOk("You must be level 50 or above to use Gachapon.");
+        cm.dispose();
+        return;
+    }
     if (cm.haveItem(5451000)) {
         cm.gainItem(5451000, -1);
         cm.doGachapon();

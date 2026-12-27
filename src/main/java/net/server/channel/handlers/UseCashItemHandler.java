@@ -173,6 +173,11 @@ public final class UseCashItemHandler extends AbstractPacketHandler {
                 c.sendPacket(PacketCreator.enableActions());
                 return;
             }
+            if (player.getLevel() < 50) {
+                player.dropMessage(1, "You must be level 50 or above to use AP/SP Resets.");
+                c.sendPacket(PacketCreator.enableActions());
+                return;
+            }
 
             if (itemId > ItemId.AP_RESET) {
                 int SPTo = p.readInt();
@@ -292,14 +297,14 @@ public final class UseCashItemHandler extends AbstractPacketHandler {
             switch ((itemId / 1000) % 10) {
                 case 1: // Megaphone
                     if (player.getLevel() > 9) {
-                        player.getClient().getChannelServer().broadcastPacket(PacketCreator.serverNotice(2, medal + player.getName() + " : " + p.readString()));
+                        player.getClient().getChannelServer().broadcastMegaphone(PacketCreator.serverNotice(2, medal + player.getName() + " : " + p.readString()));
                     } else {
                         player.dropMessage(1, "You may not use this until you're level 10.");
                         return;
                     }
                     break;
                 case 2: // Super megaphone
-                    Server.getInstance().broadcastMessage(c.getWorld(), PacketCreator.serverNotice(3, c.getChannel(), medal + player.getName() + " : " + p.readString(), (p.readByte() != 0)));
+                    Server.getInstance().broadcastMegaphone(c.getWorld(), PacketCreator.serverNotice(3, c.getChannel(), medal + player.getName() + " : " + p.readString(), (p.readByte() != 0)));
                     break;
                 case 5: // Maple TV
                     int tvType = itemId % 10;
@@ -337,7 +342,7 @@ public final class UseCashItemHandler extends AbstractPacketHandler {
                     }
 
                     if (megassenger) {
-                        Server.getInstance().broadcastMessage(c.getWorld(), PacketCreator.serverNotice(3, c.getChannel(), medal + player.getName() + " : " + builder, ear));
+                        Server.getInstance().broadcastMegaphone(c.getWorld(), PacketCreator.serverNotice(3, c.getChannel(), medal + player.getName() + " : " + builder, ear));
                     }
 
                     break;
@@ -354,7 +359,7 @@ public final class UseCashItemHandler extends AbstractPacketHandler {
 
                         // thanks Conrad for noticing that untradeable items should be allowed in megas
                     }
-                    Server.getInstance().broadcastMessage(c.getWorld(), PacketCreator.itemMegaphone(msg, whisper, c.getChannel(), item));
+                    Server.getInstance().broadcastMegaphone(c.getWorld(), PacketCreator.itemMegaphone(msg, whisper, c.getChannel(), item));
                     break;
                 case 7: //triple megaphone
                     int lines = p.readByte();
@@ -367,7 +372,7 @@ public final class UseCashItemHandler extends AbstractPacketHandler {
                         msg2[i] = medal + player.getName() + " : " + p.readString();
                     }
                     whisper = p.readByte() == 1;
-                    Server.getInstance().broadcastMessage(c.getWorld(), PacketCreator.getMultiMegaphone(msg2, c.getChannel(), whisper));
+                    Server.getInstance().broadcastMegaphone(c.getWorld(), PacketCreator.getMultiMegaphone(msg2, c.getChannel(), whisper));
                     break;
             }
             remove(c, position, itemId);

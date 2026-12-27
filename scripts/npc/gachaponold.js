@@ -36,6 +36,12 @@ function start() {
         ticketId = 5451000;
     }
 
+    if (cm.getPlayer().getLevel() < 50) {
+        cm.sendOk("You must be level 50 or above to use Gachapon.");
+        cm.dispose();
+        return;
+    }
+
     if (cm.haveItem(ticketId)) {
         cm.sendYesNo("You may use Gachapon. Would you like to use your Gachapon ticket?");
     } else {

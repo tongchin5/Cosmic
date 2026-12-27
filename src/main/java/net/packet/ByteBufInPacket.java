@@ -88,6 +88,11 @@ public class ByteBufInPacket implements InPacket {
     }
 
     @Override
+    public InPacket copy() {
+        return new ByteBufInPacket(byteBuf.copy());
+    }
+
+    @Override
     public String toString() {
         final int readerIndex = byteBuf.readerIndex();
         byteBuf.markReaderIndex();
