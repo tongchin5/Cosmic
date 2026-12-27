@@ -1183,7 +1183,6 @@
           <int name="mdd" value="100"/>
           <int name="acc" value="24"/>
           <int name="eva" value="50"/>
-          <int name="pad" value="3"/>
         </imgdir>
         <imgdir name="22">
           <string name="hs" value="h22"/>
@@ -1193,7 +1192,6 @@
           <int name="mdd" value="100"/>
           <int name="acc" value="28"/>
           <int name="eva" value="50"/>
-          <int name="pad" value="6"/>
         </imgdir>
         <imgdir name="23">
           <string name="hs" value="h23"/>
@@ -1203,7 +1201,6 @@
           <int name="mdd" value="100"/>
           <int name="acc" value="32"/>
           <int name="eva" value="50"/>
-          <int name="pad" value="9"/>
         </imgdir>
         <imgdir name="24">
           <string name="hs" value="h24"/>
@@ -1213,7 +1210,6 @@
           <int name="mdd" value="100"/>
           <int name="acc" value="36"/>
           <int name="eva" value="50"/>
-          <int name="pad" value="12"/>
         </imgdir>
         <imgdir name="25">
           <string name="hs" value="h25"/>
@@ -1223,7 +1219,6 @@
           <int name="mdd" value="100"/>
           <int name="acc" value="40"/>
           <int name="eva" value="50"/>
-          <int name="pad" value="15"/>
         </imgdir>
       </imgdir>
       <imgdir name="req">

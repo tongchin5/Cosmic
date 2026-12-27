@@ -767,7 +767,7 @@
           <string name="hs" value="h1"/>
           <int name="mpCon" value="21"/>
           <int name="damage" value="520"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -779,7 +779,7 @@
           <string name="hs" value="h2"/>
           <int name="mpCon" value="22"/>
           <int name="damage" value="540"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -791,7 +791,7 @@
           <string name="hs" value="h3"/>
           <int name="mpCon" value="23"/>
           <int name="damage" value="560"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -803,7 +803,7 @@
           <string name="hs" value="h4"/>
           <int name="mpCon" value="24"/>
           <int name="damage" value="580"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -815,7 +815,7 @@
           <string name="hs" value="h5"/>
           <int name="mpCon" value="25"/>
           <int name="damage" value="600"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -827,7 +827,7 @@
           <string name="hs" value="h6"/>
           <int name="mpCon" value="26"/>
           <int name="damage" value="620"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -839,7 +839,7 @@
           <string name="hs" value="h7"/>
           <int name="mpCon" value="27"/>
           <int name="damage" value="640"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -851,7 +851,7 @@
           <string name="hs" value="h8"/>
           <int name="mpCon" value="28"/>
           <int name="damage" value="660"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -863,7 +863,7 @@
           <string name="hs" value="h9"/>
           <int name="mpCon" value="29"/>
           <int name="damage" value="680"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -875,7 +875,7 @@
           <string name="hs" value="h10"/>
           <int name="mpCon" value="30"/>
           <int name="damage" value="700"/>
-          <int name="time" value="6"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -887,7 +887,7 @@
           <string name="hs" value="h11"/>
           <int name="mpCon" value="31"/>
           <int name="damage" value="715"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -899,7 +899,7 @@
           <string name="hs" value="h12"/>
           <int name="mpCon" value="32"/>
           <int name="damage" value="730"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -911,7 +911,7 @@
           <string name="hs" value="h13"/>
           <int name="mpCon" value="33"/>
           <int name="damage" value="745"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -923,7 +923,7 @@
           <string name="hs" value="h14"/>
           <int name="mpCon" value="34"/>
           <int name="damage" value="760"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -935,7 +935,7 @@
           <string name="hs" value="h15"/>
           <int name="mpCon" value="35"/>
           <int name="damage" value="775"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -947,7 +947,7 @@
           <string name="hs" value="h16"/>
           <int name="mpCon" value="36"/>
           <int name="damage" value="790"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -959,7 +959,7 @@
           <string name="hs" value="h17"/>
           <int name="mpCon" value="37"/>
           <int name="damage" value="805"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -971,7 +971,7 @@
           <string name="hs" value="h18"/>
           <int name="mpCon" value="38"/>
           <int name="damage" value="820"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -983,7 +983,7 @@
           <string name="hs" value="h19"/>
           <int name="mpCon" value="39"/>
           <int name="damage" value="835"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -995,7 +995,7 @@
           <string name="hs" value="h20"/>
           <int name="mpCon" value="40"/>
           <int name="damage" value="850"/>
-          <int name="time" value="9"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1007,7 +1007,7 @@
           <string name="hs" value="h21"/>
           <int name="mpCon" value="41"/>
           <int name="damage" value="860"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1019,7 +1019,7 @@
           <string name="hs" value="h22"/>
           <int name="mpCon" value="42"/>
           <int name="damage" value="870"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1031,7 +1031,7 @@
           <string name="hs" value="h23"/>
           <int name="mpCon" value="43"/>
           <int name="damage" value="880"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1043,7 +1043,7 @@
           <string name="hs" value="h24"/>
           <int name="mpCon" value="44"/>
           <int name="damage" value="890"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1055,7 +1055,7 @@
           <string name="hs" value="h25"/>
           <int name="mpCon" value="45"/>
           <int name="damage" value="900"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1067,7 +1067,7 @@
           <string name="hs" value="h26"/>
           <int name="mpCon" value="44"/>
           <int name="damage" value="910"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1079,7 +1079,7 @@
           <string name="hs" value="h27"/>
           <int name="mpCon" value="43"/>
           <int name="damage" value="920"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1091,7 +1091,7 @@
           <string name="hs" value="h28"/>
           <int name="mpCon" value="42"/>
           <int name="damage" value="930"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1103,7 +1103,7 @@
           <string name="hs" value="h29"/>
           <int name="mpCon" value="41"/>
           <int name="damage" value="940"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>
@@ -1115,7 +1115,7 @@
           <string name="hs" value="h30"/>
           <int name="mpCon" value="40"/>
           <int name="damage" value="950"/>
-          <int name="time" value="12"/>
+          <int name="time" value="0"/>
           <vector name="lt" x="-100" y="-120"/>
           <vector name="rb" x="-10" y="0"/>
           <int name="mobCount" value="1"/>

@@ -148,7 +148,7 @@
       <imgdir name="level">
         <imgdir name="1">
           <string name="hs" value="h1"/>
-          <int name="time" value="900"/>
+          <int name="time" value="2700"/>
           <int name="speed" value="40"/>
           <int name="jump" value="20"/>
           <vector name="lt" x="-400" y="-350"/>
@@ -374,7 +374,7 @@
       <imgdir name="level">
         <imgdir name="1">
           <string name="hs" value="h1"/>
-          <int name="time" value="900"/>
+          <int name="time" value="2700"/>
           <int name="pad" value="20"/>
           <int name="mad" value="20"/>
           <int name="pdd" value="100"/>
@@ -655,7 +655,7 @@
           <string name="hs" value="h1"/>
           <int name="x" value="60"/>
           <int name="y" value="60"/>
-          <int name="time" value="900"/>
+          <int name="time" value="2700"/>
           <vector name="lt" x="-400" y="-350"/>
           <vector name="rb" x="400" y="250"/>
         </imgdir>

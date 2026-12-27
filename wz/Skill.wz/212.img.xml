@@ -2690,7 +2690,6 @@
         <imgdir name="15">
           <string name="hs" value="h15"/>
           <int name="mpCon" value="24"/>
-          <int name="mad" value="190"/>
           <int name="mastery" value="5"/>
           <int name="prop" value="100"/>
           <int name="time" value="10"/>

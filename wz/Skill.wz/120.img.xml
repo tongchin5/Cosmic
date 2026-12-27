@@ -1041,6 +1041,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="62"/>
+          <int name="subTime" value="4"/>
+          <int name="z" value="1"/>
         </imgdir>
         <imgdir name="2">
           <string name="hs" value="h2"/>
@@ -1052,6 +1054,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="64"/>
+          <int name="subTime" value="4"/>
+          <int name="z" value="2"/>
         </imgdir>
         <imgdir name="3">
           <string name="hs" value="h3"/>
@@ -1063,6 +1067,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="66"/>
+          <int name="subTime" value="4"/>
+          <int name="z" value="3"/>
         </imgdir>
         <imgdir name="4">
           <string name="hs" value="h4"/>
@@ -1074,6 +1080,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="68"/>
+          <int name="subTime" value="4"/>
+          <int name="z" value="4"/>
         </imgdir>
         <imgdir name="5">
           <string name="hs" value="h5"/>
@@ -1085,6 +1093,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="70"/>
+          <int name="subTime" value="4"/>
+          <int name="z" value="5"/>
         </imgdir>
         <imgdir name="6">
           <string name="hs" value="h6"/>
@@ -1096,6 +1106,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="72"/>
+          <int name="subTime" value="5"/>
+          <int name="z" value="6"/>
         </imgdir>
         <imgdir name="7">
           <string name="hs" value="h7"/>
@@ -1107,6 +1119,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="74"/>
+          <int name="subTime" value="5"/>
+          <int name="z" value="7"/>
         </imgdir>
         <imgdir name="8">
           <string name="hs" value="h8"/>
@@ -1118,6 +1132,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="76"/>
+          <int name="subTime" value="5"/>
+          <int name="z" value="8"/>
         </imgdir>
         <imgdir name="9">
           <string name="hs" value="h9"/>
@@ -1129,6 +1145,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="78"/>
+          <int name="subTime" value="5"/>
+          <int name="z" value="9"/>
         </imgdir>
         <imgdir name="10">
           <string name="hs" value="h10"/>
@@ -1140,6 +1158,8 @@
           <vector name="rb" x="250" y="150"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="80"/>
+          <int name="subTime" value="5"/>
+          <int name="z" value="10"/>
         </imgdir>
         <imgdir name="11">
           <string name="hs" value="h11"/>
@@ -1151,6 +1171,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="82"/>
+          <int name="subTime" value="6"/>
+          <int name="z" value="11"/>
         </imgdir>
         <imgdir name="12">
           <string name="hs" value="h12"/>
@@ -1162,6 +1184,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="84"/>
+          <int name="subTime" value="6"/>
+          <int name="z" value="12"/>
         </imgdir>
         <imgdir name="13">
           <string name="hs" value="h13"/>
@@ -1173,6 +1197,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="86"/>
+          <int name="subTime" value="6"/>
+          <int name="z" value="13"/>
         </imgdir>
         <imgdir name="14">
           <string name="hs" value="h14"/>
@@ -1184,6 +1210,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="88"/>
+          <int name="subTime" value="6"/>
+          <int name="z" value="14"/>
         </imgdir>
         <imgdir name="15">
           <string name="hs" value="h15"/>
@@ -1195,6 +1223,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="90"/>
+          <int name="subTime" value="7"/>
+          <int name="z" value="15"/>
         </imgdir>
         <imgdir name="16">
           <string name="hs" value="h16"/>
@@ -1206,6 +1236,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="92"/>
+          <int name="subTime" value="7"/>
+          <int name="z" value="16"/>
         </imgdir>
         <imgdir name="17">
           <string name="hs" value="h17"/>
@@ -1217,6 +1249,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="94"/>
+          <int name="subTime" value="7"/>
+          <int name="z" value="17"/>
         </imgdir>
         <imgdir name="18">
           <string name="hs" value="h18"/>
@@ -1228,6 +1262,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="96"/>
+          <int name="subTime" value="7"/>
+          <int name="z" value="18"/>
         </imgdir>
         <imgdir name="19">
           <string name="hs" value="h19"/>
@@ -1239,6 +1275,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="98"/>
+          <int name="subTime" value="8"/>
+          <int name="z" value="19"/>
         </imgdir>
         <imgdir name="20">
           <string name="hs" value="h20"/>
@@ -1250,6 +1288,8 @@
           <vector name="rb" x="300" y="200"/>
           <int name="mobCount" value="6"/>
           <int name="prop" value="100"/>
+          <int name="subTime" value="8"/>
+          <int name="z" value="20"/>
         </imgdir>
       </imgdir>
       <imgdir name="mob">
