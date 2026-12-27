@@ -18035,4 +18035,146 @@
       <string name="mapName" value="Deep Jungle"/>
     </imgdir>
   </imgdir>
+  <imgdir name="CN">
+    <imgdir name="741000200">
+      <string name="mapName" value="Fishing Lagoon"/>
+      <string name="streetName" value="Fishing Lagoon"/>
+    </imgdir>
+    <imgdir name="749050500">
+      <string name="mapName" value="Universe Fishing Lagoon"/>
+      <string name="streetName" value="Hidden Map"/>
+    </imgdir>
+    <imgdir name="749050501">
+      <string name="mapName" value="Fantasy Fishing Lagoon"/>
+      <string name="streetName" value="Hidden Map"/>
+    </imgdir>
+    <imgdir name="749050502">
+      <string name="mapName" value="Lounge Pond"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
+    <imgdir name="749040000">
+      <string name="mapName" value="Gate of Dong Dong Chiang"/>
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+    </imgdir>
+    <imgdir name="749040001">
+      <string name="mapName" value="House of Dong Dong Chiang"/>
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+    </imgdir>
+    <imgdir name="749040002">
+      <string name="mapName" value="House of Dong Dong Chiang"/>
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+    </imgdir>
+    <imgdir name="749040003">
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+      <string name="mapName" value="House of Dong Dong Chiang"/>
+    </imgdir>
+    <imgdir name="749040004">
+      <string name="mapName" value="House of Dong Dong Chiang"/>
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+    </imgdir>
+    <imgdir name="749040005">
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+      <string name="mapName" value="House of Dong Dong Chiang"/>
+    </imgdir>
+    <imgdir name="749040006">
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+      <string name="mapName" value="Lobby"/>
+    </imgdir>
+    <imgdir name="749040007">
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+      <string name="mapName" value="Exit"/>
+    </imgdir>
+    <imgdir name="749040008">
+      <string name="streetName" value="House of Dong Dong Chiang"/>
+      <string name="mapName" value="award"/>
+    </imgdir>
+    <imgdir name="702000000">
+      <string name="mapName" value="Lushan Town"/>
+      <string name="streetName" value="Eastern China"/>
+    </imgdir>
+    <imgdir name="702010000">
+      <string name="streetName" value="Eastern China"/>
+      <string name="mapName" value="Foot of the Mountain"/>
+    </imgdir>
+    <imgdir name="702020000">
+      <string name="mapName" value="Mountain Road 1"/>
+      <string name="streetName" value="Eastern China"/>
+    </imgdir>
+    <imgdir name="702030000">
+      <string name="streetName" value="Eastern China"/>
+      <string name="mapName" value="Mountainside"/>
+    </imgdir>
+    <imgdir name="702040000">
+      <string name="mapName" value="Mountain Road 2"/>
+      <string name="streetName" value="Eastern China"/>
+    </imgdir>
+    <imgdir name="702050000">
+      <string name="mapName" value="Temple Plaza"/>
+      <string name="streetName" value="Eastern China"/>
+    </imgdir>
+    <imgdir name="702060000">
+      <string name="streetName" value="Eastern China"/>
+      <string name="mapName" value="Secret Library"/>
+    </imgdir>
+    <imgdir name="702070100">
+      <string name="mapName" value="Shaolin Temple Floor 1-2"/>
+      <string name="streetName" value="Eastern China"/>
+    </imgdir>
+    <imgdir name="702070200">
+      <string name="streetName" value="Eastern China"/>
+      <string name="mapName" value="Shaolin Temple Floor 3-4"/>
+    </imgdir>
+    <imgdir name="702070300">
+      <string name="streetName" value="Eastern China"/>
+      <string name="mapName" value="Shaolin Temple Floor 5-6"/>
+    </imgdir>
+    <imgdir name="702070400">
+      <string name="streetName" value="Eastern China"/>
+      <string name="mapName" value="Shaolin Temple Floor 7"/>
+    </imgdir>
+    <imgdir name="702100000">
+      <string name="streetName" value="Eastern China"/>
+      <string name="mapName" value="Mahavira Hall"/>
+    </imgdir>
+    <imgdir name="702080000">
+      <string name="streetName" value="Eastern China"/>
+      <string name="mapName" value="Temple Garden"/>
+    </imgdir>
+    <imgdir name="749050000">
+      <string name="streetName" value="Maple Festival"/>
+      <string name="mapName" value="Pink Bean&apos;s Feast Lobby"/>
+    </imgdir>
+    <imgdir name="749050100">
+      <string name="mapName" value="Pink Bean&apos;s Feast"/>
+      <string name="streetName" value="Maple Festival"/>
+    </imgdir>
+    <imgdir name="749050200">
+      <string name="mapName" value="Pink Bean&apos;s Feast Exit"/>
+      <string name="streetName" value="Maple Festival"/>
+    </imgdir>
+    <imgdir name="706041000">
+      <string name="streetName" value="Gold Dragon Dojo"/>
+      <string name="mapName" value="Training Ground Entrance"/>
+    </imgdir>
+    <imgdir name="706041003">
+      <string name="streetName" value="Gold Dragon Dojo"/>
+      <string name="mapName" value="Drill Hall"/>
+    </imgdir>
+    <imgdir name="706041008">
+      <string name="streetName" value="Red Tiger Dojo"/>
+      <string name="mapName" value="Drill Hall"/>
+    </imgdir>
+    <imgdir name="706041005">
+      <string name="streetName" value="Red Tiger Dojo"/>
+      <string name="mapName" value="Training Ground Entrance"/>
+    </imgdir>
+    <imgdir name="706041002">
+      <string name="streetName" value="Gold Dragon Dojo"/>
+      <string name="mapName" value="Bamboo Training Ground"/>
+    </imgdir>
+    <imgdir name="706041007">
+      <string name="streetName" value="Red Tiger Dojo"/>
+      <string name="mapName" value="Bamboo Training Ground"/>
+    </imgdir>
+  </imgdir>
 </imgdir>
