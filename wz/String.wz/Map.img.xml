@@ -7694,11 +7694,11 @@
       <string name="mapName" value="Phantom&apos;s Room"/>
       <string name="streetName" value="Zipangu"/>
     </imgdir>
-    <imgdir name="800040311">
+    <imgdir name="800040312">
       <string name="mapName" value="Phantom&apos;s Room"/>
       <string name="streetName" value="Zipangu"/>
     </imgdir>
-    <imgdir name="800040312">
+    <imgdir name="800040311">
       <string name="mapName" value="Phantom&apos;s Room"/>
       <string name="streetName" value="Zipangu"/>
     </imgdir>
@@ -7724,6 +7724,154 @@
     </imgdir>
     <imgdir name="800040410">
       <string name="mapName" value="Tower Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="802000100">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="Forest of Oblivion"/>
+    </imgdir>
+    <imgdir name="802000101">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="Kamuna"/>
+    </imgdir>
+    <imgdir name="802000109">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="Kamuna"/>
+    </imgdir>
+    <imgdir name="802000110">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="Kamuna"/>
+    </imgdir>
+    <imgdir name="802000111">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="Kamuna"/>
+    </imgdir>
+    <imgdir name="802000112">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="Kamuna"/>
+    </imgdir>
+    <imgdir name="802000200">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2100: Odaiba Hideout"/>
+    </imgdir>
+    <imgdir name="802000209">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2100: Odaiba Harbour"/>
+    </imgdir>
+    <imgdir name="802000210">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2100: Odaiba Port"/>
+    </imgdir>
+    <imgdir name="802000211">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2100: Odaiba Skirmish"/>
+    </imgdir>
+    <imgdir name="802000300">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2095: Park Hideout"/>
+    </imgdir>
+    <imgdir name="802000309">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2095: Park Ambush"/>
+    </imgdir>
+    <imgdir name="802000400">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Akihabara Shelter"/>
+    </imgdir>
+    <imgdir name="802000401">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Akihabara Ruins"/>
+    </imgdir>
+    <imgdir name="802000409">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Akihabara Rooftops"/>
+    </imgdir>
+    <imgdir name="802000410">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Akihabara Clash"/>
+    </imgdir>
+    <imgdir name="802000600">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Old Fox Flagship Platform"/>
+    </imgdir>
+    <imgdir name="802000500">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Akihabara - Command Room"/>
+    </imgdir>
+    <imgdir name="802000801">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Roppongi Mall Hallway"/>
+    </imgdir>
+    <imgdir name="802000800">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Roppongi Mall Entrance"/>
+    </imgdir>
+    <imgdir name="802000802">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Roppongi Mall Elevator Shaft"/>
+    </imgdir>
+    <imgdir name="802000803">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Core of Roppongi Mall"/>
+    </imgdir>
+    <imgdir name="802000804">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Roppongi Mall Arena"/>
+    </imgdir>
+    <imgdir name="802000805">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Roppongi Mall Ruins"/>
+    </imgdir>
+    <imgdir name="802000611">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Tokyo Skies"/>
+    </imgdir>
+    <imgdir name="802000700">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Shibuya Foxhole"/>
+    </imgdir>
+    <imgdir name="802000701">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Shibuya Encounter"/>
+    </imgdir>
+    <imgdir name="802000301">
+      <string name="mapName" value="2095: Park"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="802000302">
+      <string name="mapName" value="2095: Park Outskirts"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="802000310">
+      <string name="mapName" value="2095: Park"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="802000311">
+      <string name="mapName" value="2095: Park"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="802000601">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Old Fox Flagship Bow"/>
+    </imgdir>
+    <imgdir name="802000602">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Old Fox Flagship"/>
+    </imgdir>
+    <imgdir name="802000806">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Top Floor of Roppongi Mall"/>
+    </imgdir>
+    <imgdir name="802000807">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Roppongi Mall Aftermath"/>
+    </imgdir>
+    <imgdir name="802000808">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="2102: Roppongi Mall Crumbles"/>
+    </imgdir>
+    <imgdir name="802000809">
+      <string name="mapName" value="2102: Roppongi Mall Aftermath"/>
       <string name="streetName" value="Zipangu"/>
     </imgdir>
   </imgdir>

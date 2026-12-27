@@ -4905,4 +4905,91 @@
   <imgdir name="5250007">
     <string name="name" value="Ephenia"/>
   </imgdir>
+  <imgdir name="9400253">
+    <string name="name" value="Afterlord"/>
+  </imgdir>
+  <imgdir name="9400254">
+    <string name="name" value="Overlord"/>
+  </imgdir>
+  <imgdir name="9400255">
+    <string name="name" value="Protolord"/>
+  </imgdir>
+  <imgdir name="9400256">
+    <string name="name" value="Maverick A"/>
+  </imgdir>
+  <imgdir name="9400257">
+    <string name="name" value="Maverick Y"/>
+  </imgdir>
+  <imgdir name="9400259">
+    <string name="name" value="Maverick V"/>
+  </imgdir>
+  <imgdir name="9400260">
+    <string name="name" value="Eruwater"/>
+  </imgdir>
+  <imgdir name="9400261">
+    <string name="name" value="Dida"/>
+  </imgdir>
+  <imgdir name="9400277">
+    <string name="name" value="Old Fox Flagship AI"/>
+  </imgdir>
+  <imgdir name="9400278">
+    <string name="name" value="Maverick Form B"/>
+  </imgdir>
+  <imgdir name="9400279">
+    <string name="name" value="Crystal"/>
+  </imgdir>
+  <imgdir name="9400281">
+    <string name="name" value="Vergamot"/>
+  </imgdir>
+  <imgdir name="9400282">
+    <string name="name" value="Maverick A"/>
+  </imgdir>
+  <imgdir name="9400283">
+    <string name="name" value="Maverick B"/>
+  </imgdir>
+  <imgdir name="9400284">
+    <string name="name" value="Maverick Y"/>
+  </imgdir>
+  <imgdir name="9400286">
+    <string name="name" value="Maverick S"/>
+  </imgdir>
+  <imgdir name="9400287">
+    <string name="name" value="Imperial Guard"/>
+  </imgdir>
+  <imgdir name="9400288">
+    <string name="name" value="Royal Guard"/>
+  </imgdir>
+  <imgdir name="9400293">
+    <string name="name" value="Dunas Unit"/>
+  </imgdir>
+  <imgdir name="9400295">
+    <string name="name" value="Dunas"/>
+  </imgdir>
+  <imgdir name="9400296">
+    <string name="name" value="Core Blaze"/>
+  </imgdir>
+  <imgdir name="9400297">
+    <string name="name" value="Chandellier"/>
+  </imgdir>
+  <imgdir name="9400298">
+    <string name="name" value="Electric Pulse - Weak 1"/>
+  </imgdir>
+  <imgdir name="9400299">
+    <string name="name" value="Electric Pulse - Weak 2"/>
+  </imgdir>
+  <imgdir name="9400374">
+    <string name="name" value="Electric Pulse - Strong 1"/>
+  </imgdir>
+  <imgdir name="9400375">
+    <string name="name" value="Electric Pulse - Strong 2"/>
+  </imgdir>
+  <imgdir name="9400378">
+    <string name="name" value="Electric Pulse - Vertical Strong 1"/>
+  </imgdir>
+  <imgdir name="9400379">
+    <string name="name" value="Electric Pulse - Weak 1"/>
+  </imgdir>
+  <imgdir name="9400380">
+    <string name="name" value="Electric Pulse - Weak 2"/>
+  </imgdir>
 </imgdir>

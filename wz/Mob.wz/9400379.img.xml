@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9400379.img">
+  <imgdir name="info">
+    <string name="link" value="9400298"/>
+    <int name="bodyAttack" value="1"/>
+    <int name="level" value="180"/>
+    <int name="maxHP" value="300000"/>
+    <int name="maxMP" value="5000"/>
+    <int name="speed" value="0"/>
+    <int name="PADamage" value="200"/>
+    <int name="PDDamage" value="200"/>
+    <int name="MADamage" value="200"/>
+    <int name="MDDamage" value="200"/>
+    <int name="acc" value="1000"/>
+    <int name="eva" value="10"/>
+    <int name="exp" value="0"/>
+    <int name="undead" value="0"/>
+    <int name="pushed" value="55000"/>
+    <float name="fs" value="10.0"/>
+    <int name="hideName" value="1"/>
+    <int name="noFlip" value="1"/>
+    <int name="summonType" value="1"/>
+    <int name="invincible" value="1"/>
+    <int name="fixedDamage" value="1"/>
+    <int name="mobType" value="1"/>
+    <imgdir name="effectiveSkill">
+    </imgdir>
+    <imgdir name="ban">
+      <int name="banType" value="1"/>
+      <string name="banMsg" value="You were forced back to the bottom of the elevator shaft."/>
+      <imgdir name="banMap">
+        <imgdir name="0">
+          <int name="field" value="802000802"/>
+          <string name="portal" value="sp"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <int name="hideHP" value="1"/>
+    <int name="boss" value="1"/>
+  </imgdir>
+</imgdir>

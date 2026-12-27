@@ -36694,4 +36694,151 @@
     <string name="n1" value="I&apos;m the best hair stylist in the floating market you can trust."/>
     <string name="func" value="Hair Salon Owner"/>
   </imgdir>
+  <imgdir name="9120025">
+    <string name="name" value="Asia"/>
+    <string name="d0" value="My name&apos;s Asia, the one responsible for protecting Zipangu til the very end."/>
+    <string name="d1" value="Your heroic efforts have protected Zipangu once more. Thank you."/>
+    <string name="n0" value="You&apos;re at Kamuna, where the time stands still."/>
+    <string name="n1" value="Please protect Zipangu any way you can!"/>
+  </imgdir>
+  <imgdir name="9120026">
+    <string name="name" value="Crystal"/>
+    <string name="d0" value="(It&apos;s a giant crystal.)"/>
+    <string name="d1" value="(It&apos;s a giant crystal.)"/>
+    <string name="n0" value="…"/>
+    <string name="n1" value="…"/>
+  </imgdir>
+  <imgdir name="9120027">
+    <string name="name" value="Ponicher"/>
+    <string name="d0" value="My name is Ponicher, and I&apos;m directly related to Fornice, who saved Zipangu from imminant danger way back in the past."/>
+    <string name="d1" value="Thanks, you saved my life."/>
+    <string name="n0" value="My name is Ponicher."/>
+    <string name="n1" value="If we can&apos;t stop the Army of Blaze, then…"/>
+  </imgdir>
+  <imgdir name="9120028">
+    <string name="name" value="Police Officer"/>
+    <string name="d0" value="I&apos;m a rookie police officer, in charge of this district!"/>
+    <string name="d1" value="I&apos;m a rookie police officer, in charge of this district!"/>
+    <string name="n0" value="Mayday mayday, answer me!"/>
+    <string name="n1" value="Hmm, this is the rookie speaking."/>
+  </imgdir>
+  <imgdir name="9120029">
+    <string name="name" value="Dida"/>
+    <string name="d0" value="Hey I&apos;m Dida. Nice to meet you."/>
+    <string name="d1" value="Thanks for your help."/>
+    <string name="n0" value="I&apos;ll be taking care of Marr."/>
+    <string name="n1" value="Marr… are you alright?"/>
+  </imgdir>
+  <imgdir name="9120030">
+    <string name="name" value="Marr"/>
+    <string name="d0" value="Waaaahhhhh~"/>
+    <string name="d1" value="Thanks for helping me!"/>
+    <string name="n0" value="Waaaahhhhh~"/>
+    <string name="n1" value="Dida!"/>
+  </imgdir>
+  <imgdir name="9120031">
+    <string name="name" value="Commander Garuda"/>
+    <string name="d0" value="My name is Garuda, and I&apos;m here formulating a plan with Zipangu Army to finish this war once and for all."/>
+    <string name="d1" value="I can&apos;t thank you enough for your work last time. On behalf of Zipangu, I salute you."/>
+    <string name="n0" value="If we can only destroy BWZ."/>
+    <string name="n1" value="Eruwater… they are tough."/>
+  </imgdir>
+  <imgdir name="9120032">
+    <string name="name" value="Captain Maricias"/>
+    <string name="d0" value="My name&apos;s Maricias. Nice to meet you."/>
+    <string name="d1" value="Great work there."/>
+    <string name="n0" value="My name is Maricias."/>
+    <string name="n1" value="There&apos;s a reason I look like this right now."/>
+  </imgdir>
+  <imgdir name="9120033">
+    <string name="name" value="Dida"/>
+    <string name="d0" value="……"/>
+    <string name="d1" value="……"/>
+    <string name="n0" value="……"/>
+    <string name="n1" value="……"/>
+  </imgdir>
+  <imgdir name="9120034">
+    <string name="name" value="Noran"/>
+    <string name="d0" value="I&apos;m Noran, and I&apos;m in charge of technology for the command room."/>
+    <string name="d1" value="I&apos;m Noran, and I&apos;m in charge of technology for the command room."/>
+    <string name="n0" value="With the level of technology from Army of Blaze, I&apos;ll be able to produce a powerful item of my own."/>
+    <string name="n1" value="If it&apos;s a lock involving the sealed-up rock, then I&apos;ll work on it."/>
+  </imgdir>
+  <imgdir name="9120036">
+    <string name="name" value="Asia"/>
+    <string name="d0" value="My name&apos;s Asia, the one responsible for protecting Zipangu til the very end."/>
+    <string name="d1" value="Your heroic efforts have protected Zipangu once more. Thank you."/>
+    <string name="n0" value="You&apos;re at Kamuna, where the time"/>
+    <string name="n1" value="Please protect Zipangu any way you can!"/>
+  </imgdir>
+  <imgdir name="9120037">
+    <string name="name" value="Commander Garuda"/>
+    <string name="d0" value="My name is Garuda, and I&apos;m here formulating a plan with Zipangu Army to finish this war once and for all."/>
+    <string name="d1" value="I can&apos;t thank you enough for your work last time. On behalf of Zipangu, I salute you."/>
+    <string name="n0" value="If we can only destroy BWZ."/>
+    <string name="n1" value="Eruwater… they are tough."/>
+  </imgdir>
+  <imgdir name="9120039">
+    <string name="name" value="Old Fox Flagship AI"/>
+    <string name="n0" value="…"/>
+    <string name="n1" value="…"/>
+    <string name="d0" value="(A support AI for Old Fox Flagship)"/>
+    <string name="d1" value="(A support AI for Old Fox Flagship)"/>
+  </imgdir>
+  <imgdir name="9120040">
+    <string name="name" value="Ponicher"/>
+    <string name="d0" value="My name is Ponicher, and I&apos;m directly related to Fornice, who saved Zipangu from imminant danger way back in the past."/>
+    <string name="d1" value="Thanks, you saved my life."/>
+    <string name="n0" value="My name is Ponicher."/>
+    <string name="n1" value="If we can&apos;t stop the Army of Blaze, then…"/>
+  </imgdir>
+  <imgdir name="9120041">
+    <string name="name" value="Ponicher"/>
+    <string name="d0" value="My name is Ponicher, and I&apos;m directly related to Fornice, who saved Zipangu from imminant danger way back in the past."/>
+    <string name="d1" value="Thanks, you saved my life."/>
+    <string name="n0" value="My name is Ponicher."/>
+    <string name="n1" value="If we can&apos;t stop the Army of Blaze, then…"/>
+  </imgdir>
+  <imgdir name="9120042">
+    <string name="name" value="Asia"/>
+    <string name="n0" value="These earthquakes... the dimension have begun to merge... Please hurry!
+Please protect Zipangu! Defeat the final enemy!"/>
+    <string name="d0" value="These earthquakes... the dimension have begun to merge... Please hurry!
+Please protect Zipangu! Defeat the final enemy!"/>
+  </imgdir>
+  <imgdir name="9120046">
+    <string name="name" value="Ashray"/>
+    <string name="n0" value="……"/>
+    <string name="n1" value="……"/>
+    <string name="d0" value="……"/>
+    <string name="d1" value="……"/>
+  </imgdir>
+  <imgdir name="9120047">
+    <string name="name" value="Dida"/>
+    <string name="d0" value="The enemy is already right in front of us. We can&apos;t wait any longer."/>
+    <string name="d1" value="The enemy is already right in front of us. We can&apos;t wait any longer."/>
+    <string name="n0" value="No…"/>
+    <string name="n1" value="This may be the end…"/>
+  </imgdir>
+  <imgdir name="9120049">
+    <string name="name" value="Fallen Girl"/>
+    <string name="d0" value="……"/>
+    <string name="d1" value="……"/>
+    <string name="n0" value="……"/>
+    <string name="n1" value="……"/>
+  </imgdir>
+  <imgdir name="9120052">
+    <string name="name" value="Dida"/>
+    <string name="n0" value="No…"/>
+    <string name="n1" value="This may be the end…"/>
+    <string name="d0" value="The enemy is already right in front of us. We can&apos;t wait any longer."/>
+    <string name="d1" value="The enemy is already right in front of us. We can&apos;t wait any longer."/>
+  </imgdir>
+  <imgdir name="9120053">
+    <string name="name" value="Entrance Lock"/>
+    <string name="n0" value="……"/>
+    <string name="n1" value="……"/>
+    <string name="d0" value="……"/>
+    <string name="d1" value="……"/>
+  </imgdir>
 </imgdir>
