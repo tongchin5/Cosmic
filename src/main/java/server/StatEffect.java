@@ -571,6 +571,14 @@ public class StatEffect {
                     break;
                 case DawnWarrior.FINAL_ATTACK:
                 case WindArcher.FINAL_ATTACK:
+                case Fighter.FINAL_ATTACK_SWORD:
+                case Fighter.FINAL_ATTACK_AXE:
+                case Page.FINAL_ATTACK_SWORD:
+                case Page.FINAL_ATTACK_BW:
+                case Spearman.FINAL_ATTACK_SPEAR:
+                case Spearman.FINAL_ATTACK_POLEARM:
+                case Hunter.FINAL_ATTACK:
+                case Crossbowman.FINAL_ATTACK:
                     statups.add(new Pair<>(BuffStat.FINALATTACK, x));
                     break;
                 // MAGICIAN
@@ -1032,7 +1040,7 @@ public class StatEffect {
             }
         }
         SummonMovementType summonMovementType = getSummonMovementType();
-        if (overTime || isCygnusFA() || summonMovementType != null) {
+        if (overTime || isFinalAttackBuff() || summonMovementType != null) {
             if (summonMovementType != null && pos != null) {
                 if (summonMovementType.getValue() == SummonMovementType.STATIONARY.getValue()) {
                     applyto.cancelBuffStats(BuffStat.PUPPET);
@@ -1748,8 +1756,12 @@ public class StatEffect {
         return skill && (sourceid == Buccaneer.SPEED_INFUSION || sourceid == Corsair.SPEED_INFUSION || sourceid == ThunderBreaker.SPEED_INFUSION);
     }
 
-    private boolean isCygnusFA() {
-        return skill && (sourceid == DawnWarrior.FINAL_ATTACK || sourceid == WindArcher.FINAL_ATTACK);
+    private boolean isFinalAttackBuff() {
+        return skill && (sourceid == DawnWarrior.FINAL_ATTACK || sourceid == WindArcher.FINAL_ATTACK
+                || sourceid == Fighter.FINAL_ATTACK_SWORD || sourceid == Fighter.FINAL_ATTACK_AXE
+                || sourceid == Page.FINAL_ATTACK_SWORD || sourceid == Page.FINAL_ATTACK_BW
+                || sourceid == Spearman.FINAL_ATTACK_SPEAR || sourceid == Spearman.FINAL_ATTACK_POLEARM
+                || sourceid == Hunter.FINAL_ATTACK || sourceid == Crossbowman.FINAL_ATTACK);
     }
 
     private boolean isHyperBody() {

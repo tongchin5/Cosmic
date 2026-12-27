@@ -621,74 +621,6 @@
     <string name="h19" value="Axe mastery +75%, accuracy +19"/>
     <string name="h20" value="Axe mastery +75%, accuracy +20"/>
   </imgdir>
-  <imgdir name="1100002">
-    <string name="name" value="Final Attack : Sword"/>
-    <string name="desc" value="[Master Level : 30]\nStrikes an another, far deadlier blow following the initial attack with a given success rate. It works only when holding a one-hand or two-hand sword.\nRequired Skill : #cAt least Level 3 on Sword Mastery#"/>
-    <string name="h1" value="2% Success rate, final attack with sword damage 105% "/>
-    <string name="h2" value="4% Success rate, final attack with sword damage 110% "/>
-    <string name="h3" value="6% Success rate, final attack with sword damage 115% "/>
-    <string name="h4" value="8% Success rate, final attack with sword damage 120% "/>
-    <string name="h5" value="10% Success rate, final attack with sword damage 125% "/>
-    <string name="h6" value="12% Success rate, final attack with sword damage 130% "/>
-    <string name="h7" value="14% Success rate, final attack with sword damage 135% "/>
-    <string name="h8" value="16% Success rate, final attack with sword damage 140% "/>
-    <string name="h9" value="18% Success rate, final attack with sword damage 145% "/>
-    <string name="h10" value="20% Success rate, final attack with sword damage 150% "/>
-    <string name="h11" value="22% Success rate, final attack with sword damage 155% "/>
-    <string name="h12" value="24% Success rate, final attack with sword damage 160% "/>
-    <string name="h13" value="26% Success rate, final attack with sword damage 165% "/>
-    <string name="h14" value="28% Success rate, final attack with sword damage 170% "/>
-    <string name="h15" value="30% Success rate, final attack with sword damage 175% "/>
-    <string name="h16" value="32% Success rate, final attack with sword damage 180% "/>
-    <string name="h17" value="34% Success rate, final attack with sword damage 185% "/>
-    <string name="h18" value="36% Success rate, final attack with sword damage 190% "/>
-    <string name="h19" value="38% Success rate, final attack with sword damage 195% "/>
-    <string name="h20" value="40% Success rate, final attack with sword damage 200% "/>
-    <string name="h21" value="42% Success rate, final attack with sword damage 205% "/>
-    <string name="h22" value="44% Success rate, final attack with sword damage 210% "/>
-    <string name="h23" value="46% Success rate, final attack with sword damage 215% "/>
-    <string name="h24" value="48% Success rate, final attack with sword damage 220% "/>
-    <string name="h25" value="50% Success rate, final attack with sword damage 225% "/>
-    <string name="h26" value="52% Success rate, final attack with sword damage 230% "/>
-    <string name="h27" value="54% Success rate, final attack with sword damage 235% "/>
-    <string name="h28" value="56% Success rate, final attack with sword damage 240% "/>
-    <string name="h29" value="58% Success rate, final attack with sword damage 245% "/>
-    <string name="h30" value="60% Success rate, final attack with sword damage 250% "/>
-  </imgdir>
-  <imgdir name="1100003">
-    <string name="name" value="Final Attack : Axe"/>
-    <string name="desc" value="[Master Level : 30]\nStrikes an another, far deadlier blow following the initial attack with a given success rate. It works only when holding a one-hand or two-hand axe.\nRequired Skill : #cAt least Level 3 on Axe Mastery#"/>
-    <string name="h1" value="2% Success rate, final attack with axe damage 105% "/>
-    <string name="h2" value="4% Success rate, final attack with axe damage 110% "/>
-    <string name="h3" value="6% Success rate, final attack with axe damage 115% "/>
-    <string name="h4" value="8% Success rate, final attack with axe damage 120% "/>
-    <string name="h5" value="10% Success rate, final attack with axe damage 125% "/>
-    <string name="h6" value="12% Success rate, final attack with axe damage 130% "/>
-    <string name="h7" value="14% Success rate, final attack with axe damage 135% "/>
-    <string name="h8" value="16% Success rate, final attack with axe damage 140% "/>
-    <string name="h9" value="18% Success rate, final attack with axe damage 145% "/>
-    <string name="h10" value="20% Success rate, final attack with axe damage 150% "/>
-    <string name="h11" value="22% Success rate, final attack with axe damage 155% "/>
-    <string name="h12" value="24% Success rate, final attack with axe damage 160% "/>
-    <string name="h13" value="26% Success rate, final attack with axe damage 165% "/>
-    <string name="h14" value="28% Success rate, final attack with axe damage 170% "/>
-    <string name="h15" value="30% Success rate, final attack with axe damage 175% "/>
-    <string name="h16" value="32% Success rate, final attack with axe damage 180% "/>
-    <string name="h17" value="34% Success rate, final attack with axe damage 185% "/>
-    <string name="h18" value="36% Success rate, final attack with axe damage 190% "/>
-    <string name="h19" value="38% Success rate, final attack with axe damage 195% "/>
-    <string name="h20" value="40% Success rate, final attack with axe damage 200% "/>
-    <string name="h21" value="42% Success rate, final attack with axe damage 205% "/>
-    <string name="h22" value="44% Success rate, final attack with axe damage 210% "/>
-    <string name="h23" value="46% Success rate, final attack with axe damage 215% "/>
-    <string name="h24" value="48% Success rate, final attack with axe damage 220% "/>
-    <string name="h25" value="50% Success rate, final attack with axe damage 225% "/>
-    <string name="h26" value="52% Success rate, final attack with axe damage 230% "/>
-    <string name="h27" value="54% Success rate, final attack with axe damage 235% "/>
-    <string name="h28" value="56% Success rate, final attack with axe damage 240% "/>
-    <string name="h29" value="58% Success rate, final attack with axe damage 245% "/>
-    <string name="h30" value="60% Success rate, final attack with axe damage 250% "/>
-  </imgdir>
   <imgdir name="1101004">
     <string name="name" value="Sword Booster"/>
     <string name="desc" value="[Master Level : 20]\nUses HP and MP to temporarily boost up the attacking speed of the equipped Sword. It only applies when either a one-handed or a two-handed Sword is in hand.\nRequired Skill : #cAt least Level 5 on Sword Mastery#"/>
@@ -846,74 +778,6 @@
     <string name="h19" value="Blunt Weapon mastery +60%, accuracy +19"/>
     <string name="h20" value="Blunt Weapon mastery +60%, accuracy +20"/>
   </imgdir>
-  <imgdir name="1200002">
-    <string name="name" value="Final Attack : Sword"/>
-    <string name="desc" value="[Master Level : 30]\nStrikes an another, far deadlier blow following the initial attack with a given success rate. It works only when holding a one-hand or two-hand sword.\nRequired Skill : #cAt least Level 3 on Sword Mastery#"/>
-    <string name="h1" value="2% Success rate, final attack with sword damage 105% "/>
-    <string name="h2" value="4% Success rate, final attack with sword damage 110% "/>
-    <string name="h3" value="6% Success rate, final attack with sword damage 115% "/>
-    <string name="h4" value="8% Success rate, final attack with sword damage 120% "/>
-    <string name="h5" value="10% Success rate, final attack with sword damage 125% "/>
-    <string name="h6" value="12% Success rate, final attack with sword damage 130% "/>
-    <string name="h7" value="14% Success rate, final attack with sword damage 135% "/>
-    <string name="h8" value="16% Success rate, final attack with sword damage 140% "/>
-    <string name="h9" value="18% Success rate, final attack with sword damage 145% "/>
-    <string name="h10" value="20% Success rate, final attack with sword damage 150% "/>
-    <string name="h11" value="22% Success rate, final attack with sword damage 155% "/>
-    <string name="h12" value="24% Success rate, final attack with sword damage 160% "/>
-    <string name="h13" value="26% Success rate, final attack with sword damage 165% "/>
-    <string name="h14" value="28% Success rate, final attack with sword damage 170% "/>
-    <string name="h15" value="30% Success rate, final attack with sword damage 175% "/>
-    <string name="h16" value="32% Success rate, final attack with sword damage 180% "/>
-    <string name="h17" value="34% Success rate, final attack with sword damage 185% "/>
-    <string name="h18" value="36% Success rate, final attack with sword damage 190% "/>
-    <string name="h19" value="38% Success rate, final attack with sword damage 195% "/>
-    <string name="h20" value="40% Success rate, final attack with sword damage 200% "/>
-    <string name="h21" value="42% Success rate, final attack with sword damage 205% "/>
-    <string name="h22" value="44% Success rate, final attack with sword damage 210% "/>
-    <string name="h23" value="46% Success rate, final attack with sword damage 215% "/>
-    <string name="h24" value="48% Success rate, final attack with sword damage 220% "/>
-    <string name="h25" value="50% Success rate, final attack with sword damage 225% "/>
-    <string name="h26" value="52% Success rate, final attack with sword damage 230% "/>
-    <string name="h27" value="54% Success rate, final attack with sword damage 235% "/>
-    <string name="h28" value="56% Success rate, final attack with sword damage 240% "/>
-    <string name="h29" value="58% Success rate, final attack with sword damage 245% "/>
-    <string name="h30" value="60% Success rate, final attack with sword damage 250% "/>
-  </imgdir>
-  <imgdir name="1200003">
-    <string name="name" value="Final Attack : BW"/>
-    <string name="desc" value="[Master Level : 30]\nStrikes an another, far deadlier blow following the initial attack with a given success rate. It works only when holding a one-hand or two-hand blunt weapon.\nRequired Skill : #cAt least Level 3 on BW Mastery#"/>
-    <string name="h1" value="2% Success rate, final attack with blunt weapon damage 105% "/>
-    <string name="h2" value="4% Success rate, final attack with blunt weapon damage 110% "/>
-    <string name="h3" value="6% Success rate, final attack with blunt weapon damage 115% "/>
-    <string name="h4" value="8% Success rate, final attack with blunt weapon damage 120% "/>
-    <string name="h5" value="10% Success rate, final attack with blunt weapon damage 125% "/>
-    <string name="h6" value="12% Success rate, final attack with blunt weapon damage 130% "/>
-    <string name="h7" value="14% Success rate, final attack with blunt weapon damage 135% "/>
-    <string name="h8" value="16% Success rate, final attack with blunt weapon damage 140% "/>
-    <string name="h9" value="18% Success rate, final attack with blunt weapon damage 145% "/>
-    <string name="h10" value="20% Success rate, final attack with blunt weapon damage 150% "/>
-    <string name="h11" value="22% Success rate, final attack with blunt weapon damage 155% "/>
-    <string name="h12" value="24% Success rate, final attack with blunt weapon damage 160% "/>
-    <string name="h13" value="26% Success rate, final attack with blunt weapon damage 165% "/>
-    <string name="h14" value="28% Success rate, final attack with blunt weapon damage 170% "/>
-    <string name="h15" value="30% Success rate, final attack with blunt weapon damage 175% "/>
-    <string name="h16" value="32% Success rate, final attack with blunt weapon damage 180% "/>
-    <string name="h17" value="34% Success rate, final attack with blunt weapon damage 185% "/>
-    <string name="h18" value="36% Success rate, final attack with blunt weapon damage 190% "/>
-    <string name="h19" value="38% Success rate, final attack with blunt weapon damage 195% "/>
-    <string name="h20" value="40% Success rate, final attack with blunt weapon damage 200% "/>
-    <string name="h21" value="42% Success rate, final attack with blunt weapon damage 205% "/>
-    <string name="h22" value="44% Success rate, final attack with blunt weapon damage 210% "/>
-    <string name="h23" value="46% Success rate, final attack with blunt weapon damage 215% "/>
-    <string name="h24" value="48% Success rate, final attack with blunt weapon damage 220% "/>
-    <string name="h25" value="50% Success rate, final attack with blunt weapon damage 225% "/>
-    <string name="h26" value="52% Success rate, final attack with blunt weapon damage 230% "/>
-    <string name="h27" value="54% Success rate, final attack with blunt weapon damage 235% "/>
-    <string name="h28" value="56% Success rate, final attack with blunt weapon damage 240% "/>
-    <string name="h29" value="58% Success rate, final attack with blunt weapon damage 245% "/>
-    <string name="h30" value="60% Success rate, final attack with blunt weapon damage 250% "/>
-  </imgdir>
   <imgdir name="1201004">
     <string name="name" value="Sword Booster"/>
     <string name="desc" value="[Master Level : 20]\nUses HP and MP to temporarily boost up the attacking speed of the equipped Sword. It only applies when either a one-handed or a two-handed Sword is in hand.\nRequired Skill : #cAt least Level 5 on Sword Mastery#"/>
@@ -1070,74 +934,6 @@
     <string name="h18" value="Pole Arm mastery +55%, accuracy +18"/>
     <string name="h19" value="Pole Arm mastery +60%, accuracy +19"/>
     <string name="h20" value="Pole Arm mastery +60%, accuracy +20"/>
-  </imgdir>
-  <imgdir name="1300002">
-    <string name="name" value="Final Attack : Spear"/>
-    <string name="desc" value="[Master Level : 30]\nStrikes an another, far deadlier blow following the initial attack with a given success rate. It works only when holding a one-hand or two-hand spear.\nRequired Skill : #cAt least Level 3 on Spear Mastery#"/>
-    <string name="h1" value="2% Success rate, final attack with spear damage 105% "/>
-    <string name="h2" value="4% Success rate, final attack with spear damage 110% "/>
-    <string name="h3" value="6% Success rate, final attack with spear damage 115% "/>
-    <string name="h4" value="8% Success rate, final attack with spear damage 120% "/>
-    <string name="h5" value="10% Success rate, final attack with spear damage 125% "/>
-    <string name="h6" value="12% Success rate, final attack with spear damage 130% "/>
-    <string name="h7" value="14% Success rate, final attack with spear damage 135% "/>
-    <string name="h8" value="16% Success rate, final attack with spear damage 140% "/>
-    <string name="h9" value="18% Success rate, final attack with spear damage 145% "/>
-    <string name="h10" value="20% Success rate, final attack with spear damage 150% "/>
-    <string name="h11" value="22% Success rate, final attack with spear damage 155% "/>
-    <string name="h12" value="24% Success rate, final attack with spear damage 160% "/>
-    <string name="h13" value="26% Success rate, final attack with spear damage 165% "/>
-    <string name="h14" value="28% Success rate, final attack with spear damage 170% "/>
-    <string name="h15" value="30% Success rate, final attack with spear damage 175% "/>
-    <string name="h16" value="32% Success rate, final attack with spear damage 180% "/>
-    <string name="h17" value="34% Success rate, final attack with spear damage 185% "/>
-    <string name="h18" value="36% Success rate, final attack with spear damage 190% "/>
-    <string name="h19" value="38% Success rate, final attack with spear damage 195% "/>
-    <string name="h20" value="40% Success rate, final attack with spear damage 200% "/>
-    <string name="h21" value="42% Success rate, final attack with spear damage 205% "/>
-    <string name="h22" value="44% Success rate, final attack with spear damage 210% "/>
-    <string name="h23" value="46% Success rate, final attack with spear damage 215% "/>
-    <string name="h24" value="48% Success rate, final attack with spear damage 220% "/>
-    <string name="h25" value="50% Success rate, final attack with spear damage 225% "/>
-    <string name="h26" value="52% Success rate, final attack with spear damage 230% "/>
-    <string name="h27" value="54% Success rate, final attack with spear damage 235% "/>
-    <string name="h28" value="56% Success rate, final attack with spear damage 240% "/>
-    <string name="h29" value="58% Success rate, final attack with spear damage 245% "/>
-    <string name="h30" value="60% Success rate, final attack with spear damage 250% "/>
-  </imgdir>
-  <imgdir name="1300003">
-    <string name="name" value="Final Attack : Pole Arm"/>
-    <string name="desc" value="[Master Level : 30]\nStrikes an another, far deadlier blow following the initial attack with a given success rate. It works only when holding a one-hand or two-hand pole arm.\nRequired Skill : #cAt least Level 3 on Pole Arm Mastery#"/>
-    <string name="h1" value="2% Success rate, final attack with pole arm damage 105% "/>
-    <string name="h2" value="4% Success rate, final attack with pole arm damage 110% "/>
-    <string name="h3" value="6% Success rate, final attack with pole arm damage 115% "/>
-    <string name="h4" value="8% Success rate, final attack with pole arm damage 120% "/>
-    <string name="h5" value="10% Success rate, final attack with pole arm damage 125% "/>
-    <string name="h6" value="12% Success rate, final attack with pole arm damage 130% "/>
-    <string name="h7" value="14% Success rate, final attack with pole arm damage 135% "/>
-    <string name="h8" value="16% Success rate, final attack with pole arm damage 140% "/>
-    <string name="h9" value="18% Success rate, final attack with pole arm damage 145% "/>
-    <string name="h10" value="20% Success rate, final attack with pole arm damage 150% "/>
-    <string name="h11" value="22% Success rate, final attack with pole arm damage 155% "/>
-    <string name="h12" value="24% Success rate, final attack with pole arm damage 160% "/>
-    <string name="h13" value="26% Success rate, final attack with pole arm damage 165% "/>
-    <string name="h14" value="28% Success rate, final attack with pole arm damage 170% "/>
-    <string name="h15" value="30% Success rate, final attack with pole arm damage 175% "/>
-    <string name="h16" value="32% Success rate, final attack with pole arm damage 180% "/>
-    <string name="h17" value="34% Success rate, final attack with pole arm damage 185% "/>
-    <string name="h18" value="36% Success rate, final attack with pole arm damage 190% "/>
-    <string name="h19" value="38% Success rate, final attack with pole arm damage 195% "/>
-    <string name="h20" value="40% Success rate, final attack with pole arm damage 200% "/>
-    <string name="h21" value="42% Success rate, final attack with pole arm damage 205% "/>
-    <string name="h22" value="44% Success rate, final attack with pole arm damage 210% "/>
-    <string name="h23" value="46% Success rate, final attack with pole arm damage 215% "/>
-    <string name="h24" value="48% Success rate, final attack with pole arm damage 220% "/>
-    <string name="h25" value="50% Success rate, final attack with pole arm damage 225% "/>
-    <string name="h26" value="52% Success rate, final attack with pole arm damage 230% "/>
-    <string name="h27" value="54% Success rate, final attack with pole arm damage 235% "/>
-    <string name="h28" value="56% Success rate, final attack with pole arm damage 240% "/>
-    <string name="h29" value="58% Success rate, final attack with pole arm damage 245% "/>
-    <string name="h30" value="60% Success rate, final attack with pole arm damage 250% "/>
   </imgdir>
   <imgdir name="1301004">
     <string name="name" value="Spear Booster"/>
@@ -1773,40 +1569,6 @@
     <string name="h19" value="+60% Bow mastery, +19 accuracy"/>
     <string name="h20" value="+60% Bow mastery, +20 accuracy"/>
   </imgdir>
-  <imgdir name="3100001">
-    <string name="name" value="Final Attack : Bow"/>
-    <string name="desc" value="[Master Level : 30]\nStrikes an another, far deadlier blow following the initial attack with a given success rate. It works only when holding a bow.\nRequired Skill : #cAt least Level 3 on Bow Mastery#"/>
-    <string name="h1" value="2% Success rate, final attack with bow damage 105% "/>
-    <string name="h2" value="4% Success rate, final attack with bow damage 110% "/>
-    <string name="h3" value="6% Success rate, final attack with bow damage 115% "/>
-    <string name="h4" value="8% Success rate, final attack with bow damage 120% "/>
-    <string name="h5" value="10% Success rate, final attack with bow damage 125% "/>
-    <string name="h6" value="12% Success rate, final attack with bow damage 130% "/>
-    <string name="h7" value="14% Success rate, final attack with bow damage 135% "/>
-    <string name="h8" value="16% Success rate, final attack with bow damage 140% "/>
-    <string name="h9" value="18% Success rate, final attack with bow damage 145% "/>
-    <string name="h10" value="20% Success rate, final attack with bow damage 150% "/>
-    <string name="h11" value="22% Success rate, final attack with bow damage 155% "/>
-    <string name="h12" value="24% Success rate, final attack with bow damage 160% "/>
-    <string name="h13" value="26% Success rate, final attack with bow damage 165% "/>
-    <string name="h14" value="28% Success rate, final attack with bow damage 170% "/>
-    <string name="h15" value="30% Success rate, final attack with bow damage 175% "/>
-    <string name="h16" value="32% Success rate, final attack with bow damage 180% "/>
-    <string name="h17" value="34% Success rate, final attack with bow damage 185% "/>
-    <string name="h18" value="36% Success rate, final attack with bow damage 190% "/>
-    <string name="h19" value="38% Success rate, final attack with bow damage 195% "/>
-    <string name="h20" value="40% Success rate, final attack with bow damage 200% "/>
-    <string name="h21" value="42% Success rate, final attack with bow damage 205% "/>
-    <string name="h22" value="44% Success rate, final attack with bow damage 210% "/>
-    <string name="h23" value="46% Success rate, final attack with bow damage 215% "/>
-    <string name="h24" value="48% Success rate, final attack with bow damage 220% "/>
-    <string name="h25" value="50% Success rate, final attack with bow damage 225% "/>
-    <string name="h26" value="52% Success rate, final attack with bow damage 230% "/>
-    <string name="h27" value="54% Success rate, final attack with bow damage 235% "/>
-    <string name="h28" value="56% Success rate, final attack with bow damage 240% "/>
-    <string name="h29" value="50% Success rate, final attack with bow damage 245% "/>
-    <string name="h30" value="60% Success rate, final attack with bow damage 250% "/>
-  </imgdir>
   <imgdir name="3101002">
     <string name="name" value="Bow Booster"/>
     <string name="desc" value="[Master Level : 20]\nUses HP and MP to temporarily boost up the attacking speed of the equipped Bow. It only applies when a Bow is in hand.\nRequired Skill : #cAt least Level 5 on Bow Mastery#"/>
@@ -1939,40 +1701,6 @@
     <string name="h18" value="Crossbow mastery +55%, accuracy +18"/>
     <string name="h19" value="Crossbow mastery +60%, accuracy +19"/>
     <string name="h20" value="Crossbow mastery +60%, accuracy +20"/>
-  </imgdir>
-  <imgdir name="3200001">
-    <string name="name" value="Final Attack : Crossbow"/>
-    <string name="desc" value="[Master Level : 30]\nStrikes an another, far deadlier blow following the initial attack with a given success rate. It works only when holding a crossbow.\nRequired Skill : #cAt least Level 3 on Crossbow Mastery#"/>
-    <string name="h1" value="2% Success rate,\r\nfinal attack with crossbow damage 105% "/>
-    <string name="h2" value="4% Success rate,\r\nfinal attack with crossbow damage 110% "/>
-    <string name="h3" value="6% Success rate,\r\nfinal attack with crossbow damage 115% "/>
-    <string name="h4" value="8% Success rate,\r\nfinal attack with crossbow damage 120% "/>
-    <string name="h5" value="10% Success rate,\r\nfinal attack with crossbow damage 125% "/>
-    <string name="h6" value="12% Success rate,\r\nfinal attack with crossbow damage 130% "/>
-    <string name="h7" value="14% Success rate,\r\nfinal attack with crossbow damage 135% "/>
-    <string name="h8" value="16% Success rate,\r\nfinal attack with crossbow damage 140%"/>
-    <string name="h9" value="18% Success rate,\r\nfinal attack with crossbow damage 145% "/>
-    <string name="h10" value="20% Success rate,\r\nfinal attack with crossbow damage 150% "/>
-    <string name="h11" value="22% Success rate,\r\nfinal attack with crossbow damage 155% "/>
-    <string name="h12" value="24% Success rate,\r\nfinal attack with crossbow damage 160%"/>
-    <string name="h13" value="26% Success rate,\r\nfinal attack with crossbow damage 165% "/>
-    <string name="h14" value="28% Success rate,\r\nfinal attack with crossbow damage 170% "/>
-    <string name="h15" value="30% Success rate,\r\nfinal attack with crossbow damage 175% "/>
-    <string name="h16" value="32% Success rate,\r\nfinal attack with crossbow damage 180% "/>
-    <string name="h17" value="34% Success rate,\r\nfinal attack with crossbow damage 185% "/>
-    <string name="h18" value="36% Success rate,\r\nfinal attack with crossbow damage 190% "/>
-    <string name="h19" value="38% Success rate,\r\nfinal attack with crossbow damage 195% "/>
-    <string name="h20" value="38% Success rate,\r\nfinal attack with crossbow damage 200%"/>
-    <string name="h21" value="42% Success rate,\r\nfinal attack with crossbow damage 205% "/>
-    <string name="h22" value="44% Success rate,\r\nfinal attack with crossbow damage 210% "/>
-    <string name="h23" value="46% Success rate,\r\nfinal attack with crossbow damage 215% "/>
-    <string name="h24" value="48% Success rate,\r\nfinal attack with crossbow damage 220% "/>
-    <string name="h25" value="50% Success rate,\r\nfinal attack with crossbow damage 225% "/>
-    <string name="h26" value="52% Success rate,\r\nfinal attack with crossbow damage 230% "/>
-    <string name="h27" value="54% Success rate,\r\nfinal attack with crossbow damage 235% "/>
-    <string name="h28" value="56% Success rate,\r\nfinal attack with crossbow damage 240% "/>
-    <string name="h29" value="58% Success rate,\r\nfinal attack with crossbow damage 245% "/>
-    <string name="h30" value="60% Success rate,\r\nfinal attack with crossbow damage 250% "/>
   </imgdir>
   <imgdir name="3201002">
     <string name="name" value="Crossbow Booster"/>
@@ -12783,4 +12511,284 @@
     <string name="desc" value="[Master Level : 1]\nBonus recovery gain from using map chairs throughout the world."/>
     <string name="h1" value="Passively recover extra amounts of HP and MP by resting on map chairs."/>
   </imgdir>
+  <imgdir name="1101002">
+    <string name="name" value="Final Attack : Sword"/>
+    <string name="desc" value="[Master Level : 30]\nStrike with a follow-up attack following the initial attack with a given success rate. It works only when holding a one-hand or two-hand Sword.\nRequired Skill : #cAt least Level 3 on Sword Mastery#"/>
+    <string name="h1" value="MP -5; Activates 105% damage Final Attack at 2% success rate for 155 sec."/>
+    <string name="h2" value="MP -5; Activates 110% damage Final Attack at 4% success rate for 160 sec."/>
+    <string name="h3" value="MP -5; Activates 115% damage Final Attack at 6% success rate for 165 sec."/>
+    <string name="h4" value="MP -5; Activates 120% damage Final Attack at 8% success rate for 170 sec."/>
+    <string name="h5" value="MP -5; Activates 125% damage Final Attack at 10% success rate for 175 sec."/>
+    <string name="h6" value="MP -5; Activates 130% damage Final Attack at 12% success rate for 180 sec."/>
+    <string name="h7" value="MP -5; Activates 135% damage Final Attack at 14% success rate for 185 sec."/>
+    <string name="h8" value="MP -5; Activates 140% damage Final Attack at 16% success rate for 190 sec."/>
+    <string name="h9" value="MP -5; Activates 145% damage Final Attack at 18% success rate for 195 sec."/>
+    <string name="h10" value="MP -5; Activates 150% damage Final Attack at 20% success rate for 200 sec."/>
+    <string name="h11" value="MP -10; Activates 155% damage Final Attack at 22% success rate for 205 sec."/>
+    <string name="h12" value="MP -10; Activates 160% damage Final Attack at 24% success rate for 210 sec."/>
+    <string name="h13" value="MP -10; Activates 165% damage Final Attack at 26% success rate for 215 sec."/>
+    <string name="h14" value="MP -10; Activates 170% damage Final Attack at 28% success rate for 220 sec."/>
+    <string name="h15" value="MP -10; Activates 175% damage Final Attack at 30% success rate for 225 sec."/>
+    <string name="h16" value="MP -10; Activates 180% damage Final Attack at 32% success rate for 230 sec."/>
+    <string name="h17" value="MP -10; Activates 185% damage Final Attack at 34% success rate for 235 sec."/>
+    <string name="h18" value="MP -10; Activates 190% damage Final Attack at 36% success rate for 240 sec."/>
+    <string name="h19" value="MP -10; Activates 195% damage Final Attack at 38% success rate for 245 sec."/>
+    <string name="h20" value="MP -10; Activates 200% damage Final Attack at 40% success rate for 250 sec."/>
+    <string name="h21" value="MP -15; Activates 205% damage Final Attack at 42% success rate for 255 sec."/>
+    <string name="h22" value="MP -15; Activates 210% damage Final Attack at 44% success rate for 260 sec."/>
+    <string name="h23" value="MP -15; Activates 215% damage Final Attack at 46% success rate for 265 sec."/>
+    <string name="h24" value="MP -15; Activates 220% damage Final Attack at 48% success rate for 270 sec."/>
+    <string name="h25" value="MP -15; Activates 225% damage Final Attack at 50% success rate for 275 sec."/>
+    <string name="h26" value="MP -15; Activates 230% damage Final Attack at 52% success rate for 280 sec."/>
+    <string name="h27" value="MP -15; Activates 235% damage Final Attack at 54% success rate for 285 sec."/>
+    <string name="h28" value="MP -15; Activates 240% damage Final Attack at 56% success rate for 290 sec."/>
+    <string name="h29" value="MP -15; Activates 245% damage Final Attack at 58% success rate for 295 sec."/>
+    <string name="h30" value="MP -15; Activates 250% damage Final Attack at 60% success rate for 300 sec."/>
+  </imgdir>
+
+  <imgdir name="1101003">
+    <string name="name" value="Final Attack : Axe"/>
+    <string name="desc" value="[Master Level : 30]\nStrike with a follow-up attack following the initial attack with a given success rate. It works only when holding a one-hand or two-hand Axe.\nRequired Skill : #cAt least Level 3 on Axe Mastery#"/>
+    <string name="h1" value="MP -5; Activates 105% damage Final Attack at 2% success rate for 155 sec."/>
+    <string name="h2" value="MP -5; Activates 110% damage Final Attack at 4% success rate for 160 sec."/>
+    <string name="h3" value="MP -5; Activates 115% damage Final Attack at 6% success rate for 165 sec."/>
+    <string name="h4" value="MP -5; Activates 120% damage Final Attack at 8% success rate for 170 sec."/>
+    <string name="h5" value="MP -5; Activates 125% damage Final Attack at 10% success rate for 175 sec."/>
+    <string name="h6" value="MP -5; Activates 130% damage Final Attack at 12% success rate for 180 sec."/>
+    <string name="h7" value="MP -5; Activates 135% damage Final Attack at 14% success rate for 185 sec."/>
+    <string name="h8" value="MP -5; Activates 140% damage Final Attack at 16% success rate for 190 sec."/>
+    <string name="h9" value="MP -5; Activates 145% damage Final Attack at 18% success rate for 195 sec."/>
+    <string name="h10" value="MP -5; Activates 150% damage Final Attack at 20% success rate for 200 sec."/>
+    <string name="h11" value="MP -10; Activates 155% damage Final Attack at 22% success rate for 205 sec."/>
+    <string name="h12" value="MP -10; Activates 160% damage Final Attack at 24% success rate for 210 sec."/>
+    <string name="h13" value="MP -10; Activates 165% damage Final Attack at 26% success rate for 215 sec."/>
+    <string name="h14" value="MP -10; Activates 170% damage Final Attack at 28% success rate for 220 sec."/>
+    <string name="h15" value="MP -10; Activates 175% damage Final Attack at 30% success rate for 225 sec."/>
+    <string name="h16" value="MP -10; Activates 180% damage Final Attack at 32% success rate for 230 sec."/>
+    <string name="h17" value="MP -10; Activates 185% damage Final Attack at 34% success rate for 235 sec."/>
+    <string name="h18" value="MP -10; Activates 190% damage Final Attack at 36% success rate for 240 sec."/>
+    <string name="h19" value="MP -10; Activates 195% damage Final Attack at 38% success rate for 245 sec."/>
+    <string name="h20" value="MP -10; Activates 200% damage Final Attack at 40% success rate for 250 sec."/>
+    <string name="h21" value="MP -15; Activates 205% damage Final Attack at 42% success rate for 255 sec."/>
+    <string name="h22" value="MP -15; Activates 210% damage Final Attack at 44% success rate for 260 sec."/>
+    <string name="h23" value="MP -15; Activates 215% damage Final Attack at 46% success rate for 265 sec."/>
+    <string name="h24" value="MP -15; Activates 220% damage Final Attack at 48% success rate for 270 sec."/>
+    <string name="h25" value="MP -15; Activates 225% damage Final Attack at 50% success rate for 275 sec."/>
+    <string name="h26" value="MP -15; Activates 230% damage Final Attack at 52% success rate for 280 sec."/>
+    <string name="h27" value="MP -15; Activates 235% damage Final Attack at 54% success rate for 285 sec."/>
+    <string name="h28" value="MP -15; Activates 240% damage Final Attack at 56% success rate for 290 sec."/>
+    <string name="h29" value="MP -15; Activates 245% damage Final Attack at 58% success rate for 295 sec."/>
+    <string name="h30" value="MP -15; Activates 250% damage Final Attack at 60% success rate for 300 sec."/>
+  </imgdir>
+
+  <imgdir name="1201002">
+    <string name="name" value="Final Attack : Sword"/>
+    <string name="desc" value="[Master Level : 30]\nStrike with a follow-up attack following the initial attack with a given success rate. It works only when holding a one-hand or two-hand sword.\nRequired Skill : #cAt least Level 3 on Sword Mastery#"/>
+    <string name="h1" value="MP -5; Activates 105% damage Final Attack at 2% success rate for 155 sec."/>
+    <string name="h2" value="MP -5; Activates 110% damage Final Attack at 4% success rate for 160 sec."/>
+    <string name="h3" value="MP -5; Activates 115% damage Final Attack at 6% success rate for 165 sec."/>
+    <string name="h4" value="MP -5; Activates 120% damage Final Attack at 8% success rate for 170 sec."/>
+    <string name="h5" value="MP -5; Activates 125% damage Final Attack at 10% success rate for 175 sec."/>
+    <string name="h6" value="MP -5; Activates 130% damage Final Attack at 12% success rate for 180 sec."/>
+    <string name="h7" value="MP -5; Activates 135% damage Final Attack at 14% success rate for 185 sec."/>
+    <string name="h8" value="MP -5; Activates 140% damage Final Attack at 16% success rate for 190 sec."/>
+    <string name="h9" value="MP -5; Activates 145% damage Final Attack at 18% success rate for 195 sec."/>
+    <string name="h10" value="MP -5; Activates 150% damage Final Attack at 20% success rate for 200 sec."/>
+    <string name="h11" value="MP -10; Activates 155% damage Final Attack at 22% success rate for 205 sec."/>
+    <string name="h12" value="MP -10; Activates 160% damage Final Attack at 24% success rate for 210 sec."/>
+    <string name="h13" value="MP -10; Activates 165% damage Final Attack at 26% success rate for 215 sec."/>
+    <string name="h14" value="MP -10; Activates 170% damage Final Attack at 28% success rate for 220 sec."/>
+    <string name="h15" value="MP -10; Activates 175% damage Final Attack at 30% success rate for 225 sec."/>
+    <string name="h16" value="MP -10; Activates 180% damage Final Attack at 32% success rate for 230 sec."/>
+    <string name="h17" value="MP -10; Activates 185% damage Final Attack at 34% success rate for 235 sec."/>
+    <string name="h18" value="MP -10; Activates 190% damage Final Attack at 36% success rate for 240 sec."/>
+    <string name="h19" value="MP -10; Activates 195% damage Final Attack at 38% success rate for 245 sec."/>
+    <string name="h20" value="MP -10; Activates 200% damage Final Attack at 40% success rate for 250 sec."/>
+    <string name="h21" value="MP -15; Activates 205% damage Final Attack at 42% success rate for 255 sec."/>
+    <string name="h22" value="MP -15; Activates 210% damage Final Attack at 44% success rate for 260 sec."/>
+    <string name="h23" value="MP -15; Activates 215% damage Final Attack at 46% success rate for 265 sec."/>
+    <string name="h24" value="MP -15; Activates 220% damage Final Attack at 48% success rate for 270 sec."/>
+    <string name="h25" value="MP -15; Activates 225% damage Final Attack at 50% success rate for 275 sec."/>
+    <string name="h26" value="MP -15; Activates 230% damage Final Attack at 52% success rate for 280 sec."/>
+    <string name="h27" value="MP -15; Activates 235% damage Final Attack at 54% success rate for 285 sec."/>
+    <string name="h28" value="MP -15; Activates 240% damage Final Attack at 56% success rate for 290 sec."/>
+    <string name="h29" value="MP -15; Activates 245% damage Final Attack at 58% success rate for 295 sec."/>
+    <string name="h30" value="MP -15; Activates 250% damage Final Attack at 60% success rate for 300 sec."/>
+  </imgdir>
+
+  <imgdir name="1201003">
+    <string name="name" value="Final Attack : Blunt Weapon"/>
+    <string name="desc" value="[Master Level : 30]\nStrike with a follow-up attack following the initial attack with a given success rate. It works only when holding a one-hand or two-hand Blunt Weapon.\nRequired Skill : #cAt least Level 3 on Blunt Weapon Mastery#"/>
+    <string name="h1" value="MP -5; Activates 105% damage Final Attack at 2% success rate for 155 sec."/>
+    <string name="h2" value="MP -5; Activates 110% damage Final Attack at 4% success rate for 160 sec."/>
+    <string name="h3" value="MP -5; Activates 115% damage Final Attack at 6% success rate for 165 sec."/>
+    <string name="h4" value="MP -5; Activates 120% damage Final Attack at 8% success rate for 170 sec."/>
+    <string name="h5" value="MP -5; Activates 125% damage Final Attack at 10% success rate for 175 sec."/>
+    <string name="h6" value="MP -5; Activates 130% damage Final Attack at 12% success rate for 180 sec."/>
+    <string name="h7" value="MP -5; Activates 135% damage Final Attack at 14% success rate for 185 sec."/>
+    <string name="h8" value="MP -5; Activates 140% damage Final Attack at 16% success rate for 190 sec."/>
+    <string name="h9" value="MP -5; Activates 145% damage Final Attack at 18% success rate for 195 sec."/>
+    <string name="h10" value="MP -5; Activates 150% damage Final Attack at 20% success rate for 200 sec."/>
+    <string name="h11" value="MP -10; Activates 155% damage Final Attack at 22% success rate for 205 sec."/>
+    <string name="h12" value="MP -10; Activates 160% damage Final Attack at 24% success rate for 210 sec."/>
+    <string name="h13" value="MP -10; Activates 165% damage Final Attack at 26% success rate for 215 sec."/>
+    <string name="h14" value="MP -10; Activates 170% damage Final Attack at 28% success rate for 220 sec."/>
+    <string name="h15" value="MP -10; Activates 175% damage Final Attack at 30% success rate for 225 sec."/>
+    <string name="h16" value="MP -10; Activates 180% damage Final Attack at 32% success rate for 230 sec."/>
+    <string name="h17" value="MP -10; Activates 185% damage Final Attack at 34% success rate for 235 sec."/>
+    <string name="h18" value="MP -10; Activates 190% damage Final Attack at 36% success rate for 240 sec."/>
+    <string name="h19" value="MP -10; Activates 195% damage Final Attack at 38% success rate for 245 sec."/>
+    <string name="h20" value="MP -10; Activates 200% damage Final Attack at 40% success rate for 250 sec."/>
+    <string name="h21" value="MP -15; Activates 205% damage Final Attack at 42% success rate for 255 sec."/>
+    <string name="h22" value="MP -15; Activates 210% damage Final Attack at 44% success rate for 260 sec."/>
+    <string name="h23" value="MP -15; Activates 215% damage Final Attack at 46% success rate for 265 sec."/>
+    <string name="h24" value="MP -15; Activates 220% damage Final Attack at 48% success rate for 270 sec."/>
+    <string name="h25" value="MP -15; Activates 225% damage Final Attack at 50% success rate for 275 sec."/>
+    <string name="h26" value="MP -15; Activates 230% damage Final Attack at 52% success rate for 280 sec."/>
+    <string name="h27" value="MP -15; Activates 235% damage Final Attack at 54% success rate for 285 sec."/>
+    <string name="h28" value="MP -15; Activates 240% damage Final Attack at 56% success rate for 290 sec."/>
+    <string name="h29" value="MP -15; Activates 245% damage Final Attack at 58% success rate for 295 sec."/>
+    <string name="h30" value="MP -15; Activates 250% damage Final Attack at 60% success rate for 300 sec."/>
+  </imgdir>
+
+  <imgdir name="1301002">
+    <string name="name" value="Final Attack : Spear"/>
+    <string name="desc" value="[Master Level : 30]\nStrike with a follow-up attack following the initial attack with a given success rate. It works only when holding a Spear.\nRequired Skill : #cAt least Level 3 on Spear Mastery#"/>
+    <string name="h1" value="MP -5; Activates 105% damage Final Attack at 2% success rate for 155 sec."/>
+    <string name="h2" value="MP -5; Activates 110% damage Final Attack at 4% success rate for 160 sec."/>
+    <string name="h3" value="MP -5; Activates 115% damage Final Attack at 6% success rate for 165 sec."/>
+    <string name="h4" value="MP -5; Activates 120% damage Final Attack at 8% success rate for 170 sec."/>
+    <string name="h5" value="MP -5; Activates 125% damage Final Attack at 10% success rate for 175 sec."/>
+    <string name="h6" value="MP -5; Activates 130% damage Final Attack at 12% success rate for 180 sec."/>
+    <string name="h7" value="MP -5; Activates 135% damage Final Attack at 14% success rate for 185 sec."/>
+    <string name="h8" value="MP -5; Activates 140% damage Final Attack at 16% success rate for 190 sec."/>
+    <string name="h9" value="MP -5; Activates 145% damage Final Attack at 18% success rate for 195 sec."/>
+    <string name="h10" value="MP -5; Activates 150% damage Final Attack at 20% success rate for 200 sec."/>
+    <string name="h11" value="MP -10; Activates 155% damage Final Attack at 22% success rate for 205 sec."/>
+    <string name="h12" value="MP -10; Activates 160% damage Final Attack at 24% success rate for 210 sec."/>
+    <string name="h13" value="MP -10; Activates 165% damage Final Attack at 26% success rate for 215 sec."/>
+    <string name="h14" value="MP -10; Activates 170% damage Final Attack at 28% success rate for 220 sec."/>
+    <string name="h15" value="MP -10; Activates 175% damage Final Attack at 30% success rate for 225 sec."/>
+    <string name="h16" value="MP -10; Activates 180% damage Final Attack at 32% success rate for 230 sec."/>
+    <string name="h17" value="MP -10; Activates 185% damage Final Attack at 34% success rate for 235 sec."/>
+    <string name="h18" value="MP -10; Activates 190% damage Final Attack at 36% success rate for 240 sec."/>
+    <string name="h19" value="MP -10; Activates 195% damage Final Attack at 38% success rate for 245 sec."/>
+    <string name="h20" value="MP -10; Activates 200% damage Final Attack at 40% success rate for 250 sec."/>
+    <string name="h21" value="MP -15; Activates 205% damage Final Attack at 42% success rate for 255 sec."/>
+    <string name="h22" value="MP -15; Activates 210% damage Final Attack at 44% success rate for 260 sec."/>
+    <string name="h23" value="MP -15; Activates 215% damage Final Attack at 46% success rate for 265 sec."/>
+    <string name="h24" value="MP -15; Activates 220% damage Final Attack at 48% success rate for 270 sec."/>
+    <string name="h25" value="MP -15; Activates 225% damage Final Attack at 50% success rate for 275 sec."/>
+    <string name="h26" value="MP -15; Activates 230% damage Final Attack at 52% success rate for 280 sec."/>
+    <string name="h27" value="MP -15; Activates 235% damage Final Attack at 54% success rate for 285 sec."/>
+    <string name="h28" value="MP -15; Activates 240% damage Final Attack at 56% success rate for 290 sec."/>
+    <string name="h29" value="MP -15; Activates 245% damage Final Attack at 58% success rate for 295 sec."/>
+    <string name="h30" value="MP -15; Activates 250% damage Final Attack at 60% success rate for 300 sec."/>
+  </imgdir>
+
+  <imgdir name="1301003">
+    <string name="name" value="Final Attack : Pole Arm"/>
+    <string name="desc" value="[Master Level : 30]\nStrike with a follow-up attack following the initial attack with a given success rate. It works only when holding a Pole Arm.\nRequired Skill : #cAt least Level 3 on Pole Arm Mastery#"/>
+    <string name="h1" value="MP -5; Activates 105% damage Final Attack at 2% success rate for 155 sec."/>
+    <string name="h2" value="MP -5; Activates 110% damage Final Attack at 4% success rate for 160 sec."/>
+    <string name="h3" value="MP -5; Activates 115% damage Final Attack at 6% success rate for 165 sec."/>
+    <string name="h4" value="MP -5; Activates 120% damage Final Attack at 8% success rate for 170 sec."/>
+    <string name="h5" value="MP -5; Activates 125% damage Final Attack at 10% success rate for 175 sec."/>
+    <string name="h6" value="MP -5; Activates 130% damage Final Attack at 12% success rate for 180 sec."/>
+    <string name="h7" value="MP -5; Activates 135% damage Final Attack at 14% success rate for 185 sec."/>
+    <string name="h8" value="MP -5; Activates 140% damage Final Attack at 16% success rate for 190 sec."/>
+    <string name="h9" value="MP -5; Activates 145% damage Final Attack at 18% success rate for 195 sec."/>
+    <string name="h10" value="MP -5; Activates 150% damage Final Attack at 20% success rate for 200 sec."/>
+    <string name="h11" value="MP -10; Activates 155% damage Final Attack at 22% success rate for 205 sec."/>
+    <string name="h12" value="MP -10; Activates 160% damage Final Attack at 24% success rate for 210 sec."/>
+    <string name="h13" value="MP -10; Activates 165% damage Final Attack at 26% success rate for 215 sec."/>
+    <string name="h14" value="MP -10; Activates 170% damage Final Attack at 28% success rate for 220 sec."/>
+    <string name="h15" value="MP -10; Activates 175% damage Final Attack at 30% success rate for 225 sec."/>
+    <string name="h16" value="MP -10; Activates 180% damage Final Attack at 32% success rate for 230 sec."/>
+    <string name="h17" value="MP -10; Activates 185% damage Final Attack at 34% success rate for 235 sec."/>
+    <string name="h18" value="MP -10; Activates 190% damage Final Attack at 36% success rate for 240 sec."/>
+    <string name="h19" value="MP -10; Activates 195% damage Final Attack at 38% success rate for 245 sec."/>
+    <string name="h20" value="MP -10; Activates 200% damage Final Attack at 40% success rate for 250 sec."/>
+    <string name="h21" value="MP -15; Activates 205% damage Final Attack at 42% success rate for 255 sec."/>
+    <string name="h22" value="MP -15; Activates 210% damage Final Attack at 44% success rate for 260 sec."/>
+    <string name="h23" value="MP -15; Activates 215% damage Final Attack at 46% success rate for 265 sec."/>
+    <string name="h24" value="MP -15; Activates 220% damage Final Attack at 48% success rate for 270 sec."/>
+    <string name="h25" value="MP -15; Activates 225% damage Final Attack at 50% success rate for 275 sec."/>
+    <string name="h26" value="MP -15; Activates 230% damage Final Attack at 52% success rate for 280 sec."/>
+    <string name="h27" value="MP -15; Activates 235% damage Final Attack at 54% success rate for 285 sec."/>
+    <string name="h28" value="MP -15; Activates 240% damage Final Attack at 56% success rate for 290 sec."/>
+    <string name="h29" value="MP -15; Activates 245% damage Final Attack at 58% success rate for 295 sec."/>
+    <string name="h30" value="MP -15; Activates 250% damage Final Attack at 60% success rate for 300 sec."/>
+  </imgdir>
+
+  <imgdir name="3101001">
+    <string name="name" value="Final Attack : Bow"/>
+    <string name="desc" value="[Master Level : 30]\nStrike with a follow-up attack following the initial attack with a given success rate. It works only when holding a Bow.\nRequired Skill : #cAt least Level 3 on Bow Mastery#"/>
+    <string name="h1" value="MP -5; Activates 105% damage Final Attack at 2% success rate for 155 sec."/>
+    <string name="h2" value="MP -5; Activates 110% damage Final Attack at 4% success rate for 160 sec."/>
+    <string name="h3" value="MP -5; Activates 115% damage Final Attack at 6% success rate for 165 sec."/>
+    <string name="h4" value="MP -5; Activates 120% damage Final Attack at 8% success rate for 170 sec."/>
+    <string name="h5" value="MP -5; Activates 125% damage Final Attack at 10% success rate for 175 sec."/>
+    <string name="h6" value="MP -5; Activates 130% damage Final Attack at 12% success rate for 180 sec."/>
+    <string name="h7" value="MP -5; Activates 135% damage Final Attack at 14% success rate for 185 sec."/>
+    <string name="h8" value="MP -5; Activates 140% damage Final Attack at 16% success rate for 190 sec."/>
+    <string name="h9" value="MP -5; Activates 145% damage Final Attack at 18% success rate for 195 sec."/>
+    <string name="h10" value="MP -5; Activates 150% damage Final Attack at 20% success rate for 200 sec."/>
+    <string name="h11" value="MP -10; Activates 155% damage Final Attack at 22% success rate for 205 sec."/>
+    <string name="h12" value="MP -10; Activates 160% damage Final Attack at 24% success rate for 210 sec."/>
+    <string name="h13" value="MP -10; Activates 165% damage Final Attack at 26% success rate for 215 sec."/>
+    <string name="h14" value="MP -10; Activates 170% damage Final Attack at 28% success rate for 220 sec."/>
+    <string name="h15" value="MP -10; Activates 175% damage Final Attack at 30% success rate for 225 sec."/>
+    <string name="h16" value="MP -10; Activates 180% damage Final Attack at 32% success rate for 230 sec."/>
+    <string name="h17" value="MP -10; Activates 185% damage Final Attack at 34% success rate for 235 sec."/>
+    <string name="h18" value="MP -10; Activates 190% damage Final Attack at 36% success rate for 240 sec."/>
+    <string name="h19" value="MP -10; Activates 195% damage Final Attack at 38% success rate for 245 sec."/>
+    <string name="h20" value="MP -10; Activates 200% damage Final Attack at 40% success rate for 250 sec."/>
+    <string name="h21" value="MP -15; Activates 205% damage Final Attack at 42% success rate for 255 sec."/>
+    <string name="h22" value="MP -15; Activates 210% damage Final Attack at 44% success rate for 260 sec."/>
+    <string name="h23" value="MP -15; Activates 215% damage Final Attack at 46% success rate for 265 sec."/>
+    <string name="h24" value="MP -15; Activates 220% damage Final Attack at 48% success rate for 270 sec."/>
+    <string name="h25" value="MP -15; Activates 225% damage Final Attack at 50% success rate for 275 sec."/>
+    <string name="h26" value="MP -15; Activates 230% damage Final Attack at 52% success rate for 280 sec."/>
+    <string name="h27" value="MP -15; Activates 235% damage Final Attack at 54% success rate for 285 sec."/>
+    <string name="h28" value="MP -15; Activates 240% damage Final Attack at 56% success rate for 290 sec."/>
+    <string name="h29" value="MP -15; Activates 245% damage Final Attack at 58% success rate for 295 sec."/>
+    <string name="h30" value="MP -15; Activates 250% damage Final Attack at 60% success rate for 300 sec."/>
+  </imgdir>
+
+  <imgdir name="3201001">
+    <string name="name" value="Final Attack : Crossbow"/>
+    <string name="desc" value="[Master Level : 30]\nStrike with a follow-up attack following the initial attack with a given success rate. It works only when holding a Crossbow.\nRequired Skill : #cAt least Level 3 on Crossbow Mastery#"/>
+    <string name="h1" value="MP -5; Activates 105% damage Final Attack at 2% success rate for 155 sec."/>
+    <string name="h2" value="MP -5; Activates 110% damage Final Attack at 4% success rate for 160 sec."/>
+    <string name="h3" value="MP -5; Activates 115% damage Final Attack at 6% success rate for 165 sec."/>
+    <string name="h4" value="MP -5; Activates 120% damage Final Attack at 8% success rate for 170 sec."/>
+    <string name="h5" value="MP -5; Activates 125% damage Final Attack at 10% success rate for 175 sec."/>
+    <string name="h6" value="MP -5; Activates 130% damage Final Attack at 12% success rate for 180 sec."/>
+    <string name="h7" value="MP -5; Activates 135% damage Final Attack at 14% success rate for 185 sec."/>
+    <string name="h8" value="MP -5; Activates 140% damage Final Attack at 16% success rate for 190 sec."/>
+    <string name="h9" value="MP -5; Activates 145% damage Final Attack at 18% success rate for 195 sec."/>
+    <string name="h10" value="MP -5; Activates 150% damage Final Attack at 20% success rate for 200 sec."/>
+    <string name="h11" value="MP -10; Activates 155% damage Final Attack at 22% success rate for 205 sec."/>
+    <string name="h12" value="MP -10; Activates 160% damage Final Attack at 24% success rate for 210 sec."/>
+    <string name="h13" value="MP -10; Activates 165% damage Final Attack at 26% success rate for 215 sec."/>
+    <string name="h14" value="MP -10; Activates 170% damage Final Attack at 28% success rate for 220 sec."/>
+    <string name="h15" value="MP -10; Activates 175% damage Final Attack at 30% success rate for 225 sec."/>
+    <string name="h16" value="MP -10; Activates 180% damage Final Attack at 32% success rate for 230 sec."/>
+    <string name="h17" value="MP -10; Activates 185% damage Final Attack at 34% success rate for 235 sec."/>
+    <string name="h18" value="MP -10; Activates 190% damage Final Attack at 36% success rate for 240 sec."/>
+    <string name="h19" value="MP -10; Activates 195% damage Final Attack at 38% success rate for 245 sec."/>
+    <string name="h20" value="MP -10; Activates 200% damage Final Attack at 40% success rate for 250 sec."/>
+    <string name="h21" value="MP -15; Activates 205% damage Final Attack at 42% success rate for 255 sec."/>
+    <string name="h22" value="MP -15; Activates 210% damage Final Attack at 44% success rate for 260 sec."/>
+    <string name="h23" value="MP -15; Activates 215% damage Final Attack at 46% success rate for 265 sec."/>
+    <string name="h24" value="MP -15; Activates 220% damage Final Attack at 48% success rate for 270 sec."/>
+    <string name="h25" value="MP -15; Activates 225% damage Final Attack at 50% success rate for 275 sec."/>
+    <string name="h26" value="MP -15; Activates 230% damage Final Attack at 52% success rate for 280 sec."/>
+    <string name="h27" value="MP -15; Activates 235% damage Final Attack at 54% success rate for 285 sec."/>
+    <string name="h28" value="MP -15; Activates 240% damage Final Attack at 56% success rate for 290 sec."/>
+    <string name="h29" value="MP -15; Activates 245% damage Final Attack at 58% success rate for 295 sec."/>
+    <string name="h30" value="MP -15; Activates 250% damage Final Attack at 60% success rate for 300 sec."/>
+  </imgdir>
+
 </imgdir>

@@ -304,6 +304,14 @@ public class SkillFactory {
                 case Noblesse.MAP_CHAIR:
                 case DawnWarrior.COMBO:
                 case DawnWarrior.FINAL_ATTACK:
+                case Fighter.FINAL_ATTACK_SWORD:
+                case Fighter.FINAL_ATTACK_AXE:
+                case Page.FINAL_ATTACK_SWORD:
+                case Page.FINAL_ATTACK_BW:
+                case Spearman.FINAL_ATTACK_SPEAR:
+                case Spearman.FINAL_ATTACK_POLEARM:
+                case Hunter.FINAL_ATTACK:
+                case Crossbowman.FINAL_ATTACK:
                 case DawnWarrior.IRON_BODY:
                 case DawnWarrior.RAGE:
                 case DawnWarrior.SOUL:
@@ -382,6 +390,14 @@ public class SkillFactory {
             }
         }
         return ret;
+    }
+
+    public static boolean isFinalAttack(int skillId) {
+        return skillId == DawnWarrior.FINAL_ATTACK || skillId == WindArcher.FINAL_ATTACK
+                || skillId == Fighter.FINAL_ATTACK_SWORD || skillId == Fighter.FINAL_ATTACK_AXE
+                || skillId == Page.FINAL_ATTACK_SWORD || skillId == Page.FINAL_ATTACK_BW
+                || skillId == Spearman.FINAL_ATTACK_SPEAR || skillId == Spearman.FINAL_ATTACK_POLEARM
+                || skillId == Hunter.FINAL_ATTACK || skillId == Crossbowman.FINAL_ATTACK;
     }
 
     public static String getSkillName(int skillid) {
