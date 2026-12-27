@@ -10743,4 +10743,1278 @@
       <int name="slotMax" value="100"/>
     </imgdir>
   </imgdir>
+  <imgdir name="04009800">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="35" height="33">
+        <vector name="origin" x="2" y="33"/>
+      </canvas>
+      <canvas name="iconRaw" width="35" height="33">
+        <vector name="origin" x="2" y="33"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009801">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="27" height="22">
+        <vector name="origin" x="-3" y="26"/>
+      </canvas>
+      <canvas name="iconRaw" width="25" height="20">
+        <vector name="origin" x="-3" y="26"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009802">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="30">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="29">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009803">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="32" height="27">
+        <vector name="origin" x="0" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="32" height="27">
+        <vector name="origin" x="0" y="29"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009804">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="28" height="26">
+        <vector name="origin" x="-2" y="28"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="24">
+        <vector name="origin" x="-2" y="28"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009805">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="30">
+        <vector name="origin" x="-3" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="26" height="28">
+        <vector name="origin" x="-3" y="30"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009806">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="28" height="27">
+        <vector name="origin" x="-2" y="28"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="25">
+        <vector name="origin" x="-2" y="28"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009807">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="35" height="26">
+        <vector name="origin" x="2" y="28"/>
+      </canvas>
+      <canvas name="iconRaw" width="35" height="26">
+        <vector name="origin" x="2" y="28"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009808">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="29" height="31">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="29">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009809">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="29" height="30">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="30">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009810">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="27" height="27">
+        <vector name="origin" x="-2" y="28"/>
+      </canvas>
+      <canvas name="iconRaw" width="27" height="25">
+        <vector name="origin" x="-2" y="28"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009811">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="27" height="22">
+        <vector name="origin" x="-3" y="26"/>
+      </canvas>
+      <canvas name="iconRaw" width="27" height="20">
+        <vector name="origin" x="-3" y="26"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009812">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="31">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="30">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009813">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="30">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="30">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009814">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="30">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="30">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009815">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="28" height="26">
+        <vector name="origin" x="-2" y="28"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="23">
+        <vector name="origin" x="-2" y="28"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009816">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="29">
+        <vector name="origin" x="-4" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="24" height="27">
+        <vector name="origin" x="-4" y="29"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009817">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="32">
+        <vector name="origin" x="-4" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="23" height="31">
+        <vector name="origin" x="-4" y="31"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009818">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="32">
+        <vector name="origin" x="-1" y="32"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="31">
+        <vector name="origin" x="-1" y="32"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009819">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="24">
+        <vector name="origin" x="-1" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="22">
+        <vector name="origin" x="-1" y="29"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009820">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="33">
+        <vector name="origin" x="-1" y="33"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="33">
+        <vector name="origin" x="-1" y="33"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009821">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="29">
+        <vector name="origin" x="-4" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="19" height="28">
+        <vector name="origin" x="-4" y="29"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009822">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="33" height="32">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="33" height="32">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009823">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="33" height="31">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="33" height="29">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009824">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="27" height="25">
+        <vector name="origin" x="-3" y="27"/>
+      </canvas>
+      <canvas name="iconRaw" width="27" height="22">
+        <vector name="origin" x="-3" y="27"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009825">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="27" height="31">
+        <vector name="origin" x="-4" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="24" height="29">
+        <vector name="origin" x="-4" y="30"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009826">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="27" height="29">
+        <vector name="origin" x="-4" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="19" height="25">
+        <vector name="origin" x="-4" y="30"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009827">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="30" height="30">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="27">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009828">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="27" height="25">
+        <vector name="origin" x="-4" y="27"/>
+      </canvas>
+      <canvas name="iconRaw" width="15" height="22">
+        <vector name="origin" x="-4" y="27"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009829">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="27" height="28">
+        <vector name="origin" x="-2" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="24" height="27">
+        <vector name="origin" x="-2" y="29"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009830">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="31">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009831">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="31"/>
+        <string name="_hash" value="e83e079898f3ebfa17f771dd8f79ca7f97973d43fa1c62ec9d2df2241fe6c95e"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="30">
+        <vector name="origin" x="-1" y="31"/>
+        <string name="_hash" value="393e6bff82de14c4b7d9e7fa095f11e214abbdc66df396beb305979f4d2b164e"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009832">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="31">
+        <vector name="origin" x="-1" y="31"/>
+        <string name="_hash" value="8ac9c67ac61bb93a13d49f327ceb4473b6ae0436ae537f4a6c0cf738903e9193"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="30">
+        <vector name="origin" x="-1" y="31"/>
+        <string name="_hash" value="60754cffe6a2c1df81ce921f3b7940531ccc8a810037b81b7d2a8f24c63519d2"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009833">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="25" height="23">
+        <vector name="origin" x="-4" y="28"/>
+        <string name="_hash" value="988ab1d8155287c4fb00367b5e12080d35c2f0799a99bc44ffb5242aa8fcb93f"/>
+      </canvas>
+      <canvas name="iconRaw" width="26" height="26">
+        <vector name="origin" x="-4" y="28"/>
+        <string name="_hash" value="3f032b090993928bb7677c84d968d0b1d20cddd86b366bcd7660b69a93f0de39"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009834">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="29">
+        <vector name="origin" x="-4" y="29"/>
+        <string name="_hash" value="5e7350f0f3a0aa39b61f3895425cb12a336dab361609dff61160d07a9a879381"/>
+      </canvas>
+      <canvas name="iconRaw" width="26" height="26">
+        <vector name="origin" x="-4" y="29"/>
+        <string name="_hash" value="48baa00437f8f647101041053d940b3ac7bcbfb1e23bced9f8ef2eb0d38244b3"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009835">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="27" height="27">
+        <vector name="origin" x="-3" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="27" height="25">
+        <vector name="origin" x="-3" y="29"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009836">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="28">
+        <vector name="origin" x="-1" y="28"/>
+        <string name="_hash" value="9196dbd105d691e20b2ed837013018eee0f377d7b5ff973dc5073f988cadfd9c"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="28">
+        <vector name="origin" x="-1" y="28"/>
+        <string name="_hash" value="74f71045beeecafe53d3574ffbcfb6836d8d542a9e65c7f7827b714c703d651c"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009837">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="29">
+        <vector name="origin" x="-4" y="29"/>
+        <string name="_hash" value="1b29af2152829a4789dc70392bbffb6e15da716629677d01ee4b0bbc20b4f933"/>
+      </canvas>
+      <canvas name="iconRaw" width="23" height="27">
+        <vector name="origin" x="-4" y="29"/>
+        <string name="_hash" value="16d2106d3a858a991fade897351cc5e2e42d18bdc14adaa16adea852b858bf3a"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009838">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="29" height="24">
+        <vector name="origin" x="-2" y="24"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="0fdc990ce4af2abb8293c3d7be5fdda9c327930877f3a3e0184751a1fd02d84f"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="21">
+        <vector name="origin" x="-2" y="24"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="57039b4ba7681a77441b912758861afc7bcfdf973991b8aa1630807b85d28edf"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009839">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="25">
+        <vector name="origin" x="-2" y="29"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009840">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="34">
+        <vector name="origin" x="-1" y="33"/>
+        <string name="_hash" value="df80cec5fc80f0660b860ca89ac0789cc9c9b67164e82c3ccfcb95fe8049b666"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="34">
+        <vector name="origin" x="-1" y="33"/>
+        <string name="_hash" value="25a6efcb1282dad3760707928dead63df01040858cebd89ed0e75e69f67505e1"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009841">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="34">
+        <vector name="origin" x="-1" y="33"/>
+        <string name="_hash" value="96cd5435e3484b93d3b5d1f9fa8ed7614e6ac22ed2a3999dab1aa6706d47ea8f"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="35">
+        <vector name="origin" x="-1" y="31"/>
+        <string name="_hash" value="605299e60b0fd96bb64247df82769871dfc4ec626cd62454ab8f93b000428676"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009842">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="30">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009843">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="31">
+        <vector name="origin" x="-4" y="31"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="e5145c45279935f25ea319b26878e49e4af3832f54b03fe5705c86639e24f8dd"/>
+      </canvas>
+      <canvas name="iconRaw" width="18" height="30">
+        <vector name="origin" x="-7" y="31"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="54ecf77ca5208a992857ba276b081e1b0395df7fc147c52def1c73125ee5795b"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009844">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="30">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009845">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="29" height="33">
+        <vector name="origin" x="-2" y="33"/>
+        <string name="_hash" value="4128e70b29b76be8783053723a318150f0e4274187d8bd4fda1a97a0263c506f"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="32">
+        <vector name="origin" x="-2" y="33"/>
+        <string name="_hash" value="ebbeae706f096c2c4f5b9492dc79c4a25f5f7658da081e05cce211aa54ba45e4"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009846">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="27">
+        <vector name="origin" x="-4" y="27"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="fe98d79a357244cbd602e2b98ef2341ad2d25a26ad37bec673e1d60588662c46"/>
+      </canvas>
+      <canvas name="iconRaw" width="25" height="24">
+        <vector name="origin" x="-4" y="27"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="91bb0bedb27d7b597b2c6520423b2901ca19c4a37fc7a2a34aef6c2766d43339"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009847">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="28">
+        <vector name="origin" x="-1" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="27">
+        <vector name="origin" x="-1" y="28"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009848">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="31"/>
+        <string name="_hash" value="73677ba05686d05699d65b030b143204a70eec4ec399a1edcbc9eacab4fd221d"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="31">
+        <vector name="origin" x="-1" y="31"/>
+        <string name="_hash" value="191791f8c60bfbe7278ab5aff17e323ad88ec4563593b41b745f4551017fec83"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009849">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-2" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="29">
+        <vector name="origin" x="-9" y="32"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009850">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="28" height="29">
+        <vector name="origin" x="-3" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="26" height="26">
+        <vector name="origin" x="-3" y="29"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009851">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="34" height="31">
+        <vector name="origin" x="0" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="34" height="21">
+        <vector name="origin" x="1" y="27"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009852">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="29" height="28">
+        <vector name="origin" x="-1" y="27"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="4bebe5298bc23dd477571151c5c51f13fb65e682e57bd1cef1d5b1c8dc161f55"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="25">
+        <vector name="origin" x="-1" y="27"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="1011ba66278f8de71e4880fd5287b9e378b834d5fc7aa42c76f5f32af5c8b5fb"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009853">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="28">
+        <vector name="origin" x="0" y="28"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009854">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="39" height="36">
+        <vector name="origin" x="4" y="34"/>
+        <string name="_hash" value="55a54926d1189da6c786fba740de13f50d9c2d679c1cd11a837ddfd0ab28326a"/>
+      </canvas>
+      <canvas name="iconRaw" width="39" height="36">
+        <vector name="origin" x="4" y="34"/>
+        <string name="_hash" value="646354650014b62dc4e33f7a97060065b4fd014fed2fb8a040c4ec4327b6d82b"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009855">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="23" height="24">
+        <vector name="origin" x="-3" y="30"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009856">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="28" height="29">
+        <vector name="origin" x="-2" y="30"/>
+        <string name="_hash" value="2580e4759b54f16b457e348f4d9d90855f949b88c7d3125c7ee088e2b8ec7694"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="29">
+        <vector name="origin" x="-2" y="30"/>
+        <string name="_hash" value="0d78031e87b37c4fa1f828f7b7bf99dc99860c46ff981fa51c56de6072e48a9e"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009857">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="29" height="31">
+        <vector name="origin" x="-3" y="31"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="1f7103e567090e591c3e5b10f88ecbc5c88d65795670b3e0b092c34d1443ca0e"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="30">
+        <vector name="origin" x="-3" y="31"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="fb8617c1d1424304299474d86f771924ee47d81ad54200cfd419994630fe9333"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009858">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="35" height="33">
+        <vector name="origin" x="1" y="32"/>
+        <string name="_hash" value="df49b408057d61d1f81f965593ff5ab4253b7582e105653cd0c8d8f1e05840b3"/>
+      </canvas>
+      <canvas name="iconRaw" width="35" height="34">
+        <vector name="origin" x="1" y="32"/>
+        <string name="_hash" value="8e1843c7ef66de3f1fda684443a5a3f7e8d6087ed80dbd5b73be48fcd9ffef57"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009859">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="35" height="32">
+        <vector name="origin" x="1" y="32"/>
+        <string name="_hash" value="e9a40a411054595f6611c494bce087702a61069c3f2880786b68db2c88f39d9a"/>
+      </canvas>
+      <canvas name="iconRaw" width="35" height="32">
+        <vector name="origin" x="1" y="32"/>
+        <string name="_hash" value="9280892ad7a2efcde009ff2c3f31c8a3f30781ab3ed4077b9f30d0d30300163a"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009860">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="31">
+        <vector name="origin" x="0" y="33"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009861">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="27" height="25">
+        <vector name="origin" x="-3" y="27"/>
+        <string name="_hash" value="3ecce878ad5a30ccc17709cf4b4837f1f9ac5b4448ca69b71a89bbda6c2afb2c"/>
+      </canvas>
+      <canvas name="iconRaw" width="27" height="27">
+        <vector name="origin" x="-3" y="27"/>
+        <string name="_hash" value="9d3769bc11a63247626fb9ba446eb27dced7a569321fb8511ea427398306bb57"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009862">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="28" height="27">
+        <vector name="origin" x="-1" y="29"/>
+        <string name="_hash" value="cd9a5ea9a1a30827f57b4788955dc79ad5db85fb932fe677692bb5acaa219447"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="27">
+        <vector name="origin" x="-2" y="31"/>
+        <string name="_hash" value="b08e8c2996a76aee069f2184da4fd1bb569c6fe9b0697f15c27615e7825c476f"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009863">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="29">
+        <vector name="origin" x="-4" y="29"/>
+        <string name="_hash" value="9421ed1f5d40831f3f9fa407debba54b5276d85beef2b6f9b2a25341c0ed2412"/>
+      </canvas>
+      <canvas name="iconRaw" width="25" height="27">
+        <vector name="origin" x="-4" y="29"/>
+        <string name="_hash" value="189320798f51ed32cea874d4d5aa5a0ddb36485a75263ebc096f8c0642cc3780"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009864">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="31" height="32">
+        <vector name="origin" x="-1" y="32"/>
+        <string name="_hash" value="bb18a3aefcf29931507984e5c288e51708efc880e44452ad0eda8fd94d354136"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="32">
+        <vector name="origin" x="-1" y="32"/>
+        <string name="_hash" value="72a157603d4ac06c3bd1b08cb0b10d9a4d1b37a4c869bbabaae23287f5033b99"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009865">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="31">
+        <vector name="origin" x="-2" y="31"/>
+        <string name="_hash" value="212c03dd460857a7c6a7aa4807665a11cd38e66e5b195540cf1762e2f9292362"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="30">
+        <vector name="origin" x="-2" y="31"/>
+        <string name="_hash" value="415c333b7390d871d7163f2743a818e7320edcba790a81361f30528e0749ef09"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009866">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="26">
+        <vector name="origin" x="-1" y="27"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009867">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="30">
+        <vector name="origin" x="-4" y="30"/>
+        <string name="_hash" value="d134b91c65513cbafad5656c9fe3b9868a1a0a2f92bcd5c94a0ab0e1b7e034f2"/>
+      </canvas>
+      <canvas name="iconRaw" width="25" height="27">
+        <vector name="origin" x="-4" y="30"/>
+        <string name="_hash" value="c7653727c9b2ff5299d933711807a9f219f90e75086281263f593b3ec4cd2c2d"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009868">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="24">
+        <vector name="origin" x="-4" y="24"/>
+        <string name="_hash" value="3ac491c147cfa22d8e27b0ee429c5ed2143e7312c0036a3d39538acf7ce25d7f"/>
+      </canvas>
+      <canvas name="iconRaw" width="24" height="21">
+        <vector name="origin" x="-4" y="23"/>
+        <string name="_hash" value="844f556d0a5f1e6045d03f4d8417582fba17c15bd88dc9666da70521a86fa939"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009869">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="31">
+        <vector name="origin" x="-2" y="31"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="8fe21c7dbe38ba6bd0b4231a299c23f698500ff307e8215b189ef074796294dc"/>
+      </canvas>
+      <canvas name="iconRaw" width="15" height="30">
+        <vector name="origin" x="-8" y="31"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="ee044124c02a595092cc1ecb1d29f58468ad17410404d9406312e201f88dfe03"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009870">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="28" height="31">
+        <vector name="origin" x="-2" y="31"/>
+        <string name="_hash" value="32b2fa5bcc599dbacd2a0b8b5672ff63ccbe1c85ac174144440dcc7422f8bc36"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="31">
+        <vector name="origin" x="-2" y="31"/>
+        <string name="_hash" value="9b8e3e3b1003f068ad7601ef4fbbfb7ff7d39fe0dd5fde1935510027f36a381b"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009871">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="31">
+        <vector name="origin" x="-2" y="31"/>
+        <string name="_hash" value="97a0721f309fe8b4dc13aec629ebce2c9b65dff99d1d6e08986b74fe98ba458f"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="31">
+        <vector name="origin" x="-2" y="31"/>
+        <string name="_hash" value="3941b34c983cb7b8859c58dd1987ac80d5e1809156fc3ed27f8d4a318e760aaf"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009872">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="28" height="33">
+        <vector name="origin" x="-2" y="32"/>
+        <string name="_hash" value="fdb7b5805349aaf14681aad0ff0e634e8d2f4cb253d9ffbc6f520fbd692c5313"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="30">
+        <vector name="origin" x="-2" y="32"/>
+        <string name="_hash" value="e2f3231f383cb9ab6a2a3a498c300d98568f0b2cdde9b3e35f3cb410c6ebb19d"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009873">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="30">
+        <vector name="origin" x="-2" y="30"/>
+        <string name="_hash" value="9f402146c50fa4a92f1a39b269ad0b8d6d57e1c378a8430437a630612babc016"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="29">
+        <vector name="origin" x="-2" y="30"/>
+        <string name="_hash" value="3ca1582fadcf21f19ef0272e7fe8138c2deb072a0a0cbfdf487585134482f87b"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009874">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="29">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="28">
+        <vector name="origin" x="4" y="32"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009875">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="31">
+        <vector name="origin" x="-4" y="31"/>
+        <string name="_hash" value="0579f244368a30225610c04ecccf97eb9b3a87273015516806ab5b09f92cc257"/>
+      </canvas>
+      <canvas name="iconRaw" width="25" height="30">
+        <vector name="origin" x="-5" y="31"/>
+        <string name="_hash" value="f5fd2e10cb41801341ebb49790ed231f31ced3077cee37943c8255fd915974cb"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009876">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="27" height="26">
+        <vector name="origin" x="-3" y="27"/>
+        <string name="_hash" value="609c1095602ad7fb5f9956c134ca94ccee6c78df3be140dea705b32f703ce144"/>
+      </canvas>
+      <canvas name="iconRaw" width="26" height="24">
+        <vector name="origin" x="-3" y="26"/>
+        <string name="_hash" value="dcb93d829fc6c907993f04a4546cc65a0cda0a0b5f4fd7c3f18e73e5e41b66da"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009877">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="32" height="30">
+        <vector name="origin" x="0" y="30"/>
+        <string name="_hash" value="f61f2dc0a2a0fb6d9118e9e49fce9cc0f220a1c4aaf57e221662ce57b57c22fb"/>
+      </canvas>
+      <canvas name="iconRaw" width="32" height="28">
+        <vector name="origin" x="0" y="30"/>
+        <string name="_hash" value="1fa6ab0053f5bb0264bb8f816a56c8579cb358e8d7cf442f7a8f8327d87ef979"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009878">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="33" height="33">
+        <vector name="origin" x="0" y="33"/>
+        <string name="_hash" value="6c7eaab61d9b68db61c0d59aba514a1e9982690910518a919d0985502fbd0395"/>
+      </canvas>
+      <canvas name="iconRaw" width="33" height="32">
+        <vector name="origin" x="0" y="33"/>
+        <string name="_hash" value="76ede43db60131cf3b0cd869405da1c6eeafaf291a45e917160e21630ee64bf3"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009879">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="28">
+        <vector name="origin" x="-2" y="28"/>
+        <string name="_hash" value="87d996da523793236a786eca8ef3938b8b84468d6b1bd0af2dfe9c344d526d31"/>
+      </canvas>
+      <canvas name="iconRaw" width="18" height="25">
+        <vector name="origin" x="-7" y="28"/>
+        <string name="_hash" value="688e68d00c115722973e528f3b5c263e66b3e79365059c6e3b1e44b2c65d4434"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009880">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="35" height="34">
+        <vector name="origin" x="1" y="33"/>
+        <string name="_hash" value="74db701b3c8fdb606297bac36b89afc2be8193d8cc8e6041d506ddf05afc9b6a"/>
+      </canvas>
+      <canvas name="iconRaw" width="35" height="34">
+        <vector name="origin" x="1" y="33"/>
+        <string name="_hash" value="5414fe7ba9d9ae76c1a884fae69afeb99b7a63ff0de92048dae0a7a7c3c68383"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009881">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="29">
+        <vector name="origin" x="-2" y="29"/>
+        <string name="_hash" value="60c4e7379a73c6ac864c619e57f034a912e8d162d35838ffcb95257e208b0598"/>
+      </canvas>
+      <canvas name="iconRaw" width="26" height="26">
+        <vector name="origin" x="-3" y="29"/>
+        <string name="_hash" value="7d24e0437e134f23143f954e21e25c068c8a2bdfc5fcf69fa82b78623963e5ca"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009882">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="34" height="34">
+        <vector name="origin" x="1" y="33"/>
+        <string name="_hash" value="44a599c6bc902f5b2c9009cf5cf3ac0f47a1c73e087194f8156b500d26a88d43"/>
+      </canvas>
+      <canvas name="iconRaw" width="34" height="34">
+        <vector name="origin" x="1" y="33"/>
+        <string name="_hash" value="89f83d284731bdc7cc8db3862035ecb6a406f3906aea29375de70fe38671b362"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009883">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="37" height="35">
+        <vector name="origin" x="2" y="32"/>
+        <string name="_hash" value="f31ac849a9ba6d20af5862dd633de7d08d9d80f02ff9b9353f9a67660b35256f"/>
+      </canvas>
+      <canvas name="iconRaw" width="37" height="35">
+        <vector name="origin" x="2" y="32"/>
+        <string name="_hash" value="e7885b452ac90a96a4e0f969efd17e9e635a4a3b0390bbd381183f754b7ddb6a"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009884">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="31">
+        <vector name="origin" x="-2" y="31"/>
+        <string name="_hash" value="da5865e160981696cdb94369e055303b4e8c5819ef7b1a30027603e458785833"/>
+      </canvas>
+      <canvas name="iconRaw" width="23" height="30">
+        <vector name="origin" x="-3" y="31"/>
+        <string name="_hash" value="0ee63ba8728dad29c596c5eef9070aa0861d655cb2839d0356284b41a1a8e8f6"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009885">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="38" height="37">
+        <vector name="origin" x="3" y="35"/>
+        <string name="_hash" value="6386d9cb40ae38576befb87c5aff182c9f2be8527977a802c608c675643ece75"/>
+      </canvas>
+      <canvas name="iconRaw" width="38" height="37">
+        <vector name="origin" x="3" y="35"/>
+        <string name="_hash" value="af276f2aae79e8c6f5b368d6466f8b834de380ffd95865fee2cc2286edd02587"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009886">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="34" height="31">
+        <vector name="origin" x="1" y="31"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="b477bd3748e4d45e65662ff46146000df488cfc1722db1186e51cf46ef8376dd"/>
+      </canvas>
+      <canvas name="iconRaw" width="34" height="31">
+        <vector name="origin" x="1" y="31"/>
+        <int name="z" value="0"/>
+        <string name="_hash" value="f9a14b0a8769e7f3db5b9b7f502c7d35f7ebf174b4b8e04a5e0aee84856b48a4"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009887">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="30" height="32">
+        <vector name="origin" x="-2" y="32"/>
+        <string name="_hash" value="6ae45975a9492007192940e6a337f2e7b7c361d40b9c52e27ed6fbadce7470e8"/>
+      </canvas>
+      <canvas name="iconRaw" width="18" height="30">
+        <vector name="origin" x="-7" y="32"/>
+        <string name="_hash" value="f071393648276edb5ddfe08631fddd3ed60121f8be3d10febd54e47d27ab6dff"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009888">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+      <canvas name="icon" width="26" height="31">
+        <vector name="origin" x="-4" y="31"/>
+        <string name="_hash" value="ed99d245222bccb476009832603ccf5fa1a07903a69eeaf48ca761e7ed7b8335"/>
+      </canvas>
+      <canvas name="iconRaw" width="24" height="30">
+        <vector name="origin" x="-4" y="31"/>
+        <string name="_hash" value="d557fff6f8b75dcbf768b0fc71eff0ce682d77030884004d015003bc518b8eb3"/>
+      </canvas>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04009889">
+    <imgdir name="info">
+      <int name="price" value="1"/>
+      <canvas name="icon" width="31" height="31">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="30" height="30">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <int name="quest" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

@@ -65018,4 +65018,522 @@
       <string name="1" value="And here it is! One enchanted chalice, made according to ancient Fairy tradition! But heed my words, do not drink too much or too quickly! It may be the last thing you do! And, if you need directions, these Springs of Youth are typically located very high up in the trees. Try to climb as high as you can, and see if you can find one!"/>
     </imgdir>
   </imgdir>
+  <imgdir name="59000">
+    <imgdir name="0">
+      <string name="0" value="Hear ye, hear ye, Adventurers of Maple World! Heed my call! I, Reuel of Magatia am close to discovering something that will shake the very foundations of our world. Are you interested in learning more about the secrets of Life and Death? Then make haste, and come to me! "/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Aha! Another traveller who must have heard my call! Excellent, you look like a sturdy one. Are you willing to help me discover the path to eternal life? Then listen closely, for what I am about to tell you is known only by a few scholars of Alchemy!"/>
+      <string name="1" value="The Philosopher&apos;s Stone, also known by many other names, but perhaps most famously as the Elixir of Life; is real."/>
+      <string name="2" value="It&apos;s as real as you and me, or this book here, or the sticky Cube Slimes downstairs. And better yet, it&apos;s out there! Problem is, it lay somewhere hidden, forgotten. The Sharenians had access to it, in ancient times, before their great downfall, as well as the people of Cristopher Crimsonheart, the Immortal Warrior."/>
+      <string name="3" value="Alas, its divine powers have been lost. But if it once existed, it means that it can exist again! And as the grand inventions and discoveries of Alchemists have shown, there is nothing which cannot be made by the hands of men!"/>
+      <string name="4" value="I am old now, 111 to be exact, though I know I don&apos;t look it. I have recently made some remarkable progress, I must say, after a life of studying the ways of alchemy. Every day I can feel I am inching closer to the true recipe for the Elixir of Life! I am narrowing down the selection of items involved in brewing these strange and bizarre concoctions, and here&apos;s where you come into the picture."/>
+      <string name="5" value="Many of these items are rare and hard to come by, some grow in hard to reach places, such as the Crimsonwood Mountains, others down in the darkest depths of the ocean. Some are carried by fearsome monsters, and yet others are simply hard to find. No matter what, it is not a task for an old man like myself, and I am employing the help of strong Adventurers like you, to help in the acquisition of these precious ingredients! Are you feeling up to the task?"/>
+      <string name="6" value="Excellent! Speak to me when you would like to begin!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59001">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="59002">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="59010">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o1110100##k, #b#o8150301##k, and #b#o8150201##k:
+
+#v4009800# #z4009800#  #b#c4009800#/30#k
+#v4009801# #z4009801#  #b#c4009801#/20#k
+#v4009802# #z4009802#  #b#c4009802#/30#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59011">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9400556##k, #b#o9400545##k, and #b#o9400573##k:
+
+#v4009803# #z4009803#  #b#c4009803#/10#k
+#v4009804# #z4009804#  #b#c4009804#/10#k
+#v4009805# #z4009805#  #b#c4009805#/10#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59012">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9420519##k, #b#o9420517##k, and #b#o9420516##k:
+
+#v4009806# #z4009806#  #b#c4009806#/20#k
+#v4009807# #z4009807#  #b#c4009807#/30#k
+#v4009808# #z4009808#  #b#c4009808#/50#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59013">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8141300##k, #b#o8170000##k, and #b#o4230107##k:
+
+#v4009809# #z4009809#  #b#c4009809#/40#k
+#v4009810# #z4009810#  #b#c4009810#/1#k
+#v4009811# #z4009811#  #b#c4009811#/20#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59014">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9600021##k, #b#o9400013##k, and #b#o9600018##k:
+
+#v4009812# #z4009812#  #b#c4009812#/30#k
+#v4009813# #z4009813#  #b#c4009813#/10#k
+#v4009814# #z4009814#  #b#c4009814#/5#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59015">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8200001##k, #b#o8140110##k, and #b#o7110301##k:
+
+#v4009815# #z4009815#  #b#c4009815#/15#k
+#v4009816# #z4009816#  #b#c4009816#/25#k
+#v4009817# #z4009817#  #b#c4009817#/20#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59016">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8190000##k, #b#o8190003##k, and #b#o8190004##k:
+
+#v4009818# #z4009818#  #b#c4009818#/40#k
+#v4009819# #z4009819#  #b#c4009819#/20#k
+#v4009820# #z4009820#  #b#c4009820#/1#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59017">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8141100##k, #b#o8143000##k, and #b#o8160000##k:
+
+#v4009821# #z4009821#  #b#c4009821#/30#k
+#v4009822# #z4009822#  #b#c4009822#/30#k
+#v4009823# #z4009823#  #b#c4009823#/1#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59018">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8140110##k, #b#o8140101##k, and #b#o8140703##k:
+
+#v4009824# #z4009824#  #b#c4009824#/20#k
+#v4009825# #z4009825#  #b#c4009825#/20#k
+#v4009826# #z4009826#  #b#c4009826#/20#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59019">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #bDragon Turtle#k, #b#o7130600##k, and #b#o7130500##k:
+
+#v4009827# #z4009827#  #b#c4009827#/20#k
+#v4009828# #z4009828#  #b#c4009828#/20#k
+#v4009829# #z4009829#  #b#c4009829#/30#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59020">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9420002##k, #b#o8140500##k, and #b#o9400403##k:
+
+#v4009830# #z4009830#  #b#c4009830#/30#k
+#v4009831# #z4009831#  #b#c4009831#/10#k
+#v4009832# #z4009832#  #b#c4009832#/15#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59021">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9600016##k, #b#o9600015##k, and #b#o7120103##k:
+
+#v4009833# #z4009833#  #b#c4009833#/10#k
+#v4009834# #z4009834#  #b#c4009834#/10#k
+#v4009835# #z4009835#  #b#c4009835#/20#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59022">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o5250000##k, #b#o4250001##k, and #b#o5250001##k:
+
+#v4009836# #z4009836#  #b#c4009836#/15#k
+#v4009837# #z4009837#  #b#c4009837#/15#k
+#v4009838# #z4009838#  #b#c4009838#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59023">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o5250002##k, #b#o5250005##k, and #b#o5250006##k:
+
+#v4009839# #z4009839#  #b#c4009839#/30#k
+#v4009840# #z4009840#  #b#c4009840#/15#k
+#v4009841# #z4009841#  #b#c4009841#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59024">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8140000##k, #b#o8150101##k, and #b#o7130020##k:
+
+#v4009842# #z4009842#  #b#c4009842#/5#k
+#v4009843# #z4009843#  #b#c4009843#/20#k
+#v4009844# #z4009844#  #b#c4009844#/20#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59025">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9420540##k, #b#o9420518##k, and #b#o9420514##k:
+
+#v4009845# #z4009845#  #b#c4009845#/25#k
+#v4009846# #z4009846#  #b#c4009846#/10#k
+#v4009847# #z4009847#  #b#c4009847#/25#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59026">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9420539##k, #b#o9420515##k, and #b#o9420512##k:
+
+#v4009848# #z4009848#  #b#c4009848#/10#k
+#v4009849# #z4009849#  #b#c4009849#/25#k
+#v4009850# #z4009850#  #b#c4009850#/25#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59027">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9600017##k, #b#o9400103##k, and #b#o9600014##k:
+
+#v4009851# #z4009851#  #b#c4009851#/30#k
+#v4009852# #z4009852#  #b#c4009852#/15#k
+#v4009853# #z4009853#  #b#c4009853#/10#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59028">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9400580##k, #b#o9400579##k, and #b#o9400582##k:
+
+#v4009854# #z4009854#  #b#c4009854#/10#k
+#v4009855# #z4009855#  #b#c4009855#/25#k
+#v4009856# #z4009856#  #b#c4009856#/15#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59029">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9400576##k, #b#o9400577##k, and #b#o9400581##k:
+
+#v4009857# #z4009857#  #b#c4009857#/30#k
+#v4009858# #z4009858#  #b#c4009858#/15#k
+#v4009859# #z4009859#  #b#c4009859#/10#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59030">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o9400402##k, #b#o9600012##k, and #b#o9600013##k:
+
+#v4009860# #z4009860#  #b#c4009860#/15#k
+#v4009861# #z4009861#  #b#c4009861#/20#k
+#v4009862# #z4009862#  #b#c4009862#/10#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59031">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8140702##k, #b#o8190002##k, and #b#o8150300##k:
+
+#v4009863# #z4009863#  #b#c4009863#/25#k
+#v4009864# #z4009864#  #b#c4009864#/25#k
+#v4009865# #z4009865#  #b#c4009865#/15#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59032">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8200000##k, #b#o8140111##k, and #b#o8150302##k:
+
+#v4009866# #z4009866#  #b#c4009866#/10#k
+#v4009867# #z4009867#  #b#c4009867#/25#k
+#v4009868# #z4009868#  #b#c4009868#/15#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59033">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8150200##k, #b#o8140103##k, and #b#o8140001##k:
+
+#v4009869# #z4009869#  #b#c4009869#/25#k
+#v4009870# #z4009870#  #b#c4009870#/15#k
+#v4009871# #z4009871#  #b#c4009871#/10#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59034">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8140102##k, #b#o7130002##k, and #b#o8140002##k:
+
+#v4009872# #z4009872#  #b#c4009872#/25#k
+#v4009873# #z4009873#  #b#c4009873#/25#k
+#v4009874# #z4009874#  #b#c4009874#/10#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59035">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o7130003##k, #b#o7130501##k, and #b#o7130004##k:
+
+#v4009875# #z4009875#  #b#c4009875#/5#k
+#v4009876# #z4009876#  #b#c4009876#/25#k
+#v4009877# #z4009877#  #b#c4009877#/20#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59036">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o8141000##k, #b#o8140600##k, and #b#o8142000##k:
+
+#v4009878# #z4009878#  #b#c4009878#/30#k
+#v4009879# #z4009879#  #b#c4009879#/1#k
+#v4009880# #z4009880#  #b#c4009880#/30#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59037">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o6230100##k, #b#o7130103##k, and #b#o6230602##k:
+
+#v4009881# #z4009881#  #b#c4009881#/20#k
+#v4009882# #z4009882#  #b#c4009882#/5#k
+#v4009883# #z4009883#  #b#c4009883#/10#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59038">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o7130000##k, #b#o8150100##k, and #b#o7130200##k:
+
+#v4009884# #z4009884#  #b#c4009884#/25#k
+#v4009885# #z4009885#  #b#c4009885#/15#k
+#v4009886# #z4009886#  #b#c4009886#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59039">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #b#o6110301##k, #b#o6130207##k, and #b#o6130204##k:
+
+#v4009887# #z4009887#  #b#c4009887#/50#k
+#v4009888# #z4009888#  #b#c4009888#/1#k
+#v4009889# #z4009889#  #b#c4009889#/15#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

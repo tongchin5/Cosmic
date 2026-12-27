@@ -55,4 +55,8 @@
         <sqlFile path="db/data/162-nx-card-drops.sql"/>
     </changeSet>
 
+    <changeSet id="163" author="custom">
+        <sqlFile path="db/data/163-elixir-of-life-drops.sql"/>
+    </changeSet>
+
 </databaseChangeLog>

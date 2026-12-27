@@ -9181,4 +9181,12 @@ When consumed, it permanently increases MaxHP by 200."/>
 When consumed, it permanently increases MaxHP by 50."/>
     <string name="name" value="Mar&apos;s Chalice"/>
   </imgdir>
+  <imgdir name="2002035">
+    <string name="desc" value="A strange, shimmering elixir brewed by Reuel. [Gives +10 MaxHP.]"/>
+    <string name="name" value="Tonic of Creation"/>
+  </imgdir>
+  <imgdir name="2002036">
+    <string name="name" value="Chaos Elixir"/>
+    <string name="desc" value="An elixir as black as the night, brewed by Reuel. It emanates a dark energy. [Gives +20 MaxHP.]"/>
+  </imgdir>
 </imgdir>

@@ -36676,4 +36676,10 @@
     <string name="n1" value="This is just a gosh darn good place to be. But I say that about most places!"/>
     <string name="name" value="Nobuo"/>
   </imgdir>
+  <imgdir name="9999807">
+    <string name="n0" value="I&apos;ve almost got it... I&apos;m certain. If I can only get these ingredients..."/>
+    <string name="n1" value="The philosopher&apos;s stone... it exists! Eternal life is almost within our grasp."/>
+    <string name="name" value="Reuel"/>
+    <string name="func" value="Alchemist of Life"/>
+  </imgdir>
 </imgdir>

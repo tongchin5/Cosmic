@@ -53,6 +53,9 @@ public class QuestScriptManager extends AbstractScriptManager {
         if (engine == null && GameConstants.isMedalQuest(questid)) {
             engine = getInvocableScriptEngine("quest/medalQuest.js", c);   // start generic medal quest
         }
+        if (engine == null && questid >= 59010 && questid <= 59039) {
+            engine = getInvocableScriptEngine("quest/elixirOfLife.js", c); // MapleRoyals Reuel quests
+        }
 
         return engine;
     }

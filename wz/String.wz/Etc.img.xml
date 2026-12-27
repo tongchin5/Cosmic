@@ -9439,5 +9439,365 @@
       <string name="desc" value="Mar the Fairy&apos;s enchanted chalice. When filled with truly pure, magic water, it is said that drinking from it will restore one&apos;s youth and vitality."/>
       <string name="name" value="Empty Chalice"/>
     </imgdir>
+    <imgdir name="4009800">
+      <string name="desc" value="Ripped from the Green Mushroom. Do not seem safe to eat."/>
+      <string name="name" value="Proto Spores"/>
+    </imgdir>
+    <imgdir name="4009801">
+      <string name="desc" value="Noone quite knows what these crystals do. They grow on the back of Blue Wyverns."/>
+      <string name="name" value="Eternium Crystal"/>
+    </imgdir>
+    <imgdir name="4009802">
+      <string name="name" value="Dark Cornian Tail"/>
+      <string name="desc" value="A tail cut off from a Dark Cornian. It&apos;s cold, scaly, and heavy."/>
+    </imgdir>
+    <imgdir name="4009803">
+      <string name="name" value="Leeching Slug"/>
+      <string name="desc" value="A blood-thirsty slug dropped by Glutton Ghoul. Don&apos;t put it on your skin."/>
+    </imgdir>
+    <imgdir name="4009804">
+      <string name="name" value="Ancient Amber"/>
+      <string name="desc" value="An amber stone with a bug trapped inside. It&apos;s probably ancient."/>
+    </imgdir>
+    <imgdir name="4009805">
+      <string name="name" value="Typhon Egg"/>
+      <string name="desc" value="An giant egg snatched from a Typhon nest."/>
+    </imgdir>
+    <imgdir name="4009806">
+      <string name="name" value="Harvester Seed"/>
+      <string name="desc" value="A seed which, when planted, grows into a sentient plant."/>
+    </imgdir>
+    <imgdir name="4009807">
+      <string name="name" value="Razor Vine"/>
+      <string name="desc" value="Incredibly toxic vines. Don&apos;t touch the thorns!"/>
+    </imgdir>
+    <imgdir name="4009808">
+      <string name="name" value="Slygie Meat"/>
+      <string name="desc" value="A slab of meat from Slygie. It smells terrible."/>
+    </imgdir>
+    <imgdir name="4009809">
+      <string name="name" value="Squid Tentacle"/>
+      <string name="desc" value="A tentacle taken from Squid. It&apos;s wobbly and slimy."/>
+    </imgdir>
+    <imgdir name="4009810">
+      <string name="name" value="Thanatos&apos; Horn"/>
+      <string name="desc" value="A horn taken from Thanatos&apos; head. It emanates a dark energy."/>
+    </imgdir>
+    <imgdir name="4009811">
+      <string name="name" value="Flyeye"/>
+      <string name="desc" value="The eye of a Flyeye. Yuck!"/>
+    </imgdir>
+    <imgdir name="4009812">
+      <string name="name" value="Gold Plated Pearl"/>
+      <string name="desc" value="A round pearl, with a thin coat of gold."/>
+    </imgdir>
+    <imgdir name="4009813">
+      <string name="name" value="Rose of Death and Decay"/>
+      <string name="desc" value="A magical rose representing death itself."/>
+    </imgdir>
+    <imgdir name="4009814">
+      <string name="name" value="Heart of Nature"/>
+      <string name="desc" value="A strangely shaped heart made of wood."/>
+    </imgdir>
+    <imgdir name="4009815">
+      <string name="name" value="Tid Dandelion"/>
+      <string name="desc" value="A flower containing trace amounts of the power of time."/>
+    </imgdir>
+    <imgdir name="4009816">
+      <string name="name" value="Divine Clover"/>
+      <string name="desc" value="A clover said to be collected by divine beings. Sometimes Birk eats this, unknowingly."/>
+    </imgdir>
+    <imgdir name="4009817">
+      <string name="name" value="Mysterious Jar"/>
+      <string name="desc" value="A very heavy jar with unknown contents. Whatever is inside, seems to be jelly-like."/>
+    </imgdir>
+    <imgdir name="4009818">
+      <string name="desc" value="A giant, glistening leaf. When held, one can sense its strange aura."/>
+      <string name="name" value="Leaf of Instinct"/>
+    </imgdir>
+    <imgdir name="4009819">
+      <string name="desc" value="It&apos;s the gigantic jawbone taken from Skelegon. Gross."/>
+      <string name="name" value="Skelegon Jawbone"/>
+    </imgdir>
+    <imgdir name="4009820">
+      <string name="desc" value="A very rare dragon skull, which seems to contain a living soul, even when separated from its body."/>
+      <string name="name" value="Genesis Skull "/>
+    </imgdir>
+    <imgdir name="4009821">
+      <string name="desc" value="A glowing container which contains a forsaken soul. It is trapped forever, never being put to rest."/>
+      <string name="name" value="Forsaken Soul"/>
+    </imgdir>
+    <imgdir name="4009822">
+      <string name="desc" value="A sack containing a strange substance known as ectoplasm. Its properties are unknown."/>
+      <string name="name" value="Ectoplasm"/>
+    </imgdir>
+    <imgdir name="4009823">
+      <string name="desc" value="A special leash which traps the bearer in a state outside of the normal flow of time."/>
+      <string name="name" value="Temporal Leash"/>
+    </imgdir>
+    <imgdir name="4009824">
+      <string name="desc" value="It&apos;s the horn taken from a Birk. It&apos;s very heavy."/>
+      <string name="name" value="Birk Horn"/>
+    </imgdir>
+    <imgdir name="4009825">
+      <string name="desc" value="The hoof from Black Kentaurus."/>
+      <string name="name" value="Black Kentaurus Hoof"/>
+    </imgdir>
+    <imgdir name="4009826">
+      <string name="desc" value="A broken off horn from the giant dragon, Brexton."/>
+      <string name="name" value="Brexton Horn"/>
+    </imgdir>
+    <imgdir name="4009827">
+      <string name="desc" value="A thick slab of scaly skin, cut from a Dragon Turtle."/>
+      <string name="name" value="Dragon Turtle Scales"/>
+    </imgdir>
+    <imgdir name="4009828">
+      <string name="desc" value="A gnarled tooth extracted from the mouth of Hobi."/>
+      <string name="name" value="Hobi Tooth"/>
+    </imgdir>
+    <imgdir name="4009829">
+      <string name="desc" value="One of the wooden horns growing on Rash."/>
+      <string name="name" value="Rash Twig"/>
+    </imgdir>
+    <imgdir name="4009830">
+      <string name="name" value="Snake Meat"/>
+      <string name="desc" value="A rare flesh poached from the mighty Pythons of Thailand."/>
+    </imgdir>
+    <imgdir name="4009831">
+      <string name="desc" value="A mysterious burning entity left behind by the Bains."/>
+      <string name="name" value="Essence of Rage"/>
+    </imgdir>
+    <imgdir name="4009832">
+      <string name="desc" value="A flammable purple oil used by Ninto."/>
+      <string name="name" value="Purple Lifeblood"/>
+    </imgdir>
+    <imgdir name="4009833">
+      <string name="desc" value="A shiny heirloom taken from a wealthy family in Lushan Town."/>
+      <string name="name" value="Stolen Locket"/>
+    </imgdir>
+    <imgdir name="4009834">
+      <string name="desc" value="A potent cologne mixed with poison. Used by Male Burglars to escape from defeat."/>
+      <string name="name" value="Cologne"/>
+    </imgdir>
+    <imgdir name="4009835">
+      <string name="desc" value="A translucent sphere that shimmers with a bright red hue."/>
+      <string name="name" value="Red Slime Bubble"/>
+    </imgdir>
+    <imgdir name="4009836">
+      <string name="desc" value="An overgrown remnant left behind by Mossy Mushrooms."/>
+      <string name="name" value="Dead Moss"/>
+    </imgdir>
+    <imgdir name="4009837">
+      <string name="desc" value="A sprout believed to hold ancient powers harnessed by the beings of Ellin Forest."/>
+      <string name="name" value="Flower Bud"/>
+    </imgdir>
+    <imgdir name="4009838">
+      <string name="desc" value="A mud clump gathered from the floor of Ellin Forest. "/>
+      <string name="name" value="Mud Clump"/>
+    </imgdir>
+    <imgdir name="4009839">
+      <string name="desc" value="A preserved tail of a powerful and ancient boar that once roamed the lands of the Maple World."/>
+      <string name="name" value="Primitive Boar Tail"/>
+    </imgdir>
+    <imgdir name="4009840">
+      <string name="desc" value="A concoction of some sorts that has a beautiful fragrance."/>
+      <string name="name" value="Fairy Perfume"/>
+    </imgdir>
+    <imgdir name="4009841">
+      <string name="desc" value="A beautiful tulip picked from the forest floor."/>
+      <string name="name" value="Tulip"/>
+    </imgdir>
+    <imgdir name="4009842">
+      <string name="desc" value="This fur is surprisingly fluffy despite being exposed to such icy elements. "/>
+      <string name="name" value="Beast Fur"/>
+    </imgdir>
+    <imgdir name="4009843">
+      <string name="desc" value="A bottle of cold water from the darkest depths of the ocean."/>
+      <string name="name" value="Bottle of Frigid Water"/>
+    </imgdir>
+    <imgdir name="4009844">
+      <string name="desc" value="A tough and durable skin of the elusive Goby found deep inside Aqua Road."/>
+      <string name="name" value="Fish Skin"/>
+    </imgdir>
+    <imgdir name="4009845">
+      <string name="desc" value="A beautiful pink flower that grows around Fantasy Theme Park."/>
+      <string name="name" value="Aster"/>
+    </imgdir>
+    <imgdir name="4009846">
+      <string name="desc" value="A seed with magical properties known to be the very essence of creating life within the outskirts of Ulu City."/>
+      <string name="name" value="Giant Seed"/>
+    </imgdir>
+    <imgdir name="4009847">
+      <string name="desc" value="A tree log that Beserkie has grown quite fond of. "/>
+      <string name="name" value="Tree Log"/>
+    </imgdir>
+    <imgdir name="4009848">
+      <string name="desc" value="A sack filled to the brim with gold coins. Upon closer inspection, they seem to be of the chocolate variety."/>
+      <string name="name" value="Sack of &apos;Gold&apos; Coins"/>
+    </imgdir>
+    <imgdir name="4009849">
+      <string name="desc" value="A vial full of black liquid. Nobody really knows what this is, or what it&apos;s made of."/>
+      <string name="name" value="Mysterious Black Liquid"/>
+    </imgdir>
+    <imgdir name="4009850">
+      <string name="desc" value="A marble carried around by Mr. Anchor. It is said to contain the soul of a lost sailor."/>
+      <string name="name" value="Soul Marble"/>
+    </imgdir>
+    <imgdir name="4009851">
+      <string name="desc" value="These sticks are bound by an entity reluctant to give them back. They contain materials coveted by the monks of Lushan Town and highly sought after."/>
+      <string name="name" value="Incense Sticks"/>
+    </imgdir>
+    <imgdir name="4009852">
+      <string name="desc" value="Useful study notes from an Extra D."/>
+      <string name="name" value="Study Notes"/>
+    </imgdir>
+    <imgdir name="4009853">
+      <string name="desc" value="A feather plucked from a Giant Eagle."/>
+      <string name="name" value="Eagle Tailfeather"/>
+    </imgdir>
+    <imgdir name="4009854">
+      <string name="desc" value="These bones are said to contain ancient magic, these very hands have mastered the skill of long forgotten techniques that used to be passed down for generations."/>
+      <string name="name" value="Elderwraith Hand"/>
+    </imgdir>
+    <imgdir name="4009855">
+      <string name="desc" value="A fang that&apos;s been ripped off a Nightshadow&apos;s mask. It denotes a glorious victory over an elite warrior of the Corrupt Army."/>
+      <string name="name" value="Nightshadow Fang"/>
+    </imgdir>
+    <imgdir name="4009856">
+      <string name="desc" value="The soul dust obtained from a Crimson Guardian. The very essence of these ancient defenders are contained within."/>
+      <string name="name" value="Red Soul Dust"/>
+    </imgdir>
+    <imgdir name="4009857">
+      <string name="desc" value="An ancient scroll carried by a Windraider. It&apos;s said to be as old as the wind itself."/>
+      <string name="name" value="Wind Scroll"/>
+    </imgdir>
+    <imgdir name="4009858">
+      <string name="desc" value="A flame wielded by a Firebrand."/>
+      <string name="name" value="Mystical Fire"/>
+    </imgdir>
+    <imgdir name="4009859">
+      <string name="desc" value="A tome holding secrets known only to the Stormcasters."/>
+      <string name="name" value="Ancient Tome"/>
+    </imgdir>
+    <imgdir name="4009860">
+      <string name="desc" value="A piece of cloth used to cover Jonin&apos;s face."/>
+      <string name="name" value="Dirty Cloth"/>
+    </imgdir>
+    <imgdir name="4009861">
+      <string name="desc" value="A honey-filled pot that&apos;s over 200 years old."/>
+      <string name="name" value="Ancient Honey"/>
+    </imgdir>
+    <imgdir name="4009862">
+      <string name="desc" value="A beautiful bunch of pretty blue flowers."/>
+      <string name="name" value="Harvestbells"/>
+    </imgdir>
+    <imgdir name="4009863">
+      <string name="desc" value="A leafy pouch Rexton keeps nearby to store herbs and medicine."/>
+      <string name="name" value="Leafy Pouch"/>
+    </imgdir>
+    <imgdir name="4009864">
+      <string name="desc" value="A bundle of grass gathered by Nest Golem."/>
+      <string name="name" value="Bundle of Grass"/>
+    </imgdir>
+    <imgdir name="4009865">
+      <string name="desc" value="A warm fire that fuels the Red Wyvern&apos;s rage."/>
+      <string name="name" value="Wyvern Flame"/>
+    </imgdir>
+    <imgdir name="4009866">
+      <string name="desc" value="This sand has been around for eons. As old as the stars in the sky."/>
+      <string name="name" value="Mysterious Sand"/>
+    </imgdir>
+    <imgdir name="4009867">
+      <string name="desc" value="A bunch of red grapes that grow around the outskirts of Leafre forest. "/>
+      <string name="name" value="Red Grapes"/>
+    </imgdir>
+    <imgdir name="4009868">
+      <string name="desc" value="The corrupted soul of a Dark Wyvern. An evil energy can be felt when holding it."/>
+      <string name="name" value="Wyvern Soul"/>
+    </imgdir>
+    <imgdir name="4009869">
+      <string name="desc" value="A horn taken from the humanoid creatures of the Dragon Forest."/>
+      <string name="name" value="Cornian&apos;s Horn"/>
+    </imgdir>
+    <imgdir name="4009870">
+      <string name="desc" value="The crystallized essense of frost itself. It&apos;s said that the Blue Kentaurus draws its glacial power from here. "/>
+      <string name="name" value="Frost Crystal"/>
+    </imgdir>
+    <imgdir name="4009871">
+      <string name="desc" value="A delicate handful of feathers gathered from a Harp. It smells like fresh rain."/>
+      <string name="name" value="Sacred Feathers"/>
+    </imgdir>
+    <imgdir name="4009872">
+      <string name="desc" value="A handful of redcurrants the Red kentaurus had gathered earlier. "/>
+      <string name="name" value="Redcurrants"/>
+    </imgdir>
+    <imgdir name="4009873">
+      <string name="desc" value="Tangerines collected by Beetle. A tasty fruit native to Leafre."/>
+      <string name="name" value="Tangerines"/>
+    </imgdir>
+    <imgdir name="4009874">
+      <string name="desc" value="An angelic feather plucked from the tail of a Blood Harp. It&apos;s said to have tremendous healing powers."/>
+      <string name="name" value="Blood Tailfeather"/>
+    </imgdir>
+    <imgdir name="4009875">
+      <string name="desc" value="An exquisite looking fruit that grows on the outskirts of Leafre."/>
+      <string name="name" value="Golden Apple"/>
+    </imgdir>
+    <imgdir name="4009876">
+      <string name="desc" value="A little bug that hitched a ride on a Dark Rash. "/>
+      <string name="name" value="Small Bug"/>
+    </imgdir>
+    <imgdir name="4009877">
+      <string name="desc" value="Dew collected in the early hours of the morning around Leafre by Hankie."/>
+      <string name="name" value="Morning Dew"/>
+    </imgdir>
+    <imgdir name="4009878">
+      <string name="desc" value="A residue that lingers behind after a Spiking Viking has been destroyed. It has a slightly grisly appearance."/>
+      <string name="name" value="Ghastly Residue"/>
+    </imgdir>
+    <imgdir name="4009879">
+      <string name="desc" value="A gemstone long lost to the sea many years ago."/>
+      <string name="name" value="Heart of the Ocean"/>
+    </imgdir>
+    <imgdir name="4009880">
+      <string name="desc" value="A liquid that has been lost in time. It looks like it contains some otherworldly properties that doesn&apos;t appear to make sense in our timeline."/>
+      <string name="name" value="Time Lost Liquid"/>
+    </imgdir>
+    <imgdir name="4009881">
+      <string name="desc" value="The blood of a Wild Kargo found deep in the Sleepywood Dungeon. It is highly desired by the local shamans for rituals of vitality."/>
+      <string name="name" value="Kargo Blood"/>
+    </imgdir>
+    <imgdir name="4009882">
+      <string name="desc" value="Noxious fumes emanate from this tiny little crystal. I better get this to Reuel before I pass out from the stench."/>
+      <string name="name" value="Crystalized Poison"/>
+    </imgdir>
+    <imgdir name="4009883">
+      <string name="desc" value="A small remnant of life left behind from a long time ago."/>
+      <string name="name" value="Life Force"/>
+    </imgdir>
+    <imgdir name="4009884">
+      <string name="desc" value="A charming little purple flower that grows deep within the clouds around Orbis."/>
+      <string name="name" value="Lilac"/>
+    </imgdir>
+    <imgdir name="4009885">
+      <string name="desc" value="Gathered from the top of the ocean. It is not known why it is found deep in the ocean."/>
+      <string name="name" value="Sea Foam"/>
+    </imgdir>
+    <imgdir name="4009886">
+      <string name="desc" value="The heart of a werewolf found deep within El Nath. Terrifying creatures, but their heart is said to contain an unusual magical property sought after by other alchemists."/>
+      <string name="name" value="Werewolf Heart"/>
+    </imgdir>
+    <imgdir name="4009887">
+      <string name="desc" value="Nobody really knows what kind of liquid this is."/>
+      <string name="name" value="Curious Liquid"/>
+    </imgdir>
+    <imgdir name="4009888">
+      <string name="desc" value="A rare golden peach harvested and kept by the Peach Monkeys."/>
+      <string name="name" value="Golden Peach"/>
+    </imgdir>
+    <imgdir name="4009889">
+      <string name="desc" value="A rare alligator skin with incredible durability."/>
+      <string name="name" value="Alligator Skin"/>
+    </imgdir>
   </imgdir>
 </imgdir>
