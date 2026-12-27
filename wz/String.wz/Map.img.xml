@@ -6710,6 +6710,34 @@
       <string name="streetName" value="Unique Road"/>
       <string name="mapName" value="Treasure Storage Exit"/>
     </imgdir>
+    <imgdir name="300010410">
+      <string name="streetName" value="Ellin Forest"/>
+      <string name="mapName" value="Rocky Mountain Cave"/>
+    </imgdir>
+    <imgdir name="300010420">
+      <string name="streetName" value="Ellin Forest"/>
+      <string name="mapName" value="Deep Inside the Cave"/>
+    </imgdir>
+    <imgdir name="300020210">
+      <string name="streetName" value="Ellin Forest"/>
+      <string name="mapName" value="Mossy Tree Mushroom Forest"/>
+    </imgdir>
+    <imgdir name="300030200">
+      <string name="streetName" value="Ellin Forest"/>
+      <string name="mapName" value="Fairy Forest 1"/>
+    </imgdir>
+    <imgdir name="300030300">
+      <string name="streetName" value="Ellin Forest"/>
+      <string name="mapName" value="Fairy Forest 2"/>
+    </imgdir>
+    <imgdir name="300030400">
+      <string name="mapName" value="Fairy Forest 3"/>
+      <string name="streetName" value="Ellin Forest"/>
+    </imgdir>
+    <imgdir name="300030500">
+      <string name="mapName" value="Queen&apos;s Hiding Place"/>
+      <string name="streetName" value="Ellin Forest"/>
+    </imgdir>
   </imgdir>
   <imgdir name="weddingGL">
     <imgdir name="670000100">

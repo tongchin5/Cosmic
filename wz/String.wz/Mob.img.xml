@@ -4833,4 +4833,10 @@
   <imgdir name="9420526">
     <string name="name" value="Broken Wires"/>
   </imgdir>
+  <imgdir name="5250005">
+    <string name="name" value="Ancient Fairy"/>
+  </imgdir>
+  <imgdir name="5250006">
+    <string name="name" value="Shining Fairy"/>
+  </imgdir>
 </imgdir>

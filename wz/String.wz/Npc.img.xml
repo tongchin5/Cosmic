@@ -36422,4 +36422,10 @@
     <string name="n0" value="I&apos;m the leader of an Ulu patrol squad. Join us! Help us defeat all the monsters in Ulu City!"/>
     <string name="n1" value="Great work defeating the Dukus. But it seems like there&apos;s something else going on...  "/>
   </imgdir>
+  <imgdir name="2133005">
+    <string name="name" value="Cave Entrance"/>
+  </imgdir>
+  <imgdir name="2133006">
+    <string name="name" value="Ephenia&apos;s Hiding Place"/>
+  </imgdir>
 </imgdir>
