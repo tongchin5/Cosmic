@@ -10,7 +10,7 @@ var choice;
 function start() {
     status = 0;
     choice = -1;
-    cm.sendSimple("Where would you like to travel?\r\n#L0#Ulu City\r\n#L1#Eastern China (Lushan Town)\r\n#L2#Zipangu (Ninja Castle)\r\n#L3#Thailand (Floating Market)\r\n#L4#Shanghai Wai-Tan (China)#l");
+    cm.sendSimple("Where would you like to travel?\r\n#L0#Ulu City\r\n#L1#Eastern China (Lushan Town)\r\n#L2#Zipangu (Ninja Castle)\r\n#L3#Thailand (Floating Market)\r\n#L4#Shanghai Wai-Tan (China)\r\n#L5#Neo Tokyo (Kamuna)\r\n#L6#Lion King's Castle (Desolate Moor)#l");
 }
 
 function action(mode, type, selection) {
@@ -21,19 +21,27 @@ function action(mode, type, selection) {
     if (status == 0) {
         choice = selection;
         status++;
-        cm.sendYesNo(choice == 0 ? "Travel to the Ulu City entrance?" : (choice == 1 ? "Travel to Lushan Town in Eastern China?" : (choice == 2 ? "Travel to Zipangu's Ninja Castle?" : (choice == 3 ? "Travel to Thailand's Floating Market?" : "Travel to Shanghai Wai-Tan?"))));
+        var destinations = [
+            "the Ulu City entrance",
+            "Lushan Town in Eastern China",
+            "Zipangu's Ninja Castle",
+            "Thailand's Floating Market",
+            "Shanghai Wai-Tan",
+            "Neo Tokyo's Kamuna",
+            "Lion King's Castle at Desolate Moor"
+        ];
+        cm.sendYesNo("Travel to " + destinations[choice] + "?");
     } else {
-        if (choice == 0) {
-            cm.warp(541020000, 0);
-        } else if (choice == 1) {
-            cm.warp(702000000, 0);
-        } else if (choice == 2) {
-            cm.warp(800040000, 0);
-        } else if (choice == 3) {
-            cm.warp(500000000, 0);
-        } else {
-            cm.warp(701000000, 0);
-        }
+        var maps = [
+            541020000,
+            702000000,
+            800040000,
+            500000000,
+            701000000,
+            802000100,
+            211060000
+        ];
+        cm.warp(maps[choice], 0);
         cm.dispose();
     }
 }
