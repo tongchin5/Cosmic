@@ -59,4 +59,8 @@
         <sqlFile path="db/data/163-elixir-of-life-drops.sql"/>
     </changeSet>
 
+    <changeSet id="164" author="custom">
+        <sqlFile path="db/data/164-ulu-city-quest-drops.sql"/>
+    </changeSet>
+
 </databaseChangeLog>

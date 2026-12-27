@@ -65536,4 +65536,218 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="4526">
+    <imgdir name="0">
+      <string name="0" value="I remember you. You&apos;re the brave adventurer who fought the monsters in the #bGhost Ship#k! Well, I hope you&apos;ve been training hard, because I have an even tougher task ahead... \n\r#bUlu City#k was once a bustling city. Perhaps a bit TOO bustling. You see, people wanted to expand, expand, expand. They tore down trees, left their supplies everywhere, paid nature absolutely no heed..."/>
+      <string name="1" value="And that ended up being their downfall. Their trash came to life, turning into monstrosities, and those monsters chased people out of their homes. Now, #bUlu City#k is in chaos. An old pal of mine, #b#p9270044##k, is the leader of an Ulu patrol squad. He asked me to keep an eye out for a brave adventurer to help him fight those monsters and get people their homes back."/>
+      <string name="2" value="So, you brave and charitable enough to head to #bUlu City#k and help those people out?"/>
+      <imgdir name="yes">
+        <string name="0" value="Great! You&apos;ll be the city&apos;s savior! But first, you have to prove that you can handle the task. I don&apos;t want to send you to your death. Hunt some monsters. That&apos;ll prove you&apos;re ready to see #b#p9270044##k."/>
+        <string name="1" value="Hunt #b50 #o9420515#s#k, #b50 #o9420514#s#k and #b30 #o9420518#s#k. They frequently appear in #bUlu City#k. Bring #b50 #t4000430#s#k, #b50 #t4000429#s#k and #b30 #t4000433#s#k to #b#p9270044##k. He&apos;ll likely reward you for clearing out some of those monsters."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hey, being the savior of an entire city isn&apos;t everyone&apos;s cup of tea. Some folks just can&apos;t handle the pressure. Come back when you&apos;re ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ah, back already! I knew you were up for the job."/>
+      <imgdir name="yes">
+        <string name="0" value="Take a moment to relax, then talk to me again. I will tell you where to go. "/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Tired? Heh, maybe you don&apos;t have what it takes to be a savior after all. Go hunt the rest of the monsters and collect the required items."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Tired? Heh, maybe you don&apos;t have what it takes to be a savior after all. Go hunt the rest of the monsters and collect the required items."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4527">
+    <imgdir name="1">
+      <string name="0" value="You took control of the entire area by yourself? Excellent! Excellent!"/>
+      <imgdir name="yes">
+        <string name="0" value="Now, we press onwards! You&apos;re about to come face to face to some vicious monsters, so take a short break and talk to me when you&apos;re ready."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="It appears you haven&apos;t yet finished your mission. Go hunt the rest of the monsters and retrieve the items I requested."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="It appears you haven&apos;t yet finished your mission. Go hunt the rest of the monsters and retrieve the items I requested."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Unfortunately, I cannot let you relax for long. Defeated monsters come back to life if you leave them for too long. Garbage is surprisingly resilient... But I&apos;m happy my old friend #b#p9270030##k found you to help me recover #bUlu City#k. "/>
+      <string name="1" value="Now, the next monsters you&apos;ll have to face are twice as strong..."/>
+      <imgdir name="yes">
+        <string name="0" value="I&apos;m too busy defending the little ground we have to venture out and hunt monsters, so I&apos;ll need you to do it for me. Hunt #b100 #o9420517#s#k and #b100 #o9420516#s#k and bring me #b100 #t4000432#s#k and #b100 #t4000431#s#k. "/>
+        <string name="1" value="Don&apos;t let those #b#o9420516#s#k catch you off guard, either. Those little buggers like to ambush from underground."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="It&apos;s a shame you&apos;re stopping now. Just when I thought we were finally making some progress. Maybe I should just give up Ulu City for lost..."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4528">
+    <imgdir name="0">
+      <string name="0" value="I found out why those monsters are twice as strong... Turns out, some monsters are sapping energy straight from \n#bUlu City&apos;s#k power reserves and channeling them to other monsters, doubling their strength!"/>
+      <string name="1" value="Time to put an end to that. It&apos;d be strategically wise to take out the monsters transferring the energy first. Once they&apos;re gone, the other monsters will be too weak to be much of a threat."/>
+      <imgdir name="yes">
+        <string name="0" value="So that&apos;s the plan. Hunt #b100 #o9420519#s#k and collect \n#b100 #t4000434#s#k, which is what they&apos;re using to perform the energy transfers."/>
+        <string name="1" value="When you&apos;re done, I&apos;ll give you a tool to help you locate \n#b#o9420520##k, the ultimate evil in Ulu City. Quickly, now!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Eh, I don&apos;t blame you for being too tired to fight on... I&apos;ve been doing this for a while now myself."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Excellent work wiping out those #b#o9420519#s#k. This gives us a huge advantage!"/>
+      <imgdir name="yes">
+        <string name="0" value="But there&apos;s something else going on in a hidden area of \n#bUlu City#k. Every ounce of my military training screams that it&apos;s something...dangerous. I sent a squad to investigate. Come find me in a little bit and I&apos;ll tell you what they discover."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="You haven&apos;t defeated all monsters I asked you to."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="I know, I know. I&apos;m asking the impossible. But if you can&apos;t do it, no one can. So hunt down the rest of the monsters and bring back the items I need. I have faith in you."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4530">
+    <imgdir name="0">
+      <string name="0" value="#b#o9420520##k, the ultimate evil of Ulu City, was brought here by Capt. Latanica from the Seven Seas to threaten all of Singapore. Even YOU, brave as you are, may have trouble against #b#o9420520##k... Plus, you must have defeated Capt. Latanica at least once in the past to progress to the ultimate danger ahead. You ready?"/>
+      <string name="1" value="Make sure you have all the necessary tools to find #b#o9420520##k, including the #bMallet#k and the #bSoul Lantern#k. Without them, you&apos;ll never find #b#o9420520##k."/>
+      <imgdir name="yes">
+        <string name="0" value="This is it. You have the tools to awaken #b#o9420520##k, but even I don&apos;t know how to use them... Trust your instincts. I&apos;m sure you&apos;ll figure it out. Oh, and keep an eye out for the little monsters that #b#o9420520##k may summon to attack you."/>
+        <string name="1" value="Now, only a wise adventurer can find the hidden entrance to get to #b#o9420520##k. Keep an eye out for a hidden entrance, which should appear when you get close."/>
+        <string name="2" value="It will be a tough journey. You&apos;ll have to pass through the most dangerous part of the city right before you encounter #b#o9420520##k. Good luck!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Giving up after you&apos;ve come this far? Well, talk to #b#p9270030##k when you&apos;re ready to save Ulu City."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="There&apos;s not a moment to waste! #b#o9420520##k could destroy not just Ulu City, but all of Singapore! You must stop that from happening!"/>
+      <imgdir name="yes">
+        <string name="0" value="You did it! You saved Ulu City! I must go and tell everyone of your great deeds! You are truly our savior. Perhaps we should re-name our city after you!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Well, you&apos;ll never find #b#o9420520##k without the Mallet. I&apos;ll have it ready for you when you&apos;re done hunting."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4535">
+    <imgdir name="0">
+      <string name="0" value="I remember you. You&apos;re the brave adventurer who fought the monsters in the #bGhost Ship#k! Well, I hope you&apos;ve been training hard, because I have an even tougher task ahead... \n\r#bUlu City#k was once a bustling city. Perhaps a bit TOO bustling. You see, people wanted to expand, expand, expand. They tore down trees, left their supplies everywhere, paid nature absolutely no heed..."/>
+      <string name="1" value="And that ended up being their downfall. Their trash came to life, turning into monstrosities, and those monsters chased people out of their homes. Now, #bUlu City#k is in chaos. An old pal of mine, #b#p9270044##k, is the leader of an Ulu patrol squad. He asked me to keep an eye out for a brave adventurer to help him fight those monsters and get people their homes back."/>
+      <string name="2" value="So, you brave and charitable enough to head to #bUlu City#k and help those people out?"/>
+      <imgdir name="yes">
+        <string name="0" value="Great! You&apos;ll be the city&apos;s savior! But first, you have to prove that you can handle the task. I don&apos;t want to send you to your death. Hunt some monsters. That&apos;ll prove you&apos;re ready to see #b#p9270044##k."/>
+        <string name="1" value="Hunt #b50 #o9420515#s#k, #b50 #o9420514#s#k and #b30 #o9420518#s#k. They frequently appear in #bUlu City#k. Bring #b50 #t4000430#s#k, #b50 #t4000429#s#k and #b30 #t4000433#s#k to #b#p9270044##k. He&apos;ll likely reward you for clearing out some of those monsters."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hey, being the savior of an entire city isn&apos;t everyone&apos;s cup of tea. Some folks just can&apos;t handle the pressure. Come back when you&apos;re ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ah, back already! I knew you were up for the job."/>
+      <imgdir name="yes">
+        <string name="0" value="Take a moment to relax, then talk to me again. I will tell you where to go. "/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Tired? Heh, maybe you don&apos;t have what it takes to be a savior after all. Go hunt the rest of the monsters and collect the required items."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Tired? Heh, maybe you don&apos;t have what it takes to be a savior after all. Go hunt the rest of the monsters and collect the required items."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4536">
+    <imgdir name="0">
+      <string name="0" value="Unfortunately, I cannot let you relax for long. Defeated monsters come back to life if you leave them for too long. Garbage is surprisingly resilient... But I&apos;m happy my old friend #b#p9270030##k found you to help me recover #bUlu City#k. "/>
+      <string name="1" value="Now, the next monsters you&apos;ll have to face are twice as strong..."/>
+      <imgdir name="yes">
+        <string name="0" value="I&apos;m too busy defending the little ground we have to venture out and hunt monsters, so I&apos;ll need you to do it for me. Hunt #b100 #o9420517#s#k and #b100 #o9420516#s#k and bring me #b100 #t4000432#s#k and #b100 #t4000431#s#k. "/>
+        <string name="1" value="Don&apos;t let those #b#o9420516#s#k catch you off guard, either. Those little buggers like to ambush from underground."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="It&apos;s a shame you&apos;re stopping now. Just when I thought we were finally making some progress. Maybe I should just give up Ulu City for lost..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You took control of the entire area by yourself? Excellent! Excellent!"/>
+      <imgdir name="yes">
+        <string name="0" value="Now, we press onwards! You&apos;re about to come face to face to some vicious monsters, so take a short break and talk to me when you&apos;re ready."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="It appears you haven&apos;t yet finished your mission. Go hunt the rest of the monsters and retrieve the items I requested."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="It appears you haven&apos;t yet finished your mission. Go hunt the rest of the monsters and retrieve the items I requested."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4537">
+    <imgdir name="0">
+      <string name="0" value="I found out why those monsters are twice as strong... Turns out, some monsters are sapping energy straight from \n#bUlu City&apos;s#k power reserves and channeling them to other monsters, doubling their strength!"/>
+      <string name="1" value="Time to put an end to that. It&apos;d be strategically wise to take out the monsters transferring the energy first. Once they&apos;re gone, the other monsters will be too weak to be much of a threat."/>
+      <imgdir name="yes">
+        <string name="0" value="So that&apos;s the plan. Hunt #b100 #o9420519#s#k and collect \n#b100 #t4000434#s#k, which is what they&apos;re using to perform the energy transfers."/>
+        <string name="1" value="When you&apos;re done, I&apos;ll give you a tool to help you locate \n#b#o9420520##k, the ultimate evil in Ulu City. Quickly, now!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Eh, I don&apos;t blame you for being too tired to fight on... I&apos;ve been doing this for a while now myself."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Excellent work wiping out those #b#o9420519#s#k. This gives us a huge advantage!"/>
+      <imgdir name="yes">
+        <string name="0" value="But there&apos;s something else going on in a hidden area of \n#bUlu City#k. Every ounce of my military training screams that it&apos;s something...dangerous. I sent a squad to investigate. Come find me in a little bit and I&apos;ll tell you what they discover."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="You haven&apos;t defeated all monsters I asked you to."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="I know, I know. I&apos;m asking the impossible. But if you can&apos;t do it, no one can. So hunt down the rest of the monsters and bring back the items I need. I have faith in you."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4538">
+    <imgdir name="0">
+      <string name="0" value="#b#o9420520##k, the ultimate evil of Ulu City, was brought here by Capt. Latanica from the Seven Seas to threaten all of Singapore. Even YOU, brave as you are, may have trouble against #b#o9420520##k... Plus, you must have defeated Capt. Latanica at least once in the past to progress to the ultimate danger ahead. You ready?"/>
+      <string name="1" value="Make sure you have all the necessary tools to find #b#o9420520##k, including the #bMallet#k and the #bSoul Lantern#k. Without them, you&apos;ll never find #b#o9420520##k."/>
+      <imgdir name="yes">
+        <string name="0" value="This is it. You have the tools to awaken #b#o9420520##k, but even I don&apos;t know how to use them... Trust your instincts. I&apos;m sure you&apos;ll figure it out. Oh, and keep an eye out for the little monsters that #b#o9420520##k may summon to attack you."/>
+        <string name="1" value="Now, only a wise adventurer can find the hidden entrance to get to #b#o9420520##k. Keep an eye out for a hidden entrance, which should appear when you get close."/>
+        <string name="2" value="It will be a tough journey. You&apos;ll have to pass through the most dangerous part of the city right before you encounter #b#o9420520##k. Good luck!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Giving up after you&apos;ve come this far? Well, talk to #b#p9270030##k when you&apos;re ready to save Ulu City."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="There&apos;s not a moment to waste! #b#o9420520##k could destroy not just Ulu City, but all of Singapore! You must stop that from happening!"/>
+      <imgdir name="yes">
+        <string name="0" value="You did it! You saved Ulu City! I must go and tell everyone of your great deeds! You are truly our savior. Perhaps we should re-name our city after you!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Well, you&apos;ll never find #b#o9420520##k without the Mallet. I&apos;ll have it ready for you when you&apos;re done hunting."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

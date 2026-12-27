@@ -9799,5 +9799,33 @@
       <string name="desc" value="A rare alligator skin with incredible durability."/>
       <string name="name" value="Alligator Skin"/>
     </imgdir>
+    <imgdir name="4000429">
+      <string name="name" value="Sweat Bead"/>
+      <string name="desc" value="A bead of sweat that contains enormous strength."/>
+    </imgdir>
+    <imgdir name="4000430">
+      <string name="name" value="Veetron Horn"/>
+      <string name="desc" value="Sharp horns removed from a Veetron."/>
+    </imgdir>
+    <imgdir name="4000431">
+      <string name="name" value="Slygie Tail"/>
+      <string name="desc" value="A tail removed from a Slygie."/>
+    </imgdir>
+    <imgdir name="4000432">
+      <string name="name" value="Moss Rock"/>
+      <string name="desc" value="A moss-covered granite rock from a Petrifighter."/>
+    </imgdir>
+    <imgdir name="4000433">
+      <string name="name" value="Oil Canister"/>
+      <string name="desc" value="An oil canister that holds gasoline."/>
+    </imgdir>
+    <imgdir name="4000434">
+      <string name="name" value="Rafflesia"/>
+      <string name="desc" value="A huge flower that emits an awful stench."/>
+    </imgdir>
+    <imgdir name="4031942">
+      <string name="name" value="Mallet"/>
+      <string name="desc" value="An important tool needed to awaken Krexel."/>
+    </imgdir>
   </imgdir>
 </imgdir>
