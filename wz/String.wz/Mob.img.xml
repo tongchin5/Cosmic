@@ -4992,4 +4992,55 @@
   <imgdir name="9400380">
     <string name="name" value="Electric Pulse - Weak 2"/>
   </imgdir>
+  <imgdir name="8210000">
+    <string name="name" value="Crocky the Gatekeeper"/>
+  </imgdir>
+  <imgdir name="8210001">
+    <string name="name" value="Reindeer"/>
+  </imgdir>
+  <imgdir name="8210002">
+    <string name="name" value="Blood Reindeer"/>
+  </imgdir>
+  <imgdir name="8210003">
+    <string name="name" value="Bearwolf"/>
+  </imgdir>
+  <imgdir name="8210004">
+    <string name="name" value="Grey Vulture"/>
+  </imgdir>
+  <imgdir name="8210005">
+    <string name="name" value="Castle Golem"/>
+  </imgdir>
+  <imgdir name="8210010">
+    <string name="name" value="Ani"/>
+  </imgdir>
+  <imgdir name="8210011">
+    <string name="name" value="Rani"/>
+  </imgdir>
+  <imgdir name="8210012">
+    <string name="name" value="Elder Ani"/>
+  </imgdir>
+  <imgdir name="8210014">
+    <string name="name" value="Elite Prison Guard Boar"/>
+  </imgdir>
+  <imgdir name="8210015">
+    <string name="name" value="Elite Prison Guard Rhino"/>
+  </imgdir>
+  <imgdir name="8211000">
+    <string name="name" value="Frozen Rose"/>
+  </imgdir>
+  <imgdir name="8211001">
+    <string name="name" value="Keymaster Rousseau"/>
+  </imgdir>
+  <imgdir name="8211002">
+    <string name="name" value="Garden Golem"/>
+  </imgdir>
+  <imgdir name="8211006">
+    <string name="name" value="Frozen Rose"/>
+  </imgdir>
+  <imgdir name="8211007">
+    <string name="name" value="Keymaster Rousseau"/>
+  </imgdir>
+  <imgdir name="8211008">
+    <string name="name" value="Garden Golem"/>
+  </imgdir>
 </imgdir>

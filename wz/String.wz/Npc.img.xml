@@ -36841,4 +36841,130 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="d0" value="……"/>
     <string name="d1" value="……"/>
   </imgdir>
+  <imgdir name="2161000">
+    <string name="name" value="Von Leon"/>
+    <string name="func" value="Lion King"/>
+    <string name="n0" value="...Must we speak? All that&apos;s left to do is fight..."/>
+    <string name="n1" value="Attack me! Bring it! Leave your words and logic behind you!"/>
+    <string name="d0" value="Words have no meaning. Only actions matter... This is what the years have taught me. "/>
+    <string name="d1" value="Words have no meaning. Only actions matter... This is what the years have taught me. "/>
+  </imgdir>
+  <imgdir name="2161001">
+    <string name="name" value="Ifia"/>
+    <string name="func" value="Queen"/>
+    <string name="d0" value="The flowers, butterflies, and people are all gone. All that remains is the burning flame... What&apos;s become of our beautiful castle?"/>
+    <string name="d1" value="He&apos;ll return to his old self. I know it. He really is a kind, gentle, warm-hearted king..."/>
+  </imgdir>
+  <imgdir name="2161002">
+    <string name="name" value="Luden"/>
+    <string name="func" value="Chief Knight"/>
+    <string name="n0" value="The changed king must be stopped. We must do whatever it takes..."/>
+    <string name="n1" value="We cannot stand aside and watch this meaningless sacrifice."/>
+    <string name="d0" value="The King who has offered his soul to the Black Mage... Are you ready to defeat him?"/>
+    <string name="d1" value="I once lifted my sword in the king&apos;s service, and now I lift the sword against him. The is the proof of my loyalty. In stopping the changed king, I am serving him."/>
+  </imgdir>
+  <imgdir name="2161003">
+    <string name="name" value="Jenn"/>
+    <string name="func" value="Locksmith"/>
+    <string name="n0" value="Ah, the creatures here...! I&apos;ve got to escape!"/>
+    <string name="n1" value="Who is the master of this castle? Why would he allow such things to happen?"/>
+    <string name="d0" value="I could never approach before, because of the cliff... But now I&apos;m at the castle. What&apos;s going on? Why is my brother here? Someone tell me!"/>
+    <string name="d1" value="I want to run away, but... Well, there&apos;s always my secret skill! Playing dead! Let me know if there is anything that I can do for you."/>
+  </imgdir>
+  <imgdir name="2161004">
+    <string name="name" value="Murt"/>
+    <string name="d0" value="Ahh... So cold... Can anybody hear me?"/>
+    <string name="d1" value="Ahh... How long will this cold, this pain persist...?"/>
+  </imgdir>
+  <imgdir name="2161005">
+    <string name="name" value="Guardian Statue"/>
+  </imgdir>
+  <imgdir name="2161006">
+    <string name="name" value="Luden"/>
+    <string name="func" value="Chief Knight"/>
+    <string name="d0" value="The King who has offered his soul to the Black Mage... Are you ready to defeat him?"/>
+    <string name="d1" value="I once lifted my sword in the king&apos;s service, and now I lift the sword against him. The is the proof of my loyalty. In stopping the changed king, I am serving him."/>
+    <string name="n0" value="The changed king must be stopped. We must do whatever it takes..."/>
+    <string name="n1" value="We cannot stand aside and watch this meaningless sacrifice."/>
+  </imgdir>
+  <imgdir name="2161011">
+    <string name="name" value="Gargoyle Guardian"/>
+  </imgdir>
+  <imgdir name="2162000">
+    <string name="name" value="Cecilia"/>
+    <string name="func" value="Gardener"/>
+    <string name="n0" value="This place used to be so beautiful..."/>
+    <string name="n1" value="I hope Ifia will find her smile again."/>
+    <string name="d0" value="This place used to be so beautiful... I hope Ifia will find her smile again."/>
+    <string name="d1" value="This place used to be so beautiful... I hope Ifia will find her smile again."/>
+  </imgdir>
+  <imgdir name="2162001">
+    <string name="name" value="Cecilia"/>
+  </imgdir>
+  <imgdir name="2162002">
+    <string name="name" value="Cecilia"/>
+  </imgdir>
+  <imgdir name="2162010">
+    <string name="name" value="GardenRose0"/>
+  </imgdir>
+  <imgdir name="2162011">
+    <string name="name" value="GardenRose1"/>
+  </imgdir>
+  <imgdir name="2162012">
+    <string name="name" value="GardenRose2"/>
+  </imgdir>
+  <imgdir name="2162013">
+    <string name="name" value="GardenRose3"/>
+  </imgdir>
+  <imgdir name="2162014">
+    <string name="name" value="GardenRose4"/>
+  </imgdir>
+  <imgdir name="2162020">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162021">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162022">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162023">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162024">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162025">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162026">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162030">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162031">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162032">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162033">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162034">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162035">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2162036">
+    <string name="name" value="Trapped Soul"/>
+  </imgdir>
+  <imgdir name="2182002">
+    <string name="name" value="Jean Pierre"/>
+    <string name="func" value="Former Traveling Merchant"/>
+    <string name="s0" value="If only I could lift a sword."/>
+    <string name="s1" value="Why am I cursed to remain here?!"/>
+  </imgdir>
 </imgdir>
