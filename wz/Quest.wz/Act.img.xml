@@ -56997,4 +56997,991 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="8725">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8726"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8726">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031391"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8727"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8727">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8728"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000068"/>
+          <int name="count" value="-15"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4000084"/>
+          <int name="count" value="-30"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4000085"/>
+          <int name="count" value="-30"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4000063"/>
+          <int name="count" value="-30"/>
+        </imgdir>
+      </imgdir>
+      <int name="exp" value="3800"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8728">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8729"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8729">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031392"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="5500"/>
+      <int name="pop" value="3"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031392"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8730">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8731"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8731">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8732"/>
+      <int name="exp" value="4200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8732">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031382"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="3500"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031382"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="1072275"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4031405"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8733">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="3000"/>
+      <int name="pop" value="1"/>
+      <int name="money" value="3000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000252"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4000253"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="2050000"/>
+          <int name="count" value="50"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="2050001"/>
+          <int name="count" value="50"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="2050002"/>
+          <int name="count" value="50"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="1"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="2050003"/>
+          <int name="count" value="50"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8734">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="3200"/>
+      <int name="money" value="3500"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="2050004"/>
+          <int name="count" value="20"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4000187"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8735">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="143000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="2022102"/>
+          <int name="count" value="10"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="1002554"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4000248"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8736">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8737"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8737">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031383"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8738"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031383"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8738">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="id" value="4031384"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8739"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031384"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8739">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="id" value="4031385"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8740"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031385"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8740">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="id" value="4031386"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8741"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031386"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8741">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="id" value="4031387"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="3500"/>
+      <int name="money" value="3000"/>
+      <int name="pop" value="3"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031387"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8742">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="5200"/>
+      <int name="money" value="5000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8743">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="36000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031388"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2000005"/>
+          <int name="count" value="20"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8744">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8745"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8745">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8765"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000033"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8747">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8748"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8748">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8749"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4020007"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4004002"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4020003"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4011004"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="4000061"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+      </imgdir>
+      <int name="exp" value="43000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8749">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="2"/>
+          <int name="gender" value="2"/>
+          <int name="id" value="4031390"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1032037"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4031390"/>
+          <int name="count" value="-2"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4131010"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="8"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4131011"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="4131012"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="8"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="4131013"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="id" value="4131000"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="id" value="4131001"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="id" value="4131002"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="8"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="id" value="4131003"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="id" value="4131004"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="6"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="id" value="4131005"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+        <imgdir name="12">
+          <int name="id" value="4131009"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="8"/>
+        </imgdir>
+        <imgdir name="13">
+          <int name="id" value="4131006"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="6"/>
+        </imgdir>
+        <imgdir name="14">
+          <int name="id" value="4131008"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+        <imgdir name="15">
+          <int name="id" value="4131007"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8750">
+    <imgdir name="1">
+      <int name="exp" value="30000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="2041004"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="9"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2041005"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="25"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="2041007"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="8"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="2041008"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="25"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="2041010"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="8"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="2041011"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="25"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="id" value="4000023"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="id" value="4000251"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="8751">
+    <imgdir name="1">
+      <int name="nextQuest" value="8752"/>
+      <int name="exp" value="225"/>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="8752">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031396"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8753"/>
+      <int name="exp" value="225"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8753">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031397"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8754"/>
+      <int name="exp" value="225"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8754">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031398"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8755"/>
+      <int name="exp" value="225"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8755">
+    <imgdir name="1">
+      <int name="money" value="3000"/>
+      <int name="pop" value="1"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031396"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4031398"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4031399"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4031397"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="2022103"/>
+          <int name="count" value="50"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031399"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8756">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8757"/>
+      <int name="exp" value="750"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8757">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8758"/>
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8758">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8759"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031403"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8759">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="8760"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000246"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4000250"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+      </imgdir>
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8760">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031404"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="4250"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031404"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2000006"/>
+          <int name="count" value="50"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8761">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1500"/>
+      <int name="money" value="500"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="2010004"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2010003"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="2010000"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4031400"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="4031401"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="4000136"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8762">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="5000"/>
+      <int name="money" value="2000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4003000"/>
+          <int name="count" value="-10"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8763">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="5000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000003"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4000018"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="1032003"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="1032009"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8764">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="10000"/>
+      <int name="pop" value="2"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4003001"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4000215"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4011000"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="25"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4011001"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="25"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="4021007"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="5"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="4021008"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="15"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="id" value="4011004"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="30"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8765">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031389"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="36000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="2043002"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2043102"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="2044102"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="2043202"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="2044002"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="2044202"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="id" value="2044302"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="id" value="2044402"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="id" value="2043702"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="id" value="2043802"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="id" value="2044502"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="id" value="2044602"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="12">
+          <int name="id" value="2043302"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="13">
+          <int name="id" value="2044702"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8782">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031396"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8783">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031397"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8784">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031398"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

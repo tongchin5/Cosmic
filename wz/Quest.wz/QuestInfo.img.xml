@@ -24350,4 +24350,305 @@ This might be tricky... But I might as well try!"/>
     <int name="area" value="48"/>
     <string name="name" value="Savior of Ulu City"/>
   </imgdir>
+  <imgdir name="8725">
+    <string name="name" value="Lisa&apos;s Sad Story"/>
+    <string name="parent" value="The Ugly&apos;s Quest for Beauty"/>
+    <string name="0" value="I heard Ponlaa of the Floating Market is concerned about something... maybe it&apos;s something I can do to help. I should drop by and check it out."/>
+    <string name="1" value="Ponlaa seemed very depressed with her less than stellar looks. She also seemed to have a burning desire to become beautiful. Maybe I can help her out in this. I need to go see Lisa in Orbis and acquire her renowned make-up kit for Ponlaa."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8726">
+    <string name="name" value="Lisa&apos;s Revenge"/>
+    <string name="parent" value="The Ugly&apos;s Quest for Beauty"/>
+    <string name="1" value="&quot;Did I say something wrong? All I did was mention a rumor that was surrounding Lisa, but she seemed furious beyond belief. It looks like it was a slanderous rumor, designed to tick her off. In any case, she seemed reluctant to give up her make-up kit. Instead, she wanted to exact a revenge on the person she deemed responsible for such rumors: Hughes. She gave me a fake blueprint, and wanted me to give it to Hughes so he can work on it, not knowing what&apos;s going to happen to him down the road. &quot;"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8727">
+    <string name="name" value="Lisa&apos;s Trickery"/>
+    <string name="parent" value="The Ugly&apos;s Quest for Beauty"/>
+    <string name="1" value="After receiving the fake blueprint, Hughes seemed ecstatic, of course unaware that it is indeed fake. It got to the point where I feel bad for Hughes. Well, anyway, I am here to screw Lisa and Hughes over, so I shall help Hughes gather up 30 Fire Sentinel Shellpieces, 30 Sentinel Shellpieces, 15 Fierry&apos;s Tentacles, and 30 Ice Sentinel Shellpieces as stated in the blueprint.\n\n#i4000085# #t4000085# #b#c4000085# / 30#k\n#i4000063# #t4000063# #b#c4000063# / 30#k\n\n#i4000068# #t4000068# #b#c4000068# / 15#k\n#i4000084# #t4000084# #b#c4000084# / 30#k"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8728">
+    <string name="name" value="Hughes&apos;s Colossal Mistake"/>
+    <string name="parent" value="The Ugly&apos;s Quest for Beauty"/>
+    <string name="1" value="As expected, Hughes&apos;s experiment failed, and his lab was destroyed as a result. Although it ruined his works, I did my job nonetheless. Now I got to get back to Lisa and tell her what happened."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8729">
+    <string name="name" value="Lisa&apos;s Make-up Kit"/>
+    <string name="parent" value="The Ugly&apos;s Quest for Beauty"/>
+    <string name="1" value="I went directly to Lisa to let her know of my successful mission on Hughes. She seemed utterly satisfied that I have done Hughes some harm. As promised, Lisa gave me the make-up kit that allowed her to &apos;keep her beauty intact.&apos; I better give this kit to Ponlaa soon. Anyway, I&apos;m glad I&apos;m not on Lisa&apos;s bad side. Otherwise, she&apos;ll exact a revenge on me, too..."/>
+    <string name="2" value="I finally gave Ponlaa the make-up kit she&apos;d been seeking. This turned out to be much more difficult than I first envisioned. At least she seemed to have found some confidence in herself."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8730">
+    <string name="name" value="Ponlaa&apos;s Party Dress &amp; Glass Shoes"/>
+    <string name="parent" value="The Ugly&apos;s Quest for Beauty ll"/>
+    <int name="order" value="1"/>
+    <string name="0" value="Ponlaa of the Floating Market seemed to be worried about something. I wonder what it is..."/>
+    <string name="1" value="Ponlaa seemed to be planning on attending the town festival, but she was still without a party dress. As a result, she asked me to visit Pooyai Lee, the chief of this town, and ask his wife, who is great at sewing, to make a party dress for her. Not only that, I&apos;ll also have to pick up the glass shoes that have been dropped into the Ligator swamps by an angel. I better gather them all up before it&apos;s too late."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8731">
+    <string name="name" value="Chief&apos;s Request"/>
+    <string name="parent" value="The Ugly&apos;s Quest for Beauty ll"/>
+    <int name="order" value="3"/>
+    <string name="1" value="I paid a visit to the chief of this town, Pooayi Lee, to ask his wife for help in sewing a party dress for Ponlaa. The chief, however, counter-proposed, asking me to eliminate 50 toads that have been a thorn to our town, while he convinces his wife. Sigh... nothing&apos;s free in this world."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8732">
+    <string name="name" value="The Party Dress &amp; the Glass Shoes are Ready"/>
+    <string name="parent" value="The Ugly&apos;s Quest for Beauty ll"/>
+    <int name="order" value="3"/>
+    <string name="1" value="Finally!!! I was able to get the perfect party dress for Ponlaa! All I need to get now are the glass shoes. Once I get the shoes, I&apos;ll have to give them all to Ponlaa before it&apos;s too late."/>
+    <string name="2" value="In the end, I was able to give Ponlaa the party dress and the glass shoes that she so desperately wanted. It wasn&apos;t easy, but here&apos;s hoping that all my work will enable her to gain enough confidence to live a happy life, regardless of her looks."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8733">
+    <string name="name" value="Sick Snake Needs Food I"/>
+    <int name="order" value="1"/>
+    <string name="0" value="Apaporn&apos;s pet snake is apparently ill. What can I do to help?"/>
+    <string name="1" value="I met Apaporn at the Floating Market, and she seemed devastated that her pet snake got sick. According to her, she believes the snake will get better if it eats a combination of 50 Chickens and 50 Eggs. I don&apos;t konw if that&apos;ll really cure the snake, but since she requested it, I&apos;ll have to gather up some chickens and eggs now."/>
+    <string name="2" value="After eating some chicken and eggs, the snake got so much healthier that I had to do a double-take. My gosh... that was quick! Anyway, I&apos;m glad it&apos;s feeling much better now..."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8734">
+    <string name="name" value="Sick Snake Needs Food II"/>
+    <int name="order" value="2"/>
+    <string name="0" value="Apaporn&apos;s pet snake seemed to be doing much better these days. I better go say hi to her and check on the snake."/>
+    <string name="1" value="&quot;Eventhough Apaporn&apos;s pet snake has been feeling better these days, it still looked quite weakened. According to her, the snake seemed to have lost its appetite eversince it got sick. She asked me if I could gather up 50 chicken feet for her, for it&apos;s the snake&apos;s favorite food. Chicken feet? That quite interesting... anyway, I need to gather up 50 chicken feet now for her. &quot;"/>
+    <string name="2" value="Apaporn&apos;s pet snake soon recovered its energy. In fact, Apaporn doesn&apos;t seemed to take good care of the pet. The pet was not suffering from a serious illness but only from a hunger."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8735">
+    <string name="name" value="Jit Hates Snakes"/>
+    <string name="0" value="I&apos;ll have to stop by Jit, who lives near the Floating Market."/>
+    <string name="1" value="Out of pure coincidence, I was able to start a conversation with Jit. He claims to be a teacher of Muay Thai, but I just thought of him as a strange, deranged man, based on his scary looks and his neverending rant on the monster snakes around the swamps. It turned out that one of his students went into the very swamps he was talking about a few years ago and has not been heard since. In that case, I understand where he&apos;s coming from... anyway, Jit wanted me to avenge his student&apos;s death and kill those big snakes. As proof, he wanted me to gather up 100 Big Snake Scales. \n\n#i4000248# #t4000248# #b#c4000248# / 100#k \r\n#o9420002##r#a87351##k"/>
+    <string name="2" value="I finally defeated those frightning snakes, and gave Jit 100 Big Snake Scales as promised. Jit seemed thankful for my efforts, and gave me something nice in return."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8736">
+    <string name="name" value="Entering the Floating Market Protection Squad1"/>
+    <string name="parent" value="Entering the Floating Market Protection Squad"/>
+    <string name="0" value="According to rumors, the Floating Market has a secret protection society called Floating Market Protection Squad. Hmm, I wonder what that society is all about."/>
+    <string name="1" value="Wow~! This is incredible! I need to gather up 5 letters of acceptance from 5 members of the protections squad that I don&apos;t even know, and receive the stamp of approval. Hmmm, I have a feeling entering a secret society like this takes a lot of work. Anyway, the first member is Kith."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8737">
+    <string name="name" value="Entering the Floating Market Protection Squad2"/>
+    <string name="parent" value="Entering the Floating Market Protection Squad"/>
+    <string name="1" value="According to Kith the next member I need to visit is agent Pond, the owner of a restaurant. Ahhh! I should just follow the smell of roasted chicken!"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8738">
+    <string name="name" value="Entering the Floating Market Protection Squad3"/>
+    <string name="parent" value="Entering the Floating Market Protection Squad"/>
+    <string name="1" value="After reading all the letters and giving the stamp of approval, Pond told me to meet up with the next member, agent Lung Tup. Hah, 2 down, 3 to go!"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8739">
+    <string name="name" value="Entering the Floating Market Protection Squad4"/>
+    <string name="parent" value="Entering the Floating Market Protection Squad"/>
+    <string name="1" value="Mr. Lung Tup told me the next member to meet up is agent Pooyai Lee. According to what I&apos;ve heard, the chief&apos;s house is considerably far from the town. Who cares? Off I go!"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8740">
+    <string name="name" value="Entering the Floating Market Protection Squad5"/>
+    <string name="parent" value="Entering the Floating Market Protection Squad"/>
+    <string name="1" value="After receiving the letter with a stamp of approval, Pooyai Lee instructed me to meet the last member, agent Jit! Yes!! One more to go!"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8741">
+    <string name="name" value="Entering the Floating Market Protection Squad6"/>
+    <string name="parent" value="Entering the Floating Market Protection Squad"/>
+    <string name="1" value="I have finally reached agent Jit, and received all the letters with the stamps of approval! All 5 of them! All I need to do now is to show them all to Chai."/>
+    <string name="2" value="(Gasping for air...) This was difficult, to say the least, but I have finally passed the test. I have officially become a member of the Floating Market Protection Squad! By the way... what really is the Floating Market Protection Squad?"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8742">
+    <string name="name" value="Eliminating Jr.Necki and Toad"/>
+    <string name="parent" value="Floating Market Protection Squad I"/>
+    <string name="0" value="The Floating Market Protection Squad has just been given a new mission. I need to see what&apos;s up."/>
+    <string name="1" value="As a new member of the Floating Market Protection Squad, my first mission is to deal with the two monsters that wreck havoc on the market: Jr. Necki and Toads. My assignment is to eliminate 50 Jr. Neckis and 50 Toads. \r\n#o2130103##r#a87421##k \r\n#o9420000##r#a87422##k"/>
+    <string name="2" value="Hahaha! I was able to successfully complete the first assignment given to me as a member of the Floating Market Protection Squad. I am sure this has created quite an impression on the other members."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8743">
+    <string name="name" value="The Lost Key"/>
+    <string name="parent" value="Floating Market Protection Squad II"/>
+    <string name="0" value="The Floating Market Protection Squad has just been given a new mission. I need to see what&apos;s up."/>
+    <string name="1" value="My second mission is to recover Kith&apos;s key that has been swallowed up by the red lizard. My assignment is to defeat the red lizard and recover Kith&apos;s key, and then give it to him at the end."/>
+    <string name="2" value="Hahaha! I was able to successfully complete the second assignment given to me as a member of the Floating Market Protection Squad. I am sure this has created quite an impression on the other members."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8744">
+    <string name="name" value="Chai&apos;s First Crush 1"/>
+    <string name="parent" value="Chai&apos;s First Crush"/>
+    <string name="0" value="Lately it seems like Chai has been going through something ... different. I better see what&apos;s up."/>
+    <string name="1" value="Chai, who&apos;s a prominent member of the Floating Market, is in love with a girl who&apos;s older than him, &apos;Nit&apos;. After much deliberation, he had decided to write her a letter. only to realize that he has a terrible handwriting. As a result, he asked me if I can ask his sister Chut to write it for him. I&apos;ll need to go see her first."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8745">
+    <string name="name" value="Chai&apos;s First Crush 2"/>
+    <string name="parent" value="Chai&apos;s First Crush"/>
+    <string name="1" value="Ahhh... it looks like #bChai#k had picked the worst possible time to ask for a favor like that to his sister Chut. #bChut#k seems to be madly busy preparing food for the customers that should be filling in soon. Chut did promise, however, to write the letter, provided that I get her a special food ingredient, which would be #b50 Croco Skins#k. Now it&apos;s up to me to gather up 50 of those..."/>
+    <string name="2" value="I brought 50 Croco Skins to Chut as promised. Then Chut asked me to bring his love letter to Chai. Hmmm...would it be terrible for me to take a look at the letter, right?"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8747">
+    <string name="name" value="An Earring for Nid 1"/>
+    <string name="parent" value="Chai&apos;s First Crush 2"/>
+    <string name="0" value="It looks like I&apos;ll have to help Chai out in something again..."/>
+    <string name="1" value="I went up to Chai and asked him what&apos;s up, and he said he was in fact unable to give Nid the letter. He said once the time came for him to give her the letter, he was too afraid to actually do so. He thought it&apos;d be a better idea if he gave her the letter along with a small present, and asked me if I could talk to Ponlaa, who&apos;s very good at making accessories, about making a pair of earrings for him."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8748">
+    <string name="name" value="Making Earrings for Nid 2"/>
+    <string name="parent" value="Chai&apos;s First Crush 2"/>
+    <string name="1" value="Per Chai&apos;s request, I asked Ponlaa if she could make the earrings for him. She enthusiastically accepted the offer, on the condition that I gather up the materials necessary to make the earrings. That would be 50 Luster Pixie&apos;s Sunpieces, 1 DEX Crystal Ore, 1 Silver Plate, 1 Emerald Ore and 1 Diamond Ore. "/>
+    <string name="2" value="After working on the materials I gave, Ponlaa made a pretty earrings for Chai. Hmmm...it&apos;s actually a lot better than I expected."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8749">
+    <string name="name" value="Making Earrings for Nid 3"/>
+    <string name="parent" value="Chai&apos;s First Crush 2"/>
+    <string name="1" value="I need to get these earrings Ponlaa made to Chai."/>
+    <string name="2" value="The Emerald-colored earrings that Ponlaa definitely shocked Chai. His eyes turned big when looking at those, and thanked me multiple times for helping him out. Anyway here&apos;s hoping this will finally give him the courage needed to let her know of his feelings."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8750">
+    <string name="name" value="Kith &amp; His Ailing Mother"/>
+    <string name="0" value="Kith from the Floating Market is concerned about his ailing mother. I better go check it out and see if I can be of any help."/>
+    <string name="1" value="Hmmm... #bKith&apos;s#k mother seems like she has been suffering from a sickness that is hard to diagnose and even harder to cure. Kith had been visiting places, looking for all kinds of medicines he could find to cure her, to no avail. While looking around for medicines, however, Kith found out that a perfect medicine might be around. It&apos;ll require the tails of a terrible-looking monster called Cold Eye and the tongues of a four-legged lizard, grind them to a powder, and then mix them with holy water. Kith urged me to find 50 Cold Eye Tails and 50 Red Lizard Tongues for him, so he can get started on the medicine."/>
+    <string name="2" value="As requested by Kith, I gave him 50 Cold Eye Tails and 50 Red Lizard Tongues. Now they&apos;ll have to be dried under the sun in order to be used for medicinal purposes. Here&apos;s hoping Kith&apos;s mother returns to health."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8751">
+    <string name="name" value="The Welcoming Ritual 1"/>
+    <string name="parent" value="The Welcoming Ritual"/>
+    <int name="order" value="1"/>
+    <string name="0" value="Apparently, every traveler that sets foot on the Floating Market needs to go through a ritual called &quot;Bai Sri Su Kwan&quot;. I wonder what that is..."/>
+    <string name="1" value="After some deliberation, I decided to join in on the &quot;Bai Sri Su Kwan&quot; ritual, and I need to gather up the items necessary for it. #bPooyai Lee#k asked that I gather up some #brice, banana flower, banana leaf,#k and a #bwhite silk thread#k, which can all be found through people in this town. Apparently, all I need to do is ask. That&apos;s easy."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8752">
+    <string name="name" value="The Welcoming Ritual 2"/>
+    <string name="parent" value="The Welcoming Ritual"/>
+    <int name="order" value="2"/>
+    <string name="1" value="I acquired the Banana Flower from Nit for the ritual. Other items can be obtained in the same way by different people in this town."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8753">
+    <string name="name" value="The Welcoming Ritual 3"/>
+    <string name="parent" value="The Welcoming Ritual"/>
+    <int name="order" value="3"/>
+    <string name="1" value="Ponlaa gave me the Banana Leaf necessary for the ritual. The last two items can be obtained in the same way by different people in this town."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8754">
+    <string name="name" value="The Welcoming Ritual 4"/>
+    <string name="parent" value="The Welcoming Ritual"/>
+    <int name="order" value="4"/>
+    <string name="1" value="Lung Tup gave me the rice necessary for the ritual. The last item can also be obtained in the same way by different people in this town."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8755">
+    <string name="name" value="The Welcoming Ritual 5"/>
+    <string name="parent" value="The Welcoming Ritual"/>
+    <int name="order" value="5"/>
+    <string name="1" value="Jit gave me the White Silk Thread necessary for the ritual. I have finally gathered all the items necessary for the ritual. All I need to do now is to visit the Chief and go ahead with it."/>
+    <string name="2" value="After the welcoming ritual, I felt...um... it&apos;s hard to describe it, but I definitely felt something profound. I have a feeling good things will happen while I stay in this town."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8756">
+    <string name="name" value="The Plan to Win His Heart"/>
+    <string name="parent" value="The Plan to Win His Heart"/>
+    <int name="order" value="1"/>
+    <string name="0" value="Apaporn seems to be troubled by something. I should go see her."/>
+    <string name="1" value="I couldn&apos;t believe what I have just heard, that Apaporn is in love. Not only that, but she seems intent on doing everything she can to make him fall in love with her, even if the endeavor is dangerous enough to risk death. She wanted to use a potion that seduces people of opposite sex, named The Seducer. I mean, that&apos;s not the right thing to do ... and I don&apos;t like it. To make matters worse, she&apos;s asking me to ask the Chief for a favor. Oh brother..."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8757">
+    <string name="name" value="The Chief Refuses"/>
+    <string name="parent" value="The Plan to Win His Heart"/>
+    <int name="order" value="2"/>
+    <string name="1" value="Ahh... the chief flat-out said no to using The Seducer. I knew it wasn&apos;t right myself, but I&apos;ve already promised Apaporn to find it for her, so ... arrgh, I need to go talk to her again. That way she may accept the fact that it&apos;s not the right thing to do."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8758">
+    <string name="name" value="Chief&apos;s Fruit Pot"/>
+    <string name="parent" value="The Plan to Win His Heart"/>
+    <int name="order" value="3"/>
+    <string name="1" value="Sigh ... even with the definite NO, that didn&apos;t deter #bApaporn#k from setting up another plan, and that is to find the weakness in Chief, and exploit it until he couldn&apos;t take it no more. Apparently, Apaporn saw him hide something in the middle of the rocks around the swampy area near the town. Man... where am I going to find it?"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8759">
+    <string name="name" value="The Seducer and Its Strange Ingredients"/>
+    <string name="parent" value="The Plan to Win His Heart"/>
+    <int name="order" value="4"/>
+    <string name="1" value="&quot;After the Chief found out that I was aware of his secret pot, he very reluctantly agreed to make #bThe Seducer#k for me. The ingredients needed for the potion, according to the Chief, are #b50 bottles of Toad Poison#k and #b50 Yellow Lizard Tails#k. I need to gather them up and bring them back to him. Phew, that&apos;s a lot. &quot;"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8760">
+    <string name="name" value="The Seducer"/>
+    <string name="parent" value="The Plan to Win His Heart"/>
+    <int name="order" value="5"/>
+    <string name="1" value="I gathered up #b50 bottles of Toad Poison#k and #b50 Yellow Lizard Tails#k, and gave them to the Chief, who then made #bThe Seducer#k. It didn&apos;t look anything special just by looking at it, but supposedly it really is #bThe Seducer#k. Now I need to give this to #bApaporn#k."/>
+    <string name="2" value="Apaporn was ecstatic to receive The Seducer. If she ever found out the ingredients, then I highly doubt she&apos;d drink it, but whatever... anyway, I was able to receive a reward from her for my work."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8761">
+    <string name="name" value="The World&apos;s Greatest Fruit Store"/>
+    <string name="0" value="I&apos;ll need to drop by Nid, who&apos;s at the Floating Market."/>
+    <string name="1" value="#bNid#k told me her dream is to open the world&apos;s biggest fruit store, and the store would be stocked with fruits from all around the world. In order to do so, she said, she&apos;ll need me to gather up those fruits from around the world. Those fruits would be #bApple, Orange, Lemon, Coconut, Papaya, and Rose Apple#k, which can all be found somewhere in MapleStory. She said she&apos;ll reward me well for my work. \r\nLemon #b#c2010004##k/1\nOrange #b#c2010003##k/1\nApple #b#c2010000##k/1\nPapaya #b#c4031400##k/1\nRose Apple #b#c4031401##k/1\nCoconut #b#c4000136##k/1"/>
+    <string name="2" value="In the end, I was able to gather up all 6 fruits from all over the world, and gave them to Nid."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8762">
+    <string name="name" value="Toon Fixing the Roof"/>
+    <string name="0" value="Toon of the Floating Market seems to need me for help."/>
+    <string name="1" value="#bToon#k seemed very busy fixing the roof, and wanted me to gather up #b10 screws#k for him.\n\nScrew #b#c4003000##k/10"/>
+    <string name="2" value="I gathered up 10 screws and gave them to Toon, who seemed very grateful for my work."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8763">
+    <string name="name" value="Thawee Fixing the Roof"/>
+    <string name="0" value="Thawee of the Floating Market seems to need me for help."/>
+    <string name="1" value="#bThawee#k seemed very busy fixing the roof, and asked me if I could gather up #b50 Firewoods#k and #b50 Tree Branches#k for him. Hmm... where should I find those?\r\nTree Branch#b#c4000003##k/50\nFirewood#b#c4000018##k/50"/>
+    <string name="2" value="Just as Thawee requested, I gathered up 50 Firewoods and 50 Tree Branches, and gave them to him. He too seemed grateful for my work, and rewarded me well. This should be easy work for me."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8764">
+    <string name="name" value="The Craftsman from Floating Market"/>
+    <string name="0" value="Lung Thid, the craftsman at the Floating Market, seems to be needing me for help."/>
+    <string name="1" value="#bLung Thid#k seemed worried that his axe had all but worn out, and asked me if I could get him a new #baxe#k, along with #b50 Processed Woods#k. Hmmm... he&apos;s asking too much...\r\nAxe #b#c4000215##k/1\nProcessed Wood #b#c4003001##k/50"/>
+    <string name="2" value="I gave Lung Thid 1 Axe and 50 Processed Woods. He seemed happy that I got him those fast, and gave me something in return."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8765">
+    <string name="name" value="Chai&apos;s First Crush 3"/>
+    <string name="parent" value="Chai&apos;s First Crush"/>
+    <string name="1" value="I need to get this letter that Chut wrote back to Chai."/>
+    <string name="2" value="&quot;Armed with a love letter that was written in Chut&apos;s beautiful handwriting, Chai seemed almost too nervous to give it to Nit. Hopefully this kid&apos;s effort does not go unnoticed by her. By the way, is it just me or the kids these days seem... very mature? &quot;"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8782">
+    <string name="1" value="I lost the Strange Flower Nit gave me for the ritual, hopefully she can give me another one..."/>
+    <int name="area" value="48"/>
+    <string name="name" value="Lost Strange Flower"/>
+    <string name="3" value="Nit gave me an extra Strange Flower, I better be more careful this time."/>
+  </imgdir>
+  <imgdir name="8783">
+    <string name="1" value="I lost the Banana Leaf Ponlaa gave me for the ritual, hopefully she can give me another one..."/>
+    <int name="area" value="48"/>
+    <string name="name" value="Lost Banana Leaf"/>
+    <string name="3" value="Ponlaa gave me an extra Banana Leaf, I better be more careful this time."/>
+  </imgdir>
+  <imgdir name="8784">
+    <string name="1" value="I lost the Sack of Rice Lung Tup gave me for the ritual, hopefully she can give me another one..."/>
+    <int name="area" value="48"/>
+    <string name="name" value="Lost Sack of Rice"/>
+    <string name="3" value="Lung Tup gave me an extra Sack of Rice, I better be more careful this time."/>
+  </imgdir>
 </imgdir>

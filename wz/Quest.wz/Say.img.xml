@@ -65750,4 +65750,914 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="8725">
+    <imgdir name="0">
+      <string name="0" value="Sniff sniff sniff... The world just doesn&apos;t seem fair. Even my reflected self in the mirror hates seeing me... what other girl in this world makes a frowning face like this? Mirror mirror on the wall, please say something! Who&apos;s uglier than me in this world? Sigh ... of course, there isn&apos;t any. If my face looked JUST a little, a little better than right now, then I wouldn&apos;t be so depressed about my face. The festival should start soon, and I have to open the store, but ... sigh ..."/>
+      <string name="1" value="Hey! How long have you been standing there? My gosh, I didn&apos;t even notice someone standing here... did you... hear me talk to myself by any chance? Well ... I&apos;m sure you think I&apos;m crazy or something... but it&apos;s really no laughing matter for me. People tell me I shouldn&apos;t take this to heart, but ... I find myself losing confidence every passing minute. This is why I have decided not to stand still and sulk about my looks, and instead find every conceivable way to fix my broken heart. In order to do this, though, I&apos;ll need an advice from this person. If she knows what to do, then that&apos;d be perfect. Would you like to help me out here?"/>
+      <imgdir name="yes">
+        <string name="0" value="Really? Awesome ... Well, the thing is ... the person I&apos;m talking about is #bLisa#k of Orbis. Everyone tells me she&apos;s beautiful. Do you think so, too? Well... according to what I heard, she isn&apos;t as gorgeous as everyone makes out to be, in that they believe she looks no different than any one of us WITHOUT the make-up on, but no one has actually seen her without it. That&apos;s why ... I&apos;d like for you to meet up with Lisa and find out the secret behind her beauty. Can you do it for me please?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmmm ... so you can&apos;t help? Fine ... forget about it. How&apos;s an ugly girl like me ever going to be pretty? Stupid for me to ask you that question in the first place..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="What happened? Do you need something from me? What? You heard a rumor that concerns me and it&apos;s not good? What is it?? Who in the world would say such thing? WHAT? I&apos;m really pretty ugly without the make-up on? ARRGH!! Hmmm ... fine, I think I have an idea who would say such a malicious thing. I&apos;m sure it&apos;s that doctor!!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Did Lisa give you the pointers? Ooooh, I&apos;m so excited! I wonder what she told you!!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8726">
+    <imgdir name="0">
+      <string name="0" value="Well, it&apos;s not ENTIRELY wrong, but ... it&apos;s still bad. Wait, you asked for my advice on how to put on a better make-up, right? Alright. I&apos;ll teach you how to apply the best make-up on, plus the make-up kit I use to maintain this look. I can&apos;t give you all these for free, but if you are willing to do me a favor...! Well, I want you to exact the revenge on the person that spread this false rumor in the first place!"/>
+      <string name="1" value="I am 100% certain that the person who is responsible for this is #bHughes the Fuse#k, the guy at the Orbis Tower that always conducts those weird experiments! I am sure he did it, but ... this is too much!! I cannot just sit here and take all that, you know! I will NOT forgive him for this! Hey, you&apos;re going to help me do this, right? He keeps spreading false rumors to people in this town!"/>
+      <imgdir name="yes">
+        <string name="0" value="Awesome! Tell you what, I have a great idea. I want you to give this blueprint to #bHughes#k. If #bHughes#k follows through with this, then his lab will be completely destroyed!! Anyway, While you give this, make sure to tell him that this is the mysterious blueprint that had been hidden away somewhere deep in the Ludibrium Clocktower. That way, he&apos;ll be more than eager to follow through on it. Oh, and make sure to gather up all the materials for him to, um, safely conduct this experiment."/>
+        <string name="1" value="Hehehe... Nothing would make me happier than to see him be tricked into making the item, thinking he&apos;s onto something speical... only to fall flat on his face!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh shucks! Even I understand that dragging someone into a mess like this isn&apos;t the right thing to do, but I really cannot accept that ridiculous rumor, you know! Fine, if you feel like doing this later, though, let me know."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="1" value="Sigh ... I don&apos;t understand why I can&apos;t concentrate these days ... the inventions have been slow, and I have been running out of ideas. I really hope someone can come in right now and give me a blueprint of ages that I can work with, one that&apos;ll make me into a legendary inventor! Well, but like I said, it&apos;s only a dream... there&apos;s no such thing as a legendary blueprint."/>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Have you given him the Fake Blueprint yet?  You lost it?
+
+I have another one right here, please take better care of it this time."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8727">
+    <imgdir name="0">
+      <string name="0" value="Whoa, where did you get that blueprint?? That&apos;s certainly rare, for sure. Let me see ... oh my goodness ... this is just incredible!! I can tell this is for real! This is beyond the shadow of doubt! Okay ... now, are you willing to become my partner for this project? I&apos;d like for you to gather up the necessary items for this experiment, you know. If this succeeds, then we are going to be world-famous! Well, are you down with it? Do you want to become partners to this project? "/>
+      <imgdir name="yes">
+        <string name="0" value="Awesome!! Okay, now according to the blueprint, I&apos;ll need an extensive list of items for this. Tell you what, I&apos;ll be working with the materials I have here right now, and I want you to gather up the items that I don&apos;t have here with me in the lab. Please collect #b15 Fierry&apos;s Tentacles#k, #b30 Ice Sentinel Shellpieces#k, #b30 Fire Sentinel Shellpieces#k, and #b30 Sentinel Pieces#k. I need these items soon. Thanks! "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmmm... really? That&apos;s unfortunate. This blueprint oozes potential, and for me to not be able to try it ... well, if you ever change your mind, let me know!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hmmm! You got all the items I asked you to get! Awesome! Now is my turn to work the magic. (Banging incessantly) Okay, a little here, and ... oomph! A little there, and ... this should go in, and ... (banging incessantly) Great! We&apos;re all set up here now, and all we need to do now is to test this baby. One ... two ... three!!"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8728">
+    <imgdir name="0">
+      <string name="0" value="(Blows up, shatters everything in sight) Why ... why ... what&apos;s going on here? Noooo ... something&apos;s not right! Noo!!! My lab!!!! My lab is ruined!!! Why? What happened? I just followed strictly by the blueprint! Why? Why oh why???"/>
+      <string name="1" value="My lack of poise has resulted in an utter destruction of my laboratory. Even the blueprint has turned to ... powder. Sometimes, I feel like maybe scientist is just not my calling. Tough luck... I&apos;m sorry I put you through all this. As you can see, I don&apos;t really have anything to give you as a reward for your great work. Please leave me alone for a second..."/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="What happened? Nice, just as I expected! I hear that he&apos;s sunk in a deep depression! Phew, that felt awesome. Anyway, since you have helped me exact revenge on that evil guy, here&apos;s my end of the bargain."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="quest">
+          <string name="0" value="You still haven&apos;t given Hughes the fake blueprint? Or ... are you feeling sympathetic towards him, and is hesitating to go ahead with the plan? Hmmm, just remember one thing. You already made a deal with me, and that guy will have NO CLUE WHATSOEVER that you are going to pull the rug on him down the road. Don&apos;t worry about it."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8729">
+    <imgdir name="0">
+      <string name="0" value="Take it. It&apos;s my make-up kit, the one I currently use. Look inside the box, and there should be a detailed list of instructions on how to apply make-up beautifully."/>
+      <string name="1" value="This should really help your friend out tremendously."/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Oh, hey! You&apos;re back! You even have Lisa&apos;s treasured make-up kit! That&apos;s incredible! With this, now, I&apos;ll surely be able to drastically change my look! Thank you sooo much! I am so grateful that you have done everything you can to help me get back on my feet. There is no way I can really pay you back for all the great things you did for me, but here&apos;s a start. Please take it! Anyway, you&apos;ll hear this a lot of times, but THANK YOU!!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="So Lisa is the one that taught her how to apply make-up? I can&apos;t wait!!! I am seriously wondering what the secret may be...!"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Huh? You still haven&apos;t given the make-up kit to Ponlaa, yet? Your friend might be passed out right about now waiting for you... Get it to her quickly."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="You forgot to take the makeup kit with you, here you go."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8730">
+    <imgdir name="0">
+      <string name="0" value="Hey, it&apos;s you. I&apos;m so glad to see you again. Well, the thing is... despite all your hard work, I still haven&apos;t been courageous enough to meet with other people. Why? Just take a look at my clothes... it&apos;s all muddy and dirty. How am I supposed to go out with these on? I tried making a dress myself years ago, but I don&apos;t think God blessed me with anything visual. Making a dress is really hard!"/>
+      <string name="1" value="I&apos;m so sorry. I know you did everything you can to get me back on my feet, and I feel like I&apos;m letting you down on every level. But if there&apos;s one thing about me, I NEVER QUIT! Soon, I&apos;ll be transformed into an elegant lady who will be stared at from every angle! Now, about that ... I&apos;d like to ask you for another favor. Can you get me a beautiful dress and shoes for the party I plan on attending?"/>
+      <imgdir name="yes">
+        <string name="0" value="Really? You&apos;ve decided to help me out once more? Oh my gosh... thank you so much. Well, do you have any idea where you can actually acquire the beautiful dress and the shoes? Actually I know of a place you can go to for just that. The wife of the chief of our town is supposedly amazing, but lately she hasn&apos;t been so helpful in making clothes for people in this town. I think she has picked up a new hobby or something..."/>
+        <string name="1" value="As for the shoes... it&apos;s the kind of &apos;princess-y&apos; shoes that every girl dreams of. From what I know, an angel dropped a pair in a swampy area where the Ligators reside. Are you sure you can get me all those?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah... okay. I did ask for a little too much. There are times where I feel like I can&apos;t do anything to change my look. Even with all the effort I put into it, I stay the same..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hello, there. What, you need to talk to my wife? Ahh, an evening dress for the party. The problem is, my wife has lately been reluctant to go outside these days. She hasn&apos;t been hanging out in general these days ... maybe she&apos;s in a mid-life crisis. Anyway, people have come up to her recently for dresses, but she has declined each and every one of those requests."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Ahhh ... you still haven&apos;t gathered up the shoes and the dress? I suggest you go up the chief and ask him yourself. I heard that his wife is incredible with sewing, and can make something out of nothing. As for shoes ... they should be in a swampy area where the Ligators reside. Defeat those Ligators, and you may be able to find them."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8731">
+    <imgdir name="0">
+      <string name="0" value="Hmmm... so you asked for my wife to make a dress for your friend, right? That&apos;s ... not impossible. I have to tell you, though, that my wife has been swamped with calls for work like this these days, so I cannot give you the guarantee that she&apos;ll do it. There is a way, however ... you see, our town is currently swamped with monsters surrounding the area, and if you are willing to eliminate those monsters for us, then ... I&apos;ll strongly consider your good deed and ask my wife to make a special consideration for it."/>
+      <imgdir name="yes">
+        <string name="0" value="That&apos;s great! Our town has been bombarded toads these days, and I&apos;d like for you to defeat 50 of them. In the mean time, I&apos;ll try to pursuade my wife into making the dress for your friend."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ahh... that&apos;s unfortunate. Then I think it&apos;ll be best for you if you can find someone else for your friend&apos;s dress. Just telling you, though, that my wife is the best at sewing. You won&apos;t find anyone as good as her."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Wow! Great work there! You really did eliminate all the toads I asked you to do. Well, as promised, I will give you the dress my wife personally made for your friend."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Hmmm... haven&apos;t you defeated those toads yet? Please don’t feel like you are in a hurry to do this. Remember, you need to eliminate 50 toads. Don&apos;t forget it!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8732">
+    <imgdir name="0">
+      <string name="0" value="What do you think? Isn&apos;t the dress beautiful? I think my wife did a fabulous job with this... don&apos;t you think so?"/>
+      <imgdir name="yes">
+        <string name="0" value="I think it was a great call to select you as the person to eliminate those monsters! Isn&apos;t it great that we can both help each other out in such a positive way? I actually asked my wife to strongly consider your case because you&apos;re doing something good for this place. Once she heard that, she was making the dress in no time! Here&apos;s the dress. "/>
+        <string name="1" value="Once your friend dons this dress, she will be the talk of town during the festival. I guarantee it!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Wooooow!! I can&apos;t believe it! This dress and these shoes... it&apos;s just really beautiful! I really don&apos;t know how to really say thanks for all this. Here, please take it. It&apos;s the least I can do."/>
+      <imgdir name="yes">
+        <string name="0" value="It was really hard for me to envision living a happy life, until you came. Now, my outlook on life is brighter than ever! I will live my life the way I want, with confidence, and I&apos;ll make sure I won&apos;t ever let you down. You&apos;ll see!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Ahh... you haven&apos;t gotten the dress and the shoes yet? Check our chief&apos;s wife for the dress, and the swampy area around town for the shoes. The Ligators have them."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="You forgot to bring the dress with you, here you go."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8733">
+    <imgdir name="0">
+      <string name="0" value="My gosh, what can I do? This really, really concerns me. The thing is... my pet snake has not been feeling well lately. If you don&apos;t believe me, take a look at her eyes... out of focus, and barely open. I&apos;m really worried about her... I mean, she looks like she&apos;s just exhausted. The weather has been unforgiving these days, and now something&apos;s terribly wrong with my pet snake. Sigh ... even I feel like fainting now. It&apos;s so hot out here, that it really is unforgiving to those like us that can&apos;t really stand hotness."/>
+      <string name="1" value="Would you like to help us out? My snake has been showing symptoms of fatigue or flu, I don&apos;t know... she just doesn&apos;t look good these days. I&apos;d prefer her eating some chicken and eggs to regain her strength... what? Why am I not out there getting them myself? Well, that&apos;s rude of you to say. Especially days like this when it&apos;s so hot I can practically faint any minute? How is a weak female like me supposed to go out hunting anyway?"/>
+      <imgdir name="yes">
+        <string name="0" value="I have the utmost confidence in you to get them quickly! I can&apos;t possibly ask you for too many things, because then I&apos;d feel bad about it, so I&apos;d just like ... a week&apos;s worth of food for my pet snake, which would be #b50 Chickens#k and #b50 White Eggs#k."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ahhh... that was so cold. You can&apos;t even summon yourself to gather up some food for the poor snake? Fine, my snake and I will die of exhaustion right here, and I will definitely be cursing you for eternity for having found someone so cruel and heart"/>
+        <null name="less!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Have you brought a nutritious snack for my pet snake as I asked?"/>
+      <imgdir name="yes">
+        <string name="0" value="Oh wow! You really did bring them all! I honestly did not think you&apos;d be able to get me all this in such short notice. Anyway, thank you soo much for all this! Here&apos;s what I can give you for your great deed. Please accept it."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hmmm... I don’t think you have brought them all yet. Remember this, I&apos;ll need 50 Chickens and 50 Eggs! Got it?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8734">
+    <imgdir name="0">
+      <string name="0" value="Hey! You&apos;re the one that helped my snake and I fight the exhaustion the other day! I was actually hoping to run into you again, and what do you know? Here you are! Anyway, thanks to your help, my snake seems to have been feeling much better. The problem is, lately she has gone back to being sick again. I have a feeling that she just really likes eating food that she truly loves."/>
+      <string name="1" value="That is why I am here to ask you for help once more. Can you please gather up 50 Chicken Feet for my snake? I really need your help in this. I actually only have you to turn to ... Look at her. Poor thing..."/>
+      <imgdir name="yes">
+        <string name="0" value="I knew I could count on you for something as important as this! But then again, I&apos;ll feel bad about asking you to do something out of ordinary. Just... #b50 Chicken Feet#k for my dear snake. That&apos;s all."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I see ... I knew you&apos;d say no this time. I&apos;m sure you are thinking I am crazy or something. I understand... you don’t have to help out on insignifican things like this..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Have you collected everything I asked? Wow! You&apos;re the best! I have prepared a small gift as a token of my gratitude."/>
+      <imgdir name="yes">
+        <string name="0" value="Yipee! You brought this many? Well, again, I did not expect you to gather them all up this fast. Anyway, thanks again for your help! I really want to give you this. Please take it!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Huh? I don&apos;t think you have enough. I&apos;ll ask you this once more. Please gather up 50 Chicken Feet."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8735">
+    <imgdir name="0">
+      <string name="0" value="Hello there. My name is #bJit#k, and one of the things I do here is teach Muay Thai here at the #bFloating Market#k. Please do not think of that as an invitation for you to request some Muay Thai teachings. I ... do not wish to accept any more Muay Thai students."/>
+      <string name="1" value="Anyway, you must be the traveler that people here have been raving about. Well, then I have a favor to ask you. The swampy area near this town is infested with huge snakes, and I would really appreciate it if you can eliminate a number of them. The thing is, a few years ago, a student of mine went into the area for the same purpose, but was never seen alive again. That makes it all that more important that the snakes must be killed. Of course, if you manage to successfully do so, then I&apos;ll be more than happy to reward you well for your work."/>
+      <imgdir name="yes">
+        <string name="0" value="Good! I knew you are one of those brave ones that is unafraid to face those sinister snakes. You definitely look like you have the requisite skills to defeat them. I&apos;d love for you to kill off those snakes, and bring back #b100 Big Snake Scales#k to me as proof."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="That&apos;s really disappointing. I didn&apos;t think you&apos;d be one to be encapsuled with fear... but if you ever manage to overcome that, please see me. You know where I am."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Have you acomplished the mission? Actually I have prepared a Muay Thai hair band just for you. It used to be mine but I don&apos;t need this anymore."/>
+      <imgdir name="yes">
+        <string name="0" value="Did you really successfully get the job done? I&apos;ve actually requested the same favor to numerous others back in the day, but unlike you, their eyes were encapsulated with fear, and were unable to get the job done. You, you are different. I respect your skills, and more importantly, your heart and courage. For your work, I&apos;d like to give you a Boxing Hat. I was going to give this hat to my very last student, but he wasn&apos;t able to wear it ... so I&apos;d like for you to receive this in honor of him. Hopefully I&apos;ll see you around."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hmmm ... you haven&apos;t fully eliminated those snakes, yet? Don’t forget this. Your job is to enter the swampy area and defeat enough big snakes to accumulate 50 Big Snake Scales, and then bring them all to me."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8736">
+    <imgdir name="0">
+      <string name="0" value="Bam bam!!! I am the leader of the Floating Market Protection Squad, always ready to keep peace in order. Anyone who dares to disturb the peace in this beautiful town shall be promptly dealt with with swift justice! Hahaha! By the way, who are you that has been standing there for a long time? Ahhh, you want to join our prestigious squad!"/>
+      <imgdir name="yes">
+        <string name="0" value="Ah ha! Great decision! Please be aware that in order for you to enter our squad, then you&apos;ll need to be verified from each one of us. First, you&apos;ll need to meet all 5 agents of the Protection Squad, introduce yourself, and receive letters from each one of them with the stamp of approval on them!"/>
+        <string name="1" value="The first member you&apos;ll need to meet is agent #bKith#k. Talk to him for a bit, and once you receive the stamp of approval, he&apos;ll tell you who to meet next. Alright, your mission has just started!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="You have no idea what the Protection Squad is?? Man ... you must be really behind times..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hey there! What? You want to become a member of the Floating Market Protection Squad? Hmmm ... okay, here, take it."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="What... you haven&apos;t started your mission, yet? Hmmm... maybe you are not qualified to become a member! If you are indeed qualified, then I suggest you do this quickly!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8737">
+    <imgdir name="0">
+      <string name="0" value="Alright... I see that you are qualified to become the new member of our squad. I&apos;ll give you the stamp of approval. By the way, the next member you&apos;ll need to visit is agent #bPond#k! Right, he&apos;s the one that runs a restaurant here in this town. Go see him right now."/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Ohh... you&apos;re the one that recently applied for a spot in our Protection Squad! Wait, hold on... here&apos;s the recommendation letter plus the stamp of approval! Here it is!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="The next person to visit is Pond. He&apos;s running a restaurant here in this town. Go see him right now!"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Take this permission document and bring it to the next member."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8738">
+    <imgdir name="0">
+      <string name="0" value="By the way, the next member you&apos;ll need to meet is agent \n#bLung Tup#k. He won&apos;t be hard to find. He&apos;s very fond of opening stores that deal with expensive items."/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Wow! You must be the new candidate to join our squad! It&apos;s always nice to have new members join us! Here, take it!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="The next member of our squad you&apos;ll need to visit is #bLung Tup#k. Trust me, he won&apos;t be hard to find."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Take this permission document and bring it to the next member."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8739">
+    <imgdir name="0">
+      <string name="0" value="I support your entrance to our squad wholeheartedly! The problem is, if it&apos;s a problem at all, that there hasn&apos;t been any problem lately here... it&apos;s been so quiet. Oh before I forget, the next person you&apos;ll need to see is agent #bPooyai Lee#k. Follow that path, and you&apos;ll be able to meet him. Hurry!"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="On the year 2504, B.E., #bPooayi Lee#k beat the drums that signaled the gathering of the Floating Market Protection Squad. The meeting took place at the chief&apos;s house, and he started discussing the issues of maintaining peace in this town. While this was going on, people were coming and going and ... hmm, I don&apos;t remember the rest of this."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="You must meet Pooyai Lee now. It&apos;s not far from here, so take a close look. Hurry!"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Take this permission document and bring it to the next member."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8740">
+    <imgdir name="0">
+      <string name="0" value="Wow~ You must be the new member of our Protection Squad! Alright, I&apos;ll give you my Recommendation letter! The next person you&apos;ll need to see is #bJit#k. He should be wandering around the swampy area. I suggest you go visit him~!"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hey, are you the person that recently applied for a position in our Protection Squad? You definitely look like someone that&apos;ll make heavy contributions to our town!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="The next member of our squad you&apos;ll need to meet is #bJit#k. He should be wandering around the swampy area. Go look for him!"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Take this permission document and bring it to the next member."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8741">
+    <imgdir name="0">
+      <string name="0" value="I have written in my Recommendation letter that you seem worthy of a spot on our squad. Please take care of this. Once you have received the letters of recommendation from all five of us, then I suggest you hurry up and go see #bChai#k."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Brilliant! So you have been acknowledged by all five members of the Protection Squad! Congratulations! Now you&apos;ll need to take it upon yourself to adopt the mindset of protecting the peace in this town at all cost! Again, congratulations on joining our squad!"/>
+      <imgdir name="stop">
+        <imgdir name="quest">
+          <string name="0" value="Hey, you haven&apos;t completed the mission yet! If you can&apos;t handle easy stuff like this, how are you going to react when you are faced with much tougher challenges down the road? Please hurry up."/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="If you have received the stamp of approval from all 5 of us, then please go see Chai immediately."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Take this permission document and bring it to the next member."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8742">
+    <imgdir name="0">
+      <string name="0" value="Ah ha! The newest member of the Floating Market Protection Squad is here! I have your first mission ready! Your first mission is ... to protect a pretty little lady from the mob of monsters that may attack her."/>
+      <string name="1" value="Look around. The numbers of Jr. Neckis and Toads have been increasing. If this keeps up, then soon our town will be pretty much covered with them, and that is the reason why Nit has been living in fear lately. She&apos;s too scared to even leave the house... and that&apos;s why, I&apos;d really like for you to kill #r50 Jr. Neckis#k and #r50 Toads#k. Can you do it for me, and for her?"/>
+      <imgdir name="yes">
+        <string name="0" value="Okay, good! As a member of the squad, I think it&apos;s something you should seriously consider taking on. Don&apos;t forget! #b50 Jr. Neckis#k and #b50 Toads#k! Once you take care of all this, Nit will be very happy about this!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="What? You got some other issues to take care of? But... please know that there&apos;s a lady out there seeking for help from the Protection Squad. Without our help, she&apos;ll be living in fear for a while..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You defeated all the monsters? That&apos;s great! I have prepared a reward for your loyal duty as a ranger."/>
+      <imgdir name="yes">
+        <string name="0" value="Hahaha! Floating market&apos;s safety is in the hand of the rangers as always!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Huh? You still haven&apos;t defeated all the Jr. Neckis and Toads. Don&apos;t come back here until you have taken care of #b50 Jr. Neckis#k and #b50 Toads#k."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8743">
+    <imgdir name="0">
+      <string name="0" value="Glad you are here! A while ago, #bKith#k requested some help from the Floating Market Protection Squad. Apparently, he went to the swampy area seeking some herbs for his ailing mother, and wound up losing his keys to his home. He tried hard looking for it, but couldn&apos;t find it, and that&apos;s why he requested that we help."/>
+      <string name="1" value="I am quite suspicious of the Red Lizards that reside in that area. In fact, I think a Red lizard swallowed those keys. As a proud member of the Floating Market Protection Squad, you should help #bKith#k find his keys so he can go home!"/>
+      <imgdir name="yes">
+        <string name="0" value="Great! I knew you were brave enough to tackle this challenge! If you can pull this off, you&apos;ll be an important member of the Protection Squad! Don&apos;t for get this. Defeat the Red Lizards and find the one that ate Kith&apos;s keys, and bring it back to him."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmmm... if this isn&apos;t taken care of by us the members of the Squad, then who would? I&apos;ll give you some time to think about it. If you feel like you can handle this mission, then talk to me. Okay?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You defeated Red Lizard and found the key? You&apos;re the best! Floating market ranger rocks!"/>
+      <imgdir name="yes">
+        <string name="0" value="Oh! Wow! How many Red Lizards did you defeat in order to recover those keys? That&apos;s just incredible! You are indeed more than qualified to be a full-time member of our squad! Here&apos;s the reward for your job well done. Hopefully this will help you in the future!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="What? You still haven&apos;t found the keys? Have you tried eliminating all those Red Lizards at the swampy area? I am very sure that one of them swallowed Kith&apos;s keys! Keep looking!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8744">
+    <imgdir name="0">
+      <string name="0" value="Ahhh, my heart is pounding like crazy, and I am having a hard time breathing... I can&apos;t think of anyone else but her... are these exactly what happens when someone falls in love? Like... me? I just can&apos;t seem to find a way to come up to her and actually talk to her ... and so I just look at her from the distance. What should i do...?"/>
+      <string name="1" value="Hey ... since when did you hear me say this? Ah ... I was just talking to myself ... and you heard every single thing I just said! Well, actually ... it&apos;s just a crush. I know I know, she&apos;s not aware that I have feelings for her, but ... now I want to let her know. It&apos;ll be awesome for you to ask #bChut#k to write a letter to her for me, because I just can&apos;t go up to her and ask her myself ... it&apos;s too embarassing for me to do it myself... so can you ask her for me? Please?"/>
+      <imgdir name="yes">
+        <string name="0" value="Heheh... thanks. Hopefully my sister will write a beautiful letter for me~ hehehe."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I probably won&apos;t be able to find someone ... I mean, who will ever pay attention to a small, shy kid like me?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hello, can I help you with something? Hmmm ... okay, I understand what you&apos;re saying. My brother #bChai#k wants me to write a love letter for him, right? I do want to help him out and all, but ... I am terribly busy right now myself. We&apos;re welcoming some guests to our house, and I have to prepare some food for them. That&apos;s why I am currently in a hurry to gather up some ingredients to cook with."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Did you bring the letter already? Please help me make this work! I really want to date her!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8745">
+    <imgdir name="0">
+      <string name="0" value="Ah, okay, there&apos;s actually a way for me to write the letter right now! Tell you now, while I&apos;m here writing up a letter for \n#bChai#k, you can go gather up the materials for me! I&apos;ve been thinking of cooking up something totally new for this time around, and ... I&apos;ll need #b50 Croco Skins#k to do so. Can you do it?"/>
+      <imgdir name="yes">
+        <string name="0" value="Awesome! This will be the most delicious food I&apos;ll be serving to those people! What about the letter? Don&apos;t you worry about a thing! I&apos;ll take care of it myself~"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh now, I&apos;m dead. The guests should be filling up our house any minute, and ... what should I do?? Sorry, but I don&apos;t think I&apos;ll have enough time to write up a letter for Chai. I&apos;m really sorry..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Wow!! Thanks a lot! These should be plenty enough for me to cook up some magic! Trust me, it&apos;ll will be great! Oh, by the way, here&apos;s the love letter #bChai#k requested!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="What?? Oh no... please do not tell me you have not brought #b50 Croco Skins#k... please gather them up fast for me... I do not have much time."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8747">
+    <imgdir name="0">
+      <string name="0" value="Okay, now ... should I go talk to #bNid#k right now? Then how am I going to give her the letter...? Once I give her the letter, what should I do next? Sigh ... I really have no idea what to do ... I think I should give her something else along with the letter."/>
+      <string name="1" value="I&apos;m thinking it&apos;d be better if I prepare a small present for #bNid#k along with the letter, instead of just giving her the letter by itself. Oh yeah! Why didn&apos;t I ask #bPonlaa#k about this? Well, um, can you help me out once more?"/>
+      <imgdir name="yes">
+        <string name="0" value="I knew it! You&apos;re the best!! Now go see #bPonlaa#k~"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I cannot brave myself into seeing Nit with just a measly letter in my hand~ She will not fall for me if I just visit her with nothing else but a letter. Seriously!!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Ha...Hi. Are you really saying that #bChai#k wants ME to make an accessory for #bNid#k? Hmmm ... honestly, I&apos;m really not very good at it myself. The only things I can make are necklaces, earrings, and bracelets."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Why did you come back? You haven&apos;t even asked Ponlaa, right? Are you even willing to help me out in the first place? Man, you stink!!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8748">
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hahaha... what do you think about this? I know I made this, but isn&apos;t it pretty?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you gather up all the materials like I asked you to get? Hmmm... I think you are a little short. Please listen carefully. For me to make a pair of earrings, I&apos;ll need 50 Luster Pixie&apos;s Sunpieces, 1 DEX Crystal Ore, 1 Silver Plate, 1 Emerald Ore and 1 Diamond Ore. Did you memorize it?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="If you are here to ask me to help #bChai#k out, there&apos;s no reason for me to say no to that. The problem for me right now is that I have nothing to work with to make an accessory, period... well, unless you are willing to help me out a little. It&apos;s not that difficult, actually. I just need a #bLuster Pixie&apos;s Sunpiece, DEX Crystal Ore, Silver Plate, Emerald Ore and a Diamond Ore#k."/>
+      <imgdir name="yes">
+        <string name="0" value="Cool! Now please get me the following items: #b50 Luster Pixie&apos;s Sunpieces, 1 DEX Crystal Ore, 1 Silver Plate, 1 Emerald Ore and 1 Diamond Ore#k."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ahhh... I really do not have time to look for the materials. If you really want to help Chai out, then you&apos;ll need to help me out, too. Okay?"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8749">
+    <imgdir name="0">
+      <string name="0" value="Oh, you can rest easy on this one. There&apos;s no one that can make it quite like me."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Yeahh! Seriously, thank you so much! I will never forget this, you know? This is sweet!!!"/>
+      <imgdir name="yes">
+        <string name="0" value="Honestly, thanks to your help, I now feel confident enough to come up to #bNid#k and ask her out! You are going to cheer me on, right? By the way, this earring&apos;s for you. I think #bPonlaa#k made this for you as her way of saying thanks for helping me out."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Why does this keep getting delayed? You really want to see me get rejected by her, right? You really stink!!!"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="You still haven&apos;t given those earrings to Chai, yet? Please hurry... I don&apos;t think he&apos;ll be happy to know that you&apos;re taking this long to actually give him the earrings."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Now hold onto these earrings and bring them to Chai."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8750">
+    <imgdir name="0">
+      <string name="0" value="Phew... this is really scaring me. Is there a doctor out there that can fix my mom? She is bedridden these days, and no one knows the name of her sickness, or how she got sick in the first place. She has been getting sicker by the day, and I don&apos;t know what to do. I cannot imagine life without her. By the way, who are you? I don&apos;t think I&apos;ve ever seen you before. You are a traveler, right? Hey, maybe you can help my mom and me!"/>
+      <string name="1" value="I went to a library in the temple a long time ago, looking for ancient books, when I found a book full of medicine formulas that had a formula for incurable sicknesses. The book says I need to find a tail of a weird-looking monster and a tongue of a reptile walking in four feet, dry them, powder them, and then mix it with some potion to make the ultimate medicine. But ... my mom is all alone, and I can&apos;t leave her right now. This is why... can you help us get those ingredients for my mom? Please?"/>
+      <imgdir name="yes">
+        <string name="0" value="Really? You really decided to help us out? Awesome! According to the book, I&apos;ll need #b50 Cold Eye Tails#k and #b50 Red Lizard Tongues#k. Can you get those for me first?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="You really can&apos;t help us out? My mom is really really sick, though... Please talk to me when you change your mind about this... I&apos;ll be here waiting."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Are you back? With those items?"/>
+      <imgdir name="yes">
+        <string name="0" value="Wow! You really brought #b50 Cold Eye Tails#k and #b50 Red Lizard Tongues#k!!! Thanks a lot for your help! Hopefully this will cure my mom&apos;s sickness. Anyway, here&apos;s a present from my mom and me. Hope you like it!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="According to the ancient book that had the formula for the medicine, I&apos;ll need #b50 Cold Eye Tails#k and #b50 Red Lizard Tongues#k, and then grind them. Are you sure you have them all?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8751">
+    <imgdir name="0">
+      <string name="0" value="Welcome to the #bFloating Market#k! Our town has a ritual called &quot;Bai Sri Su Kwan,&quot; which is basically a welcome-to-our-town ritual for the foreigners like you. Do you think we&apos;re a little strange? Well, after the ritual, it&apos;ll enable you to think all of us as one big family."/>
+      <string name="1" value="Of course, any foreigner that travels here must follow the ritual. It&apos;s not that complicated, so I don&apos;t think you should worry too much."/>
+      <imgdir name="yes">
+        <string name="0" value="Okay, now I&apos;ll be requesting you to acquire a bunch of items that&apos;ll be needed for the ritual. It&apos;s not much. Just #brice#k,\na #bbanana flower#k, a #bbanana leaf#k, and a #bwhite silk thread#k. I am 100% sure that the great people in this town will help you get all those items! Our town may be small, but the generosity these people bring are nothing to sneer at!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmmm ... I&apos;ll tell you this, if you refuse to do the ritual, then you are doing a disservice to the great people in this town. Please rethink your position..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hey! You are the traveler that people have been talking about! In a small town like this, any stranger is bound to get noticed. That&apos;s that, and... did the Chief tell you about the rituals of this town? Haha... I&apos;m sure it must have taken you aback. If that&apos;s so, I&apos;m here to help you!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Hmmm...You still need Jr. Necki and Toad. Remember. You must have Jr. Necki and Toad, 100 each."/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="You don&apos;t have all the items for the ritual? Why don&apos;t you ask the good people around here? They&apos;ll be more than happy to help you..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8752">
+    <imgdir name="0">
+      <string name="0" value="Tada~ This is the #bBanana Flower#k I plucked away this morning. What do you think? Doesn&apos;t it still smell fresh? You know what, this one&apos;s yours! Hopefully good things will happen to you here in our town!"/>
+      <imgdir name="no">
+        <string name="0" value="This is not what you needed? Okay then. But feel free to come back anytime if you need this."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Um, what? You still have something to discuss with me?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="You must be still looking for items needed for the Bai Sri Su Kwan ritual, right? Then I suggest you talk to Ponlaa about this. She may have an item or two that you need."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8753">
+    <imgdir name="0">
+      <string name="0" value="Hmmm... I do have a #bbanana leaf#k right here with me. Do you want it? Here, it&apos;s all yours."/>
+      <imgdir name="no">
+        <string name="0" value="Hmmm...You must need this at the welcome ceremony. Nevermind then. But you&apos;re welcome to come back anytime if you change your mind."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hey, traveler! If you need my help, just let me know! Hmmm... You need items for the Bai Sri Su Kwan ritual? Alright! Good thing you asked, because I have just acquired some #brice#k from my friend yesterday! Take it!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Are you still looking for the items for the rigual? Then you should stop by Lung Tup. He might have something you&apos;ll need."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8754">
+    <imgdir name="0">
+      <string name="0" value="Anyone staying in our town will be treated like a next-door neighbor with me! No worries!"/>
+      <imgdir name="no">
+        <string name="0" value="This is not what you needed? Well, think again and come back anytime if you need this."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Ahh, you must be looking for a required item for the Bai Sri Su Kwan ritual..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Hmmm... haven&apos;t you found all the items necessary for the ritual? If so, then I suggest you pay a visit to Jit. He wanders around all over the forest. You&apos;ll be able to see him there."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8755">
+    <imgdir name="0">
+      <string name="0" value="This is a #bwhite silk#k thread used for the ritual. Welcome to our town!"/>
+      <imgdir name="no">
+        <string name="0" value="I was hoping to help you... Well, come and see me again if you change your mind."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Have you brought all the items necessary for the ritual?"/>
+      <imgdir name="yes">
+        <string name="0" value="Oh~ so you did bring only the necessary items required for this ritual. As of now, you have become part of our extended family here in this town. I also wish you the best of luck wherever you may go. Enjoy your stay here..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="You don&apos;t have all the items for the ritual? Why don&apos;t you ask the good people around here? They&apos;ll be more than happy to help you..."/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Now the all the items are here for the ritual, please go visit the Chief once again."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8756">
+    <imgdir name="0">
+      <string name="0" value="Sigh... phew ... there&apos;s a saying that love hurts, and that&apos;s exactly how I feel right now. I have finally met the love of my life, but he already is in love with someone else. I heard first love&apos;s don&apos;t really work out, but ... !!! That should not stop me from pursuing this!"/>
+      <string name="1" value="Alright! Now that I&apos;ve made up my mind, it&apos;s only natural for me to form a game plan for this! I will be the first one to admit that I may be lacking in charm, but... if I use other methods, then I may have a chance! I&apos;m actually thinking of borrowing some magical powers to entice someone, and ... wait a minute, that&apos;s it! That&apos;s how I should do it! And it&apos;s not even as difficult as you may think. From what I&apos;ve heard, the chief of our town, #bPooyai Lee#k, knows a thing or two on magical spells. If I request it nicely to him, then he may cave in, and ... hmmm..."/>
+      <string name="2" value="I know this isn&apos;t the fairest way to do it, but I&apos;m asking for HELP, not for a mundane favor. I&apos;m just worried that this may really disappoint the Chief, so... hey! That&apos;s it! How about you asking him for help in place of me? I mean, you had been eavesdropping on me and all, and ... since it&apos;s important for me, if this works out well, I&apos;ll reward you for the job well done."/>
+      <imgdir name="yes">
+        <string name="0" value="Okay, I want you to go see the #bChief Pooyai Lee#k and ask him to make a potion called #bThe Seducer#k... but PLEASE don&apos;t tell him it&apos;s for me! If things don&apos;t work out and my name is splashed all over town for this, then there will be problems carrying on with our plan."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmmm... you must not be interested in my cry for help. Like I said, if you help me out, you&apos;ll be handsomely rewarded for your work. If you decide to change your mind, then let me know. You&apos;ll always be welcome here."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="How can I help you today? Hmmm ... #bThe Seducer#k?? Hahahaha!! Now where did THAT come from?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Wait, you haven&apos;t even visited the chief, yet? You promised to help me out... and you need to get this done! Please go see the chief for The Seducer, and then bring it back to me!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8757">
+    <imgdir name="0">
+      <string name="0" value="I had been interested in magical spells, but I am thoroughly uninterested in creating a seducing potion. That&apos;s deceiving a normal person, you know. If you really like someone, then you should open up your heart to her and be true to yourself. How can you even think of changing someone&apos;s mind towards you with a potion? As far as I see it, this is nothing more than a deceit! If you take that low road, in the end, no one wins..."/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="What? #bPooyai Lee#k said he can&apos;t help you? All my effort and respect for him just won&apos;t work!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="If you really like someone, then you should open up your heart to her and be true to yourself. How can you even think of changing someone&apos;s mind towards you with a potion? As far as I see it, this is nothing more than a deceit! If you take that low road, in the end, no one wins..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8758">
+    <imgdir name="0">
+      <string name="0" value="Hmmm ... actually, last night, while I was walking around the forest nearby, I saw the chief secretly hiding something. If we can find out what that secret item is, then this job will become MUCH easier for us... right? Hopefully this hasn&apos;t changed your mind in our mission..."/>
+      <imgdir name="yes">
+        <string name="0" value="Alright! Now let&apos;s see digging the dirt on the Chief. I want you to look around town and then, find out what the Chief really hid. As for the location... I can&apos;t remember the exact location. Just be aware of huge rocks. I have a feeling the Chief may have camouflaged the item to hide it well. Once you find it, take it to the Chief, and that&apos;s when he may go along with the deal we proposed..."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmmm... so you want to wash your hands on this now. Okay, I understand... you&apos;re probably thinking it&apos;s the right thing to do... but if you&apos;re put in my situation, you&apos;ll feel a little different about it. If you decide to change your mind, I&apos;ll be here waiting for you."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Uh... um... how do you have my fruit pot?? I hid this to make sure my wife doesn&apos;t see it... uh huh... this is madness. I KNEW I had to hide it somewhere else... hmmm...."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Huh? You still haven&apos;t found the Chief&apos;s &apos;weakness&apos;? Look around the big rocks that are located near the town. It&apos;s definitely hidden somewhere in there."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8759">
+    <imgdir name="0">
+      <string name="0" value="Alright, I&apos;ll make you #bThe Seducer#k. Fine, I&apos;ll make it. However, in order for me to do that, you&apos;ll need to gather up the items required for this potion. If you can&apos;t find those... well, that&apos;s even better!"/>
+      <imgdir name="yes">
+        <string name="0" value="I will not help you gather up those items, one bit. I&apos;ll need \n#b50 bottles of Toad Poison#k and #b50 Yellow Lizard Tails#k. Those two are essential in making #bThe Seducer#k. I&apos;m telling you this again, don&apos;t think that potion will help you whatsoever!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Alright, that&apos;s much better! If you really like someone, I suggest you open up your heart, and treat her like you want to be treated. It&apos;s much better than relying on a ridiculous spell."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Fine, I&apos;ll make the potion called #bThe Seducer#k. Hey, I&apos;ve told you numerous times that I do not agree with this at all, but ... anyway, this is something we all should be ashamed of. Don&apos;t tell this to anyone else, okay? Understood?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hmmm... I think you&apos;ll need to gather up more items. In order to make #bThe Seducer#k, I&apos;ll need #b50 bottles of Toad Poison#k and #b50 Yellow Lizard Tails#k. Just a while ago, you were so intent on me making it, and you already forgot?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8760">
+    <imgdir name="0">
+      <string name="0" value="Remember, this is something we all should be ashamed of ... and do NOT let anyone else know of this! Remember this!"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you bring the potion? Really? Wow, you&apos;re the best! Thank you so much!"/>
+      <imgdir name="yes">
+        <string name="0" value="Well, compared to this awesome potion you brought here, I have ... well, I really didn&apos;t think you&apos;d get it at all, nevermind getting it THIS FAST. I mean, thank you so much. Seriously, I&apos;ll never ever forget this!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="You still haven&apos;t acquired The Seducer, yet? Find the weakness that should shake up the Chief!"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Do you still need me for something? Make sure NOBODY knows a thing about this, understand? NOBODY!"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Just take it and leave."/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8761">
+    <imgdir name="0">
+      <string name="0" value="Hey, how&apos;s the traveling life? I seriously envy you. If only I was a little bit stronger, and a little more brave, then I would have been traveling around the world, just like you. Actually, I have a big plan, a dream that I have been holding on to for a long time. I... really want to open the biggest fruit shop in the world."/>
+      <string name="1" value="In order to achieve my dream, I&apos;ll need to sell not only the fruits we normally grow here, but fruits from everywhere else in the world. Hehe, think about it! A fruit store like this will be unprecedented around here!"/>
+      <string name="2" value="Well ... will you help me achieve my dream? All you need to do is get the fruits I ask you to get. I&apos;m sure it won&apos;t be hard for you, seeing that you&apos;d love to explore different parts of the world. Right?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thanks~~ You&apos;re the best! You&apos;ve now promised me that you&apos;re going to help me out! Alright, looking at list I have here ... I&apos;ll need 6 types of fruits. Those will be #bApple, Orange, Lemon, Coconut, Papaya,#k and #bRose Apple#k. If you gather those up for me, then I&apos;ll give you something good in return. Trust me on this."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmmm ... you can&apos;t do it? Well, then my dream will ... remain a dream for a while..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Whoaaa ... did you really bring all 6 types of fruits? Thanks a lot! Hehehe ... here&apos;s my present to you. Take it."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Okay, are you sure you know where the fruits are? Ahhh ... maybe I wasn&apos;t specific enough with you on this. Those fruits ... well, some are available in stores, and a number of them are available through monsters."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8762">
+    <imgdir name="1">
+      <string name="0" value="Wow! You&apos;re here! I was just thinking about you!"/>
+      <imgdir name="yes">
+        <string name="0" value="Wow! Thank you so much! I was just wondering when you&apos;d come back... anyway, here&apos;s a small present for you. Thanks once again!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you not gotten 10 screws yet? Hmmm ... what should I do ... I really need those right now ... well, please hurry. Once it gets dark here, I won’t be able to continue my work here, and my boss will go crazy on me as a result."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Hey, traveler! If you have some time on your hand, can you please help me out here? I am trying to fix this roof, and I&apos;ll need #b10 screws#k right now. I cannot leave this post right now, so ... can you please get those 10 for me?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you so much! Now, I&apos;d appreaciate it if you can gather up #b10 screws#k for me like I said just now. This isn&apos;t much of a problem, right? I&apos;ll be counting on you!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmmm... you must be really busy yourself. Oh well, there nothing I can do at this point, then ... sigh, what should I do?"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8763">
+    <imgdir name="0">
+      <string name="0" value="Are you really busy? Because I sure can use some help from someone like you! Right now, I&apos;m busy fixing this roof here, but I have just ran out of wood. Can you get some more wood for me? I am not very talented at climbing up the mountain... and not only that, my boss will go berserk on me if I leave this post."/>
+      <imgdir name="yes">
+        <string name="0" value="Ahh, thank you! Well, here&apos;s my request. I&apos;ll need #b50 pieces of firewood#k and #b50 tree branches#k. You can carry them all the way up to here, right?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmm... if you can&apos;t help, then I&apos;ll have to go in the woods myself and chop some trees ... but if you ever change your mind, then please let me know."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Thank you so much! It wouldn&apos;t be completed without you."/>
+      <imgdir name="yes">
+        <string name="0" value="Wow... did you really bring them all here? Thanks a whole bunch! Without your help, I doubt I&apos;d be able to finish my stuff here today. By the way, I got something for you. It&apos;s a small item, but please take it."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hmmm... I guess you haven&apos;t gotten me all that wood just yet. I need 50 pieces of firewood and 50 tree branches soon! Don&apos;t forget it!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8764">
+    <imgdir name="0">
+      <string name="0" value="Hey there~ this area is very slippery, so please be careful when walking around here. Anyway ... can you help me out here? My #baxe#k has eroded, and I&apos;ll need a new one as a result. Also, if it&apos;s possible, can you get me #b50 processed woods#k? I think it will be really helpful!"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you~ Kids these days are so nice! Alright, I&apos;d like for you to get me #b1 axe#k and #b50 processed woods#k!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="It&apos;s too bad. Then I must find someone else. But please come and see me anytime if you change your mind. I have lots of favors to ask."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you bring all the items I asked you to get?"/>
+      <imgdir name="yes">
+        <string name="0" value="Whoa, thanks!! I didn&apos;t think you&apos;d get me these this fast! Awesome! Alright, I have a present to give you as my way of saying thank you. See you around!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="What? You haven&apos;t gathered up an axe and 50 Processed Woods? Fine, I won&apos;t get on you for this... but I&apos;d really appreciate it if you can bring them quickly. I&apos;ll be here working in the mean time."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8765">
+    <imgdir name="0">
+      <string name="0" value="While you were out there gathering up the ingredients, I was busy writing up the perfect letter for my brother #bChai#k!\nI guarantee that once #bNid#k reads this, she&apos;ll be falling for \n#bChai#k in NO TIME!"/>
+      <imgdir name="yes">
+        <string name="0" value="Alright, now please hurry and give this letter to #bChai#k! I&apos;m sure he&apos;s been waiting for this like there&apos;s no tomorrow."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="yes">
+        <string name="0" value="Hey, right here!! Finally I&apos;ll be able to tell #bNid#k how much I feel! Thanks a whole bunch!!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Hey, you haven&apos;t given the letter to Chai yet? I think it&apos;ll be a good idea if you give him the letter right now. I&apos;m sure he&apos;s been waiting for this like nothing else in his life, and it wouldn&apos;t be nice for him to go through all that with the letter already written."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Did you bring the letter? Please help me make this work! I really want to date her!"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="Lost the letter I gave you, right? Well, that&apos;s just what I thought. Make sure you bring this to Chai this time, ok?"/>
+        <imgdir name="yes">
+        </imgdir>
+      </imgdir>
+      <string name="0" value="Did you convince Chut to help write the letter?"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8782">
+    <imgdir name="0">
+      <string name="0" value="Did you lose the Strange Flower I gave you?"/>
+      <imgdir name="no">
+        <string name="0" value="Hmm... if you say so!"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Let me see if I have an extra here..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Here you go!"/>
+      <imgdir name="yes">
+        <string name="0" value="Try to be more careful with it this time."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8783">
+    <imgdir name="0">
+      <string name="0" value="Did you lose the Banana Leaf I gave you?"/>
+      <imgdir name="no">
+        <string name="0" value="Hmm... if you say so!"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Let me see if I have an extra here..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Here you go!"/>
+      <imgdir name="yes">
+        <string name="0" value="Try to be more careful with it this time."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8784">
+    <imgdir name="0">
+      <string name="0" value="Did you lose the Sack of Rice I gave you?"/>
+      <imgdir name="no">
+        <string name="0" value="Hmm... if you say so!"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Let me see if I have an extra here..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Here you go!"/>
+      <imgdir name="yes">
+        <string name="0" value="Try to be more careful with it this time."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

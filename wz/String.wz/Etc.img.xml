@@ -9827,5 +9827,37 @@
       <string name="name" value="Mallet"/>
       <string name="desc" value="An important tool needed to awaken Krexel."/>
     </imgdir>
+    <imgdir name="4031389">
+      <string name="name" value="Chai&apos;s Love Letter"/>
+      <string name="desc" value="A love letter written by Chai to be given to Nit. The letter consists of genuine, heartfelt messages towards Nid."/>
+    </imgdir>
+    <imgdir name="4031390">
+      <string name="name" value="Chai&apos;s Emerald Earing"/>
+      <string name="desc" value="A set of earrings made by Ponlaa for Chai to give Nit as presents, while letting his feelings known to her."/>
+    </imgdir>
+    <imgdir name="4031396">
+      <string name="name" value="Strange Flower"/>
+      <string name="desc" value="A strange flower Nit gave to use as part of the town ritual."/>
+    </imgdir>
+    <imgdir name="4031397">
+      <string name="name" value="Banana Leaf"/>
+      <string name="desc" value="A green banana leaf that is used to wrap around food that is being made."/>
+    </imgdir>
+    <imgdir name="4031398">
+      <string name="name" value="Sack of Rice"/>
+      <string name="desc" value="A sack full of rice given away by Lung Tup."/>
+    </imgdir>
+    <imgdir name="4031399">
+      <string name="name" value="Silk Thread"/>
+      <string name="desc" value="A ball of silk thread that is used for various rituals."/>
+    </imgdir>
+    <imgdir name="4031403">
+      <string name="name" value="Preserved Fruit Pot"/>
+      <string name="desc" value="A pot full of preserved fruits secretly owned by Pooyai Lee, unbeknownst to his wife."/>
+    </imgdir>
+    <imgdir name="4031404">
+      <string name="name" value="The Seducer"/>
+      <string name="desc" value="A seducing medicine that consists of interesting ingredients. Supposedly this will enable one to capture the heart of his or her crush."/>
+    </imgdir>
   </imgdir>
 </imgdir>

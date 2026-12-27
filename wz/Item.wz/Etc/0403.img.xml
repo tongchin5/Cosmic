@@ -14888,4 +14888,100 @@
       <int name="quest" value="1"/>
     </imgdir>
   </imgdir>
+  <imgdir name="04031389">
+    <imgdir name="info">
+      <canvas name="icon" width="29" height="31">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="29">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04031390">
+    <imgdir name="info">
+      <canvas name="icon" width="33" height="31">
+        <vector name="origin" x="0" y="32"/>
+      </canvas>
+      <canvas name="iconRaw" width="33" height="31">
+        <vector name="origin" x="0" y="32"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04031396">
+    <imgdir name="info">
+      <canvas name="icon" width="32" height="30">
+        <vector name="origin" x="0" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="32" height="28">
+        <vector name="origin" x="0" y="30"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04031397">
+    <imgdir name="info">
+      <canvas name="icon" width="31" height="30">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="31" height="27">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04031398">
+    <imgdir name="info">
+      <canvas name="icon" width="33" height="29">
+        <vector name="origin" x="1" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="33" height="28">
+        <vector name="origin" x="1" y="29"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04031399">
+    <imgdir name="info">
+      <canvas name="icon" width="29" height="30">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="29">
+        <vector name="origin" x="-1" y="30"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04031403">
+    <imgdir name="info">
+      <canvas name="icon" width="26" height="29">
+        <vector name="origin" x="-4" y="29"/>
+      </canvas>
+      <canvas name="iconRaw" width="23" height="26">
+        <vector name="origin" x="-5" y="29"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04031404">
+    <imgdir name="info">
+      <canvas name="icon" width="27" height="29">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="27" height="27">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="quest" value="1"/>
+    </imgdir>
+  </imgdir>
 </imgdir>
