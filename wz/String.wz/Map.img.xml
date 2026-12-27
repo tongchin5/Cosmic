@@ -17803,4 +17803,66 @@
       <string name="mapName" value="Astaroth Hiding Place"/>
     </imgdir>
   </imgdir>
+  <imgdir name="china">
+    <imgdir name="701000000">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Shanghai Wai-Tan"/>
+    </imgdir>
+    <imgdir name="701000100">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Shanghai - Temporary Airport"/>
+    </imgdir>
+    <imgdir name="701010000">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Shanghai - Out of the Bridge"/>
+    </imgdir>
+    <imgdir name="701010100">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Shanghai - Northern Flatland"/>
+    </imgdir>
+    <imgdir name="701010200">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Shanghai - Northern Park"/>
+    </imgdir>
+    <imgdir name="701010300">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Split Road at West"/>
+    </imgdir>
+    <imgdir name="701010310">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Mountainous Region I"/>
+    </imgdir>
+    <imgdir name="701010320">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Mountainous Region II"/>
+    </imgdir>
+    <imgdir name="701010321">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="The Land of Black Sheep"/>
+    </imgdir>
+    <imgdir name="701010322">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="The Path"/>
+    </imgdir>
+    <imgdir name="701010323">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Trecherous Valley"/>
+    </imgdir>
+    <imgdir name="701010324">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Scary Valley"/>
+    </imgdir>
+    <imgdir name="701010400">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Western Prairie I"/>
+    </imgdir>
+    <imgdir name="701010500">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Western Prairie II"/>
+    </imgdir>
+    <imgdir name="701010600">
+      <string name="streetName" value="China"/>
+      <string name="mapName" value="Western Prairie III"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

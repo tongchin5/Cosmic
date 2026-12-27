@@ -4839,4 +4839,46 @@
   <imgdir name="5250006">
     <string name="name" value="Shining Fairy"/>
   </imgdir>
+  <imgdir name="9600012">
+    <string name="name" value="Black Bear"/>
+  </imgdir>
+  <imgdir name="9600013">
+    <string name="name" value="White Tiger"/>
+  </imgdir>
+  <imgdir name="9600014">
+    <string name="name" value="Giant Eagle"/>
+  </imgdir>
+  <imgdir name="9600015">
+    <string name="name" value="Male Burglar"/>
+  </imgdir>
+  <imgdir name="9600016">
+    <string name="name" value="Female Burglar"/>
+  </imgdir>
+  <imgdir name="9600017">
+    <string name="name" value="Incense Burner Demon"/>
+  </imgdir>
+  <imgdir name="9600018">
+    <string name="name" value="Temple Block Monster"/>
+  </imgdir>
+  <imgdir name="9600019">
+    <string name="name" value="Small Gold Monk"/>
+  </imgdir>
+  <imgdir name="9600020">
+    <string name="name" value="Small Bronze Monk"/>
+  </imgdir>
+  <imgdir name="9600021">
+    <string name="name" value="Giant Gold Monk"/>
+  </imgdir>
+  <imgdir name="9600022">
+    <string name="name" value="Giant Silver Monk"/>
+  </imgdir>
+  <imgdir name="9600023">
+    <string name="name" value="Bronze Monk"/>
+  </imgdir>
+  <imgdir name="9600024">
+    <string name="name" value="Silver Monk"/>
+  </imgdir>
+  <imgdir name="9600025">
+    <string name="name" value="Wulin Yaoseng"/>
+  </imgdir>
 </imgdir>

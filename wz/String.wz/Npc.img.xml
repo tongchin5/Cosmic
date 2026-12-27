@@ -36428,4 +36428,160 @@
   <imgdir name="2133006">
     <string name="name" value="Ephenia&apos;s Hiding Place"/>
   </imgdir>
+  <imgdir name="9310030">
+    <string name="name" value="Chienchien"/>
+    <string name="func" value="Vendor"/>
+    <string name="n0" value="Shaolin secret formula potions and miscellaneous items for sale! Come and get them!"/>
+    <string name="n1" value="For a man who wanders the underworld, getting hurt is normal."/>
+    <string name="d0" value="We have premium potions made with Shaolin&apos;s secret recipes as well as special candles for offering. Feel free to look around."/>
+    <string name="d1" value="We have premium potions made with Shaolin&apos;s secret recipes as well as special candles for offering. Feel free to look around."/>
+    <string name="s0" value="There&apos;s nothing quite like a refreshing drink in the humid heat up here!"/>
+  </imgdir>
+  <imgdir name="9310031">
+    <string name="name" value="Xiaoyezi"/>
+    <string name="func" value="Hair salon assistant"/>
+    <string name="n0" value="Actually the business is going well here."/>
+    <string name="n1" value="I would rather die than to have my hair messed up."/>
+    <string name="s0" value="Did you know that the haircut is the first thing people notice?"/>
+  </imgdir>
+  <imgdir name="9310032">
+    <string name="name" value="Mrs. Diu"/>
+    <string name="func" value="Salon owner"/>
+    <string name="n0" value="Occasionally we have customers who are secularized monks."/>
+    <string name="n1" value="I can do any hairstyle."/>
+    <string name="s0" value="Come in! The salon is open!"/>
+  </imgdir>
+  <imgdir name="9310033">
+    <string name="name" value="Zhongzhao Jin"/>
+    <string name="func" value="Armor dealer "/>
+    <string name="n0" value="My armors are exclusively from Shaolin Monastery."/>
+    <string name="n1" value="When you put on my armors, you won&apos;t get hurt"/>
+    <string name="s0" value="Armor up, adventurer! You&apos;ll need these if you intend to leave this town."/>
+  </imgdir>
+  <imgdir name="9310036">
+    <string name="name" value="Yunping"/>
+    <string name="func" value="Plastic Surgeon"/>
+    <string name="n0" value="The authentic art of disguise, completely face-off"/>
+    <string name="n1" value="Service also includes human skin mask made to order"/>
+    <string name="s0" value="Get your make-over here! People won&apos;t recognise you in the street!"/>
+  </imgdir>
+  <imgdir name="9310037">
+    <string name="name" value="Ruhua"/>
+    <string name="func" value="Assistant Plastic Surgeon"/>
+    <string name="n0" value="Apprentice of the art of disguise who uses her clients as lab rats"/>
+    <string name="n1" value="While safety is guaranteed, the outcome is not."/>
+    <string name="s0" value="Let me fix you up real quick! I&apos;m sure you&apos;ll be fine!"/>
+  </imgdir>
+  <imgdir name="9310038">
+    <string name="name" value="Polang Sha"/>
+    <string name="func" value="Weapon dealer "/>
+    <string name="n0" value="I am the one and only weapon supplier of Shaolin Temple!"/>
+    <string name="n1" value="My weapons are unbreakable!"/>
+    <string name="s0" value="I have the sharpest weapons in stock. They can cleave trees in a single blow!"/>
+  </imgdir>
+  <imgdir name="9310039">
+    <string name="name" value="Dharma Scroll"/>
+    <string name="n0" value="... ..."/>
+    <string name="n1" value="... ..."/>
+    <string name="d0" value="I am a scroll and cannot speak."/>
+    <string name="d1" value="I am a scroll and cannot speak."/>
+  </imgdir>
+  <imgdir name="9310040">
+    <string name="name" value="Guoqing"/>
+    <string name="n0" value="Practice, practice!"/>
+    <string name="n1" value="One day in the secular world requires a hundred years of religious practice to compensate."/>
+    <string name="d0" value="The road to enlightenment has no end. One must follow his heart."/>
+    <string name="d1" value="The road to enlightenment has no end. One must follow his heart."/>
+    <string name="s0" value="I have to become stronger!!"/>
+  </imgdir>
+  <imgdir name="9310041">
+    <string name="name" value="Receptionist monk"/>
+    <string name="n0" value="Humans can be monsters, and monsters can be human."/>
+    <string name="n1" value="Shaolin is closed to visitors now. Please try another day...Namo amitabha..."/>
+    <string name="d0" value="Shaolin is a millennium old sacred land of Buddhism. Please take care when you look around."/>
+    <string name="d1" value="Shaolin is a millennium old sacred land of Buddhism. Please take care when you look around."/>
+  </imgdir>
+  <imgdir name="9310042">
+    <string name="name" value="Hermit Qingwa"/>
+    <string name="n0" value="What do I do now?"/>
+    <string name="n1" value="It&apos;s a long way back."/>
+    <string name="d0" value="This is a little tricky. You better go and do something else for now."/>
+    <string name="d1" value="This is a little tricky. You better go and do something else for now."/>
+    <string name="s0" value="Bandits! Bandit everywhere..."/>
+  </imgdir>
+  <imgdir name="9310043">
+    <string name="name" value="Fuzi"/>
+    <string name="func" value="Dermatologist"/>
+    <string name="n0" value="Our service is based on herbal extracts, both monks and ordinary people can use it."/>
+    <string name="n1" value="Our bodies are sacred, so we shall treat them as temples."/>
+  </imgdir>
+  <imgdir name="9310044">
+    <string name="name" value="Dharma Scroll"/>
+    <string name="n0" value="... ..."/>
+    <string name="n1" value="... ..."/>
+    <string name="d0" value="I am a scroll and cannot speak."/>
+    <string name="d1" value="I am a scroll and cannot speak."/>
+  </imgdir>
+  <imgdir name="9310046">
+    <string name="name" value="Chengguan"/>
+    <string name="n0" value="If we add this here, well..."/>
+    <string name="n1" value="What&apos;s the smell that monsters hate..."/>
+    <string name="d0" value="Demon slaying is one of the ways to achieve enlightenment."/>
+    <string name="d1" value="Demon slaying is one of the ways to achieve enlightenment."/>
+    <string name="s0" value="Be careful around the scriptures! They are originals!!"/>
+  </imgdir>
+  <imgdir name="9310047">
+    <string name="name" value="Chengxin"/>
+    <string name="n0" value="They&apos;re everywhere!"/>
+    <string name="n1" value="Hurry up! Terminate the monsters!"/>
+    <string name="d0" value="Spirits seek enlightenment too."/>
+    <string name="d1" value="Spirits seek enlightenment too."/>
+    <string name="s0" value="The key to mastery lies in the heart, never forget that."/>
+  </imgdir>
+  <imgdir name="9310048">
+    <string name="name" value="Janitor monk"/>
+    <string name="n0" value="My... my face..."/>
+    <string name="n1" value="It&apos;s dangerous here! Gotta hurry up and take cover..."/>
+    <string name="d0" value="Shaolin is a millennium old sacred land of Buddhism. Please take care when you look around."/>
+    <string name="d1" value="Shaolin is a millennium old sacred land of Buddhism. Please take care when you look around."/>
+    <string name="s0" value="I understand now, finally. The key lies in the heart."/>
+  </imgdir>
+  <imgdir name="9310049">
+    <string name="name" value="Elder Cheng"/>
+    <string name="n0" value="Welcome to Mount Song Town."/>
+    <string name="n1" value="The world-famous Shaolin Monastery is nearby."/>
+    <string name="d0" value="I can&apos;t believe it even though I saw it with my own eyes."/>
+    <string name="d1" value="I wonder how is the Shaolin Master doing..."/>
+    <string name="s0" value="Roads aren&apos;t safe to travel anymore... What happened to the peace?"/>
+  </imgdir>
+  <imgdir name="9310050">
+    <string name="name" value="Laoma"/>
+    <string name="func" value="Warehouse keeper"/>
+    <string name="n0" value="In Laoma Warehouse, safety comes first."/>
+    <string name="n1" value="Making good use of the warehouse is essential to an outstanding adventurer."/>
+    <string name="s0" value="My storage has an excellent reputation... for a reason."/>
+  </imgdir>
+  <imgdir name="9310051">
+    <string name="name" value="Master Haifeng"/>
+    <string name="n0" value="Success comes from hard work. Devotion to training is the way to growth."/>
+    <string name="n1" value="The completion of martial arts training depends on a kind heart."/>
+    <string name="d0" value="It is still not found. What should we do now?"/>
+    <string name="d1" value="It is still not found. What should we do now?"/>
+    <string name="s0" value="Pain is merely an illusion that you allow yourself to perceive."/>
+  </imgdir>
+  <imgdir name="9310052">
+    <string name="name" value="Xuzhu"/>
+    <string name="n0" value="I must practice, practice, and after that, practice some more. One day I will be a master."/>
+    <string name="n1" value="Have you seen my fellow brother Guoqing? He still has not returned..."/>
+    <string name="d0" value="Actually... ah, nothing."/>
+    <string name="d1" value="Actually... ah, nothing."/>
+  </imgdir>
+  <imgdir name="9310053">
+    <string name="name" value="Master Xuanci"/>
+    <string name="n0" value="Buddha has mercy."/>
+    <string name="n1" value="Please be kind."/>
+    <string name="d0" value="Where is the chosen one?"/>
+    <string name="d1" value="Where is the chosen one?"/>
+    <string name="s0" value="How is my old friend, Elder Cheng?"/>
+  </imgdir>
 </imgdir>
