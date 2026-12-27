@@ -10,7 +10,7 @@ var choice;
 function start() {
     status = 0;
     choice = -1;
-    cm.sendSimple("Where would you like to travel?\r\n#L0#Ulu City\r\n#L1#Eastern China (Lushan Town)#l");
+    cm.sendSimple("Where would you like to travel?\r\n#L0#Ulu City\r\n#L1#Eastern China (Lushan Town)\r\n#L2#Zipangu (Ninja Castle)#l");
 }
 
 function action(mode, type, selection) {
@@ -21,12 +21,14 @@ function action(mode, type, selection) {
     if (status == 0) {
         choice = selection;
         status++;
-        cm.sendYesNo(choice == 0 ? "Travel to the Ulu City entrance?" : "Travel to Lushan Town in Eastern China?");
+        cm.sendYesNo(choice == 0 ? "Travel to the Ulu City entrance?" : (choice == 1 ? "Travel to Lushan Town in Eastern China?" : "Travel to Zipangu's Ninja Castle?"));
     } else {
         if (choice == 0) {
             cm.warp(541020000, 0);
-        } else {
+        } else if (choice == 1) {
             cm.warp(702000000, 0);
+        } else {
+            cm.warp(800040000, 0);
         }
         cm.dispose();
     }

@@ -4881,4 +4881,22 @@
   <imgdir name="9600025">
     <string name="name" value="Wulin Yaoseng"/>
   </imgdir>
+  <imgdir name="9400400">
+    <string name="name" value="Genin"/>
+  </imgdir>
+  <imgdir name="9400401">
+    <string name="name" value="Chunin"/>
+  </imgdir>
+  <imgdir name="9400402">
+    <string name="name" value="Jonin"/>
+  </imgdir>
+  <imgdir name="9400403">
+    <string name="name" value="Ninto"/>
+  </imgdir>
+  <imgdir name="9400404">
+    <string name="name" value="Ashigaru"/>
+  </imgdir>
+  <imgdir name="9400406">
+    <string name="name" value="Kunoichi"/>
+  </imgdir>
 </imgdir>

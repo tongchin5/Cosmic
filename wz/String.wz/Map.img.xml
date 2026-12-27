@@ -7594,6 +7594,138 @@
       <string name="streetName" value=""/>
       <string name="mapName" value="サバイバルイベント"/>
     </imgdir>
+    <imgdir name="800040000">
+      <string name="mapName" value="Outside Ninja Castle"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040100">
+      <string name="mapName" value="Inside the Castle Gate"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040200">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040201">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="Castle Corridor"/>
+    </imgdir>
+    <imgdir name="800040202">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040203">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040204">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040205">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040206">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040207">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040208">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040209">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040210">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040211">
+      <string name="mapName" value="Castle Corridor"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040300">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040301">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040302">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040303">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040304">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040305">
+      <string name="streetName" value="Zipangu"/>
+      <string name="mapName" value="Phantom&apos;s Room"/>
+    </imgdir>
+    <imgdir name="800040306">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040307">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040308">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040309">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040310">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040311">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040312">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040313">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040314">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040315">
+      <string name="mapName" value="Phantom&apos;s Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040400">
+      <string name="mapName" value="Boudoir 1"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040401">
+      <string name="mapName" value="Boudoir 2"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
+    <imgdir name="800040410">
+      <string name="mapName" value="Tower Room"/>
+      <string name="streetName" value="Zipangu"/>
+    </imgdir>
   </imgdir>
   <imgdir name="etc">
     <imgdir name="926100000">

@@ -36584,4 +36584,96 @@
     <string name="d1" value="Where is the chosen one?"/>
     <string name="s0" value="How is my old friend, Elder Cheng?"/>
   </imgdir>
+  <imgdir name="9110101">
+    <string name="func" value="Armor Seller"/>
+    <string name="n0" value="That one, yes! Try it on!"/>
+    <string name="n1" value="I&apos;ve got a great stash of armor for sale, if I do say so myself."/>
+    <string name="name" value="Sentsu"/>
+  </imgdir>
+  <imgdir name="9110102">
+    <string name="name" value="Ashirazu"/>
+    <string name="n1" value="Do you need any medicine?"/>
+    <string name="n0" value="I hope this place is safe."/>
+    <string name="func" value="Merchant"/>
+  </imgdir>
+  <imgdir name="9110103">
+    <string name="d0" value="My name is Akai. I am Hamadaya&apos;s only daughter."/>
+    <string name="d1" value="I&apos;ll get dad back to his old self, one bruise at a time."/>
+    <string name="n0" value="It&apos;s a nice day today. I hope I don&apos;t have any troublemakers."/>
+    <string name="n1" value="Where&apos;s that old man?!"/>
+    <string name="name" value="Akai"/>
+  </imgdir>
+  <imgdir name="9110104">
+    <string name="d0" value="Flee for your lives! It&apos;s dangerous here!"/>
+    <string name="d1" value="Flee for your lives! It&apos;s dangerous here!"/>
+    <string name="n0" value="Hiiiiiya! Heeeya! I&apos;m Hyottoko!"/>
+    <string name="n1" value="Whoa! Whoa! Danger alert!"/>
+    <string name="name" value="Hyottoko"/>
+  </imgdir>
+  <imgdir name="9110105">
+    <string name="n0" value="Something must be done! I fear the worst."/>
+    <string name="n1" value="When will peace return to this land?"/>
+    <string name="name" value="Naosuke"/>
+  </imgdir>
+  <imgdir name="9110106">
+    <string name="d0" value="I&apos;m Princess Suzume. Ah, you don&apos;t need to be like that."/>
+    <string name="d1" value="Thanks for your help last time. With the whole toad thing."/>
+    <string name="n0" value="The usurpers must pay for their sins."/>
+    <string name="n1" value="I just want to enjoy some tea. Is that too much to ask, TEACUP?!"/>
+    <string name="name" value="Princess Suzume"/>
+  </imgdir>
+  <imgdir name="9110107">
+    <string name="n1" value="Need a ride?"/>
+    <string name="n0" value="We are the proud bearers of the palanquin!"/>
+    <string name="name" value="Palanquin"/>
+  </imgdir>
+  <imgdir name="9110108">
+    <string name="d0" value="Fujihawk, your very existence is an inspiration."/>
+    <string name="d1" value="Fujihawk, your very existence is an inspiration."/>
+    <string name="n0" value="A thing of beauty is rare and should be treasured. So says the wisdom of Fujihawk."/>
+    <string name="n1" value="Ah, to what heights can a pure spirit soar?"/>
+    <string name="name" value="Fuji"/>
+  </imgdir>
+  <imgdir name="9110109">
+    <string name="d0" value="How in the world did someone spot me?"/>
+    <string name="d1" value="How in the world did someone spot me?"/>
+    <string name="n0" value="The enemy seems energetic."/>
+    <string name="n1" value="If I don&apos;t report this now, then there&apos;ll be trouble!"/>
+    <string name="name" value="Sai"/>
+  </imgdir>
+  <imgdir name="9110110">
+    <string name="d0" value="Only authorized personnel permitted from this point on."/>
+    <string name="d1" value="Only authorized personnel permitted from this point on."/>
+    <string name="n0" value="Suspicious individuals will not be allowed past this point!"/>
+    <string name="n1" value="I would give my life to protect this place!"/>
+    <string name="name" value="Sasuke"/>
+  </imgdir>
+  <imgdir name="9110111">
+    <string name="d0" value="I want to just quit and go home."/>
+    <string name="d1" value="I want to just quit and go home."/>
+    <string name="n0" value="Huh? Something going on?"/>
+    <string name="n1" value="Is it time to go home yet?"/>
+    <string name="name" value="Daisuke"/>
+  </imgdir>
+  <imgdir name="9110112">
+    <string name="d0" value="Tsk, tsk. I&apos;m Hamadaya, owner of the clothing store. What are you looking for?"/>
+    <string name="d1" value="Thanks for helping me. I&apos;m just a simple old man, after all."/>
+    <string name="n0" value="There&apos;s no plan here. I don&apos;t know what you&apos;re talking about."/>
+    <string name="n1" value="I&apos;d better report in, before he gets suspicious..."/>
+    <string name="name" value="Hamadaya"/>
+  </imgdir>
+  <imgdir name="9110113">
+    <string name="d0" value="Check out my elite top-spinning skills!"/>
+    <string name="d1" value="My new top will be SO cool."/>
+    <string name="n0" value="Watch it spin! Let it hypnotize you!"/>
+    <string name="n1" value="Do you honestly think anyone can beat me at this?"/>
+    <string name="name" value="Shururu"/>
+  </imgdir>
+  <imgdir name="9110114">
+    <string name="d0" value="I don&apos;t know if you should be in the castle! There&apos;s lotsa scary stuff here!"/>
+    <string name="d1" value="I don&apos;t know if you should be in the castle! There&apos;s lotsa scary stuff here!"/>
+    <string name="n0" value="Sometimes I get a little scared, and then I remember how cute pandas are!"/>
+    <string name="n1" value="This is just a gosh darn good place to be. But I say that about most places!"/>
+    <string name="name" value="Nobuo"/>
+  </imgdir>
 </imgdir>
