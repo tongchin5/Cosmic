@@ -99,17 +99,29 @@ public class ExpeditionBossLog {
     }
 
     public static int getBossLogEntryLimit(ExpeditionType type) {
-        BossLogEntry boss = BossLogEntry.getBossEntryByName(type.name());
+        return getBossLogEntryLimit(type.name());
+    }
+
+    public static int getBossLogEntryLimit(String bossName) {
+        BossLogEntry boss = BossLogEntry.getBossEntryByName(bossName);
         return boss != null ? boss.entries : 0;
     }
 
     public static boolean isWeeklyBossLog(ExpeditionType type) {
-        BossLogEntry boss = BossLogEntry.getBossEntryByName(type.name());
+        return isWeeklyBossLog(type.name());
+    }
+
+    public static boolean isWeeklyBossLog(String bossName) {
+        BossLogEntry boss = BossLogEntry.getBossEntryByName(bossName);
         return boss != null && boss.week;
     }
 
     public static int getRemainingBossLogEntries(int cid, ExpeditionType type) {
-        BossLogEntry boss = BossLogEntry.getBossEntryByName(type.name());
+        return getRemainingBossLogEntries(cid, type.name());
+    }
+
+    public static int getRemainingBossLogEntries(int cid, String bossName) {
+        BossLogEntry boss = BossLogEntry.getBossEntryByName(bossName);
         if (boss == null) {
             return -1;
         }
@@ -201,11 +213,15 @@ public class ExpeditionBossLog {
     }
 
     public static boolean attemptBoss(int cid, int channel, Expedition exped, boolean log) {
+        return attemptBoss(cid, channel, exped.getType().name(), log);
+    }
+
+    public static boolean attemptBoss(int cid, int channel, String bossName, boolean log) {
         if (!YamlConfig.config.server.USE_ENABLE_DAILY_EXPEDITIONS) {
             return true;
         }
 
-        BossLogEntry boss = BossLogEntry.getBossEntryByName(exped.getType().name());
+        BossLogEntry boss = BossLogEntry.getBossEntryByName(bossName);
         if (boss == null) {
             return true;
         }

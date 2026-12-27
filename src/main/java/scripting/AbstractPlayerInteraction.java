@@ -1079,6 +1079,11 @@ public class AbstractPlayerInteraction {
         return (Pyramid) getPlayer().getPartyQuest();
     }
 
+    public boolean canAttemptBossLog(String bossName) {
+        Character player = getPlayer();
+        return ExpeditionBossLog.attemptBoss(player.getId(), player.getClient().getChannel(), bossName, false);
+    }
+
     public int createExpedition(ExpeditionType type) {
         return createExpedition(type, false, 0, 0);
     }

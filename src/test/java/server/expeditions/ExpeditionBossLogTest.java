@@ -12,6 +12,7 @@ class ExpeditionBossLogTest {
         assertEquals(2, ExpeditionBossLog.getBossLogEntryLimit(ExpeditionType.HORNTAIL));
         assertEquals(2, ExpeditionBossLog.getBossLogEntryLimit(ExpeditionType.SCARGA));
         assertEquals(1, ExpeditionBossLog.getBossLogEntryLimit(ExpeditionType.PINKBEAN));
+        assertEquals(2, ExpeditionBossLog.getBossLogEntryLimit("PAPULATUS"));
     }
 
     @Test
@@ -20,5 +21,6 @@ class ExpeditionBossLogTest {
         assertEquals(0, ExpeditionBossLog.getBossLogEntryLimit(ExpeditionType.CWKPQ));
         assertFalse(ExpeditionBossLog.isWeeklyBossLog(ExpeditionType.ZAKUM));
         assertFalse(ExpeditionBossLog.isWeeklyBossLog(ExpeditionType.BALROG_EASY));
+        assertFalse(ExpeditionBossLog.isWeeklyBossLog("PAPULATUS"));
     }
 }

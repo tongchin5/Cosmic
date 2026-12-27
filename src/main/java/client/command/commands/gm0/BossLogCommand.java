@@ -26,6 +26,12 @@ public class BossLogCommand extends Command {
             player.message(" " + label + ": " + remaining + "/" + limit + " left (" + (ExpeditionBossLog.isWeeklyBossLog(type) ? "weekly" : "daily") + ")");
             any = true;
         }
+        int papulatusLimit = ExpeditionBossLog.getBossLogEntryLimit("PAPULATUS");
+        if (papulatusLimit > 0) {
+            int remaining = ExpeditionBossLog.getRemainingBossLogEntries(player.getId(), "PAPULATUS");
+            player.message(" Papulatus: " + remaining + "/" + papulatusLimit + " left (" + (ExpeditionBossLog.isWeeklyBossLog("PAPULATUS") ? "weekly" : "daily") + ")");
+            any = true;
+        }
         if (!any) {
             player.message(" No limited expeditions configured.");
         }

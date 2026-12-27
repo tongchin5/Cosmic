@@ -32,6 +32,9 @@ function enter(pi) {
         } else if (!pi.isLeader()) {
             pi.playerMessage(5, "Your party leader must enter the portal to start the battle.");
             return false;
+        } else if (!pi.canAttemptBossLog("PAPULATUS")) {
+            pi.playerMessage(5, "You have already attempted Papulatus twice today. Come back tomorrow.");
+            return false;
         } else {
             var eli = em.getEligibleParty(pi.getParty());
             if (eli.size() > 0) {

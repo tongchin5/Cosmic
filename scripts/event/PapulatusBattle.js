@@ -132,6 +132,12 @@ function afterSetup(eim) {
 function respawnStages(eim) {}
 
 function playerEntry(eim, player) {
+    var BossLog = Java.type('server.expeditions.ExpeditionBossLog');
+    if (!BossLog.attemptBoss(player.getId(), player.getClient().getChannel(), "PAPULATUS", true)) {
+        player.dropMessage(5, "You have already attempted Papulatus twice today. Come back tomorrow.");
+        player.changeMap(exitMap, 0);
+        return;
+    }
     var map = eim.getMapInstance(entryMap);
     player.changeMap(map, map.getPortal(0));
 }
