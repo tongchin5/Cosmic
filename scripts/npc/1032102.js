@@ -1,7 +1,7 @@
 /*
 	1032102.js
 	Mar the Fairy
-	Dragon Evolver + Water from the Spring of Youth
+	Dragon Evolver
 */
 
 var status;
@@ -30,18 +30,12 @@ function action(mode, type, selection) {
     }
 
     if (status == 0) {
-        cm.sendSimple("I am Mar the Fairy. What can I help you with?\r\n#L0#Evolve my dragon#l\r\n#L1#Water from the Spring of Youth#l");
+        cm.sendSimple("I am Mar the Fairy. What can I help you with?\r\n#L0#Evolve my dragon#l");
     } else if (status == 1) {
         flow = selection;
-        if (flow == 0) {
-            cm.sendYesNo("I am Mar the Fairy. If you have a dragon at level 15 or higher and a rock of evolution, I can evolve your dragon. If you are lucky, you may even get a black one! Would you like me to do so?");
-        } else {
-            springStart();
-        }
-    } else if (flow == 0) {
-        dragonEvolution(selection);
+        cm.sendYesNo("I am Mar the Fairy. If you have a dragon at level 15 or higher and a rock of evolution, I can evolve your dragon. If you are lucky, you may even get a black one! Would you like me to do so?");
     } else {
-        springHandIn();
+        dragonEvolution(selection);
     }
 }
 
@@ -130,71 +124,3 @@ function dragonEvolution(selection) {
     }
 }
 
-function springStart() {
-    var SoY = Java.type('server.quest.SpringOfYouth');
-    var player = cm.getPlayer();
-
-    if (player.getLevel() < SoY.MIN_LEVEL) {
-        cm.sendOk("You must be at least level " + SoY.MIN_LEVEL + " to help with the Spring of Youth.");
-        cm.dispose();
-        return;
-    }
-
-    var stage = SoY.getStage(player.getId());
-    if (stage >= SoY.MAX_STAGE) {
-        cm.sendOk("You have already received all the waters from the Spring of Youth. I have nothing more to give you.");
-        cm.dispose();
-        return;
-    }
-
-    var next = stage + 1;
-    var ids = SoY.ITEM_IDS;
-    var qty = SoY.getRequiredQuantities(next);
-    var hp = SoY.getRewardHp(player.getJob());
-
-    var msg = "Water from the Spring of Youth, part " + next + " of " + SoY.MAX_STAGE + ".\r\n\r\nBring me:\r\n";
-    for (var i = 0; i < ids.length; i++) {
-        msg += "#b" + qty[i] + " #t" + ids[i] + "##k\r\n";
-    }
-    msg += "\r\nI will reward you with #b+" + hp + " MaxHP#k. Do you have these items?";
-    cm.sendYesNo(msg);
-}
-
-function springHandIn() {
-    var SoY = Java.type('server.quest.SpringOfYouth');
-    var player = cm.getPlayer();
-    var stage = SoY.getStage(player.getId());
-
-    if (stage >= SoY.MAX_STAGE) {
-        cm.sendOk("You have already received all the waters from the Spring of Youth.");
-        cm.dispose();
-        return;
-    }
-
-    var next = stage + 1;
-    var ids = SoY.ITEM_IDS;
-    var qty = SoY.getRequiredQuantities(next);
-
-    for (var i = 0; i < ids.length; i++) {
-        if (!cm.haveItem(ids[i], qty[i])) {
-            cm.sendOk("You don't have all the materials I need yet. Come back when you do.");
-            cm.dispose();
-            return;
-        }
-    }
-
-    for (var i = 0; i < ids.length; i++) {
-        cm.gainItem(ids[i], -qty[i]);
-    }
-
-    var hp = SoY.getRewardHp(player.getJob());
-    cm.gainMaxHp(hp);
-    SoY.setStage(player.getId(), next);
-
-    if (next >= SoY.MAX_STAGE) {
-        cm.sendOk("The water from the Spring of Youth flows through you. Your MaxHP increased by #b" + hp + "#k.\r\n\r\nYou have completed the Spring of Youth quest series!");
-    } else {
-        cm.sendOk("The water from the Spring of Youth flows through you. Your MaxHP increased by #b" + hp + "#k.\r\n\r\nCome back to me for part " + (next + 1) + ".");
-    }
-    cm.dispose();
-}

@@ -130,6 +130,7 @@ public class StatEffect {
     private short watk, matk, wdef, mdef, acc, avoid, speed, jump;
     private short hp, mp;
     private double hpR, mpR;
+    private int mhp, mmp;
     private short mhpRRate, mmpRRate, mobSkill, mobSkillLevel;
     private byte mhpR, mmpR;
     private short mpCon, hpCon;
@@ -243,6 +244,8 @@ public class StatEffect {
         ret.hpR = DataTool.getInt("hpR", source, 0) / 100.0;
         ret.mp = (short) DataTool.getInt("mp", source, 0);
         ret.mpR = DataTool.getInt("mpR", source, 0) / 100.0;
+        ret.mhp = DataTool.getInt("mhp", source, 0);
+        ret.mmp = DataTool.getInt("mmp", source, 0);
         ret.mpCon = (short) DataTool.getInt("mpCon", source, 0);
         ret.hpCon = (short) DataTool.getInt("hpCon", source, 0);
         int iprop = DataTool.getInt("prop", source, 100);
@@ -969,6 +972,15 @@ public class StatEffect {
         if (!applyto.applyHpMpChange(hpCon, hpchange, mpchange)) {
             applyto.sendPacket(PacketCreator.enableActions());
             return false;
+        }
+
+        if (!skill && primary) {
+            if (mhp != 0) {
+                applyto.addMaxHP(mhp);
+            }
+            if (mmp != 0) {
+                applyto.addMaxMP(mmp);
+            }
         }
 
         if (moveTo != -1) {
@@ -1868,6 +1880,14 @@ public class StatEffect {
 
     public short getHpCon() {
         return hpCon;
+    }
+
+    public int getMhp() {
+        return mhp;
+    }
+
+    public int getMmp() {
+        return mmp;
     }
 
     public short getMpCon() {

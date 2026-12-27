@@ -9167,4 +9167,18 @@
     <string name="name" value="MISSING NAME"/>
     <string name="desc" value="MISSING INFO"/>
   </imgdir>
+  <imgdir name="2002033">
+    <string name="name" value="Mar&apos;s Chalice"/>
+    <string name="desc" value="Enchanted  water from the Spring of Youth, infused with sap of ancient trees and fairy dust. It is of the purest kind. When consumed, it permanently increases MaxHP by 100."/>
+  </imgdir>
+  <imgdir name="2002034">
+    <string name="name" value="Mar&apos;s Chalice"/>
+    <string name="desc" value="Enchanted  water from the Spring of Youth, infused with sap of ancient trees and fairy dust. It is of the purest kind. 
+When consumed, it permanently increases MaxHP by 200."/>
+  </imgdir>
+  <imgdir name="2002039">
+    <string name="desc" value="Enchanted  water from the Spring of Youth, infused with sap of ancient trees and fairy dust. It is of the purest kind. 
+When consumed, it permanently increases MaxHP by 50."/>
+    <string name="name" value="Mar&apos;s Chalice"/>
+  </imgdir>
 </imgdir>

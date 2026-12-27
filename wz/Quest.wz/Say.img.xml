@@ -64908,4 +64908,114 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="3560">
+    <imgdir name="0">
+      <string name="0" value="Hello there, my child. What can I do for you?"/>
+      <string name="1" value="A spring of youth, you say? Why yes, there is no reason for me to deny its existence. It is very much a real thing, but you can not simply drink from it using any cup or mug. People foolishly try, using the wrong tools, and they end up turning old and weak instead."/>
+      <string name="2" value="But you would like to know where the correct chalice for the Spring of Youth can be found? Well, I can make it for you. In fact, all fairies regularly drink from the springs of Ellinia trees… It is how we manage to live for so long! But, where was I? Oh yes, the chalice. Bring me 5 Sap of Ancient Tree, 40 Medicine With Weird Vibes, 40 Malady&apos;s Experimental Frog, 40 Squishy Liquid, 1 Nependeath Honey, and I will make the chalice for you! But beware, the water of Ellinian trees is very potent, and overconsumption does more harm than good!"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent. Report back to me when you have the items I asked for."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Very well. It&apos;s your choice! I&apos;m not making the chalice for free, so come back to me when you are interested in putting in the work."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="My child, you did not bring all of the items that I asked for. Now go, and don&apos;t bother me unless you have them all!"/>
+        </imgdir>
+      </imgdir>
+      <string name="0" value="You brought the items! That was certainly quick work! Very well, I will forge and enchant the chalice right now…"/>
+      <string name="1" value="And here it is! One enchanted chalice, made according to ancient Fairy tradition! But remember what I said, do not drink too much or too quickly! It may be the last thing you do! And, if you need directions, these Springs of Youth are typically located very high up in the trees. Try to climb as high as you can, and see if you can find one!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3561">
+    <imgdir name="0">
+      <string name="0" value="Hello there, my child. What can I do for you?"/>
+      <string name="1" value="The Spring of Youth? Hey, I recognise you! You were here not that long ago, asking about the Spring of Youth, and evidently you found it, I can tell by the spring in your step! And you are here, again, asking for more? Didn’t I warn you about the possible consequences of drinking too much, too quickly? Oh well… It’s your choice."/>
+      <string name="2" value="Just like last time, if you bring me the items needed to forge and enchant the chalice, I will make it for you. But remember, you are doing this at your own risk! What do you say?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent. Report back to me when you have the items I asked for."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Very well. It&apos;s your choice! I&apos;m not making the chalice for free, so come back to me when you are interested in putting in the work."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="My child, you did not bring all of the items that I asked for. Now go, and don&apos;t bother me unless you have them all!"/>
+        </imgdir>
+      </imgdir>
+      <string name="0" value="You brought the items! That was certainly quick work! Very well, I will forge and enchant the chalice right now…"/>
+      <string name="1" value="And here it is! One enchanted chalice, made according to ancient Fairy tradition! But heed my words, do not drink too much or too quickly! It may be the last thing you do! And, if you need directions, these Springs of Youth are typically located very high up in the trees. Try to climb as high as you can, and see if you can find one!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3562">
+    <imgdir name="0">
+      <string name="0" value="Hello there, my child. What can I do for you?"/>
+      <string name="1" value="The Spring of Youth? Hey, I recognise you! You were here not that long ago, asking about the Spring of Youth, and evidently you found it, I can tell by the spring in your step! And you are here, again, asking for more? Didn’t I warn you about the possible consequences of drinking too much, too quickly? Oh well… It’s your choice."/>
+      <string name="2" value="Just like last time, if you bring me the items needed to forge and enchant the chalice, I will make it for you. But remember, you are doing this at your own risk! What do you say?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent. Report back to me when you have the items I asked for."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Very well. It&apos;s your choice! I&apos;m not making the chalice for free, so come back to me when you are interested in putting in the work."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="My child, you did not bring all of the items that I asked for. Now go, and don&apos;t bother me unless you have them all!"/>
+        </imgdir>
+      </imgdir>
+      <string name="1" value="And here it is! One enchanted chalice, made according to ancient Fairy tradition! But heed my words, do not drink too much or too quickly! It may be the last thing you do! And, if you need directions, these Springs of Youth are typically located very high up in the trees. Try to climb as high as you can, and see if you can find one!"/>
+      <string name="0" value="You brought the items! That was certainly quick work! Very well, I will forge and enchant the chalice right now…"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3563">
+    <imgdir name="0">
+      <string name="0" value="Hello there, my child. What can I do for you?"/>
+      <string name="1" value="The Spring of Youth? Hey, I recognise you! You were here not that long ago, asking about the Spring of Youth, and evidently you found it, I can tell by the spring in your step! And you are here, again, asking for more? Didn’t I warn you about the possible consequences of drinking too much, too quickly? Oh well… It’s your choice."/>
+      <string name="2" value="Just like last time, if you bring me the items needed to forge and enchant the chalice, I will make it for you. But remember, you are doing this at your own risk! What do you say?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent. Report back to me when you have the items I asked for."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Very well. It&apos;s your choice! I&apos;m not making the chalice for free, so come back to me when you are interested in putting in the work."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="My child, you did not bring all of the items that I asked for. Now go, and don&apos;t bother me unless you have them all!"/>
+        </imgdir>
+      </imgdir>
+      <string name="1" value="And here it is! One enchanted chalice, made according to ancient Fairy tradition! But heed my words, do not drink too much or too quickly! It may be the last thing you do! And, if you need directions, these Springs of Youth are typically located very high up in the trees. Try to climb as high as you can, and see if you can find one!"/>
+      <string name="0" value="You brought the items! That was certainly quick work! Very well, I will forge and enchant the chalice right now…"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3564">
+    <imgdir name="0">
+      <string name="0" value="Hello there, my child. What can I do for you?"/>
+      <string name="1" value="The Spring of Youth? Hey, I recognise you! You were here not that long ago, asking about the Spring of Youth, and evidently you found it, I can tell by the spring in your step! And you are here, again, asking for more? Didn’t I warn you about the possible consequences of drinking too much, too quickly? Oh well… It’s your choice."/>
+      <string name="2" value="Just like last time, if you bring me the items needed to forge and enchant the chalice, I will make it for you. But remember, you are doing this at your own risk! What do you say?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent. Report back to me when you have the items I asked for."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Very well. It&apos;s your choice! I&apos;m not making the chalice for free, so come back to me when you are interested in putting in the work."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="My child, you did not bring all of the items that I asked for. Now go, and don&apos;t bother me unless you have them all!"/>
+        </imgdir>
+      </imgdir>
+      <string name="0" value="You brought the items! That was certainly quick work! Very well, I will forge and enchant the chalice right now…"/>
+      <string name="1" value="And here it is! One enchanted chalice, made according to ancient Fairy tradition! But heed my words, do not drink too much or too quickly! It may be the last thing you do! And, if you need directions, these Springs of Youth are typically located very high up in the trees. Try to climb as high as you can, and see if you can find one!"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

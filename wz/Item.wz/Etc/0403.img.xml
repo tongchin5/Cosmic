@@ -14829,4 +14829,49 @@
       <int name="quest" value="1"/>
     </imgdir>
   </imgdir>
+  <imgdir name="04039021">
+    <imgdir name="info">
+      <canvas name="icon" width="32" height="32">
+        <vector name="origin" x="0" y="30"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <canvas name="iconRaw" width="32" height="32">
+        <vector name="origin" x="0" y="30"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <int name="price" value="0"/>
+      <int name="notSale" value="1"/>
+      <int name="tradeBlock" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04039022">
+    <imgdir name="info">
+      <canvas name="icon" width="32" height="32">
+        <vector name="origin" x="0" y="30"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <canvas name="iconRaw" width="32" height="32">
+        <vector name="origin" x="0" y="30"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <int name="price" value="0"/>
+      <int name="notSale" value="1"/>
+      <int name="tradeBlock" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04039057">
+    <imgdir name="info">
+      <canvas name="icon" width="32" height="32">
+        <vector name="origin" x="0" y="30"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <canvas name="iconRaw" width="32" height="32">
+        <vector name="origin" x="0" y="30"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <int name="price" value="0"/>
+      <int name="notSale" value="1"/>
+      <int name="tradeBlock" value="1"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

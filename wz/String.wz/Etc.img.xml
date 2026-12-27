@@ -9427,5 +9427,17 @@
       <string name="name" value="MISSING NAME"/>
       <string name="desc" value="MISSING INFO"/>
     </imgdir>
+    <imgdir name="4039021">
+      <string name="name" value="Empty Chalice"/>
+      <string name="desc" value="Mar the Fairy&apos;s enchanted chalice. When filled with truly pure, magic water, it is said that drinking from it will restore one&apos;s youth and vitality."/>
+    </imgdir>
+    <imgdir name="4039022">
+      <string name="name" value="Empty Chalice"/>
+      <string name="desc" value="Mar the Fairy&apos;s enchanted chalice. When filled with truly pure, magic water, it is said that drinking from it will restore one&apos;s youth and vitality."/>
+    </imgdir>
+    <imgdir name="4039057">
+      <string name="desc" value="Mar the Fairy&apos;s enchanted chalice. When filled with truly pure, magic water, it is said that drinking from it will restore one&apos;s youth and vitality."/>
+      <string name="name" value="Empty Chalice"/>
+    </imgdir>
   </imgdir>
 </imgdir>

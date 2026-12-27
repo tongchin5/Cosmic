@@ -23797,4 +23797,79 @@ Able to proceed to &apos;Merry-go-round in Kampung&apos; as next quest.
     <string name="2" value="Umi&apos;s spiced vegetables sure sound enticing. I should go get some later~!"/>
     <int name="area" value="48"/>
   </imgdir>
+  <imgdir name="3560">
+    <string name="0" value="Rumors of a mythical spring of youth have been circulating. Mar the Fairy in Ellinia is an expert on youth and vitality, maybe I should speak with her…"/>
+    <string name="1" value="Mar the Fairy confirmed the rumors about the existence of a spring of youth. She explained that in order to scoop the enchanted water from the spring, one would need a special chalice. Mar offered to make one for me, but she needs the proper materials…
+
+#i2012002##t2012002# #b#c2012002##k/5
+#i4000036##t4000036# #b#c4000036##k/40
+#i4000041##t4000041# #b#c4000041##k/40
+#i4000004##t4000004# #b#c4000004##k/40
+#i2022039##t2022039# #b#c2022039##k/1"/>
+    <string name="2" value="I managed to find all the ingredients that Mar the Fairy requested, and with them she was able to forge and enchant a chalice capable of scooping water from the Spring of Youth! She also said that these Springs of Youth are typically located very high up in the trees. She recommended that I try to climb as high as I could!"/>
+    <string name="name" value="Water from the Spring of Youth I"/>
+    <int name="area" value="30"/>
+    <string name="parent" value="Water from the Spring of Youth"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="3561">
+    <string name="0" value="Mar the Fairy has the ability to create chalices capable of scooping water from the Spring of Youth… Maybe I can speak to her once more…"/>
+    <string name="1" value="Mar the Fairy seemed concerned with my desire to drink more water from the Spring of Youth so soon. But, she agreed that it was really none of her business, and offered to make a new chalice for me if I brought her the right items.
+
+#i2012002##t2012002# #b#c2012002##k/10
+#i4000036##t4000036# #b#c4000036##k/70
+#i4000041##t4000041# #b#c4000041##k/70
+#i4000004##t4000004# #b#c4000004##k/70
+#i2022039##t2022039# #b#c2022039##k/2"/>
+    <string name="2" value="I managed to find all the ingredients that Mar the Fairy requested, and with them she was able to forge and enchant a chalice capable of scooping water from the Spring of Youth! She also said that these Springs of Youth are typically located very high up in the trees. She recommended that I try to climb as high as I could!"/>
+    <string name="name" value="Water from the Spring of Youth II"/>
+    <int name="area" value="46"/>
+    <string name="parent" value="Water from the Spring of Youth"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="3562">
+    <string name="0" value="Mar the Fairy has the ability to create chalices capable of scooping water from the Spring of Youth… Maybe I can speak to her once more…"/>
+    <string name="1" value="Mar the Fairy seemed concerned with my desire to drink more water from the Spring of Youth so soon. But, she agreed that it was really none of her business, and offered to make a new chalice for me if I brought her the right items.
+
+#i2012002##t2012002# #b#c2012002##k/15
+#i4000036##t4000036# #b#c4000036##k/100
+#i4000041##t4000041# #b#c4000041##k/100
+#i4000004##t4000004# #b#c4000004##k/100
+#i2022039##t2022039# #b#c2022039##k/3"/>
+    <string name="2" value="I managed to find all the ingredients that Mar the Fairy requested, and with them she was able to forge and enchant a chalice capable of scooping water from the Spring of Youth! She also said that these Springs of Youth are typically located very high up in the trees. She recommended that I try to climb as high as I could!"/>
+    <int name="area" value="46"/>
+    <string name="name" value="Water from the Spring of Youth III"/>
+    <string name="parent" value="Water from the Spring of Youth"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="3563">
+    <string name="0" value="Mar the Fairy has the ability to create chalices capable of scooping water from the Spring of Youth… Maybe I can speak to her once more…"/>
+    <string name="1" value="Mar the Fairy seemed concerned with my desire to drink more water from the Spring of Youth so soon. But, she agreed that it was really none of her business, and offered to make a new chalice for me if I brought her the right items.
+
+#i2012002##t2012002# #b#c2012002##k/20
+#i4000036##t4000036# #b#c4000036##k/150
+#i4000041##t4000041# #b#c4000041##k/150
+#i4000004##t4000004# #b#c4000004##k/150
+#i2022039##t2022039# #b#c2022039##k/4"/>
+    <string name="2" value="I managed to find all the ingredients that Mar the Fairy requested, and with them she was able to forge and enchant a chalice capable of scooping water from the Spring of Youth! She also said that these Springs of Youth are typically located very high up in the trees. She recommended that I try to climb as high as I could!"/>
+    <int name="area" value="46"/>
+    <string name="name" value="Water from the Spring of Youth IV"/>
+    <string name="parent" value="Water from the Spring of Youth"/>
+    <int name="order" value="4"/>
+  </imgdir>
+  <imgdir name="3564">
+    <string name="0" value="Mar the Fairy has the ability to create chalices capable of scooping water from the Spring of Youth… Maybe I can speak to her once more…"/>
+    <string name="1" value="Mar the Fairy seemed concerned with my desire to drink more water from the Spring of Youth so soon. But, she agreed that it was really none of her business, and offered to make a new chalice for me if I brought her the right items.
+
+#i2012002##t2012002# #b#c2012002##k/25
+#i4000036##t4000036# #b#c4000036##k/200
+#i4000041##t4000041# #b#c4000041##k/200
+#i4000004##t4000004# #b#c4000004##k/200
+#i2022039##t2022039# #b#c2022039##k/5"/>
+    <string name="2" value="I managed to find all the ingredients that Mar the Fairy requested, and with them she was able to forge and enchant a chalice capable of scooping water from the Spring of Youth! She also said that these Springs of Youth are typically located very high up in the trees. She recommended that I try to climb as high as I could!"/>
+    <int name="area" value="46"/>
+    <string name="name" value="Water from the Spring of Youth V"/>
+    <string name="parent" value="Water from the Spring of Youth"/>
+    <int name="order" value="5"/>
+  </imgdir>
 </imgdir>

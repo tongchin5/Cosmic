@@ -23,6 +23,27 @@ function action(mode, type, selection) {
 
 
     if (status == 0) {
+        var SoY = Java.type('server.quest.SpringOfYouth');
+        var emptyIds = [SoY.EMPTY_CHALICE_WARRIOR, SoY.EMPTY_CHALICE_MAGICIAN, SoY.EMPTY_CHALICE_OTHER];
+        var emptyId = 0;
+        for (var i = 0; i < emptyIds.length; i++) {
+            if (cm.haveItem(emptyIds[i], 1)) {
+                emptyId = emptyIds[i];
+                break;
+            }
+        }
+        if (emptyId != 0) {
+            var rewardId = SoY.getChaliceRewardId(emptyId);
+            if (!cm.canHold(rewardId, 1)) {
+                cm.sendOk("Make sure you have a free spot in your USE inventory.");
+            } else {
+                cm.gainItem(emptyId, -1);
+                cm.gainItem(rewardId, 1);
+                cm.sendOk("You fill the Empty Chalice with the pure water from the Spring of Youth. Mar the Fairy's enchantment turns it into her enchanted chalice. #i" + rewardId + "# #t" + rewardId + "#");
+            }
+            cm.dispose();
+            return;
+        }
         if (cm.isQuestStarted(20716)) {
             if (!cm.hasItem(4032142)) {
                 if (cm.canHold(4032142)) {
