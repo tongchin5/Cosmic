@@ -18397,5 +18397,17 @@
       <string name="mapName" value="Winter Dash"/>
       <string name="streetName" value="Event"/>
     </imgdir>
+    <imgdir name="910041400">
+      <string name="mapName" value="Lovestruck Hunting Ground"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
+    <imgdir name="910041500">
+      <string name="streetName" value="Event"/>
+      <string name="mapName" value="Field of Everlasting Love"/>
+    </imgdir>
+    <imgdir name="910041501">
+      <string name="mapName" value="Lobby of Everlasting Love"/>
+      <string name="streetName" value="Event"/>
+    </imgdir>
   </imgdir>
 </imgdir>
