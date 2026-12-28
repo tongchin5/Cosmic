@@ -26233,4 +26233,95 @@ According to #p2161002#, the Lion King can be found in the Audience Room, locate
     <string name="2" value="I did it! Turns out there was a whole squadron of Gatekeepers lurking at the top of the tower. Jenn insists that they were the minions of Elder Ani. I wonder if I wiped out the entire Gatekeeper company of this castle... Perhaps that means smooth sailing from now on?"/>
     <int name="area" value="33"/>
   </imgdir>
+  <imgdir name="58000">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my first list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 5 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 30#k\nMonster cards collected: #b#R29536# / 20#k\nAdditional Tasks Completed: #b#R58000# / 5#k.\r\nAdditional Tasks:\nIncrease a player&apos;s fame: #b#R58001##k\nDefeat 500 Victoria Island monsters: #b#R58004##k\nComplete Henesys PQ: #b#R58005##k\nComplete Kerning PQ: #b#R58006##k\nDefeat Mano: #b#R58007##k\nDefeat Stumpy: #b#R58008##k\nDefeat Deo: #b#R58009##k"/>
+    <string name="2" value="I completed the first set of tasks given to me by #p1002101#. I&apos;ll receive more tasks to complete once I reach level 40."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment I"/>
+    <int name="campaignQuest" value="1"/>
+  </imgdir>
+  <imgdir name="58100">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my second list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 7 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 60#k\nMonster cards collected: #b#R29536# / 40#k\nAdditional Tasks Completed: #b#R58100# / 7#k.\r\nAdditional Tasks:\nTravel by boat between Ellinia and Orbis: #b#R58101##k\nDefeat 750 Orbis monsters: #b#R58104##k\nComplete Ludibrium PQ: #b#R58105##k\nComplete Ludibrium Maze PQ: #b#R58106##k\nComplete Orbis PQ: #b#R58107##k\nDefeat Timer: #b#R58108##k\nDefeat Faust: #b#R58109##k\nDefeat Seruf: #b#R58110##k\nDefeat King Clang: #b#R58111##k"/>
+    <string name="2" value="I completed the second set of tasks given to me by #p1002101#. I&apos;ll receive more tasks to complete once I reach level 60."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment II"/>
+  </imgdir>
+  <imgdir name="58200">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my third list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 8 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 90#k\nMonster cards collected: #b#R29536# / 60#k\nAdditional Tasks Completed: #b#R58200# / 8#k.\r\nAdditional Tasks:\nObtain Monster Riding: #b#R58201##k\nDefeat 1000 Magatia monsters: #b#R58204##k\nComplete Pirate PQ: #b#R58205##k\nComplete Romeo &amp; Juliet PQ: #b#R58206##k\nDefeat Mushmom: #b#R58207##k\nDefeat Zombie Mushmom: #b#R58208##k\nDefeat Dyle: #b#R58209##k\nDefeat Zeno: #b#R58210##k\nDefeat Nine-Tailed Fox: #b#R58211##k\nDefeat Tae Roon: #b#R58212##k\nDefeat King Sage Cat: #b#R58213##k"/>
+    <string name="2" value="I completed the third set of tasks given to me by #p1002101#. I&apos;ll receive more tasks to complete once I reach level 80."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment III"/>
+  </imgdir>
+  <imgdir name="58300">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my fourth list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 8 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 120#k\nMonster cards collected: #b#R29536# / 80#k\nAdditional Tasks Completed: #b#R58300# / 8#k.\r\nAdditional Tasks:\nObtain Legendary Spirit: #b#R58301##k\nObtain Follow the Lead: #b#R58302##k\nDefeat 1250 Deep Ludibrium Clocktower monsters: #b#R58304##k\nComplete Guild PQ: #b#R58306##k\nDefeat Jr. Balrog: #b#R58307##k\nDefeat Eliza: #b#R58308##k\nDefeat Snack Bar: #b#R58309##k\nDefeat Chimera: #b#R58310##k\nDefeat Snowman: #b#R58311##k\nDefeat Blue Mushmom: #b#R58312##k"/>
+    <string name="2" value="I completed the fourth set of tasks given to me by #p1002101#. I&apos;ll receive more tasks to complete once I reach level 100."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment IV"/>
+  </imgdir>
+  <imgdir name="58400">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my fifth list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 7 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 150#k\nMonster cards collected: #b#R29536# / 100#k\nAdditional Tasks Completed: #b#R58400# / 7#k.\r\nAdditional Tasks:\nComplete Quest Water from the Spring of Youth: #b#R58401# / 5#k\nDefeat 1500 Leafre monsters: #b#R58404##k\nComplete Ellin PQ: #b#R58405##k\nDefeat Crimson Balrog: #b#R58406##k\nDefeat Capt. Latanica: #b#R58407##k\nDefeat Griffey: #b#R58408##k\nDefeat Pianus: #b#R58409##k\nDefeat Bigfoot: #b#R58410##k\nDefeat Black Crow: #b#R58411##k"/>
+    <string name="2" value="I completed the fifth set of tasks given to me by #p1002101#. I&apos;ll receive more tasks to complete once I reach level 120."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment V"/>
+  </imgdir>
+  <imgdir name="58500">
+    <string name="0" value="#b#p9200000##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p9200000# has provided my sixth list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 8 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 180#k\nMonster cards collected: #b#R29536# / 120#k\nAdditional Tasks Completed: #b#R58500# / 8#k.\r\nAdditional Tasks:\nObtain Silver Mane: #b#R58501##k\nCraft a Dragon weapon in Leafre: #b#R58502##k\nDefeat 2000 Ellin Forest monsters: #b#R58504##k\nComplete Mu Lung Dojo: #b#R58506##k\nDefeat Kacchuu Musha: #b#R58507##k\nDefeat Leviathan: #b#R58508##k\nDefeat Papulatus: #b#R58509##k\nDefeat Female Boss: #b#R58510##k\nDefeat Chao: #b#R58511##k\nDefeat Ephenia: #b#R58512##k"/>
+    <string name="2" value="I completed the sixth set of tasks given to me by #p9200000#. I&apos;ll receive more tasks to complete once I reach level 140."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment VI"/>
+  </imgdir>
+  <imgdir name="58600">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my seventh list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 9 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 210#k\nMonster cards collected: #b#R29536# / 140#k\nAdditional Tasks Completed: #b#R58600# / 9#k.\r\nAdditional Tasks:\nUse every Gachapon machine: #b#R58601# / 10#k\nUse a Chaos Scroll: #b#R58602##k\nDefeat 2500 Shaolin Temple monsters: #b#R58604##k\nComplete Crimsonwood Keep PQ: #b#R58606##k\nDefeat Scarlion: #b#R58607##k\nDefeat Targa: #b#R58608##k\nDefeat Zakum: #b#R58609##k\nDefeat Wulin Yaoseng: #b#R58610##k\nDefeat Horntail: #b#R58611##k\nDefeat Vergamot: #b#R58612##k\nDefeat Dunas: #b#R58613##k\nDefeat Nibergen: #b#R58614##k"/>
+    <string name="2" value="I completed the seventh set of tasks given to me by #p1002101#. I&apos;ll receive more tasks to complete once I reach level 160."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment VII"/>
+  </imgdir>
+  <imgdir name="58700">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my eigth list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 8 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 240#k\nMonster cards collected: #b#R29536# / 160#k\nAdditional Tasks Completed: #b#R58700# / 8#k.\r\nAdditional Tasks:\nSuccessfully complete a GM Event: #b#R58701##k\nCraft a White Scroll: #b#R58702##k\nDefeat 5000 Temple of Time monsters: #b#R58704##k\nObtain 70 Tokens of Teamwork: #b#R58706# / 70#k\nDefeat Nameless Magic Monster: #b#R58707##k\nDefeat Dunas v2: #b#R58708##k\nDefeat King Castle Golem: #b#R58709##k\nDefeat Dodo: #b#R58710##k\nDefeat Lilynouch: #b#R58711##k\nDefeat Lyka: #b#R58712##k"/>
+    <string name="2" value="I completed the eighth set of tasks given to me by #p1002101#. I&apos;ll receive more tasks to complete once I reach level 180."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment VIII"/>
+  </imgdir>
+  <imgdir name="58800">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my ninth list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 5 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 270#k\nMonster cards collected: #b#R29536# / 180#k\nAdditional Tasks Completed: #b#R58800# / 5#k.\r\nAdditional Tasks:\nObtain Hero&apos;s Will mastery 5: #b#R58801##k\nObtain Maple Warrior mastery 20: #b#R58802##k\nDefeat 5000 Neo Tokyo monsters: #b#R58804##k\nObtain 175 Tokens of Teamwork: #b#R58803# / 175#k\nDefeat The Boss: #b#R58807##k\nDefeat Castellan: #b#R58808##k\nDefeat Auf Haven: #b#R58809##k"/>
+    <string name="2" value="I completed the ninth set of tasks given to me by #p1002101#. I&apos;ll receive more tasks to complete once I reach level 200."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment IX"/>
+  </imgdir>
+  <imgdir name="58900">
+    <string name="0" value="#b#p1002101##k has some tasks which will help guide you through your jouney."/>
+    <string name="1" value="#p1002101# has provided my tenth list of tasks. He said my objective is to complete some quests, collect different types of monster cards, and complete 5 of the additional tasks.\r\nQuests Completed: #b#jcmpcnt# / 300#k\nMonster cards collected: #b#R29536# / 200#k\nAdditional Tasks Completed: #b#R58900# / 5#k.\r\nAdditional Tasks:\nObtain Hero&apos;s Will mastery 10: #b#R58901##k\nObtain Echo of Hero: #b#R58902##k\nObtain Draco: #b#R58903##k\nDefeat 5000 Lion King&apos;s Castle monsters: #b#R58904##k\nObtain 250 Tokens of Teamwork: #b#R58907##k\nKill Von Leon: #b#R58908##k"/>
+    <string name="2" value="I completed the last set of tasks given to me by #p1002101#."/>
+    <int name="area" value="10"/>
+    <int name="autoStart" value="1"/>
+    <int name="campaignQuest" value="1"/>
+    <string name="name" value="An Adventurer&apos;s Assignment X"/>
+    <int name="viewMedalItem" value="1142417"/>
+  </imgdir>
 </imgdir>

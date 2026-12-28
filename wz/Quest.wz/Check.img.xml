@@ -82964,4 +82964,268 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="58000">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="20"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58000s"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58000e"/>
+      <int name="questComplete" value="30"/>
+      <int name="infoNumber" value="58000"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="5"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="20"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58100">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="40"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58100s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58000"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58100e"/>
+      <int name="questComplete" value="60"/>
+      <int name="infoNumber" value="58100"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="7"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="40"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58200">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="60"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58200s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58100"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58200e"/>
+      <int name="questComplete" value="90"/>
+      <int name="infoNumber" value="58200"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="8"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58300">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="80"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58300s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58200"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58300e"/>
+      <int name="questComplete" value="120"/>
+      <int name="infoNumber" value="58300"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="8"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="80"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58400">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="100"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58400s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58300"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58400e"/>
+      <int name="questComplete" value="150"/>
+      <int name="infoNumber" value="58400"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="7"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="100"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58500">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="120"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58500s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58400"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58500e"/>
+      <int name="questComplete" value="180"/>
+      <int name="infoNumber" value="58500"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="8"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="120"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58600">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="140"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58600s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58500"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58600e"/>
+      <int name="questComplete" value="210"/>
+      <int name="infoNumber" value="58600"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="9"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="140"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58700">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="160"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58700s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58600"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58700e"/>
+      <int name="questComplete" value="240"/>
+      <int name="infoNumber" value="58700"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="8"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="160"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58800">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="180"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58800s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58700"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58800e"/>
+      <int name="questComplete" value="270"/>
+      <int name="infoNumber" value="58800"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="5"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="180"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="58900">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <int name="lvmin" value="200"/>
+      <int name="normalAutoStart" value="1"/>
+      <string name="startscript" value="q58900s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="58800"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1002101"/>
+      <string name="endscript" value="q58900e"/>
+      <int name="questComplete" value="300"/>
+      <int name="infoNumber" value="58900"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="5"/>
+          <int name="cond" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="mbmin" value="200"/>
+    </imgdir>
+  </imgdir>
 </imgdir>
