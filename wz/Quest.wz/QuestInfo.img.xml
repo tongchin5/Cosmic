@@ -26613,4 +26613,244 @@ According to #p2161002#, the Lion King can be found in the Audience Room, locate
     <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Adobis! I should seek them out and deliver them the present that Santa gave to me."/>
     <string name="2" value="I delivered the present to Adobis! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
   </imgdir>
+  <imgdir name="50132">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+    <int name="autoPreComplete" value="1"/>
+  </imgdir>
+  <imgdir name="50133">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50134">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50135">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50136">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50137">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50138">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50139">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50140">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50141">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50142">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50143">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50144">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50145">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50146">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50147">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50148">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50149">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50150">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50151">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50152">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50153">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50154">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50155">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50156">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50157">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50158">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50159">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50160">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
+  <imgdir name="50161">
+    <string name="0" value="Oops... I lost the sack of presents that Santa gave me, I better head back to him and see if I can get more..."/>
+    <string name="1" value="Santa agreed to give me another sack of presents, I better not lose it again!"/>
+    <string name="2" value="Santa gave me another sack of presents, I better not lose it this time."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
+  </imgdir>
 </imgdir>
