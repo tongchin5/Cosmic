@@ -10067,5 +10067,33 @@
       <string name="name" value="Santa&apos;s Sack of Presents"/>
       <string name="desc" value="A sack full of presents for all citizens of the Maple World. It should contain presents for everyone I have to visit!"/>
     </imgdir>
+    <imgdir name="4039006">
+      <string name="name" value="Blin&apos;s Flame"/>
+      <string name="desc" value="The core of Blin. Its flame burns with immense brightness, however it is cold to the touch."/>
+    </imgdir>
+    <imgdir name="4039007">
+      <string name="name" value="Dragonfire Ring"/>
+      <string name="desc" value="A very heavy metal ring. It is decorated with the skull of a dragon and looks incredibly old. Perhaps this is the ring that Chun Ji lost?"/>
+    </imgdir>
+    <imgdir name="4039008">
+      <string name="name" value="Dragonglass Shard"/>
+      <string name="desc" value="A small shard of what looks almost like ice. It feels very heavy and glows dimly in the dark."/>
+    </imgdir>
+    <imgdir name="4039009">
+      <string name="name" value="Hardened Crystal Flask"/>
+      <string name="desc" value="An empty flask made by Porter. It is made of a classified material, and is very lightweight."/>
+    </imgdir>
+    <imgdir name="4039010">
+      <string name="name" value="Inert Mysterious Substance"/>
+      <string name="desc" value="A gooey substance with a pungent smell. It&apos;s warm, but not too hot to touch. Hopefully this is what Chun Ji needed for the ritual."/>
+    </imgdir>
+    <imgdir name="4039011">
+      <string name="name" value="Powerless Breath of Lava"/>
+      <string name="desc" value="Chun Ji conjured up this liquid that has the potential to become The Breath of Lava... it is however lacking the final component... magic."/>
+    </imgdir>
+    <imgdir name="4039012">
+      <string name="desc" value="A small shard of what looks almost like ice. It feels very heavy and glows dimly in the dark."/>
+      <string name="name" value="Dragonglass Shard"/>
+    </imgdir>
   </imgdir>
 </imgdir>

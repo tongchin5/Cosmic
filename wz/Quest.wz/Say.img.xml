@@ -71991,4 +71991,139 @@ Go buy #bHoroscope Boots#k, #bHoroscope Overall#k, and a #bHoroscope Hat#k from 
     <imgdir name="1">
     </imgdir>
   </imgdir>
+  <imgdir name="1126">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you find the source of the blue lights yet? I doubt the rumors are true..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1127">
+    <imgdir name="0">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Talk with Chun Ji. But remember, choose your words wisely around him..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="1128">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you spoken with the Rememberer yet?"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Have you found the lost item yet? Bring it to Chun Ji..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1129">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you spoken with Porter &amp; Carson like I asked you to? I believe they are key to the success of this mission..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1130">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you found all the items yet?? Oh gosh... I really need to finish those heat shield prototypes..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1131">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Do you have the relevant ingredients? No? Well, make haste, young one! Time waits for no man!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1132">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Did you speak with Carta, the Sea Witch? Unfortunately I cannot enchant the powerless Breath of Lava... Only Carta will..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1133">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Do you have the magic crystals with you? I need to transfer their energies into the powerless Breath of Lava..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1134">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you spoken with Porter &amp; Carson like I asked you to? I believe they are key to the success of this mission..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1135">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you found all the items yet?? Oh gosh... I really need to finish those heat shield prototypes..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1136">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Do you have the relevant ingredients? No? Well, make haste, young one! Time waits for no man!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1137">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Do you have the magic crystals with you? I need to transfer their energies into the powerless Breath of Lava..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

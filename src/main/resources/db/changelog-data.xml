@@ -79,4 +79,8 @@
         <sqlFile path="db/data/168-lion-castle-quest-drops.sql"/>
     </changeSet>
 
+    <changeSet id="169" author="custom">
+        <sqlFile path="db/data/169-long-road-quest-drops.sql"/>
+    </changeSet>
+
 </databaseChangeLog>

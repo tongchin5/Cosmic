@@ -1,0 +1,23 @@
+/* The Long Road quest 1134 */
+function end(mode, type, selection) {
+    if (mode != 1) { qm.dispose(); return; }
+    if (!qm.haveItem(4039010, 1)) { qm.sendOk("You do not have all the required items."); qm.dispose(); return; }
+    if (!qm.haveItem(4039009, 1)) { qm.sendOk("You do not have all the required items."); qm.dispose(); return; }
+    if (!qm.haveItem(4001006, 1)) { qm.sendOk("You do not have all the required items."); qm.dispose(); return; }
+    qm.gainItem(4039010, -1);
+    qm.gainItem(4039009, -1);
+    qm.gainItem(4001006, -1);
+    var Quest = Java.type("server.quest.Quest");
+    Quest.getInstance(1134).complete(qm.getPlayer(), qm.getNpc());
+    qm.dispose();
+}
+function start(mode, type, selection) {
+    if (mode == -1 || mode == 0) { qm.dispose(); return; }
+    if (qm.isStart()) {
+        qm.sendOk("Bring the Crystal Flask, Mysterious Substance, and Fire Ore to Chun Ji.");
+        qm.forceStartQuest();
+        qm.dispose();
+    } else {
+        end(mode, type, selection);
+    }
+}

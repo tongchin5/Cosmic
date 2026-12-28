@@ -26886,4 +26886,144 @@ Turning back is still an option, but it leaves me to face the treacherous road o
     <string name="1" value="&lt;Not used&gt;"/>
     <string name="2" value="I gave all the easter eggs to Mad Bunny! He seemed very happy with how this year&apos;s easter egg hunt turned out! And he gave me a nice reward too!"/>
   </imgdir>
+  <imgdir name="1126">
+    <string name="0" value=""/>
+    <string name="1" value="When I told Chumji, the Elder in Korean Folk Town, that Adonis of El Nath had sent me, his first reaction was not too promising. I managed to calm him down eventually, and when he listened to what I had to say about the Dead Mine, something that could resemble curiousity glimmered in his eyes. We struck a deal, I would prove to him that magic was real, by bringing him the flame of whatever blue lights the villagers had been seeing in the woods outside of Korean Folk Town, and in return he promised to help me on my journey to finding the item I&apos;m after."/>
+    <string name="2" value="Chumji could not tell me how to trap the flame in a safe container, but he did give me the name of someone who might: Chun Ji of Victoria Island. He has allegedly mastered both the flame and the sword... and while I was told to tread lightly around him, he could be the key to finding a way to seal the flame. Now where might I find Chun Ji...?"/>
+    <string name="parent" value="The Long Road"/>
+    <int name="area" value="11"/>
+    <string name="name" value="Helping Chumji"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="1127">
+    <string name="parent" value="The Long Road"/>
+    <string name="name" value="Chumji&apos;s Advice"/>
+    <int name="area" value="11"/>
+    <string name="2" value="Chun Ji admitted to having forgotten the ancient ritual required to seal the flame. He told me to go see The Rememberer and ask for the relevant details... Where will this journey end?"/>
+    <string name="1" value=""/>
+    <string name="0" value="Chumji could not tell me how to trap the flame in a safe container, but he did give me the name of someone who might: Chun Ji of Victoria Island. He has allegedly mastered both the flame and the sword... and while I was told to tread lightly around him, he could be the key to finding a way to seal the flame. Now where might I find Chun Ji...?"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="1128">
+    <string name="0" value="Chun Ji admitted to having forgotten the ancient ritual required to seal the flame. He told me to go see The Rememberer and ask for the relevant details... Where will this journey end?"/>
+    <string name="1" value="After Chun Ji admitted to having forgotten the ancient ritual required to seal the flame, he told me to go see The Rememberer and ask for the relevant details. Unfortunately, The Rememberer in his stubbornness, insisted that Chun Ji must remember on his own, if he is to further his mental capabilities. He told me that I could aid Chun Ji in remembering by bringing a special item that was lost to the fire-breathing drakes up in the rocky mountains... If only he&apos;d told me more..."/>
+    <string name="2" value="Chun Ji was eager to hear what I had learned from The Remberer, so when I broke the news that I had received no guidance he was sorely disappointed... His mood quickly swinged around though, when I revealed to him the item I had found up in Perion! The Rememberer said that this relic could help Chun Ji recover his lost memories... I should talk to Chun Ji again to see what he has learned..."/>
+    <int name="area" value="11"/>
+    <string name="name" value="The Sealing of the Flame"/>
+    <string name="parent" value="The Long Road"/>
+    <int name="order" value="4"/>
+  </imgdir>
+  <imgdir name="1129">
+    <string name="name" value="The Sealing of the Flame"/>
+    <string name="0" value="Chun Ji was eager to hear what I had learned from The Remberer, so when I broke the news that I had received no guidance he was sorely disappointed... His mood quickly swinged around though, when I revealed to him the item I had found up in Perion! The Rememberer said that this relic could help Chun Ji recover his lost memories... I should talk to Chun Ji again to see what he has learned..."/>
+    <string name="1" value="The ring I brought to Chun Ji had a small inscription on it that contained vital information on how to perform the ritual needed to create the base for The Breath of Lava. However, Chun Ji lacked both the ingredients for the procedure and the container that will hold the substance. He told me to locate Porter in Omega Sector for tips on how to forge a container strong enough to hold such a liquid, and Carson of the Zenumist Society to ask him if he could help me create the inert substance that Chun Ji plans to mix with the fire.
+
+#i4039009# #t4039009# #b#c4039009##k/1
+#i4039010# #t4039010# #b#c4039010##k/1
+#i4001006# #t4001006# #b#c4001006##k/1"/>
+    <string name="2" value=""/>
+    <int name="area" value="11"/>
+    <string name="parent" value="The Long Road"/>
+    <int name="order" value="5"/>
+  </imgdir>
+  <imgdir name="1130">
+    <string name="0" value="Chun Ji suggested that I meet with Porter, one of the scientists in Omega Sector. Apparently he has been experimenting with some very sturdy materials which might be able to form the container in which I can seal away the flame! Omega Sector... That is a long way from home..."/>
+    <string name="2" value="After hours of hard work I finally managed to find all the items Porter had asked me to collect... He was immensely grateful for my help, and quickly created a very tough Crystal Flask that he said should be able to contain the element of fire!"/>
+    <string name="1" value="Porter agreed to help me forge a container capable of withstanding the scorching heat of fire, if I gathered the materials he needed for his science project. Among them were rare jewels, alien technology and a special type of crystal that is only dropped by the Ice Drakes in the deepest caves of Victoria Island... That is a lot of items...
+
+#i4011007##t4011007# #b#c4011007##k/1
+#i4021009##t4021009# #b#c4021009##k/1
+#i4000121##t4000121# #b#c4000121##k/500
+#i4039008##t4039008# #b#c4039008##k/200
+#i4000039##t4000039# #b#c4000039##k/600"/>
+    <int name="area" value="11"/>
+    <string name="name" value="The Crystal Flask"/>
+  </imgdir>
+  <imgdir name="1131">
+    <string name="0" value="Chun Ji told me to locate Carson of the Zenumist Society to ask him if he could help me create the inert substance that Chun Ji needs to mix with the fire in order to create something resembling The Breath of Lava. Time to go find Carson."/>
+    <string name="1" value="Carson, the proud president of the Zenumist Society did not object to my request for help. He said he would gladly help me in synthesizing the inert substance that Chun Ji will use to mix with the fire. On the flip side, he did demand quite a hefty sum of money in exchange for his alchemical expertise... Oh, and I also have to gather all the relevant ingredients myself...
+
+#i4000081##t4000081# #b#c4000081##k/200
+#i4000383##t4000383# #b#c4000383##k/200
+#i4000120##t4000120# #b#c4000120##k/100
+#i2012000##t2012000# #b#c2012000##k/30"/>
+    <string name="2" value="Carson commended me for my swift work on gathering the ingredients for the inert substance. As promised, he swiftly cooked them up and the result was a mysterious gooey liquid with a strong icky smell. This should be what Chun Ji was asking for!"/>
+    <int name="area" value="11"/>
+    <string name="name" value="An Ancient Recipe"/>
+  </imgdir>
+  <imgdir name="1132">
+    <string name="0" value=""/>
+    <string name="1" value="The flame has finally been sealed in the special container! It was anything but easy, but it is finally done... However, Chun Ji told me that the Breath of Lava is powerless as long as it lacks its most important component. The final ingredient; the element of magic. He told me to seek out the Sea Witch Carta and ask her kindly to perform this last ritual upon the bottle with The Breath of Lava, to give it its magical powers."/>
+    <string name="2" value="I better go find Carta."/>
+    <int name="area" value="11"/>
+    <string name="name" value="The Final Ingredient"/>
+    <string name="parent" value="The Long Road"/>
+    <int name="order" value="6"/>
+  </imgdir>
+  <imgdir name="1133">
+    <string name="0" value=""/>
+    <string name="1" value="Carta said a fair share of black magic is required to create the Breath of Lava. She said she needed to sap the mystical powers from a range of different rare crystals and mix their concentrate with the powerless Breath of Lava. Oh, and she won&apos;t do it for free... What did I really expect of a witch?
+
+#i4005004##t4005004# #b#c4005004##k/1
+#i4005000##t4005000# #b#c4005000##k/1
+#i4005001##t4005001# #b#c4005001##k/1
+#i4005003##t4005003# #b#c4005003##k/1
+#i4005002##t4005002# #b#c4005002##k/1
+#i4039011##t4039011# #b#c4039011##k/1"/>
+    <string name="2" value="At long last... I acquired the mythical Breath of Lava. It burns with an intense glow and contains all the power of the element of fire mixed with real black magic. Carta said I need to handle this item with extreme care..."/>
+    <int name="area" value="11"/>
+    <string name="name" value="The Long Road&apos;s End"/>
+    <string name="parent" value="The Long Road"/>
+    <int name="order" value="7"/>
+  </imgdir>
+  <imgdir name="1134">
+    <string name="0" value="With Chun Ji having recovered his lost memories, he is now able to seal away the element of fire in a safe container. Granted, he needs the proper tools and ingredients for the ritual..."/>
+    <string name="1" value="Chun Ji agreed to seal the flame in the flask once again, but demands a fair payment in return.
+
+#i4039009# #t4039009# #b#c4039009##k/1
+#i4039010# #t4039010# #b#c4039010##k/1
+#i4001006# #t4001006# #b#c4001006##k/1"/>
+    <string name="2" value="I made the trade with Chun Ji, and I received the Powerless Breath of Lava as promised."/>
+    <int name="area" value="11"/>
+    <string name="name" value="The Sealing of the Flame"/>
+  </imgdir>
+  <imgdir name="1135">
+    <string name="0" value="I wonder if Porter still needs materials for his experiments... Maybe he could make me another Hardened Crystal Flask?"/>
+    <string name="1" value="Porter agreed to make me another flask if I brought him the ingredients... apparently the latest shipments with new parts had also disappeared...
+
+#i4011007##t4011007# #b#c4011007##k/1
+#i4021009##t4021009# #b#c4021009##k/1
+#i4000121##t4000121# #b#c4000121##k/500
+#i4039012##t4039012# #b#c4039012##k/200
+#i4000039##t4000039# #b#c4000039##k/600"/>
+    <string name="2" value="Porter said he was eternally grateful for my help with the items, and he said I was very welcome back if I ever needed another Crystal Flask!"/>
+    <int name="area" value="11"/>
+    <string name="name" value="The Crystal Flask"/>
+  </imgdir>
+  <imgdir name="1136">
+    <string name="0" value="Carson seemed to have issues with creating the Inert Mysterious Substance last time... I wonder if he will do it again? He said the Zenumist Society always needed money so..."/>
+    <string name="1" value="Unsurprisingly, after having given a lecture on the prestige of the Zenumist Society, Carson agreed to synthesize the substance for a small sum...
+
+#i4000081##t4000081# #b#c4000081##k/200
+#i4000383##t4000383# #b#c4000383##k/200
+#i4000120##t4000120# #b#c4000120##k/100
+#i2012000##t2012000# #b#c2012000##k/30"/>
+    <string name="2" value="I made the trade with Carson, and received the Inert Mysterious Substance... It still has the same pungent smell..."/>
+    <int name="area" value="11"/>
+    <string name="name" value="An Ancient Recipe"/>
+  </imgdir>
+  <imgdir name="1137">
+    <string name="name" value="Enchanting the Breath of Lava"/>
+    <int name="area" value="11"/>
+    <string name="2" value="I acquired the mythical Breath of Lava. It burns with an intense glow. Carta said I need to handle this item with extreme care..."/>
+    <string name="1" value="Carta seemed mildly annoyed by my repeated request, but agreed to make the Breath of Lava if I brought her the items and paid a hefty sum of 1,000,000 mesos...
+
+#i4005004##t4005004# #b#c4005004##k/1
+#i4005000##t4005000# #b#c4005000##k/1
+#i4005001##t4005001# #b#c4005001##k/1
+#i4005003##t4005003# #b#c4005003##k/1
+#i4005002##t4005002# #b#c4005002##k/1
+#i4039011##t4039011# #b#c4039011##k/1"/>
+    <string name="0" value="I need to see Carta if I want to see this Powerless Breath of Lava to reach its full magic potential... I hope she won’t turn me into a worm!!"/>
+  </imgdir>
 </imgdir>

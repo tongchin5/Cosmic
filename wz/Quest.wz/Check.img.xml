@@ -84565,4 +84565,421 @@
       <int name="npc" value="9200001"/>
     </imgdir>
   </imgdir>
+  <imgdir name="1126">
+    <imgdir name="0">
+      <int name="npc" value="2071000"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1125"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <string name="startscript" value="q1126s"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="endscript" value="q1126e"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="200"/>
+          <int name="id" value="4039006"/>
+        </imgdir>
+      </imgdir>
+      <int name="npc" value="2071000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1127">
+    <imgdir name="0">
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1126"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <int name="npc" value="9000007"/>
+      <string name="startscript" value="q1127s"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9000007"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1128">
+    <imgdir name="0">
+      <int name="npc" value="1061011"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1127"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <string name="startscript" value="q1128s"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4039007"/>
+        </imgdir>
+      </imgdir>
+      <string name="endscript" value="q1128e"/>
+      <int name="npc" value="9000007"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1129">
+    <imgdir name="0">
+      <int name="npc" value="9000007"/>
+      <string name="startscript" value="q1129s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1128"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1130"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="1131"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <string name="endscript" value="q1129e"/>
+      <int name="npc" value="9000007"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4039010"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="4039009"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4001006"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1130">
+    <imgdir name="0">
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1129"/>
+          <int name="state" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="npc" value="2050013"/>
+      <string name="startscript" value="q1130s"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4039009"/>
+          <int name="count" value="0"/>
+        </imgdir>
+      </imgdir>
+      <int name="interval" value="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="endscript" value="q1130e"/>
+      <string name="npc" value="2050013"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4011007"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="4021009"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="500"/>
+          <int name="id" value="4000121"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="count" value="200"/>
+          <int name="id" value="4039008"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="count" value="600"/>
+          <int name="id" value="4000039"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1131">
+    <imgdir name="0">
+      <int name="npc" value="2111000"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1129"/>
+          <int name="state" value="1"/>
+        </imgdir>
+      </imgdir>
+      <string name="startscript" value="q1131s"/>
+      <int name="interval" value="0"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4039010"/>
+          <int name="count" value="0"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="endscript" value="q1131e"/>
+      <int name="npc" value="2111000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="200"/>
+          <int name="id" value="4000081"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="200"/>
+          <int name="id" value="4000383"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="100"/>
+          <int name="id" value="4000120"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="count" value="30"/>
+          <int name="id" value="2012000"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1132">
+    <imgdir name="0">
+      <int name="npc" value="9000007"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1129"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="2060100"/>
+      <string name="endscript" value="q1132e"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1133">
+    <imgdir name="0">
+      <int name="npc" value="2060100"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1132"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="2060100"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4005004"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="4005000"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4005001"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4005003"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="count" value="1"/>
+          <int name="id" value="4005002"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="count" value="1"/>
+          <int name="id" value="4039011"/>
+        </imgdir>
+      </imgdir>
+      <int name="endmeso" value="1000000"/>
+      <string name="endscript" value="q1133e"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1134">
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="0"/>
+          <int name="id" value="4031062"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="0"/>
+          <int name="id" value="4039011"/>
+        </imgdir>
+      </imgdir>
+      <int name="npc" value="9000007"/>
+      <string name="startscript" value="q1134s"/>
+      <int name="interval" value="1440"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1133"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9000007"/>
+      <string name="endscript" value="q1134e"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4039010"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="4039009"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4001006"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1135">
+    <imgdir name="0">
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1134"/>
+          <int name="state" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="npc" value="2050013"/>
+      <string name="startscript" value="q1135s"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4039009"/>
+          <int name="count" value="0"/>
+        </imgdir>
+      </imgdir>
+      <int name="interval" value="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="endscript" value="q1135e"/>
+      <string name="npc" value="2050013"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4011007"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="4021009"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="500"/>
+          <int name="id" value="4000121"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="count" value="200"/>
+          <int name="id" value="4039012"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="count" value="600"/>
+          <int name="id" value="4000039"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1136">
+    <imgdir name="0">
+      <int name="npc" value="2111000"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1134"/>
+          <int name="state" value="1"/>
+        </imgdir>
+      </imgdir>
+      <string name="startscript" value="q1136s"/>
+      <int name="interval" value="0"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4039010"/>
+          <int name="count" value="0"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="endscript" value="q1136e"/>
+      <int name="npc" value="2111000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="200"/>
+          <int name="id" value="4000081"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="200"/>
+          <int name="id" value="4000383"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="100"/>
+          <int name="id" value="4000120"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="count" value="30"/>
+          <int name="id" value="2012000"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1137">
+    <imgdir name="0">
+      <int name="npc" value="2060100"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="1134"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="0"/>
+          <int name="id" value="4031062"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="4039011"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="2060100"/>
+      <string name="endscript" value="q1133e"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4005004"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="4005000"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4005001"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4005003"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="count" value="1"/>
+          <int name="id" value="4005002"/>
+        </imgdir>
+      </imgdir>
+      <int name="endmeso" value="1000000"/>
+    </imgdir>
+  </imgdir>
 </imgdir>
