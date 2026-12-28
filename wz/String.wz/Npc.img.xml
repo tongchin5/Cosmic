@@ -37075,4 +37075,22 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="n0" value="……"/>
     <string name="n1" value="……"/>
   </imgdir>
+  <imgdir name="9201146">
+    <string name="name" value="Cake Boss Daniel"/>
+  </imgdir>
+  <imgdir name="9330093">
+    <string name="name" value="Vicky &amp; Kecky"/>
+    <string name="n0" value="Want to meet Pink Bean? You&apos;ll need a Cake Fork!"/>
+  </imgdir>
+  <imgdir name="9330114">
+    <string name="name" value="Vicky &amp; Kecky"/>
+  </imgdir>
+  <imgdir name="9999814">
+    <string name="name" value="Cassandra"/>
+    <string name="func" value="Coin Shop"/>
+    <string name="n0" value="Happy 13th Anniversary!!"/>
+    <string name="n1" value="Found any Anniversary Coins on your travels?"/>
+    <string name="d0" value="Happy 13th Anniversary!!"/>
+    <string name="d1" value="Found any Anniversary Coins on your travels?"/>
+  </imgdir>
 </imgdir>

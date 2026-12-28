@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9999814.img">
+  <imgdir name="eye">
+    <canvas name="0" width="72" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="9b9da9060731e08ab751ba2e91e75cbd08d905a15d9217f059cf58dc780165e1"/>
+    </canvas>
+    <canvas name="1" width="90" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="58d4f0788e1f69960ee9f4974f37a529a3fb063d66b1095a384ae19f15dc9051"/>
+    </canvas>
+    <canvas name="2" width="90" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="c66325c452a12954ddbd30f2d8c3c118703b0215b73e78f37e5ddb060b6bb6eb"/>
+    </canvas>
+    <canvas name="3" width="98" height="98">
+      <vector name="origin" x="37" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="d66884f7ac498a8cb0414925a1486762653a5fddb3d7b87da37a0c9033f6817d"/>
+    </canvas>
+    <canvas name="4" width="107" height="113">
+      <vector name="origin" x="34" y="113"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="a289c7919387d65b16a78aaef210cd6e2b5fe8d2600737f6299d8fd95928daee"/>
+    </canvas>
+    <canvas name="5" width="110" height="111">
+      <vector name="origin" x="34" y="111"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="933c6a38de516c3e03d00f9d7ac68bad970d9607cd0898128486cfcdcbb6b526"/>
+    </canvas>
+    <canvas name="6" width="111" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="ad033327416ad9bd97c2918872b3e4c9cfe5ff7d9ed143abdb2f1225615b22fe"/>
+    </canvas>
+    <canvas name="7" width="98" height="126">
+      <vector name="origin" x="34" y="126"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="d693a17aa4a2cc5dbcc2d5f13abc38c318545048baefea146da89feb5bfb47ee"/>
+    </canvas>
+    <canvas name="8" width="99" height="111">
+      <vector name="origin" x="34" y="111"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="5fb77ea8f2824fb1cdacf4658bbda76c6d503bf8a45071fb0e83cfbc25cb0135"/>
+    </canvas>
+    <canvas name="9" width="98" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="c274b430500ba8e8fbcb13d9be70edf9c02ed8ca5d76d644f585ffa6da264834"/>
+    </canvas>
+    <canvas name="10" width="81" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="dfb4a91d142379e54854f3b6ecff44028624811d98d03acd91a7f6fb4c53bf24"/>
+    </canvas>
+    <uol name="11" value="../say0/0"/>
+  </imgdir>
+  <imgdir name="say1">
+    <uol name="0" value="../say0/0"/>
+    <uol name="1" value="../say0/1"/>
+    <uol name="2" value="../say0/2"/>
+    <uol name="3" value="../say0/0"/>
+    <imgdir name="speak">
+      <string name="0" value="d0"/>
+      <string name="1" value="d1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="say0">
+    <canvas name="0" width="72" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="78d8545de9f00a6e3143f5b5567880d5b4946fc75a9ba286d9d6038be2e7fa29"/>
+    </canvas>
+    <canvas name="1" width="72" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="921f840230ef930d8235071c8277e72f396c23c0a1b6e7c0291749113071cf7f"/>
+    </canvas>
+    <canvas name="2" width="72" height="98">
+      <vector name="origin" x="34" y="98"/>
+      <int name="z" value="0"/>
+      <string name="_hash" value="dba1c01dfe8844bb588e66c5b1ec62925da634c8c4d3782a69fd3b8faac4b1b8"/>
+    </canvas>
+    <uol name="3" value="1"/>
+    <imgdir name="speak">
+      <string name="0" value="n0"/>
+      <string name="1" value="n1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="stand">
+    <uol name="0" value="../say0/0"/>
+  </imgdir>
+  <imgdir name="shop">
+    <uol name="0" value="../say0/0"/>
+  </imgdir>
+  <imgdir name="info">
+  </imgdir>
+</imgdir>
