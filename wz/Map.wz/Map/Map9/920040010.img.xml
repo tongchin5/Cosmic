@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="920040010.img">
+  <imgdir name="0">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+      <imgdir name="2">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="rampart2"/>
+        <string name="l2" value="9"/>
+        <int name="x" value="1015"/>
+        <int name="y" value="-7"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="0"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="2"/>
+      </imgdir>
+      <imgdir name="1">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="rampart2"/>
+        <string name="l2" value="11"/>
+        <int name="x" value="1123"/>
+        <int name="y" value="-47"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="0"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="1"/>
+      </imgdir>
+      <imgdir name="0">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="rampart2"/>
+        <string name="l2" value="10"/>
+        <int name="x" value="2148"/>
+        <int name="y" value="-31"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="3"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="0"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="1">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+      <imgdir name="2">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="top"/>
+        <string name="l2" value="7"/>
+        <int name="x" value="1107"/>
+        <int name="y" value="-347"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="4"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="2"/>
+      </imgdir>
+      <imgdir name="1">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="top"/>
+        <string name="l2" value="7"/>
+        <int name="x" value="1686"/>
+        <int name="y" value="-347"/>
+        <int name="z" value="10"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="4"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="1"/>
+      </imgdir>
+      <imgdir name="3">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="top"/>
+        <string name="l2" value="6"/>
+        <int name="x" value="1094"/>
+        <int name="y" value="-656"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="5"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="3"/>
+      </imgdir>
+      <imgdir name="0">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="top"/>
+        <string name="l2" value="6"/>
+        <int name="x" value="1673"/>
+        <int name="y" value="-656"/>
+        <int name="z" value="10"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="5"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="0"/>
+      </imgdir>
+      <imgdir name="4">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="top"/>
+        <string name="l2" value="8"/>
+        <int name="x" value="2048"/>
+        <int name="y" value="-202"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="6"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="4"/>
+      </imgdir>
+      <imgdir name="5">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="foot"/>
+        <string name="l2" value="1"/>
+        <int name="x" value="1453"/>
+        <int name="y" value="-28"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="1"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="5"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="3">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+      <imgdir name="0">
+        <string name="oS" value="trap"/>
+        <string name="l0" value="mobHunt"/>
+        <string name="l1" value="spear"/>
+        <string name="l2" value="2"/>
+        <int name="x" value="1455"/>
+        <int name="y" value="-132"/>
+        <int name="z" value="0"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="0"/>
+        <string name="name" value="trap1"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="5">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+      <imgdir name="0">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="foot"/>
+        <string name="l2" value="3"/>
+        <int name="x" value="899"/>
+        <int name="y" value="-43"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="2"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="0"/>
+      </imgdir>
+      <imgdir name="1">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="foot"/>
+        <string name="l2" value="1"/>
+        <int name="x" value="1438"/>
+        <int name="y" value="-43"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="2"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="1"/>
+      </imgdir>
+      <imgdir name="2">
+        <string name="oS" value="dungeon4"/>
+        <string name="l0" value="redLion"/>
+        <string name="l1" value="foot"/>
+        <string name="l2" value="1"/>
+        <int name="x" value="1977"/>
+        <int name="y" value="-43"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="2"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="2"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="6">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="7">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="back">
+    <imgdir name="0">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="0"/>
+      <int name="f" value="0"/>
+      <int name="x" value="0"/>
+      <int name="y" value="0"/>
+      <int name="rx" value="0"/>
+      <int name="ry" value="0"/>
+      <int name="type" value="3"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="1"/>
+      <int name="f" value="0"/>
+      <int name="x" value="69"/>
+      <int name="y" value="-398"/>
+      <int name="rx" value="-15"/>
+      <int name="ry" value="-45"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="2"/>
+      <int name="f" value="0"/>
+      <int name="x" value="-82"/>
+      <int name="y" value="-138"/>
+      <int name="rx" value="-25"/>
+      <int name="ry" value="-50"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="3"/>
+      <int name="f" value="0"/>
+      <int name="x" value="-763"/>
+      <int name="y" value="-237"/>
+      <int name="rx" value="-25"/>
+      <int name="ry" value="-55"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="5000"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="4"/>
+      <int name="f" value="0"/>
+      <int name="x" value="-734"/>
+      <int name="y" value="-131"/>
+      <int name="rx" value="-2"/>
+      <int name="ry" value="-55"/>
+      <int name="type" value="4"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="5"/>
+      <int name="f" value="0"/>
+      <int name="x" value="74"/>
+      <int name="y" value="-228"/>
+      <int name="rx" value="-2"/>
+      <int name="ry" value="-55"/>
+      <int name="type" value="4"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="6"/>
+      <int name="f" value="0"/>
+      <int name="x" value="83"/>
+      <int name="y" value="-225"/>
+      <int name="rx" value="-30"/>
+      <int name="ry" value="-60"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="7"/>
+      <int name="f" value="0"/>
+      <int name="x" value="-743"/>
+      <int name="y" value="-214"/>
+      <int name="rx" value="-35"/>
+      <int name="ry" value="-65"/>
+      <int name="type" value="0"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="8"/>
+      <int name="f" value="0"/>
+      <int name="x" value="-147"/>
+      <int name="y" value="-248"/>
+      <int name="rx" value="-4"/>
+      <int name="ry" value="-65"/>
+      <int name="type" value="4"/>
+      <int name="cx" value="1500"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="9"/>
+      <int name="f" value="0"/>
+      <int name="x" value="353"/>
+      <int name="y" value="-258"/>
+      <int name="rx" value="-4"/>
+      <int name="ry" value="-65"/>
+      <int name="type" value="4"/>
+      <int name="cx" value="1500"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="10"/>
+      <int name="f" value="0"/>
+      <int name="x" value="853"/>
+      <int name="y" value="-259"/>
+      <int name="rx" value="-4"/>
+      <int name="ry" value="-65"/>
+      <int name="type" value="4"/>
+      <int name="cx" value="1500"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="11"/>
+      <int name="f" value="0"/>
+      <int name="x" value="188"/>
+      <int name="y" value="-250"/>
+      <int name="rx" value="-40"/>
+      <int name="ry" value="-70"/>
+      <int name="type" value="0"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="12"/>
+      <int name="f" value="0"/>
+      <int name="x" value="-141"/>
+      <int name="y" value="-209"/>
+      <int name="rx" value="-60"/>
+      <int name="ry" value="-90"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="1185"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="13"/>
+      <int name="f" value="0"/>
+      <int name="x" value="254"/>
+      <int name="y" value="-159"/>
+      <int name="rx" value="-60"/>
+      <int name="ry" value="-90"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="1185"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="14"/>
+      <int name="f" value="0"/>
+      <int name="x" value="649"/>
+      <int name="y" value="-173"/>
+      <int name="rx" value="-60"/>
+      <int name="ry" value="-90"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="1185"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="bS" value="blizzardCastle"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="1"/>
+      <int name="no" value="0"/>
+      <int name="f" value="0"/>
+      <int name="x" value="0"/>
+      <int name="y" value="0"/>
+      <int name="rx" value="0"/>
+      <int name="ry" value="0"/>
+      <int name="type" value="0"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="foothold">
+    <imgdir name="5">
+      <imgdir name="2">
+        <imgdir name="1">
+          <int name="x1" value="626"/>
+          <int name="y1" value="-139"/>
+          <int name="x2" value="1173"/>
+          <int name="y2" value="-139"/>
+          <int name="prev" value="0"/>
+          <int name="next" value="2"/>
+          <int name="piece" value="0"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="x1" value="1173"/>
+          <int name="y1" value="-139"/>
+          <int name="x2" value="1711"/>
+          <int name="y2" value="-139"/>
+          <int name="prev" value="1"/>
+          <int name="next" value="3"/>
+          <int name="piece" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="x1" value="1711"/>
+          <int name="y1" value="-139"/>
+          <int name="x2" value="2142"/>
+          <int name="y2" value="-139"/>
+          <int name="prev" value="2"/>
+          <int name="next" value="0"/>
+          <int name="piece" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="info">
+    <int name="version" value="10"/>
+    <int name="cloud" value="0"/>
+    <int name="town" value="0"/>
+    <int name="swim" value="0"/>
+    <float name="mobRate" value="1.0"/>
+    <string name="bgm" value="Bgm23/LionHeart"/>
+    <string name="mapMark" value="LionCastle"/>
+    <int name="fly" value="0"/>
+    <int name="noMapCmd" value="0"/>
+    <int name="hideMinimap" value="0"/>
+    <int name="fieldLimit" value="271096"/>
+    <int name="VRTop" value="-750"/>
+    <int name="VRLeft" value="636"/>
+    <int name="VRBottom" value="51"/>
+    <int name="VRRight" value="2150"/>
+    <string name="onFirstUserEnter" value=""/>
+    <string name="onUserEnter" value=""/>
+    <int name="forcedReturn" value="211060800"/>
+    <int name="returnMap" value="211000000"/>
+    <int name="reactorShuffle" value="1"/>
+    <string name="reactorShuffleName" value="box"/>
+  </imgdir>
+  <imgdir name="ladderRope">
+  </imgdir>
+  <imgdir name="life">
+  </imgdir>
+  <imgdir name="miniMap">
+    <canvas name="canvas" width="174" height="65" basedata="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">
+    </canvas>
+    <int name="width" value="2792"/>
+    <int name="height" value="1044"/>
+    <int name="centerX" value="-581"/>
+    <int name="centerY" value="906"/>
+    <int name="mag" value="4"/>
+  </imgdir>
+  <imgdir name="portal">
+    <imgdir name="0">
+      <string name="pn" value="sp"/>
+      <int name="pt" value="0"/>
+      <int name="x" value="1285"/>
+      <int name="y" value="-282"/>
+      <int name="tm" value="999999999"/>
+      <string name="tn" value=""/>
+      <int name="horizontalImpact" value="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="pn" value="out00"/>
+      <int name="pt" value="7"/>
+      <int name="x" value="716"/>
+      <int name="y" value="-136"/>
+      <int name="tm" value="999999999"/>
+      <string name="tn" value=""/>
+      <int name="horizontalImpact" value="0"/>
+      <string name="script" value="outVonLeonPrison"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="reactor">
+    <imgdir name="0">
+      <string name="id" value="2112024"/>
+      <int name="x" value="947"/>
+      <int name="y" value="-167"/>
+      <int name="reactorTime" value="-1"/>
+      <int name="f" value="0"/>
+      <string name="name" value="box"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="id" value="2112023"/>
+      <int name="x" value="1726"/>
+      <int name="y" value="-168"/>
+      <int name="reactorTime" value="-1"/>
+      <int name="f" value="0"/>
+      <string name="name" value="box"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="id" value="2008007"/>
+      <int name="x" value="1257"/>
+      <int name="y" value="-234"/>
+      <int name="f" value="0"/>
+      <string name="name" value="lever1"/>
+      <int name="reactorTime" value="-1"/>
+    </imgdir>
+  </imgdir>
+</imgdir>
