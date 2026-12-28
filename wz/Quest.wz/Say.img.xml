@@ -67560,4 +67560,1123 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
     <imgdir name="1">
     </imgdir>
   </imgdir>
+  <imgdir name="4681">
+    <imgdir name="0">
+      <string name="0" value="My name is #p9120025#, and I am the protector of Zipangu at \n#m802000101#."/>
+      <string name="1" value="(#p9120025# flashed a smile.)"/>
+      <string name="2" value="Oh... I see that you have been making proper strides. \n\n&lt;Grit... you were right...&gt;"/>
+      <string name="3" value="I remember when you first stepped into Maple Island, looking very green to say the least... and here you are, standing right in front of me looking every bit like a true Mapler. As someone that closely followed your path, I feel... a rush of satisfaction seeing you all grown up.\n\n(#p9120025# begins to well up)"/>
+      <string name="4" value="...I apologize for speaking in a way that makes you feel that I know you more than I really do. I&apos;m sorry."/>
+      <string name="5" value="My task is to determine who actually has power, and who is in need of one."/>
+      <string name="6" value="And in the end, my ultimate goal is to find the person that is capable of rescuing Zipangu from destruction."/>
+      <string name="7" value="This land right here is the lowest, most distant land you&apos;ll find in #m802000101#."/>
+      <string name="8" value="I will now give you a dose of truth on Zipangu."/>
+      <string name="9" value="Zipangu..."/>
+      <string name="10" value="..."/>
+      <string name="11" value="Zipangu... will be destroyed a 100 years from now."/>
+      <string name="12" value="...Yes, Zipangu will one day completely disappear from this world without a trace. I saw it with my own eyes how this ball of #bdistortion#k appeared from the sky and completely swallowed up Zipangu as a whole."/>
+      <string name="13" value="Zipangu in the ancient days was a hotbed for black magic, and I am a magician in Zipangu who grew up learning the intricacies of the black magic."/>
+      <string name="14" value="At the time, Zipangu had strong ties with Magatia, sharing valuable informations with one another. You may be living in an age where science rules the world, but back in the day, Magatia was home to various studies regarding the black magic."/>
+      <string name="15" value="Magatia, the forefront of magic powers.\nThat&apos;s where I met a wizard, who taught me everything and... in the end... I was able to acquire a special power that allowed me to achieve #bimmortality#k."/>
+      <string name="16" value="It was the magic that no one could achieve until then. I used it wisely for the sake of Zipangu.\n As time went on, however, new generations came and went, and immortality became an outlawed practice. All of a sudden, I was considered an outcast, embraced by no one. I lost everything; fame, fortune, country, you name it, I lost it. In the end, I went into seclusion in the mountains of Zipangu, eager to use my power of immortality to view the apocalypse, the day the world ends for good."/>
+      <string name="17" value="But the apocalypse... came much, much sooner than I anticipated."/>
+      <string name="18" value="The moment Zipangu got swallowed up by a giant \n#bdistortion#k and vanished, I used a time-warp magic to enter the world after the vanishment. And that&apos;s where I found it."/>
+      <string name="19" value="That&apos;s where I found the truth of Zipangu."/>
+      <string name="20" value="It turned out that the history of Zipangu is chronicled in a single book."/>
+      <string name="21" value="The history of Zipangu was just a reenactment of the contents listed in the book."/>
+      <string name="22" value="The fact that a supernatural book that chronicles every move of every resident of Zipangu exists... the book that&apos;s called #bAcacia Chronicle#k..."/>
+      <string name="23" value="I don&apos;t know about you, but I was furious. Furious at the thought of my life being pre-determined by this miniscule copy of a book..."/>
+      <string name="24" value="In that world of distortion, I was able to get my hands on \n#bAcacia Chronicle#k, and started reading it."/>
+      <string name="25" value="And then I realized..."/>
+      <string name="26" value="I realized that #bAcacia Chronicle#k did not include informations about me."/>
+      <string name="27" value="I was someone that did not exist, according to the book."/>
+      <string name="28" value="It might be that the reason why I was freed from the #bcurse of Acacia Chronicle#k was because I was able to form a close bond with someone outside Zipangu, which in the end led me to achieve #bimmortality#k."/>
+      <string name="29" value="It also remained to be seen whether #bAcacia Chronicle#k can be subject to change in contents for revised editions."/>
+      <string name="30" value="So my plan was to return to the past and alter the history myself, so the part where the #bdistortion#k appeared in the book would be destroyed at the last minute, and prevent Zipangu from a certain destruction."/>
+      <string name="31" value="But in the end, I realized that tampering with the past, even if it meant saving Zipangu, would be a foolish act.\nAltering the past through the book would most certainly wipe out the very existence of all those people that would be born in the future."/>
+      <string name="32" value="In the end, I came to conclusion that the best course of action would be to alter the history of Zipangu RIGHT BEFORE the destruction."/>
+      <string name="33" value="The problem is that altering the history is not a one-time deal. History has its ability to revise itself, so even if I alter a portion of it, the history would try to remedy that by returning to its pre-alteration stage."/>
+      <string name="34" value="Today, I spend my days observing Zipangu which is right on the verge of destruction, with the starting point being #m802000101#."/>
+      <string name="35" value="And... one more thing..."/>
+      <string name="36" value="I see a huge wave of history revision coming soon, and it&apos;s such that even I can&apos;t do anything about it."/>
+      <string name="37" value="I am fully aware that since this is all about Zipangu, it&apos;s only right that a resident of Zipangu should take care of this in-house."/>
+      <string name="38" value="Unfortunately, #bThe Spell of Acacia#k has prevented Zipanguans from directly altering the history themselves."/>
+      <string name="39" value="For the future of Zipangu..."/>
+      <string name="40" value="(#p9120025# suddenly gets down on her knees)"/>
+      <string name="41" value="I would like for you to help us save Zipangu, the one that is unaffected by #bThe Spell of Acacia#k. Will you?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you, Mapler... thank you...（#p9120025# breathes a heavy sigh of relief）"/>
+        <string name="1" value="With the kind of power you possess, I have no doubt in my mind that you are capable of holding your own against the powerful foes from era."/>
+        <string name="2" value="That being said... I want to see the extent of your power with my very own eyes."/>
+        <string name="3" value="I had been in search of someone that possessed immense talent and power for the past few thousand years.\nThe era where Zipangu is on the verge of destruction is a scientifically-advanced era where the monsters you&apos;ll face against are beyond your wildest imagination."/>
+        <string name="4" value="To find someone that&apos;s capable of battling those monsters, I formulated a test that&apos;ll weed out the bad candidates."/>
+        <string name="5" value="Zipangu used to be divided by a number of forces, each hoping to conquer and unify the land."/>
+        <string name="6" value="The force that was the most prominent was the one that based itself on Ninja Castle. \nWith the outstanding soldiers they call Ninjas protecting the castle, Zipangu under the Ninja Castle was peaceful to say the least."/>
+        <string name="7" value="This should have been the beginning of an era where peace and tranquility rule the land, but that wasn&apos;t the case. A goblin that noticed the immense power of ninjas decided to enter the body of the castle lord and wound up taking over the Ninja Castle."/>
+        <string name="8" value="For the next 10 years, the lord of the castle that was controlled by the goblin made life here miserable, but one day, a brave Samurai appeared in Zipangu and proceeded to defeat the goblin, bringing peace back to this place."/>
+        <string name="9" value="In the history of Zipangu, monsters and goblins that possess the special powers of Ninjas have been notorious for their immense power."/>
+        <string name="10" value="The goblin in the Ninja Castle, I believe, is a good indicator of gauging the powers of prospective candidates that will later battle the monsters of the future."/>
+        <string name="11" value="I also realized that the goblin, which had reigned supreme for 10 years, does not affect the course of the future of Zipangu if defeated by an individual that is unaffected by \n#bThe Spell of Acacia#k."/>
+        <string name="12" value="I prepared the Worm Hole at Mushroom Shrine, which will allow one to travel to the past, and brought residents of the Maple World to the Ninja Castle to test out their strength and see whether they were strong enough to battle the monsters from the future."/>
+        <string name="13" value="If you cannot defeat the goblin in the castle, then you will not be able to even compete against those monsters from the future."/>
+        <string name="14" value="I am sure you are plenty strong enough, but I want concrete proof that you can do it."/>
+        <string name="15" value="Please defeat the Ninja Goblin at the Ninja Castle and bring back the following items as proof: #b300 #t04000340#s, 1 #t04000342#, and 1 #t04000343#."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I understand that you feel trepidations about helping out a strange town like Zipangu. I am the one that is unaffected by #bThe Spell of Acacia#k, which means I will have to risk my life to save this town from total destruction."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Good to see you back, Mapler. How did you fare against the goblin?"/>
+      <imgdir name="yes">
+        <string name="0" value="Brilliant."/>
+        <string name="1" value="Now I know for sure that you are more than capable of battling the monsters of the future from Zipangu."/>
+        <string name="2" value="I will now allow you to visit Odaiba in the year 2100... Please be careful when you visit the future Zipangu."/>
+        <string name="3" value="This will not enable you to open the door to Zipangu&apos;s future, and take part in altering the history of this great town."/>
+        <string name="4" value="I have a mission for you right now that I&apos;d like for you to accept immediately. Are you ready?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="This isn&apos;t enough for me to gauge the extent of your power. I want you to defeat more monsters inside the castle and bring sufficient amount of evidence, okay?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4682">
+    <imgdir name="0">
+      <string name="0" value="Now I&apos;ll talk to you about Zipangu, which is on the verge of total destruction."/>
+      <string name="1" value="It&apos;s an era where technology rules the day. The scientists created artificial intelligence in order to better the lives of everyone, but they have since been overflooded, and as a result, the world is now at the hands of these creatures."/>
+      <string name="2" value="In short, that&apos;s how the future of Zipangu is like."/>
+      <string name="3" value="The central city for the future Zipangu is called Tokyo.\nBy then, Zipangu would feature a level of technology unlike anywhere else in the world of Maple, what with the technological advancements made with artificial intelligence and robots."/>
+      <string name="4" value="And then, a revolutionary new artifical intelligence, simply called AI, was developed."/>
+      <string name="5" value="AI was supposed to represent all that&apos;s good and peaceful in Zipangu.\n\nThe truth, however, was a bit different..."/>
+      <string name="6" value="With its amazing level of intelligence, the AI&apos;s soaked up knowledge at an alarming rate. So fast that they decided to go against Zipangu and its residents."/>
+      <string name="7" value="The group of AI&apos;s built forward area weapons and proceeded to destroy everything in its path. Zipangu was in serious trouble as a result of these AI&apos;s."/>
+      <string name="8" value="The army had been constantly losing the battle against the AI&apos;s, but the #bZipangu Tech Lab#k came through by inventing a barrier using electronic pulse, and the army succeeded in successfully containing the revolting AI&apos;s in Tokyo using the barrier."/>
+      <string name="9" value="They also succeeded in developing army robots, which was then put on the frontline to combat the opposition. They were almost successful in wiping out the opposition when..."/>
+      <string name="10" value="The great #bdistortion#k came and completely destroyed Zipangu as a whole."/>
+      <string name="11" value="..."/>
+      <string name="12" value="What I have told you is the true history of Zipangu."/>
+      <string name="13" value="But then, I finally found a way to prevent the destruction of Zipangu."/>
+      <string name="14" value="That meant having to figure out what #bThe Distortion#k was."/>
+      <string name="15" value="Unfortunately, I was unable to figure out the true nature of \n#bThe Distortion#k, but after carefully studying the #bAcacia Chronicle#k, I learned that it&apos;s a #rcore energy from another dimension summoned by the firearms#k."/>
+      <string name="16" value="And..."/>
+      <string name="17" value="I also found out that if the army robots were developed earlier than listed on the Chronicle, then #bThe Distortion#k may not appear afterall."/>
+      <string name="18" value="The chronicle mentioned how the development of army robots went through prolonged delays because of numerous errors, along with some interferences from outside."/>
+      <string name="19" value="In order to prevent the total destruction of Zipangu, we must find a way to speed up the completion of army robots so they can eliminate the opposition before #bThe Distortion#k makes it all a moot point."/>
+      <string name="20" value="The year that Zipangu is destroyed is at 2102."/>
+      <string name="21" value="I want you to travel forward to 2100, two years before the destruction."/>
+      <string name="22" value="The Chronicle points out that #t4032151#, a secret unit developed by #bZipangu Tech Lab#k, gets stolen by the AI army."/>
+      <string name="23" value="This caused a major delay in the development of the army robots, which in the end triggered the destruction of Zipangu."/>
+      <string name="24" value="You will be sent to 2100 at an area called #bOdaiba#k, where you will meet the AI army that&apos;s transporting the stolen unit."/>
+      <string name="25" value="Your task is to retrieve the stolen unit from them."/>
+      <string name="26" value="After you retrieve #t4032151# and bring it back to \n#bZipangu Tech Lab#k, it will expedite the development of the army robots, which will enable the army to destroy the opposition before #bThe Distortion#k."/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you."/>
+        <string name="1" value="If you want the details of #t4032151#, you should head over to #bOdaiba#k and ask the soldier in the area for information."/>
+        <string name="2" value="He&apos;s one of the members of the special task force whose mission is to retrieve the unit. He&apos;s also considered the best soldier in all of Zipangu."/>
+        <string name="3" value="An advice from him will be invaluable."/>
+        <string name="4" value="Now I&apos;ll teach you how to travel to different time periods."/>
+        <string name="5" value="The blue crystal located at the bottom floor of #m802000101# channels Asia&apos;s powers, allowing for #bTime Warp#k. Warping through time to different places and periods will require Asia&apos;s blessings."/>
+        <string name="6" value="(#p9120025# held my hand and placed it on her chest. She then closed her eyes.)"/>
+        <string name="7" value="The future of Zipangu,"/>
+        <string name="8" value="the peaceful future of Zipangu,"/>
+        <string name="9" value="lies solely in your hands."/>
+        <string name="10" value="No one else&apos;s but yours.\n\nAnd..."/>
+        <string name="11" value="I sincerely pray that you come back in one piece. May the spirits of Zipangu be with you."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I know the monster you&apos;re facing is virtually a mystery, but I am confident that you&apos;ll emerge victorious from the battle."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="4683">
+    <imgdir name="0">
+      <string name="0" value="What? A person??"/>
+      <string name="1" value="This is unbelievable. A survivor in #bBWZ#k? This is unreal..."/>
+      <string name="2" value="(The guy kept his distance from me, wondering how I even got here in the first place)"/>
+      <string name="3" value="Who are you? And what are you... wearing?"/>
+      <string name="4" value="Answer me right now, or else. (The man draws his gun and is pointing at me!)"/>
+      <string name="5" value="..."/>
+      <string name="6" value="What? You&apos;re going to help me retrieve #t4032151#?\nHow do you know the unit in the first place?\nI did not receive a word that I had a backup available for this mission. Are you really a backup?"/>
+      <string name="7" value="State your platoon and the code immediately!"/>
+      <string name="8" value="..."/>
+      <string name="9" value="State your platoon and the code immediately!"/>
+      <string name="10" value="(Just then, a flying robot creeps up on him.)"/>
+      <string name="11" value="Oh crap! (He managed avoid the first shot)"/>
+      <string name="12" value="(He may not be in a set, stable position, but he still fires away at the robots nonetheless. This guy is quite a shooter...!)"/>
+      <string name="13" value="(But with a neverending stream of enemies rushing him, his bullets does not even make a dent. To make matters worse, one of the robots shoots a laser beam, which knocks down his gun.)"/>
+      <string name="14" value="Not here... not here..."/>
+      <string name="15" value="I can&apos;t die here. I can&apos;t die here! (The man then throws a grenade in the air, which explodes and causes the whole area to be covered in smoke)"/>
+      <string name="16" value="(Everything seems to be wiped out from the explosion.\nJust then, one of the robots that survived the explosion emerges from the smoke and flies straight towards the man.)"/>
+      <string name="17" value="No! (With the man preparing for his last breath, I use my skills to eliminate the rushing robot.)"/>
+      <string name="18" value="..."/>
+      <string name="19" value="...Why... why did you help me?"/>
+      <string name="20" value="..."/>
+      <string name="21" value="You&apos;re not answering.\nThat&apos;s okay."/>
+      <string name="22" value="The unit... holds the key to the survival of not just this country, but the whole world."/>
+      <string name="23" value="The problem is, the enemies understand the importance as well, and they stole it from us. That&apos;s why I&apos;m here, trying to retrieve the unit."/>
+      <string name="24" value="There&apos;s no need to hide the fact now. \nThis unit is essential to turning the tide in this battle, and I have been given a mission to enter #bBWZ#k and retrieve the unit."/>
+      <string name="25" value="I don&apos;t know what you are here for, but if you insist on helping me, then..."/>
+      <string name="26" value="I won&apos;t ask where you came from, or the origin of that power of yours."/>
+      <string name="27" value="Don&apos;t assume that I trust you wholeheartedly just yet. The moment the unit is found, and I see that you turn your back on me..."/>
+      <string name="28" value="I will make you regret making that decision for the rest of your life."/>
+      <imgdir name="yes">
+        <string name="0" value="Now here&apos;s the summary of what had transpired with the unit."/>
+        <string name="1" value="Two days ago, #bZipangu Tech Lab#k, which is located at Tsukuba, was ambushed by enemies. In the process, they took away what was our ray of hope, the unit."/>
+        <string name="2" value="#bZipangu Tech Lab#k is an institution where various studies involving national intelligence takes place, and is instrumental in developing #bBWZ#k."/>
+        <string name="3" value="You don&apos;t know what #bBWZ#k is? What have you been doing all this time...?"/>
+        <string name="4" value="What we did was find a way to contain #bArmy of Blaze#k, the army of robots that grew by itself in Tokyo, by using a Form of electronic pulse barrier called #bBWZ (Baroque Wall Zone)#k. We also had to make a tough decision of leaving a lot of people inside the boundaries of #bBWZ#k as well."/>
+        <string name="5" value="Tokyo has been in isolation from the rest of the world ever since. It&apos;s been two years now..."/>
+        <string name="6" value="Breaking through the #bBWZ#k requires a concentrated dose of high-level energy, and it&apos;s not easy to penetrate by any means, but that doesn&apos;t mean #bBWZ#k has been immune from enemy attacks."/>
+        <string name="7" value="But this time, a huge army of #bCore Blaze#k penetrated through #bBWZ#k and ambushed #bZipangu Tech Lab#k. This has never occurred before."/>
+        <string name="8" value="#bZipangu Tech Lab#k was built to withstand such attack, but the sudden ambush caused 80% of the whole facility to be destroyed."/>
+        <string name="9" value="Because of the concentrated dose of high-level energy that penetrated through the barrier, the satellite that was floating above Tsukuba was also destroyed. That&apos;s the reason why I don&apos;t know the full details to the case."/>
+        <string name="10" value="The army was quite formidable, but instead of returning to #bBWZ#k, it left the area and took the sea route out."/>
+        <string name="11" value="I believe they avoided Moriya&apos;s last line of defense. I have a feeling they are just as damaged as we are."/>
+        <string name="12" value="I was given the mission of retrieving the unit, and was busy chasing the squad that ambushed the lab at Kasumi Kaura. I was able to infiltrate one of the tankers that was crossing the ocean, but I didn&apos;t have enough time to search everyone inside."/>
+        <string name="13" value="And in the end, I had to return to #bBWZ#k empty-handed."/>
+        <string name="14" value="This right here is a Photo Town that has long been called Odaiba."/>
+        <string name="15" value="You may spot armored combat vehicles roaming around the area. It&apos;s #b#o9400253##k, a halftrack of a member of #bArmy of Blaze#k. It might be a halftrack, but do not underestimate its ability to fire bullets."/>
+        <string name="16" value="The tanker carries plenty of #b#o9400253#s#k, and one of them is sure to be carrying the unit."/>
+        <string name="17" value="I&apos;d like nothing more than to destroy each and every one of them, but with flying robots like #b#o9400254##k hovering above, I will be subject to massive fire if I do just that."/>
+        <string name="18" value="First, we must destroy #b#o9400254#s#k to decrease their numbers, then we need to make sure to hide our tracks so we don&apos;t get caught."/>
+        <string name="19" value="Your mission is to destroy #b#o9400254##k."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Are you saying it&apos;s okay to just let them go like that?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="So how&apos;s your progress?"/>
+      <imgdir name="yes">
+        <string name="0" value="Frankly, I am quite amazed by your abilities, my friend."/>
+        <string name="1" value="Come to think of it, I remember seeing this girl who possessed a similar Form of mysterious powers I just saw from you. I haven&apos;t seen her lately, but..."/>
+        <string name="2" value="Nevermind, that had nothing to do with you. Just forget about it."/>
+        <string name="3" value="I have successfully destroyed everything surrounding Odaiba. I am sure they now have set their sights on that area after what I&apos;ve done."/>
+        <string name="4" value="Next up, we need to spot the #b#o9400253##k that&apos;s carrying the unit with it."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="monster">
+          <string name="0" value="That&apos;s not enough to make a dent on their army."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4684">
+    <imgdir name="0">
+      <string name="0" value="Next up, we are going to the #b#o9400253##k that&apos;s carrying the unit."/>
+      <string name="1" value="Unfortunately, the unit is not attached to any forms of GPS, so the only way to find it is by destroying everything we suspect is carrying the unit."/>
+      <imgdir name="yes">
+        <string name="0" value="But I have to warn you, you&apos;ll have to control your massive, mysterious strength, because otherwise, you might destroy the unit as well."/>
+        <string name="1" value="The more I think about it, the more it amazes me. How in the world did you get so powerful? Are you hiding a small weapon in your pocket?"/>
+        <string name="2" value="And... you&apos;re still not saying anything."/>
+        <string name="3" value="Well, that&apos;s alright. It gives me a rush to see you completely annhilate those robots."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Inside #bBWZ#k is home to the enemy robots, and I need every ounce of your power."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="No such luck here. How about you? Did you find the unit? I am afraid if the battle continues, then the #bMechanized Unit of Maverick#k may appear."/>
+      <imgdir name="yes">
+        <string name="0" value="Great work!"/>
+        <string name="1" value="We can save the world with this!"/>
+        <string name="2" value="Thank you...! \nGreat, now return to the tanker and we shall escape #bBWZ#k. Our identities have probably been red-flagged by the enemy forces, so we better get out of here now before the backup unit gets to us."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I am 100% certain one of the #b#o9400253#s#k has it. Do not give up!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4685">
+    <imgdir name="0">
+      <string name="0" value="(As we reach the deck of the tanker, the surface begins to violently swirl.)"/>
+      <string name="1" value="Wait a minute, what&apos;s going on?"/>
+      <string name="2" value="(The gate below the feet begins to open. Inside an empty oil tank, we can see a huge block of gold shining brightly in the dark.)"/>
+      <string name="3" value="Ah... that is..."/>
+      <string name="4" value="(The giant elevator begins to ascend, and a sharp, bright piece of metal appears on the deck)"/>
+      <string name="5" value="#b#o9400263##k..."/>
+      <string name="6" value="Take cover! (The man hides behind a container.)"/>
+      <string name="7" value="Is that it... is that really it... this probably means the #bTech Lab#k, which boasts the most formidable defense in all of Zipangu, has been destroyed."/>
+      <string name="8" value="That right there is #b#o9400263##k.\nThis incomparable mobile fortress directs and controls the ground unit of the #bArmy of Blaze#k. Yes, the head of the ground unit."/>
+      <string name="9" value="I hear that it has a high level of mobility, but... I also heard that it had been directing its army away from #bBWZ#k..."/>
+      <string name="10" value="I think this is about it."/>
+      <string name="11" value="Frankly, I am not powerful enough to face #b#o9400263##k by myself. I suggest you run for cover, because I am going to destroy the unit right here. If I can&apos;t safely retrieve it back home, then my mission is to destroy it."/>
+      <string name="12" value="What?"/>
+      <string name="13" value="Take the unit and run.\nThis is not some weak robot that a mere mortal like you can handle."/>
+      <string name="14" value="Even with a tremendous amount of mystery power you have, #b#o9400263##k will be unlike anything you&apos;ve ever faced. It&apos;s miles above facing #b#o9400253##k."/>
+      <string name="15" value="Now I want you to listen.\nBefore the whole #bBWZ#k, the unit I was in was ordered to seek and destroy #b#o9400263#s#k in order to block the enemy forces below #b#o9400263##k from a certain invasion."/>
+      <string name="16" value="We stationed 3 divisions of Zipangu soldiers at west Tokyo and prevented the enemy forces from invasion. What they didn&apos;t know was that it was a trap. While the enemy forces were focusing on west Tokyo, the special unit went straight to the center of the province and ambushed #b#o9400263##k."/>
+      <string name="17" value="At the time, no one stood even remotely close to #b#o9400263##k, but we put it within our target range, and started attacking it in full force."/>
+      <string name="18" value="I was very confident that we&apos;d emerge victorious from this battle. \nThat&apos;s because our unit was the special ops unit that consisted of the very best members from each unit."/>
+      <string name="19" value="Unfortunately, that didn&apos;t happen. According to the Center of Intelligence, we were able to cause some damage with our firepower, but #b#o9400263##k not only possessed a superior set of army, but also possessed a dominant set of weapons that we just couldn&apos;t overcome. Our unit had to retreat."/>
+      <string name="20" value="We also severly underestimated their ability to track us down. A giant trailing missile fired by #b#o9400263##k reached us while we were retreating.\n\nI wound up being the only survivor from that massacre."/>
+      <string name="21" value="I am sure you might be aware by now. There&apos;s no way to run away from this. The only way we can do this is by destroying the unit."/>
+      <string name="22" value="What?"/>
+      <string name="23" value="You have company?\nSomeone that possesses a similar set of mysterious powers as you...?"/>
+      <string name="24" value="What... what is this...?"/>
+      <string name="25" value="(The man started to ask #b#o9400263##k to check on its state. #b#o9400263##k didn&apos;t answer one bit.)"/>
+      <string name="26" value="Wait, is this currently charging?\nI believe it might have spent too much energy firing away all those lasers at the last battle. If it is indeed charging right now, then it&apos;s going to be completely immobile for the next few moments. This is our chance!"/>
+      <string name="27" value="But I am sure the location of the unit has already been shared by the enemy forces. The moment they find out where it is, it&apos;s over. We are going to be ambushed for sure while transporting the unit."/>
+      <string name="28" value="(The man started crawling the ground, and saw the remainders of #b#o9400253##k.)"/>
+      <string name="29" value="A dummy unit...?"/>
+      <string name="30" value="I actually have a great idea. Listen up."/>
+      <string name="31" value="The unit consists of RNB (Relation Number Board) on the outer panel, and a chip set on the inner panel. The signal that&apos;s sent from both sides go through a signal filter and becomes a singular radio wave. This radio wave will determine whether it&apos;s the unit we&apos;ve been looking for or not."/>
+      <string name="32" value="All we&apos;ll need to do is replace the chip set, which is the main part of the unit, with a fake one that emits a similar signal. #b#o9400263##k will then be chasing that one instead, believing that the unit is not tampered."/>
+      <string name="33" value="In order to create the fake chip set, we&apos;ll need the latest electronic parts.\n(The man then starts looking around Odaiba). Thankfully, this place looks like the sample market for the electronics."/>
+      <string name="34" value="I need you to gather up #b#t4032154##k through #o9400253#, and #b#t4032153##k and #b#t4032152##k through #o9400254#."/>
+      <string name="35" value="I&apos;ll build the perfect replica chip set to complete the making of the Dummy Unit."/>
+      <string name="36" value="Each part is very intricate and delicate, so it won&apos;t be easy for you to find the parts, but really there&apos;s no other way. Please gather up those parts before #b#o9400263##k awakes."/>
+      <imgdir name="yes">
+        <string name="0" value="I need you to gather up #b#t4032154##k through #o9400253#, and #b#t4032153##k and #b#t4032152##k through #o9400254#."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="If I can&apos;t build the Dummy Unit, then we&apos;ll have no choice but the destroy the original one."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh no, #b#o9400263##k looks like it may wake up any minute. Hurry!"/>
+      <imgdir name="yes">
+        <string name="0" value="The framework is already complete. All I need to do now is to assemble the parts."/>
+        <string name="1" value="(#b#o9400263##k&apos;s sensor begins to glow red)"/>
+        <string name="2" value="We&apos;re okay for now. It may be waking up, but core system that controls the robot requires more time to get it going."/>
+        <string name="3" value="As long as the system isn&apos;t triggered and the robot receives instruction from the satellite to attack us, we&apos;re okay."/>
+        <string name="4" value="(#b#o9400263##k&apos;s upper body part seems to start moving. Looks like the robot is trying to look around.)"/>
+        <string name="5" value="Finished! Here&apos;s the Dummy Unit!\nOh, and..."/>
+        <string name="6" value="Do you think you can handle it?"/>
+        <string name="7" value="Even if it calls for backup, you may be able to singlehandedly defeat #b#o9400263##k."/>
+        <string name="8" value="Alright, understood.\nI&apos;ll let you take care of this area. I&apos;ll take the chip set and completely turn the tide on this war."/>
+        <string name="9" value="Oh, I forgot, I didn&apos;t tell you who I was.\nMy name is..."/>
+        <string name="10" value="#p9120027#.\nI&apos;m directly related to Fornice, who saved Zipangu from imminant danger way back in the past."/>
+        <string name="11" value="One day..."/>
+        <string name="12" value="One day, we&apos;ll meet again."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Okay, we&apos;re short on parts. This will get us busted by #b#o9400263##k in no time."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4686">
+    <imgdir name="0">
+      <string name="0" value="Are you ready to fight Vergamot? It&apos;s almost fully powered up! You have to decide now!"/>
+      <string name="1" value="Alright! Let&apos;s hope this goes well..."/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Alright! Let&apos;s hope this goes well..."/>
+        </imgdir>
+      </imgdir>
+      <string name="0" value="We did it!! Vergamot down! I can&apos;t stress enough how big of a victory this is. The commanding unit for all ground forces of the Army of Blaze is down! It&apos;s time for celebration, Hero of Zipangu!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4687">
+    <imgdir name="0">
+      <string name="0" value="Ah, you&apos;re back! I&apos;m so glad you&apos;re back safe!\n(#p9120025# gave me a sign of respect.)"/>
+      <string name="1" value="That was incredible! The soldier was able to come back with the chip set. We were then able to restore #t4032151# and completed building the ultimate robot."/>
+      <string name="2" value="With the completion of the ultimate robot, we were able to form an intrusion unit for BWZ and annhilated the army of robots."/>
+      <string name="3" value="And because the army crumbled in such a short amount of time, the #bdistortion#k that completely destroyed Zipangu did not make an appearance, either."/>
+      <string name="4" value="We basically saved Zipangu from imminent danger by fabricating a past. I am not sure if you completely agree that this is the best way to go, but you should know that without your help with this unit, Zipangu wouldn&apos;t be here right now."/>
+      <string name="5" value="What you did was saving the future of Zipangu with your action."/>
+      <string name="6" value="There will always be efforts by the future to restore the path of the past, but we should be fine for the foreseeable future."/>
+      <string name="7" value="When Zipangu encounters trouble, then\n(During #p9120025#&apos;s talk, the whole #m802000101# began to violently shake up.)"/>
+      <string name="8" value="Wait... this... this is..."/>
+      <string name="9" value="(#p9120025# immediately grabbed #bAcacia Chronicle#k and began reading the chapter of restoration of Zipangu&apos;s past)"/>
+      <string name="10" value="No way... this is way too early for this."/>
+      <string name="11" value="I can&apos;t believe the history is already trying to right the course. This has never happened before. Hear me out."/>
+      <string name="12" value="I see that the history is already undergoing an expansive period of restoration."/>
+      <string name="13" value="&lt;This period of massive restoration has never happened before. Why now...?&gt;"/>
+      <string name="14" value="(#m802000101# is shaking noticeably less now, but #p9120025# is already turning pale while desperately clutching to #bAcacia Chronicle#k.)"/>
+      <string name="15" value="..."/>
+      <string name="16" value="Please listen."/>
+      <string name="17" value="The ultimate robots that held hope for Zipangu&apos;s future have succumbed against the army of robots. This means... Zipangu is already heading towards imminent distortion."/>
+      <string name="18" value="They were supposed to be the most powerful set of weapons from Zipangu. It was supposed to be much more powerful than #b#o9400263##k, which controlled the ground unit, and #b#o9400271##k, which controlled the skies."/>
+      <string name="19" value="And #bAcacia Chronicle#k mentions how it lost the battle."/>
+      <string name="20" value="The ultimate robot..."/>
+      <string name="21" value="The pilot of our ultimate robot... has been murdered."/>
+      <string name="22" value="This kid&apos;s life has been wiped out while the future of becoming a pilot of Tokyo before the army of robots revolted had yet to be determined."/>
+      <string name="23" value="This... was not an accident."/>
+      <string name="24" value="It&apos;s just that the important part is not listed here in #bAcacia Chronicle#k... which means the only way to find out is to actually visit that era."/>
+      <string name="25" value="&lt;Why is it not listed here...?\nIs it something that&apos;s from outside the boundaries of Acacia...?&gt;"/>
+      <string name="26" value="...I&apos;m sorry."/>
+      <string name="27" value="I&apos;m sorry to ask you this, but we&apos;ll need your help once more."/>
+      <string name="28" value="I want you to head over to Tokyo circa 2095."/>
+      <string name="29" value="It&apos;s a time warp where we don&apos;t even know exactly what went on before that."/>
+      <string name="30" value="I sincerely apologize for sending you through a time-warp where everything&apos;s uncertain."/>
+      <string name="31" value="Let me know when you&apos;re ready."/>
+      <string name="32" value="Are you ready for the warp?"/>
+      <imgdir name="yes">
+        <string name="0" value="Okay. I will now allow you to visit a Park in Tokyo in the year 2095..."/>
+        <string name="1" value="The crystal&apos;s settings have all been taken care of."/>
+        <string name="2" value="The warp will be quick, so I&apos;ll brief you on your mission right now."/>
+        <string name="3" value="Tokyo in 2095 is a peaceful time period where the robots have yet to turn on people."/>
+        <string name="4" value="The city will be destroyed 2 years later when the AI&apos;s decide to revolt, but the boy who will one day become the pilot of the ultimate robot will be living the life completely oblivious to his destiny."/>
+        <string name="5" value="But... the very existence of that boy is completely wiped out."/>
+        <string name="6" value="I want you to head over to Tokyo circa 2095 and protect the boy.\nAccording to #bAcacia Chronicle#k, the boy&apos;s very existence gets wiped out at the Tokyo Park. The time warp will take you to the park, so as soon as you locate the boy, please protect him from imminent #bdanger#k."/>
+        <string name="7" value="The &quot;imminent danger&quot;... is not listed here on #bAcacia Chronicle#k."/>
+        <string name="8" value="I feel terrible that I keep asking you to take on such dangerous missions, but... please do what you can to save Zipangu."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="4688">
+    <imgdir name="0">
+      <string name="0" value="Hey, get away from me!! (The boy seems to be screaming at the robot that is rapidly walking towards him)"/>
+      <string name="1" value="Do not lay your hands on #p9120030#! (Looking up close, a little girl was crying standing behind the boy)"/>
+      <string name="2" value="(With the unsettling noise of a caterpillar, this robot that appears to be from a factory is approaching a number of boys. I found a split opening, and ran away from that crowd.)"/>
+      <string name="3" value="Ah... you are...!"/>
+      <string name="4" value="(I used a skill to annhilate the robot that was threatening the boy.)"/>
+      <string name="5" value="That was incredible..."/>
+      <string name="6" value="Do you want to help us?"/>
+      <string name="7" value="Thanks!!!"/>
+      <string name="8" value="I was wondering, why was that factory robot after me...? \nAll I was doing was walking home with my sister, and was just passing the park..."/>
+      <string name="9" value="It started off as a single robot, then it turned two, then three, and those robots surrounded me at the park.\nEven after I ran away from them, no one came to save us, not even the cops."/>
+      <string name="10" value="But... you came!"/>
+      <string name="11" value="We&apos;ll need to get out of here right now, but in order to break out of the robots&apos; watch, then we&apos;ll need a radar.\nHere&apos;s a radar I made that detects heat."/>
+      <string name="12" value="What we&apos;ll need to do is find an area where it&apos;s not as heavily watched with the radar, and use that spot to escape the guard. I honestly have no idea how far they&apos;re going to catch us."/>
+      <string name="13" value="(This looks like the kind of decision-making the adults make, not a kid like him)"/>
+      <string name="14" value="Ah, my dad is an engineer at the Tech Lab, so this is nothing new for me."/>
+      <string name="15" value="Unfortunately, I dropped the radar while running away from the robots, but it should be here somewhere!"/>
+      <string name="16" value="One of the robots might have picked it up, so what I want you to do is destroy those robots in the process if you can find the radar for me!"/>
+      <string name="17" value="Oh, my name is #p9120029#, and here&apos;s my sister #p9120030#. I know this isn&apos;t easy, but good luck!"/>
+      <imgdir name="yes">
+        <string name="0" value="I will take care of #p9120030#. She&apos;s my sister."/>
+        <string name="1" value="And you, I want you to find #b#t4032158##k for me!"/>
+        <string name="2" value="(Seeing this little boy making wise decisions even in imminent danger got me thinking that something&apos;s not right. This might be a dangerous situation, but the enemy robot is just a working robot from a factory. The robots from Odaiba were much more powerful than them. This boy should be plenty strong enough to pass through them, but... why did #p9120025# believe this is changing a huge course of history?"/>
+        <string name="3" value="(But then again, this factory robot... seems to be only targetting this boy. Why only him? Is this just a coincidence...?)"/>
+        <string name="4" value="Alright, let me take care of this area! (The boy removed a smoke grenade from his bag. Seriously, who is this kid??)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="I can see them through the radar! Wait, I see even more here...! (The boy grabbed his sister&apos;s hand and used his body to deftly avoid the robot.)"/>
+      <imgdir name="yes">
+        <string name="0" value="This is it! Thanks!!!"/>
+        <string name="1" value="(The boy turned on the radar, and sees a light blinking nearby. It must be one of the factory robots)\nThere doesn&apos; seem to be much on the east side. Let&apos;s expand the coverage for the radar."/>
+        <string name="2" value="Wait a minute..."/>
+        <string name="3" value="The only set of boundaries I see made by the robots is here in this park."/>
+        <string name="4" value="And I don&apos;t see any cops around here. The Zipangu Army can pay a visit here, no?"/>
+        <string name="5" value="Beep beep beep beep beep! (An alert goes off from the radar)"/>
+        <string name="6" value="What, what is this?"/>
+        <string name="7" value="Beep beep beep beep beep! (A number of dots begin appearing 5 km from the park)"/>
+        <string name="8" value="Wait a minute, this is quite a lot!"/>
+        <string name="9" value="Beep beep beep beep beep! (Now 4 km from the park)"/>
+        <string name="10" value="Wait, this is fast, and it&apos;s coming this way."/>
+        <string name="11" value="My instinct tells me this is not good. (His sister may have sensed that her brother&apos;s not feeling well, and held on to him tight.)"/>
+        <string name="12" value="#p9120030#, it&apos;s okay, it&apos;s okay."/>
+        <string name="13" value="(I&apos;m thinking, if this is imminent danger, then there&apos;s only one thing I can do.)"/>
+        <string name="14" value="Do you want to help us?"/>
+        <string name="15" value="But I can&apos;t let a stranger be in a dangerous situation like this!"/>
+        <string name="16" value="Why... why are you risking your life to save us...?"/>
+        <string name="17" value="(&quot;You...&quot;\nI begin to talk to the boy.)"/>
+        <string name="18" value="(&quot;You... are the future.&quot;)"/>
+        <string name="19" value="(&quot;Yes... the future.&quot;)"/>
+        <string name="20" value="The future...?"/>
+        <string name="21" value="Beep beep beep beep! (The dots are now 300m from here)"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="There&apos;s just so many here now that I don&apos;t think I&apos;ll be able to run away from them. Whoa!(nice move.)"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4689">
+    <imgdir name="0">
+      <string name="0" value="The heat signatures are getting closer, and fast! They are now 200m away! Where can we hide?! There is no way... *Dida squeezes Marr&apos;s hand* Don&apos;t worry Marr, everything will be fine!"/>
+      <string name="1" value="Why are you risking your life to stay here with us?! Are you truly going to protect us?"/>
+      <imgdir name="yes">
+        <string name="0" value="But why... brave stranger... Please just protect Marr! 100m away! Look! There they are! What are THOSE?!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Thank you... stranger. What can be said? You have protected Marr... I can never repay you. But I promise you this, I will give my life to protect Marr, and other innocent people like her! For as long as I breathe, I will fight the cold, heartless robots!"/>
+      <imgdir name="stop">
+        <imgdir name="quest">
+          <string name="0" value="But why... brave stranger... Please just protect Marr! 100m away! Look! There they are! What are THOSE?!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4690">
+    <imgdir name="0">
+      <string name="0" value="Welcome welcome! (#p9120025# is happily running towards me)"/>
+      <string name="1" value="Thank you so much for protecting the boy. Thanks to your help, the pilot won&apos;t be disappearing anytime soon, but the wave of restoration is still being felt here."/>
+      <string name="2" value="First I&apos;d like to brief you on the aftermath of your encounter at the park."/>
+      <string name="3" value="The revolting robots are definitely a work of someone outside the boundaries of #bThe Spell of Acacia#k."/>
+      <string name="4" value="The police and the army were actually heading towards the scene to stop the invasion of robots, but they were brutally wiped out by the same army of robots you faced there."/>
+      <string name="5" value="(That&apos;s why we were isolated...)"/>
+      <string name="6" value="The one responsible for the &quot;tweaking&quot; of the history is probably..."/>
+      <string name="7" value="the same as us who has access to #btime warp#k, someone who is capable of restoring the history."/>
+      <string name="8" value="The Army of Robots you faced was a new platoon that was formed AFTER the destruction of Tokyo called #bMaverick Platoon of Robots#k. Those robots didn&apos;t even exist back then... which means they were sent from the future."/>
+      <string name="9" value="Yes.\nThey are sent by the one who wants to expedite the process of Zipangu&apos;s destruction."/>
+      <string name="10" value="Do you have anyone in mind...?"/>
+      <string name="11" value="No, no one for now."/>
+      <string name="12" value="I know the situation is unstable to say the least, but the good thing is that we now know who we are up against.\nI was most worried about not knowing the cause of such restoration efforts of the history."/>
+      <string name="13" value="And... I am afraid a new wave of restoration is under way."/>
+      <string name="14" value="For the sake of Zipangu&apos;s future, will you accept the mission of protecting the restoration effort? (Asia gets down on her knees while asking the question.)"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you, Mapler... (Asia breathes a heavy sigh of relief)"/>
+        <string name="1" value="Now, here&apos;s the mission."/>
+        <string name="2" value="In Tokyo, you&apos;ll encounter a vast land called Akihabara."/>
+        <string name="3" value="Just because Tokyo got destroyed, that doesn&apos;t mean every resident that was inside #bBWZ#k got wiped out."/>
+        <string name="4" value="A number of soldiers and members of the resistance movement built a secret command room in Akihabara and have been in operation against the Army of Robots."/>
+        <string name="5" value="The soldier that helped you recover #t4032151# have infiltrated #bBWZ#k once more, got in touch with the member of the resistance group, and got hold of the existence of the secret command room."/>
+        <string name="6" value="This secret command room will play a pivotal role in saving Zipangu from destruction."/>
+        <string name="7" value="Now that the command room got hold of the world outside the barrier, they formulate a plan with the Zipangu Army to turn the script on the war against the Army of Robots."/>
+        <string name="8" value="This plan allowed the ultimate robot #p9120029# was operating to enter #bBWZ#k and destroy the Army of Robots."/>
+        <string name="9" value="This would not have been possible without the secret command room."/>
+        <string name="10" value="But..."/>
+        <string name="11" value="The secret command room is now exposed to danger."/>
+        <string name="12" value="Because of that pilot, the Army of Robots now caught wind of the room."/>
+        <string name="13" value="Seeing the importance of the room, I think the Army of Robots sent their own best platoon to take care of the situation."/>
+        <string name="14" value="#b#o9400263##k, the one that controls the army on the ground, may no longer exist, but this platoon operates completely independent from the rest, so even when they don&apos;t use one of #b#o9400263#&apos;s#k robots, they still perform at more than 100%."/>
+        <string name="15" value="I will now allow you to visit Akihabara in the year 2102..."/>
+        <string name="16" value="I want you to head over to the command room, where you&apos;ll meet many soldiers that are on your side. Team up with them and eliminate the opposition."/>
+        <string name="17" value="You&apos;ll find the commander at the secret command room. I know this will be a tough battle, but I believe in you."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I apologize for dragging you to this, but... please help us."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="(Just as always, #p9120025# placed both of his hands on his chest, and closed his eyes)"/>
+      <imgdir name="yes">
+        <string name="0" value="May the future of Zipangu"/>
+        <string name="1" value="rest in the dependable shoulders of you."/>
+        <string name="2" value="You are the only hope,"/>
+        <string name="3" value="the only hope for Zipangu&apos;s survival.\n\nAnd..."/>
+        <string name="4" value="I sincerely pray that you come back home alive."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4691">
+    <imgdir name="0">
+      <string name="0" value=", you..."/>
+      <string name="1" value="You&apos;re alive! You&apos;re alive!! (Ponicher tightly embraces me.)"/>
+      <string name="2" value="Do you remember me? The soldier that fought with you two years ago at Odaiba!"/>
+      <string name="3" value="I did receive a word saying that #b#o9400263##k was destroyed, so I knew you&apos;d be alive and well... but to see you again in person...!"/>
+      <string name="4" value="Thanks to your work, I was able to retrieve the unit and bring it back to the Lab."/>
+      <string name="5" value="I can tell you this now, but\nthe unit was the essential piece required to build the ultimate robot to destroy the #bArmy of Blaze#k."/>
+      <string name="6" value="The ultimate robot that will bring a source of hope for the residents of Zipangu has been completed. #bGraviton Flame#k will be the one that will once and for all end this battle against the Army of Blaze."/>
+      <string name="7" value="Hmmm? What is it?\n(I had to tell #p9120027#, who was still clearly giddy for seeing me, the danger that&apos;s about to hit the command room)"/>
+      <string name="8" value="What... what?"/>
+      <string name="9" value="A platoon from the robots are on their way here?"/>
+      <string name="10" value="Mitchell, set the monitor at the cameras outside the room!"/>
+      <string name="11" value="(The monitor shows an invading army of robots, but only for a few moments because the monitor lost feed from the camera and began playing noise. The camera must have been attacked.)"/>
+      <string name="12" value="I can&apos;t believe we have been caught. Is that..."/>
+      <string name="13" value="#b#o9400260##k of the Task Force?\n We are currently in a mission, so all my comrades are stationed all over Tokyo. Right now, the command room is totally vulnerable to any attacks. We&apos;re too shorthanded to battle them right this minute. It&apos;s the one task force that can perform tasks without support from #b#o9400263##k, with the purpose of destroying this area."/>
+      <string name="14" value="We&apos;ve been caught red-handed. We can&apos;t do anything about this."/>
+      <string name="15" value="What can we do now...?\nI can&apos;t call in my comrades because of our own tasks to complete. What can we do... come on, think think!"/>
+      <string name="16" value="(With a rush of courage running through my veins, I looked straight into #p9120027#&apos;s eyes.)"/>
+      <string name="17" value="..."/>
+      <string name="18" value="...Ah... okay. I got it."/>
+      <string name="19" value="Are you going to not even make me think twice about this...? (#p9120027# makes a faint smile.)"/>
+      <string name="20" value="I&apos;m going to go out there and battle along with you!\nI am not going to run away this time! No way! They are mine!!"/>
+      <imgdir name="yes">
+        <string name="0" value="I will get ready for the battle.\nYou, I want you to meet #p9120031#. He has a plan that will surely turn this war around in our favor."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Are you telling me you&apos;re afraid now, after all this? Please think again!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Are you the one responsible for defeating #b#o9400263##k? Welcome, welcome. On behalf of Zipangu, I salute you on your courageous effort."/>
+      <string name="1" value="Thank you. (The commander gave me a heartfelt salute.)"/>
+      <string name="2" value="You must be not from Zipangu. Your power suggests you&apos;re from the world of Maple, the world we used to be part of..."/>
+      <string name="3" value="Well, that&apos;s not what matters now.\nHere&apos;s the situation."/>
+      <string name="4" value="Four years ago, after the destruction of Tokyo, I was left in here at #bBWZ#k. I found a comrade that survived the destruction, and decided to form a resistance movement."/>
+      <string name="5" value="Our movement included nonsoldiers as well. Our activities led to Akihabara after a while, where we had so many electronic equipments that we were able to set up a hidden command room."/>
+      <string name="6" value="I renovated a coffee shop and made it into a secret command room within #bBWZ#k, making this spot the focal point of the resistance movement."/>
+      <string name="7" value="During that time, we were able to contact #p9120027#, who successfully infiltrated #bBWZ#k. This allowed us to contact Zipangu Army."/>
+      <string name="8" value="I was ecstatic to find out about the ultimate robot they were building, #bGraviton Flame#k."/>
+      <string name="9" value="Once the army penetrates through #bBWZ#k and bring #bGraviton Flame#k at the forefront, the war will end once and for all."/>
+      <string name="10" value="And we are currently performing such task with the Zipangu Army even as we speak."/>
+      <string name="11" value="But alas... I feel a rush of oppositions heading our way."/>
+      <string name="12" value="#b#o9400260# of the Task Force#k. They are quite something. The surveillance squad encountered them before entering #bBWZ#k, only to be completely destroyed by the task force."/>
+      <string name="13" value="The one that commanded the battle against #b#o9400260##k is here. #p9120032# will give you the details on their task force."/>
+      <string name="14" value="Good luck."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4692">
+    <imgdir name="0">
+      <string name="0" value="My name is Maricias. Nice to meet you."/>
+      <string name="1" value="I know this is not the most ideal time to meet and greet, but please understand the circumstances."/>
+      <string name="2" value="I know this may sound rude, but for a kid like you to destroy #b#o9400263##k..."/>
+      <string name="3" value="Oh, it doesn&apos;t mean much, I&apos;m just amazed that you were able to destroy it with... that. I can&apos;t thank you enough for your work as well. A lot of my comrades lost their lives because of it, so I personally thank you for... a revenge of sort. (Maricias gave me a heartfelt salute.)"/>
+      <string name="4" value="You seem to be interested in finding out more about #b#o9400260# of the Task Force#k. I&apos;ll let you peek into my book on #o9400260#."/>
+      <string name="5" value="#b#o9400260##k is an independent task force made out of female Andromaids that can move independent of #b#o9400263#&apos;s#k commands. You can say they are the most powerful taks force in all of Army of Blaze."/>
+      <string name="6" value="Those female robots are Androids that are adept at handling concentrated dose of high-level energy. They are not only adept at long-range battles with their fire-shooting ways, but they are also adept at melee combat with their beams. They also have the ability to fire concentrated dose of high-level energy in an instant, so if you are caught in a battle with them, more than likely you won&apos;t come out alive."/>
+      <string name="7" value="They are all individually talented Androids, but since they operate as one unit, they sport a great teamwork. Once they have their hands on you, you won&apos;t be able to escape their grasp."/>
+      <string name="8" value="I am sorry I may have brought some uncertainties to your task with this kind of information."/>
+      <string name="9" value="But don&apos;t worry. There IS a way where we can take away their abilities to combat."/>
+      <string name="10" value="There&apos;s a #b#o9400260##k that operates as a commander that steers the task force. They may all look the same, but each one of the #b#o9400260#s#k are given a specific number."/>
+      <string name="11" value="The #bnumber 0#k is the commander. Once you take out the commander, the #b#o9400260#s#k cease to operate temporarily, but afterwards, their escape program will kick in and they will begin to operate independently from one another."/>
+      <string name="12" value="What you&apos;ll need to do is this."/>
+      <imgdir name="yes">
+        <string name="0" value="Destroy the commander of #b#o9400260# of the Task Force#k, and bring me its transmitter. We will then use the transmitter to order each and every one of the #b#o9400260#s#k to self-destruct."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="With the most powerful soldier of Zipangu #p9120027# and you together, I am confident that you will successfully elminate #b#o9400260##k."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="So how was it? Did you find the transmitter?"/>
+      <imgdir name="yes">
+        <string name="0" value="Brilliant!\nNow wait for me as I re-program this transmitter.\n#p9120034#, here&apos;s the transmitter. Please re-program this for me. (#p9120034# seemed genuinely shocked that we were able to bring in the transmitter. The threat of #b#o9400260##k can be felt from his reaction to the transmitter.)"/>
+        <string name="1" value="!"/>
+        <string name="2" value="Setting complete. We&apos;re now going to order each and every one of them to self-destruct."/>
+        <string name="3" value="But then again, I can&apos;t help but be amazed by your ability to do this. I still can&apos;t believe you defeated #b#o9400260##k on your own."/>
+        <string name="4" value="This means we&apos;re no longer in an emergency mode. We now will focus on our..."/>
+        <string name="5" value="Beep beep beep beep (An alarm has gone off at the commander room)"/>
+        <string name="6" value="Enemy spotted at the facility! 900m away! 880! (The supporting AI is sending our real-time alerts through the speaker)"/>
+        <string name="7" value="Wait this is..."/>
+        <string name="8" value="(Watching from the monitor, a host of #p9120032#s can be seen rushing in)"/>
+        <string name="9" value="(The monitor then flashes a male figure that is surrounded by gold aura. He takes steps towards the command center. There are firearms aiming towards the man in gold in various spots, but the moment the man walks by, the firearm explodes and burns into pieces.)"/>
+        <string name="10" value="(#p9120032# is watching this in utter disbelief.)"/>
+        <string name="11" value="(The man who doesn&apos;t even worry about the firearms aiming at his way takes one look at the camera. He must be aware of where the cameras are. He then flashes a dastardly smile that comforts no one watching the scene on the monitor. #p9120032#, who has her back turned against us, dishes out commands through the operator.)"/>
+        <string name="12" value="The weapons are destroyed! Mitchell, close out numbers 1 through 3. Now!"/>
+        <string name="13" value="Close out gate number 2 and 3!"/>
+        <string name="14" value="(The man approaches the closed gate, yet does not stop his tracks. After almost running straight into the gate, the man flashes a blue light and disappears into the darkness.)"/>
+        <string name="15" value="He&apos;s gone! Activate the heat sensor within the facility!"/>
+        <string name="16" value="Enemy spotted! Enemy spotted! Approaching Gate 2!"/>
+        <string name="17" value="No way... is he just walking right through the gate?"/>
+        <string name="18" value="(The neverending alarm does not penetrate anyone in the room. Only one person seems ecstatic from the development. That&apos;s because... that skill is from the world of Maple!)"/>
+        <string name="19" value="Enemy now spotted up close. Everyone except the soldiers evacuate the facility immediately!"/>
+        <string name="20" value="You, I want you to head to the top of the building! There, you&apos;ll find a device that will trigger firewall around the facility! Go!"/>
+        <string name="21" value="(I look at #p9120031# in the eye, and nod once in agreement.) (Everyone head over to the top of the building immediately!)"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Recklessly running towards the enemy will result in little more than being ambushed by the enemy forces. Use the obstacles to distract their attention, then ambush them when they least suspect it."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4693">
+    <imgdir name="0">
+      <imgdir name="yes">
+        <string name="0" value="Head over to the top of the building immediately! We have to stop the intruder AT ALL COSTS!"/>
+        <string name="1" value="Go now, soldier! There is no time to waste!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="There is no time to waste!! We must stop the intruder!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Incredible work, soldier! That... man... or thing, whatever he was, was truly something else. I&apos;ve never seen anything like it. It&apos;s as if he knew where all our traps, cameras and outposts were. Just walked right past them, blew up our defenses with the snap of two fingers. Who knows if he&apos;s even gone for good... But at least for now, the facility is safe. Your assistance has been invaluable."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4694">
+    <imgdir name="0">
+      <string name="0" value="I am so glad you are alive and well... (#p9120025# is on his knees.)"/>
+      <string name="1" value="(I asked #p9120025# about the man spotted in Akihabara that performed a skill from the world of Maple)"/>
+      <string name="2" value="I am sorry I kept mum about that matter. I was kind of suspecting it when the history was re-written to include the pilot&apos;s life, but I wasn&apos;t able to really pinpoint it back then."/>
+      <string name="3" value="But after seeing him, I knew."/>
+      <string name="4" value="His name is Al #o9400270# Madren."/>
+      <string name="5" value="He was a friend of mine who studied magic and swordfight with me, hoping that one day, the two of us will contribute to the rise of Zipangu. And now... he&apos;s back, but this time as my #renemy#k."/>
+      <string name="6" value="...(#p9120025# opened his eyes ever so slightly.)"/>
+      <string name="7" value="During the days of Ancient Zipangu, a Black Wizard descended upon us. Three kids requested that they be taught by the wizard, and after a long, arduous training, each one of them mastered a special form of magic."/>
+      <string name="8" value="One mastered the magic of immortality;\none mastered the magic of past life\nand one mastered the magic of time warp."/>
+      <string name="9" value="As the three saviors of Zipangu, the three eagerly spent their abilities serving the residents. Zipangu experienced growth unlike any other time period, and everyone assumed that the day of peace in Zipangu would last forever."/>
+      <string name="10" value="But secretly, one of the three knew. He knew that he would be the only person that wouldn&apos;t be able to witness the future of Zipangu firsthand."/>
+      <string name="11" value="That was the person that had the ability to time warp. \nThe one with immortality stays around forever, and the one who mastered the magic of past life will live in memory, even after his body deteriorates. The two... would seem to live #bhappily#k ever after."/>
+      <string name="12" value="The one with the time warp was devastated, and cursed his powers... to the point where..."/>
+      <string name="13" value="He was lusting over what I had, the power of immortality."/>
+      <string name="14" value="#o9400270#, who had the power of past life, and Ashray, who had the power of time warp, were lovers. I don&apos;t know what Ashray saw with her powers and all, but I am sure it must have been a future she didn&apos;t envision getting."/>
+      <string name="15" value="She wanted the power of immortality, but I refused to give it to her. That&apos;s because I remember our master telling us that the three powers balance out, and not one of them should disappear, for it will destroy the balance of Zipangu."/>
+      <string name="16" value="She disappeared from that era soon after."/>
+      <string name="17" value="And... thousands of years later,"/>
+      <string name="18" value="I, the immortal one, finally ran into Ashray"/>
+      <string name="19" value="in Tokyo at 2102."/>
+      <string name="20" value="(During #p9120025#&apos;s talk, #m802000101# began to rumble with alarming authority. #p9120025# gazed up on the sky, and smiles faintly, perhaps in sadness.)"/>
+      <string name="21" value="I see that the hatred still remains, #o9400270#. (Or so, #p9120025# whispers to himself.)"/>
+      <string name="22" value="I am sorry, but I feel that the restoration of history seems to be in full effect yet again. It&apos;s probably him. (#p9120025# pulls out a copy of Acacia Chronicle.)"/>
+      <string name="23" value="Year 2102, the year where Mission: Tokyo Fleet Ambush is in effect. He wants to directly destroy it.\nWe don&apos;t have much time. I am sorry I brought you into this, but please head over to Tokyo immediately."/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you, Mapler. I will give you all the details once you successfully come back from the mission."/>
+        <string name="1" value="The big restoration of history takes place in Tokyo of 2102."/>
+        <string name="2" value="Your efforts have saved the secret general room at Akihabara from destruction, which triggers the Zipangu Army to go ahead with the big plan to destroy the Army of Blaze, but he might have told the army of these plans in advance."/>
+        <string name="3" value="Basically, the Army of Blaze was ready for it and ruined whichever strategy the resistance group was making."/>
+        <string name="4" value="I want you to head over to the command room at Akihabara first to gather up some information. The detailed briefing of the mission will be revealed there as well. After that, head over to #b#m802000101##k and time-warp to the era we just discussed."/>
+        <string name="5" value="I can&apos;t say he underestimated us all this time, but since you have proved to be a worthy opponent, he&apos;ll be back this time with a vengeance. This may get awfully dangerous in a hurry. Please take care of yourself."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I apologize for dragging you to this, but... please help us."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh you&apos;re back!\nThe command room is saved thanks to you!!"/>
+      <imgdir name="yes">
+        <string name="0" value="This will allow us to move forward with the plan. Other members are currently spread out all over Tokyo taking care of their duties."/>
+        <string name="1" value="I see."/>
+        <string name="2" value="You have the right to know exactly what this mission is about.\nHere it goes."/>
+        <string name="3" value="Now that we have completed building the ultimate robot, all we need to do is penetrate Tokyo with it, and the battle will be over."/>
+        <string name="4" value="The one problem that&apos;s hard to overcome is #bBWZ#k."/>
+        <string name="5" value="The very barrier we set up to seal up the #bArmy of Blaze#k is what&apos;s preventing the Zipangu Army from invading Tokyo. We have no chance, as long as the army is unable to penetrate through #bBWZ#k."/>
+        <string name="6" value="But then one day, we were able to receive good news. Thanks to #p9120027#, we were able to establish a viable communication to the outside world, and we were able to contact #bthe creator of BWZ#k. I believe he&apos;s a survivor of #bZipangu Tech Lab#k."/>
+        <string name="7" value="According to his story, the surface of #bBWZ#k is coated with tough shields, but the shields on the upper area are thinner, and it can be destroyed by using a high dose of concentrated energy to penetrate through the barrier."/>
+        <string name="8" value="The skies of #bBWZ#k is filled with enemy aircrafts, and penetrating it will require a great sacrifice of sort."/>
+        <string name="9" value="That being said... we absolutely have to do this."/>
+        <string name="10" value="We joined forces with the firepower of Zipangu Army, and we summoned a #bspacecraft#k right outside the #bBWZ#k skies."/>
+        <string name="11" value="Our strategy is to board the #bultimate robot#k on #bOld Fox Flagship#k, and try to penetrate #bBWZ#k through the sky, and as we make our way down, we set up an army of invaders ready to pounce the moment we touch the ground. Once we do, we unveil #bGraviton Flame#k."/>
+        <string name="12" value="There&apos;s a great chance that the speedy flagship of #bArmy of Blaze#k, #b#o9400271##k, may appear. We also expect heavy fire from the ground as we attempt to penetrate through the barrier."/>
+        <string name="13" value="In order to increase our odds of succeeding in this grand plan, we have our members spread our all over Tokyo, armed with heavy artillery."/>
+        <string name="14" value="It would be nice if you could join us on this..."/>
+        <string name="15" value="(I&apos;m not going to provide ground support; rather, I&apos;ll be warping from #b#m802000101##k to the skies of Tokyo, directly to #bOld Fox Flagship#k, and personally defend the #bultimate robot#k. Better return to #b#m802000101##k right now.)"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4695">
+    <imgdir name="0">
+      <string name="0" value="I am the AI that provides support to Old Fox."/>
+      <string name="1" value="Detected the heat of #b#o9400271##k 8000 meters from the starboard. A battle is expected, so eliminate #bMaverick Platoon of Robots#k and prepare for counterattack."/>
+      <string name="2" value="I repeat, detected the heat of #b#o9400271##k 8000 meters from the starboard. A battle is expected, so eliminate #bMaverick Platoon of Robots#k and prepare for counterattack."/>
+      <imgdir name="yes">
+        <string name="0" value="Eliminate the #bMaverick Platoon of Robots#k and report results."/>
+        <string name="1" value="I repeat, eliminate the #bMaverick Platoon of Robots#k and report results."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="If #bMaverick Platoon of Robots#k survives, the odds of winning against #b#o9400271##k: less than 5%."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Report the progress in your battle against #bMaverick Platoon of Robots#k."/>
+      <imgdir name="yes">
+        <string name="0" value="The level of firepower for #bMaverick Platoon of Robots#k decreased to 20%."/>
+        <string name="1" value="A battle against #b#o9400271##k now permitted."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="no">
+          <string name="0" value="Unable to eliminate #bMaverick Platoon of Robots#k. Eliminate immediately."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4696">
+    <imgdir name="0">
+      <imgdir name="yes">
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Nibergen is expected to strike at any second. Eliminate Nibergen. Prepare for counter attack. Eliminate Nibergen. Prepare for counter attack."/>
+      </imgdir>
+      <string name="0" value="Attention. Attention. Starboards sensors have detected the vessel designated Nibergen. Engage immediately. I repeat, engage immediately."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="The vessel formerly designated Nibergen has been disabled. Threat levels minimal. Redirecting power from shield-generators to normal systems."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4697">
+    <imgdir name="0">
+      <string name="0" value="Unbelievable. Your heroic efforts allowed us to safely descend to Tokyo."/>
+      <string name="1" value="#o9400270# did not appear in the skies of Tokyo, but I do not believe that he&apos;s given up just yet. (#p9120025# looked far away, as if contemplating what to say.)"/>
+      <string name="2" value="You..."/>
+      <string name="3" value="You have the right to know exactly what&apos;s going on. Let&apos;s continue the conversation we had the other day."/>
+      <string name="4" value="The three of us that were taught by the Black Wizard, #o9400270#, Ashray, and #p9120025#, each acquired a special skill and served as the protector of Zipangu, overseeing the success of this great town."/>
+      <string name="5" value="Dunas, who mastered the magic of past life\nAshray, who mastered the magic of time warp;\nand myself, the one that mastered the magic of immortality.\nThese were three very different sets of special powers, but only two of them shared something in common."/>
+      <string name="6" value="I could live the life of an immortal. #o9400270#, with his magic of past life, will live in memory, even after his body deteriorates. Since the memory lives on, you can say the memory at least is immortal."/>
+      <string name="7" value="Only Ashray was going to die and disappear, eventually."/>
+      <string name="8" value="#o9400270# and Ashray were madly in love.\nThere&apos;s no way to tell what she saw in the future with her power to time warp, but I&apos;m sure it was a future she didn&apos;t envision having.\nHaving encountered an inconquerable wall called immortality, she was distraught and started to curse her unique powers."/>
+      <string name="9" value="And...\nshe wanted my magic of immortality."/>
+      <string name="10" value="She wanted the power of immortality, but I refused to give it to her. That&apos;s because I remember our master telling us that the three powers balance out, and not one of them should disappear, for it will destroy the balance of Zipangu."/>
+      <string name="11" value="She disappeared from that era soon after."/>
+      <string name="12" value="And then, thousands of years later, the future of Zipangu in my lifetime turned into an utter nightmare. The Artifical Intelligences that the good people of Zipangu created to keep the town in peace overflowed, and they turned their backs on humans, eventually resulting in their own army of robots."/>
+      <string name="13" value="My magical powers became outdated to that of generations past, so I had a really difficult time facing these robots in front of me. The destruction of Tokyo was well on the way, and I did not resemble anything that of what I was; a protector of Zipangu."/>
+      <string name="14" value="Then...\nI found her."/>
+      <string name="15" value="I finally found Ashray. She was..."/>
+      <string name="16" value="From the day Ashray disappeared, she was down in Tokyo battling the army of robots all by herself. She fought for Zipangu even as she rapidly deteriorated. (#p9120025# begins to tear up just thinking about her)"/>
+      <string name="17" value="I found her, damaged shoulders and all, still casting spells to battle against the army of robots. I immediately came to her defense."/>
+      <string name="18" value="That&apos;s when Ashray finally told me. The army of robots summoned a high dose of concentrated energy from this dimension, and she saw it in the future that it would trigger the end of Zipangu."/>
+      <string name="19" value="The reason she requested my powers of immortality was so that she could save Zipangu."/>
+      <string name="20" value="I wept openly in front of her. The thousands of years I spent being bitter towards her melted away immediately. I felt so ashamed. All this time, I assumed she wanted that power so she could be with #o9400270#. All this time, I thought she was just being selfish."/>
+      <string name="21" value="She pulled out all stops trying to prevent the destruction of Zipangu, but in the end came to one conclusion."/>
+      <string name="22" value="In order to prevent the destruction, a magician must insert one&apos;s self with a high dose of concentrated energy, and prevent the destruction from taking place. We&apos;re talking about the amount of energy that would completely annhilate Zipangu. It will take a huge toll on the body, so much so that only the immortals can handle it."/>
+      <string name="23" value="I kept asking Ashray why she didn&apos;t tell me all this, since I was ready to do anything for Zipangu."/>
+      <string name="24" value="Her answer was that &quot;I couldn&apos;t trust your power of magic.&quot;\n\nShe then flashed a smile."/>
+      <string name="25" value="I couldn&apos;t stop crying."/>
+      <string name="26" value="I agreed to her deal and gave her my power of immortality. She exchanged it for her power of time warp. Because we merely exchanged our special powers, we didn&apos;t upset the balance that our master stressed."/>
+      <string name="27" value="Then, once that #bhigh dose of concentrated energy#k appeared, she tried to wholly absorb it, to no avail. This ball of energy was much, much more powerful than anything we ever imagined..."/>
+      <string name="28" value="This uncontrollable ball of energy then swallowed up Zipangu as a whole, and the place disappeared without a trace."/>
+      <string name="29" value="After the destruction, Ashray and I were wandering all over the world when we discovered the existence of #bAcacia Chronicle#k. She then gave me the final strategy."/>
+      <string name="30" value="#rRe-writing History#k."/>
+      <string name="31" value="Her plan was to use the power of time-warp to rewrite history. \nIt was a last resort, indeed."/>
+      <string name="32" value="Re-writing history.\nFor her, this would mean nothing more than to trap her in a world of unknown."/>
+      <string name="33" value="I disagreed with her on this, but she was indeed a protector of Zipangu until the very end."/>
+      <string name="34" value="I couldn&apos;t say no to her undying will to save Zipangu, so I used the magic of time-warp to return to the past."/>
+      <string name="35" value="And after much studying, I was also able to acquire the power to control time. This was an extension of the research that Ashray initiated, one that she worked on because I was unwilling to give her the power of immortality."/>
+      <string name="36" value="This gave me an ability to freeze the time flow of a designated area. I was able to freeze time for #b#m802000101##k, and was able to acquire an immortality of sort here, since the time stopped."/>
+      <string name="37" value="This was all done to prevent the destruction of Zipangu.\nI began the effort to rewrite history, beginning with #b#m802000101##k."/>
+      <imgdir name="yes">
+        <string name="0" value="Soon, I was able to figure out what #o9400270# was about, he of the magic of past life."/>
+        <string name="1" value="The reason Ashray disappeared all of a sudden may be to get over #o9400270#, but I don&apos;t think she was able to see EVERYTHING."/>
+        <string name="2" value="He requested that Ashray be free from Zipangu purgatory, but that would mean the destruction of Zipangu."/>
+        <string name="3" value="I respected Ashray&apos;s wishes."/>
+        <string name="4" value="He was relentless in his pursuit to free her. I am sure he loved Ashray to death. He even promised that he will repeat his past life over and over again in order to save Ashray in the future. (Asia had a sad expression on his face while talking about this)"/>
+        <string name="5" value="If I could exchange places with Ashray, I would do it in a heartbeat, but... (#p9120025# puts his head down in resignation)\nI do not have the power of immortality, and my power of magic does not even compare to that of Ashray&apos;s. I can&apos;t overcome her ball of energy."/>
+        <string name="6" value="I demanded that #o9400270# change his mind on this."/>
+        <string name="7" value="But he was just as stubborn as we were. He even raised his sword on me. That marked the end of our thousands of years-long relationship."/>
+        <string name="8" value="He entered #b#m802000101##k and began instigating battles with his magic. He may not be as powerful in magic as Ashray, but he is plenty powerful in his own right. The old me would have succumbed to him everytime we&apos;d go on a battle."/>
+        <string name="9" value="But I wasn&apos;t the old me anymore, thanks to Ashray and her power of magic. With her powers running through my veins, I was able to defeat him. I used the power from the woman he dearly loves to defeat him. How ironic..."/>
+        <string name="10" value="Put into the corner, he used the power of past life.\nBasically, it was his ability to teleport his spirit onto a different living being.\nHe would repeat the past life, and slowly accumulated more power and EXP. One day, he&apos;ll emerge from this better and stronger than me."/>
+        <string name="11" value="If I leave it to continue, then his desire and will would just pass around and grow by the minute."/>
+        <string name="12" value="So what I did was create my own spell of purgatory. What I did was bound the traveling spirit with magic, and contained #o9400270#&apos;s spirit to a spell, so once I bound up his spirit here on the grounds of #m802000101#, he would never be able to die, which means his spirit can&apos;t latch on to another body."/>
+        <string name="13" value="I have sealed up his spirit at a far corner of #b#m802000101##k."/>
+        <string name="14" value="Yes, his spirit is still here. (#p9120025# then looks around, as if in search of something.)"/>
+        <string name="15" value="The problem is, he reappared in the future."/>
+        <string name="16" value="It was his undying desire. His strong desires have made its appearance in the future."/>
+        <string name="17" value="(The grounds of #b#m802000101##k begins to shake violently)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I am really sorry. I must have told you too much. Please keep our conversation in our heart, never to be let out again."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="This..."/>
+      <imgdir name="yes">
+        <string name="0" value="No, this is not an act of restoring history."/>
+        <string name="1" value="This means the seal is about to be broken, with you being the target. I&apos;m sorry I keep putting you in tough situations."/>
+        <string name="2" value="(Asia murmurs something to himself) I will not let your thoughts be dragged into the future, for the sake of Zipangu and for myself..."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Dunas&apos;s seal is about to be broken."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4698">
+    <imgdir name="0">
+      <imgdir name="no">
+        <string name="0" value="Please stop Dunas! This is not history restoring itself, this is Dunas attempt to break free and if he does, all will have been for nothing!"/>
+      </imgdir>
+      <string name="0" value="You must defeat Dunas&apos; spirit... I have sealed it here in Kamuna, but he is trying to break the seal! You must stop him now!"/>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You managed to keep Dunas sealed here in Kamuna... for now. I thank you, let us pray he does not try anything more."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50000">
+    <imgdir name="0">
+      <string name="0" value="...You... you are...!"/>
+      <string name="1" value="...Welcome. I suppose you heard my voice. Thank you.\nI have a favor to ask of you. Can you do it for me?"/>
+      <string name="2" value="Yes, you might be aware of it, but... he&apos;s back again. Yes, #o9400270#."/>
+      <string name="3" value="This time, it&apos;s #bShibuya in 2102#k. On that strategy to destroy the wall of BWZ using Old Fox Flagship and descending Graviton Flame, the #bArmy of Blaze#k countered with a fast battleship, #bNibelung#k."/>
+      <string name="4" value="Thanks to your heroic efforts, Graviton Flame was almost ready to land on the ground... when #o9400270# appeared once more.\nThe two are already locked in a battle. We simply do not have any time to waste."/>
+      <string name="5" value="You were once able to defeat a #bmysterious magic monster#k. The magic monster that sealed up the spirit of #o9400270#. And now, his willpower is attempting to break the seal as a whole, so I&apos;ve been taking measures to prevent that from happening.\nThat being said, these measures were only to temporarily weaken him."/>
+      <string name="6" value="His spirit is still contained inside a beast in #m802000101#, but if he had the willpower that he did back then, then it would be no trouble for him to break out of the seal, at least his memory. That would mean that... if his memory can teleport to any time period, then he will be able to affect the history of that particular time period, like the time he ambushed the command room in Akihabara on the year 2102."/>
+      <string name="7" value="Just defeating him physically would mean nothing more than for him to transfer to another body with his memory, which means Zipangu will be destroyed someday, no matter what. The only way for us to prevent that from happening... would be to #rcreate an even more powerful spell that eternally binds the spirit#k."/>
+      <string name="8" value="But with my diminishing power, sealing up the spirit won&apos;t be proven powerful enough. We&apos;ll need to enlist the help of our friend."/>
+      <string name="9" value="Our friend, #b#p2081200##k."/>
+      <string name="10" value="If I combine my powers with hers, then we will be able to create a spell that will be multiple times more powerful. The problem is that I won&apos;t be able to leave #m802000101#, which means... can you please go see her for me instead?"/>
+      <imgdir name="yes">
+        <string name="0" value="(#p9120025# breathed a heavy sigh of relief)\n...Thank you so much.\nNow I&apos;d like for you to hand this to her. (He stuck out a handwritten letter and gave it to me.) This letter debriefs everything that have taken place in regards to this. Hand this to her, and I assure you she will provide some form of help. Good luck."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="(#p9120025# breathed a heavy sigh of relief)\n...Thank you so much.\nNow I&apos;d like for you to hand this to her. (He stuck out a handwritten letter and gave it to me.) This letter debriefs everything that have taken place in regards to this. Hand this to her, and I assure you she will provide some form of help. Good luck."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh... you are...?"/>
+      <string name="1" value="That letter... I feel a faint bit of magic from it.\nWhich means..."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="(#p9120025# breathed a heavy sigh of relief)\n...Thank you so much.\nNow I&apos;d like for you to hand this to her. (He stuck out a handwritten letter and gave it to me.) This letter debriefs everything that have taken place in regards to this. Hand this to her, and I assure you she will provide some form of help. Good luck."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50001">
+    <imgdir name="0">
+      <string name="0" value="(I handed her the letter I received from #p9120025#. #p2081200# read through it, then closed her eyes, as if trying to mask the pain.)\n......I had a hunch that something was taking place far away from here, but... I didn&apos;t suspect it&apos;d take place in the future..."/>
+      <string name="1" value="For her to count on me for this means this situation has reached a point where something has to be done. Okay, I&apos;ll help you in any way shape or form."/>
+      <string name="2" value="But it&apos;s a fact that just like her, I am not allowed to leave the premise of this land. That&apos;s why... I&apos;d like for you to hand this to her."/>
+      <imgdir name="yes">
+        <string name="0" value="(#p2081200# seemed to faint for a bit, then corrected herself. She doesn&apos;t look too well... is she alright?)\nI&apos;m sorry. I just expended a huge amount of magic at once, so... but don&apos;t worry about it."/>
+        <string name="1" value="Now go immediately. The item I handed you contains a significant amount of my magic powers. This should help her with her binding spell. Please give it to #p9120025# immediately. It&apos;ll be of much help."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Aren&apos;t you here on behalf of her?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="(#p9120025# seemed quite happy to see me as she rushed a bit to greet me.)\nHey, you&apos;re back! I&apos;ve been waiting for you, and... you knew that already. Now, what did #p2081200# say?"/>
+      <string name="1" value="(I handed #p2081200# the crystal ball I received from her)\nOh... this... this is... indeed the magic powers of #p2081200#. I can&apos;t even fathom just how powerful this is... which means she is..."/>
+      <string name="2" value="(#p9120025# looked quite concerned for #p2081200#&apos;s well-being, so I told her what she said)\n...So that&apos;s what she said...............Okay I got it. Let&apos;s start the binding spell immediately."/>
+      <string name="3" value="I will begin the process of building up the spell.\nAs for you, I want you to head over to Shibuya in year 2102 and defeat #o9400270# once more."/>
+      <string name="4" value="I will now allow you to visit Shibuya in the year 2102... I am not sure how that time period is unfolding as we speak, but... the pilot of Graviton Flame... yes, that pilot you saved at the Park back in 2095, #p9120033#, should be there. Let him brief you on their current situation, and work accordingly to stop #o9400270# from causing great harm to Zipangu."/>
+      <string name="5" value="And... I was unable to locate the whereabouts of #o9400270#&apos;s memory, so... once you defeat #o9400270#, please... please return to #m802000101# and let me know, okay?"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="The item I handed you contains a significant amount of my magic powers. This should help her with her binding spell. Please give it to #p9120025# immediately. It&apos;ll be of much help."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50002">
+    <imgdir name="0">
+      <string name="0" value="(Shibuya is now in complete ruins. As I stood there flabbergasted by what unfolded in front of my eyes, I hear a voice coming from nearby.)\n......You... you are...!?"/>
+      <string name="1" value="Ah...wow, so I see you again here...!"/>
+      <string name="2" value="(I lent my shoulder to #p9120033#. He then knelt down on one knee)\nThank you... it&apos;s good seeing you again, but I didn&apos;t envision it&apos;d be like this...\n(As I looked around in horror, I see a giant robot that heavily resembled Graviton Flame destroyed to pieces.)"/>
+      <string name="3" value="What happened? Well... as you can see, the joint forces of the resistance movement and Zipangu Army was soundly defeated... by #rthat guy#k!\n(As I looked at the spot he was pointing at, there &apos;that guy&apos; stood. Yes, it was really &apos;him&apos;, alright. #o9400270#!)"/>
+      <string name="4" value="......I remember him as well. Seven years ago at the park, you saved me from trouble. Thanks to your help, I was able to survive and fight for Zipangu to this day.\n(He doesn&apos;t seem at all troubled by that strange change of events 7 years ago...!)"/>
+      <string name="5" value="#p9120027# told me that you were from the world of Maple with a strange set of skills. Seven years ago, I wasn&apos;t even aware of that, so I found it strange that you left without a trace soon after saving me. Now I understood what he meant, since I saw your combat abilities firsthand.\n(He flashed a bright smile at me, with his eyes almost closed. Come to think of it, where did #p9120030# go? I asked him of #p9120030#&apos;s whereabouts)"/>
+      <string name="6" value="...Okay, the enemies will start moving soon. We do not have much time for stories anymore. Let&apos;s get down to business.\n(Eh? He sounds like he&apos;s trying to move on to another topic.)"/>
+      <imgdir name="yes">
+        <string name="0" value="I am aware of Akihabara and your battle against Niberlung as well. Thanks to your help, we were able to prevent Niberlung of Core Blaze from stopping us. We were even successful in landing Graviton Flame here in Shibuya. We battled and defeated the army of robots from Core Blaze, and reached all the way to the last stop... and that&apos;s when he appeared."/>
+        <string name="1" value="Everything fell apart with one swing. I can tell something strange is going on, because seriously, how was our whole army helpless against a single person? \nThe unit that was floating around him... I believe that core was responsible for expanding his combat abilities, while also protecting him in the process. Without it, then we would have stood a chance...!"/>
+        <string name="2" value="The #boperational core#k used for that unit... I believe that&apos;s #rthe same one used for Graviton Flame#k as well. We enlisted the help of the best soldier available at the time, #p9120027#, and retrieved the unit two years ago... and now, two years later, the unit was still firmly attached on Graviton Flame, so... how did he get a hold of that as well?"/>
+        <string name="3" value="Graviton Flame is currently immobile. Even Old Fox Flagship received extensive damage when it descended into graound level, and it&apos;s completely useless right now. The one bright spot right now... is that you&apos;re here."/>
+        <string name="4" value="I am telling you, you&apos;re our last hope of saving Zipangu. \nPlease... please help us."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="...Ah, really. I think... over the years, we have come to rely on you for help, but...(#p9120033# couldn&apos;t hide his disappointment.)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="...Thank you. Really, thank you so much for your amazing work... \n(#p9120033# knelt down once more.)"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50003">
+    <imgdir name="0">
+      <string name="0" value="Watch out, because he seems... much more powerful than before. Do not underestimate him!"/>
+      <imgdir name="yes">
+        <string name="0" value="( I noticed a shadow of #o9400295# flashing from afar... I really have to finish him off this time, once and for all...!)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="...What is it? Ah, I see that he&apos;s coming really close!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh hello! You&apos;re back safe!  \n(#p9120025# gave me a salute.)"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Watch out, because he seems... much more powerful than before. Do not underestimate him!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50006">
+    <imgdir name="0">
+      <string name="0" value="Hey... you&apos;re alive and well!\n(#p9120027# rushed to see me. He seemed very happy to see me. I showed him the #bremainder of operational unit#k.)"/>
+      <string name="1" value="Wait, so this is... a part of the unit that provided support to the man that demolished Graviton Flame?\nThis is undeniably the same as the unit I retrieved from enemy forces 2 years ago. #p9120034#! Please take a look at this right now! \n(#p9120027# hurriedly gave it to #p9120034#. #p9120034# nodded in agreement, and began to investigate the debris.)"/>
+      <string name="2" value="...So did you find out anything? ......Really, okay, that&apos;s good. Keep investigating!\n(#p9120027# returned to me and started telling me something.)\nI know you brought this to me just now, and... I realized that the unit number is different from what I retrieved 2 years ago. This means the unit you brought right now is a #rcopy unit#k!\nEven so, how did he end up with it?"/>
+      <string name="3" value="After the retrieval, the operational unit was probably in the safe hands of Zipangu Tech Lab. It&apos;s darn near impossible to copy the unit. \nThe only opportunity I can think of is when #bit was in the hands of Core Blaze before I took it from them#k..."/>
+      <string name="4" value="(#p9120027# bit his lips. He believed that it was copied while it was in the hands of Core Blaze. Anyway, I better parlay all this to #p9120025# right now.)"/>
+      <imgdir name="yes">
+        <string name="0" value="(I had to leave #p9120027# so I could report what I just reported back to #p9120025#.)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="(Should I continue the conversation with #p9120027#, although there&apos;s probably nothing to talk about now...?)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ah, you&apos;re back. So what happened?\n(#p9120025# looked at me in the eye while asking that question)"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="(#p9120027# bit his lips. He believed that it was copied while it was in the hands of Core Blaze. Anyway, I better parlay all this to #p9120025# right now.)"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50007">
+    <imgdir name="0">
+      <string name="0" value="(I relayed what I heard from #p9120027# to #p9120025#)\n......A Zipangu soldier did all that...?"/>
+      <string name="1" value="...If you think about how he did it, there is a way #bto control #o9400296# as a whole to your liking#k. #o9400296# is the brain behind the Army of Core Blaze. With that power, it can control the robots nearby and order them to form a copy of the unit. I mean, that&apos;s how the device that collected Nano Plant came about in the first place."/>
+      <string name="2" value="The three of us, myself #o9400270# and #p9120046#, received special powers unique from one another as protectors of Zipangu, but we also met up in our spare times studying each others&apos; powers. It reached the point where eventhough we didn&apos;t exactly master all three fields of special magic, but we were able to learn parts of the other two that we didn&apos;t master. Even #m802000101# is the product of all those times studying others&apos; powers. It&apos;s a creation borne out of the #bpower of time-warp#k I exchanged with #p9120046#, along with the #bpower of time stoppage#k  that I acquired on my own."/>
+      <string name="3" value="Of course, I am also aware of the #bpower of resurrection#k #o9400270# has. From what I know, the memory and the spirit cannot be transferred to anything that never had life to begin with, like machines and objects. This means stealing #o9400296# as a whole is pretty much impossible."/>
+      <string name="4" value="Which means... the only other way to do it is #rfor us to take control of #o9400296##k...It&apos;s an AI with self-awareness, so if we somehow successfully affect its identity, or..."/>
+      <string name="5" value="(#p9120025# seems to be in a deep thought, then shakes her head)\n...I am sorry, but that&apos;s all I can think of for now. I suggest you ask this to someone who knows more about Zipangu then myself. \n(Someone that knows Zipangu... that would be a resident of Zipangu. If I ask a resident, would that person actually know about this?"/>
+      <imgdir name="yes">
+        <string name="0" value="That&apos;s true... if you find any clues, please let me know immediately."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="That&apos;s true... but we also need to stop #o9400296# from going further out of control. I&apos;m sorry I brought this up in the first place. Please... defeat #o9400296# for all of us."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you find any clues? \n(I asked #p9120027# if there&apos;s a way to control #o9400296#)"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="If you find any clues, please let me know immediately."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50008">
+    <imgdir name="0">
+      <string name="0" value="A way to control #o9400296#...? Oh yeah, #p9120034#! Maybe he&apos;ll know! \n(He then briefed me on #p9120034#)"/>
+      <string name="1" value="(According to #p9120034#, #o9400296# has #btotal access to all robots and machines in Zipangu, and has ability to control them all#k. This means #bno one actually has access to #o9400296# itself#k. But, if I can find someone that helped build #o9400296#, then maybe that person might know more about it.)"/>
+      <string name="2" value="This is where we are now, but... #o9400296# used to be the #bsymbol of peace#k for Zipanggu. It was built with the purpose of #reliminating all that&apos;s bad that was triggered by environmental pollution#k. This meant that it was way too powerful for people to handle, which was the reason why we also limited access to the kinds of information #o9400296# would be exposed to."/>
+      <string name="3" value="......Well, there&apos;s no reason to hide now. I respect your unending ways to help Zipangu in all angles, so I will tell you this now. The person responsible for overseeing the development of #o9400296# is..."/>
+      <string name="4" value="#r#p9120033#&apos;s dad#k."/>
+      <string name="5" value="You should ask him yourself for details, since this is all I can tell you about this matter. (#p9120027# turned his back and returned to his colleagues)."/>
+      <imgdir name="yes">
+        <string name="0" value="(Wait a minute... so #o9400296#&apos;s father... is in fact, #p9120033#&apos;s father as well?? I hurriedly went to see #p9120033#)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="(Wait a minute... so #o9400296#&apos;s father... is in fact, #p9120033#&apos;s father as well?? I couldn&apos;t take in all this at face value. I&apos;ll need to look for more information on this matter)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="(I visited #p9120033# once more)\n...How was it? Thanks to your appearance, he went AWOL. The thing is, I have a feeling #o9400296# is now making a move.\n(#p9120033# looked at with a faint smile on his face)"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="(Wait a minute... so #o9400296#&apos;s father... is in fact, #p9120033#&apos;s father as well?? I hurriedly went to see #p9120033#)"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50009">
+    <imgdir name="0">
+      <string name="0" value="What? Are you saying that my dad is the one responsible for building #o9400296#......? Why? How? \n(As #p9120033# pretended to calm down, I brought up the possibility that #o9400296# might be controlled by someone)"/>
+      <string name="1" value="(#p9120033# seemed to have someone in mind, as he bit his lips and put his sword away.)\n............Okay... I have a feeling this is something you must know."/>
+      <string name="2" value="Back in 2093, #o9400296# is created as a symbol of peace. As you stated, my dad was responsible for building this robot. \n#p9120030# and I had been entering my dad&apos;s lab from an early age. As I grew up watching #o9400296#, I felt ecstatic when it was finally released, as if I built that thing myself. (#p9120033# flashed a faint smile, reminiscing on the past he clearly misses dearly)."/>
+      <string name="3" value="#o9400296# was fed with data such as the standard of peace, the current problems of Zipangu, and other forms of unbiased data. From there, to better understand the situation, #o9400296# allowed itself access to all kinds of machines and devices for further information."/>
+      <string name="4" value="In the eyes of #p9120030#, #o9400296# probably looked awesome. #p9120030# knew #o9400296# had an ability to conversate, so she kept on talking to it."/>
+      <string name="5" value="To make sure that no third person enters an incorrect information, only a select few individuals had access to #o9400296#&apos;s knowledge. Of course, #p9120030# and myself did not have such rights."/>
+      <string name="6" value="But I am sure #o9400296# noticed that the #bconcept of peace#k that was instilled in it was being related to others, in its daily conversation with young #p9120030#. Once it realized its own identity, it really began to enjoy its conversation with #p9120030#. \nIt was as if it believed that #b#p9120030#&apos;s words were Zipangu&apos;s words as a whole#k."/>
+      <string name="7" value="(Come to think of it, I didn&apos;t ask what #p9120030# was up to these days. When I asked #p9120033# of #p9120030#&apos;s whereabouts, his face turned to ashes)\n......#p9120030#......"/>
+      <string name="8" value="...#p9120030# is currently in #rcoma#k."/>
+      <string name="9" value="Back in 2097, 2 years after the army helped us, #p9120030# was stricken with a disease caused by pollution, and fell into a deep coma, which is where she is right now."/>
+      <string name="10" value="And...#p9120030#&apos;s #rlife support#k is...\n#o9400296#."/>
+      <string name="11" value="...It was what #o9400296# wanted itself.\n#bA sense of responsibility for her life#k, and\nthe desire to #reliminate the cause of pollution#k, so the doctors can diagnose #p9120030#&apos;s illness, and ultimately snap her out of the coma. Two months later, that&apos;s when all hell broke loose for #o9400296#."/>
+      <string name="12" value="It probably noticed it firsthand that #rone of the main reasons for pollution was the rapid ascend in the field of IT#k. And the fact that eventhough the residents of Zipangu knew deep down that the field was causing pollution, they never really provided a solution to remedy the problem. \nThat&apos;s when #o9400296# made the decision..."/>
+      <string name="13" value="The decision to #reliminate Zipangu as a whole#k."/>
+      <string name="14" value="It&apos;s hard to determine whether this is real or not, since it&apos;s my opinion based on what I saw the past few years. I can also say that there&apos;s no other plausible cause for this sudden change of events. \nThe so-called experts provide various problems and explanations for this mess, but... they were all covered during the development stage of the robot, and I believe those were all effective."/>
+      <string name="15" value="...#p9120030# can be currently found at #bRoppongi Mall, the enemy headquarters#k. I plan on heading there right now... to rescue #p9120030#. \n(#p9120033# is heading towards Roppongi. What should I do? Should I report this to #p9120025#...?)"/>
+      <imgdir name="yes">
+        <string name="0" value="(I bid adieu to #p9120033# and returned to #p9120025#)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="(Should I gather up more information on this matter...?)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="...What is it? Have you found some new information on this?\n(#p9120025# came to me excited, so I told her everything I heard from #p9120033#)"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="(If I don&apos;t parlay #p9120033#&apos;s story to #p9120025# right now, then...!)"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50010">
+    <imgdir name="0">
+      <string name="0" value="Ah... so the pilot&apos;s younger sister is... \n(I found out that whenever #p9120025# murmured like that, she would then stop and fall into a trail of deep thoughts)"/>
+      <string name="1" value="...What I can suspect is that if #o9400270# can take #p9120030# away, then there&apos;s a way to deceive and control #o9400296# by telling it that you&apos;re #p9120030#&apos;s doctor.\nI&apos;m sorry, but I can&apos;t give you a guarantee that this will work."/>
+      <string name="2" value="Wait... #m211000000#&apos;s... if we&apos;re talking about #m211000000#&apos;s #p2020005#, then it might be a different story. He&apos;s the one that mastered both the field of magic and alchemy. He even took care of me back in the day when I was connected to #m261000000#. For someone who has knowledge of controlling a living being, he probably also has expert&apos;s knowledge on spirits as well."/>
+      <imgdir name="yes">
+        <string name="0" value="Please go talk to #p2020005# about this matter. \n(#p9120025# seemed very cordial and proper in her request)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I&apos;m sorry. That&apos;s the only place I can think of."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Eh? Who are you? \n(As #p2020005# stared right into my eyes, I asked him about the possibilities of acquiring the ability to resurrect)"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="(#p2020005# may be able to give out clues on resurrection. I better head over to #m211000000# right now)"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50011">
+    <imgdir name="0">
+      <string name="0" value="Hmmm? You&apos;re asking for a method of resurrection? \n(As he made that statement, the last word seemed slightly high-tone, providing evidence that he&apos;s intrigued by the prospect.)\nYou&apos;re the kind of person that&apos;s rare these days, a young kid that&apos;s interested in learning the methods of resurrection. Okay, I will give you as much information as possible."/>
+      <string name="1" value="Resurrection usually refers to an act where after the body expires, the memory stays intact as the spirit transfers to another body. Yes, this means no such transfer can occur unless the body expires. However, #bthat does NOT mean the new body has to be that of a newborn#k."/>
+      <string name="2" value="#bIf the body is devoid of spirit, or if the spirit is severly weakened, it is possible that your spirit can enter that body and control it like it&apos;s your own#k. \n(What...!? I couldn&apos;t believe what I just heard, so I paid extra attention to what #p2020005# had to say)"/>
+      <string name="3" value="The body that absorbed your spirit becomes one with the spirit&apos;s identity, which means the spirit can control the body&apos;s mind and thought. Basically, #ryour spirit can control the body&apos;s every move by being one with the body#k. This all works as long as the body is healthy. If the body is damaged, then the moving part does not work."/>
+      <string name="4" value="(So... this is how #p9120025#&apos;s theory is backed up...! \n #o9400270# basically stole the comatose #p9120030#&apos;s body, and pretended to be #b#p9120030#&apos;s doctor to give out orders to #o9400296##k\n As if it&apos;s #rthe words of Zipangu#k that it is adhering to...!)"/>
+      <string name="5" value="(I&apos;ll need to notify this to #p9120025# ASAP, or else...! Should I say goodbye to #p2020005# and return to #p9120025# immediately...?)"/>
+      <imgdir name="yes">
+        <string name="0" value="(I bid adieu to #p2020005# and returned immediately to #p9120025#)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="(Should I gather up more information on this matter...?)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="So how was the conversation? Were you able to meet #p2020005#...!? \n(She must have been very concerned, from the way #p9120025# greeted me. I told her everything I heard from #p2020005#)"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="(If I don&apos;t notify what I heard from #p2020005# to #p9120025# immediately, then...!)"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50017">
+    <imgdir name="0">
+      <string name="0" value="(Right then and there, #m802000101# began to shake like never before)"/>
+      <string name="1" value="Wait......!? What&apos;s with this......!? This is much more violent than anything I&apos;ve ever felt......! \n(#p9120025# frantically took out Acacia Chronicle and began to read. The more she read into the book, the paler she got)"/>
+      <string name="2" value="............No... this cannot be............! \n(What exactly just happened, I asked #p9120025#)"/>
+      <string name="3" value="......#rThe Final Enemy#k is here. \n(Final enemy!?)"/>
+      <string name="4" value="Acacia Chronicle does not mention how it appeared, but... I suspect the enemy was #bsummoned from the 2nd dimension#k. \nBut Core Blaze is an army of robots, one that can control machines, but they aren&apos;t capable of summoning a being from another dimension. How did this happen?"/>
+      <string name="5" value="(#p9120025# faintly shakes her head)...We... really don&apos;t have time for answers right now. \n Here&apos;s my one last cry for help. Please help us... in any way you can."/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you so much.... \nAh, please wait for a bit. I may be able to find some clues through Acacia Chronicle. Let me read into this book a bit further."/>
+        <string name="1" value="(#p9120025# quickly skims through the pages of the chronicle)\n...I have a feeling... #b#o9400289##k has appeared at the top floor of this building. She has seemingly been summoned from another dimension... and she brings energies from that twisted place. It is infecting the environment here, seeping into every molecule and atom and is tearing them apart! Zipangu and this Other Dimension are beginning to merge into one!"/>
+        <string name="2" value="Please make your way to the top of Roppongi Mall, and stop Auf Haven at all costs! She has the appearance of a beautiful woman, but her power is what I&apos;d call unparalleled."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="...I apologize for relying heavily on you all this time, but... if you refuse to help, then Zipangu will....... Please reconsider."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="50022">
+    <imgdir name="0">
+      <string name="0" value="It&apos;s been a while. How have you been? \n(#p9120025# greeted me with a peaceful smile on her face)"/>
+      <imgdir name="yes">
+        <string name="0" value="You look very healthy. Thank goodness. Oh, and have a seat. I&apos;d like to share with you what happened to Zipangu afterwards.... \n(#p9120025# closed her eyes and began to talk)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="You don&apos;t seem completely recovered from the traumatic experiences of that day. We&apos;ll talk more the next time we meet, when you are fully recovered from your injuries."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="After all that you went through, Acacia Chronicle reported the following: ...With the defeat of #o9400296#, the creation of the high dose of concentrated energy otherwise known as #bThe Distortion#k was no more, which saved Zipangu from certain destruction. With BWZ also disappearing, the residents of Zipangu has slowly migrated back to Tokyo. It may take years, but it won&apos;t be long before Tokyo returns to prominence."/>
+      <string name="1" value="#p9120033# and #p9120027#, the members of the resistance movement in the commander room of Akihabara has moved in to Zipangu Tech Lab working. \n The biggest change that took place, however..."/>
+      <string name="2" value="Thanks to a member of the Maple World contributing mightily to the history of Zipangu, in this case you, #bZipangu is now free from the binding spell of Acacia Chronicle#k, which means #rthe Chronicle itself disappeared for good#k."/>
+      <string name="3" value="Again, I can&apos;t thank you enough for\nsaving our town as a member of Maple World."/>
+      <string name="4" value="This will conclude the dark period of time where this single book determined the future of Zipangu.\n This... also means my duties to Zipangu is now complete. \n(#p9120025# gently closed her eyes)"/>
+      <string name="5" value="No one knows now what the future holds for Zipangu, least of all me. What I do know is that it will now be in the hands of the residents of Zipangu, not a book."/>
+      <string name="6" value="I&apos;m worried about #p9120046# now. The ball of concentrated energy that she had with her... thanks to your work in preventing it from seeing the light of day, it disappeared forever, along with her."/>
+      <string name="7" value="The sad thing is, she does not have the ability to travel through time, which means she&apos;s still stuck in that #bworld of nothing#k right after the destruction of Zipangu.\n(#p9120025#&apos;s eyes begin to well up at the thought of that)"/>
+      <string name="8" value="I... I would like to keep #p9120046#&apos;s company... along with #o9400270#. I don&apos;t know how long it&apos;ll take, but I will one day figure out a way... to rescue her from that world of nothing, that purgatory."/>
+      <string name="9" value="(As she made that statement #p9120025#, flashed a smile of peace. Her eyes did not contain the sadness that always seemed to be with her. All I could see is her determination to save her friend.)"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50023">
+    <imgdir name="0">
+      <string name="0" value="It&apos;s been a while. How have you been? \n(#p9120025# greeted me with a peaceful smile on her face)"/>
+      <imgdir name="yes">
+        <string name="0" value="You look very healthy. Thank goodness. Oh, and have a seat. I&apos;d like to share with you what happened to Zipangu afterwards.... \n(#p9120025# closed her eyes and began to talk)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="You don&apos;t seem completely recovered from the traumatic experiences of that day. We&apos;ll talk more the next time we meet, when you are fully recovered from your injuries."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="After all that you went through, Acacia Chronicle reported the following: ...With the defeat of #o9400296#, the creation of the high dose of concentrated energy otherwise known as #bThe Distortion#k was no more, which saved Zipangu from certain destruction. With BWZ also disappearing, the residents of Zipangu has slowly migrated back to Tokyo. It may take years, but it won&apos;t be long before Tokyo returns to prominence."/>
+      <string name="1" value="#p9120033# and #p9120027#, the members of the resistance movement in the commander room of Akihabara has moved in to Zipangu Tech Lab working. \n The biggest change that took place, however..."/>
+      <string name="2" value="Thanks to a member of the Maple World contributing mightily to the history of Zipangu, in this case you, #bZipangu is now free from the binding spell of Acacia Chronicle#k, which means #rthe Chronicle itself disappeared for good#k."/>
+      <string name="3" value="Again, I can&apos;t thank you enough for\nsaving our town as a member of Maple World."/>
+      <string name="4" value="This will conclude the dark period of time where this single book determined the future of Zipangu.\n This... also means my duties to Zipangu is now complete. \n(#p9120025# gently closed her eyes)"/>
+      <string name="5" value="No one knows now what the future holds for Zipangu, least of all me. What I do know is that it will now be in the hands of the residents of Zipangu, not a book."/>
+      <string name="6" value="I&apos;m worried about #p9120046# now. The ball of concentrated energy that she had with her... thanks to your work in preventing it from seeing the light of day, it disappeared forever, along with her."/>
+      <string name="7" value="The sad thing is, she does not have the ability to travel through time, which means she&apos;s still stuck in that #bworld of nothing#k right after the destruction of Zipangu.\n(#p9120025#&apos;s eyes begin to well up at the thought of that)"/>
+      <string name="8" value="I... I would like to keep #p9120046#&apos;s company... along with #o9400270#. \n(#p9120025# looked down for a bit... as if she was feeling the spirits of #o9400270# that&apos;s been sealed up underground...)"/>
+      <string name="9" value="I don&apos;t know how long it&apos;ll take, but I will one day figure out a way... to rescue her from that world of nothing, that purgatory."/>
+      <string name="10" value="(As she made that statement #p9120025#, flashed a smile of peace. Her eyes did not contain the sadness that always seemed to be with her. All I could see is her determination to save her friend.)"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

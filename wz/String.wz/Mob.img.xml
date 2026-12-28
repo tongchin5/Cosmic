@@ -5150,4 +5150,22 @@
     <string name="name" value="[Z] zz…
 "/>
   </imgdir>
+  <imgdir name="9400265">
+    <string name="name" value="Vergamot"/>
+  </imgdir>
+  <imgdir name="9400266">
+    <string name="name" value="Nameless Magic Monster"/>
+  </imgdir>
+  <imgdir name="9400270">
+    <string name="name" value="Dunas"/>
+  </imgdir>
+  <imgdir name="9400273">
+    <string name="name" value="Nibergen"/>
+  </imgdir>
+  <imgdir name="9400289">
+    <string name="name" value="Auf Haven"/>
+  </imgdir>
+  <imgdir name="9400294">
+    <string name="name" value="Dunas"/>
+  </imgdir>
 </imgdir>

@@ -12102,4 +12102,37 @@
       <int name="lv" value="110"/>
     </imgdir>
   </imgdir>
+  <imgdir name="04000340">
+    <imgdir name="info">
+      <canvas name="icon" width="29" height="31">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="29">
+        <vector name="origin" x="-1" y="31"/>
+      </canvas>
+      <int name="price" value="120"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04000342">
+    <imgdir name="info">
+      <canvas name="icon" width="27" height="31">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="27" height="29">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <int name="price" value="450"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="04000343">
+    <imgdir name="info">
+      <canvas name="icon" width="29" height="30">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="28">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <int name="price" value="140"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

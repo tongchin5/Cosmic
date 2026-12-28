@@ -24928,4 +24928,273 @@ Return to Altaire Camp."/>
     <string name="1" value="By defeating Ephenia, you have saved Victoria Island from disaster. Go see Athena Pierce at the Camp Conference Room obtain the #b&lt;Ellin Forest Guardian&gt;#k title."/>
     <string name="2" value="In recognition of defeating Ephenia and saving Victoria Island, you received the #b&lt;Ellin Forest Guardian&gt;#k title."/>
   </imgdir>
+  <imgdir name="4681">
+    <string name="name" value="The Door to the Future"/>
+    <string name="parent" value="A Meeting with Asia"/>
+    <string name="0" value="I hear a voice that&apos;s calling my name, and it&apos;s coming from the Mushroom Shrine."/>
+    <string name="1" value="What? Zipangu will one day be destroyed for good? That is unfathomable... but it is something one could see coming. All things must come to and end. In the end, I agreed to help Asia out. First, she wanted me to prove that I was strong enough to handle tough missions, and as such, she asked me to defeat Nintos and gather up their scrolls, take down Kacchuu Musha and bring back a piece of his armor, and last but not least, fetch one container of special Toad Oil. I better head over to the Ninja Castle right now.
+
+#t4000340# #b#c4000340##k/300
+#t4000342# #b#c4000342##k/1
+#t4000343# #b#c4000343##k/1  "/>
+    <string name="2" value="I wound up successfully completing #p9120025#&apos;s mission. Now let&apos;s hear more about the future of Zipangu through him."/>
+    <int name="area" value="43"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="4682">
+    <string name="name" value="The End of the Future"/>
+    <string name="parent" value="A Meeting with Asia"/>
+    <string name="0" value="I wound up successfully completing #p9120025#&apos;s mission. Now let&apos;s hear more about the future of Zipangu through him."/>
+    <string name="1" value="According to #p9120025#, Zipangu would disappear thanks to a ball of high levels of concentrated energy that the army of robots summoned. The only way to avoid this is one thing, and that is to help expedite the creation of the ultimate robot that Zipangu Army was developing, and set up an army of robots of our own. The thing is, #t4032151# seemed to have been stolen by the army of robots, so I have to time warp to a land called Odaiba and retrieve the unit. Or else..."/>
+    <string name="2" value="According to #p9120025#, Zipangu would disappear thanks to a ball of high levels of concentrated energy that the army of robots summoned. The only way to avoid this is one thing, and that is to help expedite the creation of the ultimate robot that Zipangu Army was developing, and set up an army of robots of our own. The thing is, #t4032151# seemed to have been stolen by the army of robots, so I have to time warp to a land called Odaiba and retrieve the unit. Or else..."/>
+    <int name="area" value="43"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="4683">
+    <string name="name" value="Entering Enemy Territory"/>
+    <string name="parent" value="Re-writing History"/>
+    <string name="0" value="According to #p9120025#, Zipangu would disappear thanks to a ball of high levels of concentrated energy that the army of robots summoned. The only way to avoid this is one thing, and that is to help expedite the creation of the ultimate robot that Zipangu Army was developing, and set up an army of robots of our own. The thing is, #t4032151# seemed to have been stolen by the army of robots, so I have to time warp to a land called Odaiba and retrieve the unit. Or else..."/>
+    <string name="1" value="#t4032151#, the ultimate key to victory against the Army of Blaze, is carried by one of the Afterlords onboard the tanker ship. It is imperative that I retrieve the unit before the carrier hands it over to the enemy, but #o9400254#s are floating around in the sky, ready to attack any minute. I better take care of those pesky #o9400254#s first.\n\n#t4032156#:#b#c4032156##k/100"/>
+    <string name="2" value="I was able to eliminate a number of #o9400254#s. Next up, retrieving #t4032151#."/>
+    <int name="area" value="43"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="4684">
+    <string name="name" value="Find the Operational Unit"/>
+    <string name="parent" value="Re-writing History"/>
+    <string name="0" value="I was able to eliminate a number of #o9400254#s. Next up, retrieving #t4032151#."/>
+    <string name="1" value="Since I was able to eliminate a number of \n#o9400254#s, the next order of business for me is to find #t4032151# from a number of \n#o9400253#s. Since a significant number of #o9400253#s are spread out all over Odaiba, the only way I can find it is by destroying each and every one of them I see."/>
+    <string name="2" value="I was able to find #t4032151#, but something&apos;s not right…"/>
+    <int name="area" value="43"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="4685">
+    <string name="name" value="The Beginning, and an End"/>
+    <string name="parent" value="Re-writing History"/>
+    <string name="0" value="I was able to find #t4032151#, but something&apos;s not right…"/>
+    <string name="1" value="The mobile fortress that controls all ground robots of the Army of Blaze, #o9400263#, finally made its appearance. I have a feeling that if I continue like this, then #t4032151# is sure to be stolen. Fortunately, the control program #o9400263# uses has yet to be fully loaded. My task now is to create a dummy for #t4032151# and bring confusion to #o9400263#. In order to create the dummy unit, I&apos;ll need to gather up #b#t4032154##k through #o9400253#, and #b#t4032153##k and #b#t4032152##k through #o9400254#."/>
+    <string name="2" value="I completed creating the dummy unit that heavily resembles the real #t4032151# used for the ultimate weapon. With this, the search program for #o9400263# would be thrown in for chaos. If I use myself as a bait, then the Zipangu soldier that carries the actual unit will be able to run away untouched."/>
+    <int name="area" value="43"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="4686">
+    <string name="name" value="A Battle Against Vergamot"/>
+    <string name="parent" value="Re-writing History"/>
+    <string name="0" value="I completed creating the dummy unit that heavily resembles the real #t4032151# used for the ultimate weapon. With this, the search program for #o9400263# would be thrown in for chaos. If I use myself as a bait, then the Zipangu soldier that carries the actual unit will be able to run away untouched. I better use the power I gained in the world of Maple here."/>
+    <string name="1" value="#o9400263# is the robot that controls all robots of Army of Blaze on the ground, kind of like their general. I can&apos;t underestimate their ability to battle, by any means."/>
+    <string name="2" value="After much difficulty, I was able to eliminate #o9400263#. I better return to #p9120025#."/>
+    <int name="area" value="43"/>
+    <int name="order" value="4"/>
+  </imgdir>
+  <imgdir name="4687">
+    <string name="name" value="The Beginning of Destruction"/>
+    <string name="parent" value="Secure a Piece of Hope"/>
+    <string name="0" value="After much difficulty, I was able to eliminate #o9400263#. I better return to #p9120025#."/>
+    <string name="1" value="What&apos;s going on here? I was able to retrieve #t4032151# for the ultimate robot, but the pilot of the robot went missing. Apparently his whole existence is now completely wiped out...! I better time-warp to Tokyo on year 2095 to save the pilot in his younger days."/>
+    <string name="2" value="What&apos;s going on here? I was able to retrieve #t4032151# for the ultimate robot, but the pilot of the robot went missing. Apparently his whole existence is now completely wiped out...! I better time-warp to Tokyo on year 2095 to save the pilot in his younger days."/>
+    <int name="area" value="43"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="4688">
+    <string name="name" value="Peace and Chaos"/>
+    <string name="parent" value="Secure a Piece of Hope"/>
+    <string name="0" value="It looks like the pilot of the ultimate robot for Zipangu Army in the future got totally wiped out at the year 2095 without a trace. This was back in the days of peace, with no army of robots to speak of. What exactly happened to him then? I better time-warp and help him."/>
+    <string name="1" value="The future pilot was being ambushed by the army of robots. No, these are not the soldier robots. These are just factory robots for assembly. There&apos;s no way to find out why the factory robots were attacking the boy, but there&apos;s no time for me to think. The park was already surrounded by an army of factory robots. In order for us to break through their wall, I better find a spot where there aren&apos;t as many robots. If I can find a heat sensor radar that the boy claimed to have dropped, then we may be able to escape this place."/>
+    <string name="2" value="Once I started running #t4032158#, I was able to detect a source of heat rapidly marching towards here. What does that beam of laser mean… the ray of revenge?"/>
+    <int name="area" value="43"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="4689">
+    <string name="name" value="Attack! Maverick Platoon of Robots"/>
+    <string name="parent" value="Secure a Piece of Hope"/>
+    <string name="0" value="Once I started running #t4032158#, I was able to detect a source of heat rapidly marching towards here. What does that beam of laser mean… the ray of revenge?"/>
+    <string name="1" value="What I saw unfold in front of my eyes was an army of robots unlike any of the factory robots I faced. Based on how the robots are shaped, I bet they are army of robots. If they all rush at me, then what about #p9120029#...?"/>
+    <string name="2" value="I was somehow able to save the pilot of the future. It&apos;s just that the robot I saw at the end seemed unlike any of the factory robots here. I better report results to #p9120025#."/>
+    <int name="area" value="43"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="4690">
+    <string name="name" value="Against Kamuna"/>
+    <string name="parent" value="City of Threats"/>
+    <string name="0" value="I was somehow able to save the pilot of the future. It&apos;s just that the robot I saw at the end seemed unlike any of the factory robots here. I better report results to #p9120025#."/>
+    <string name="1" value="At Akihabara, there&apos;s a secret command room set up to battle the army of robots. Basing from this command room, this was where the plan to eliminate the army of robots through our ultimate robot was suposed to take place. Too bad a snitch reported on the development of the general room, and thus some shooting from the Army of Robots. I better time warp to Akihabara in year 2102, and head directly to the general room."/>
+    <string name="2" value="At Akihabara, there&apos;s a secret command room set up to battle the army of robots. Basing from this command room, this was where the plan to eliminate the army of robots through our ultimate robot was suposed to take place. Too bad a snitch reported on the development of the general room, and thus some shooting from the Army of Robots. I better time warp to Akihabara in year 2102, and head directly to the general room."/>
+    <int name="area" value="43"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="4691">
+    <string name="name" value="Happiness Lasts Little"/>
+    <string name="parent" value="City of Threats"/>
+    <string name="0" value="At Akihabara, there&apos;s a secret command room set up to battle the army of robots. Basing from this command room, this was where the plan to eliminate the army of robots through our ultimate robot was suposed to take place. Too bad a snitch reported on the development of the general room, and thus some shooting from the Army of Robots. I better time warp to Akihabara in year 2102, and head directly to the general room."/>
+    <string name="1" value="With the enemy forces continuing to attack, #p9120027# and I decided to protect the command room. We&apos;ll need to report the results to the head of the command room, #p9120031#."/>
+    <string name="2" value="Before communicating with #o9400260# of the Task Force, I better gather up some information of the opposing Task Force through #p9120032# at the command room."/>
+    <int name="area" value="43"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="4692">
+    <string name="name" value="A Silent Black Shadow"/>
+    <string name="parent" value="City of Threats"/>
+    <string name="0" value="I better gather up some valuable information on #o9400260# of the Task Force through #p9120032# at the command room."/>
+    <string name="1" value="#o9400260# of the Task Force is the most powerful force of Army of Blaze, one that is not necessarly bound by #o9400263#&apos;s support. According to #p9120032#, there may be #o9400260# who controls their every move. If I remove the transmitter, all #o9400260#s may be ordered by the general to self-destruct, which will destroy the base. For the sake of Zipangu, I will have to do this!\n\n#t4032161#:#b#c4032161##k/300\n#t4032180#:#b#c4032180##k/1"/>
+    <string name="2" value="#o9400260#&apos;s Task Force may be eliminated, but the command room suggests that an another form of threat is on its way. The male that was featured on the screen seemed to really destroy everything in his path with his hands. It looks like I wouldn&apos;t be able to avoid the battle. I&apos;m ready."/>
+    <int name="area" value="43"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="4693">
+    <string name="name" value="Eliminate Dunas Squad"/>
+    <string name="parent" value="City of Threats"/>
+    <string name="0" value="#o9400260#&apos;s Task Force may be eliminated, but the command room suggests that an another form of threat is on its way. The male that was featured on the screen seemed to really destroy everything in his path with his hands. It looks like I wouldn&apos;t be able to avoid the battle. I&apos;m ready."/>
+    <string name="1" value="Even in the world of Maple, I feel a strong sense of power emerging somewhere. I don&apos;t think I felt anyone like this even in the world of Maple…"/>
+    <string name="2" value="The man who paid an unannounced visit to the general room of Akihabara possessed an amazing amount of magic power, which destroyed everything in its path. Fortunately, I was able to defeat him at the last second. This is a bonafide power of the world of Maple. Does #p9120025# know? I Better head over to #m802000101# and check the results."/>
+    <int name="area" value="43"/>
+    <int name="order" value="4"/>
+  </imgdir>
+  <imgdir name="4694">
+    <string name="name" value="Protector of Zipangu"/>
+    <string name="parent" value="Cradle to the Future"/>
+    <string name="0" value="The man who paid an unannounced visit to the general room of Akihabara possessed an amazing amount of magic power, which destroyed everything in its path. Fortunately, I was able to defeat him at the last second. This is a bonafide power of the world of Maple. Does #p9120025# know? I Better head over to #m802000101# and check the results."/>
+    <string name="1" value="The man who unexpectedly visited the general room of Akihabara was #o9400270#, and apparently, he was one of the three protectors of ancient Zipangu. I wonder where the other member of the holy trinity, Ashray, is. The problem is, even before our story was about to reach the climax, the restoration process of history kicked in. In the clear skies of Tokyo in 2102, the big plan Zipangu Army conceived to eliminate the army of robots failed because of outside interferrence. I&apos;m going to head straight to the command room and locate the exact source of plan."/>
+    <string name="2" value="To change the dynamics of the war, the Zipangu Army planned on brought its spacecraft high up the barrier to break through BWZ, and touch down to Tokyo and release the ultimate robot. To protect Old Fox Flagship, I better return to #m802000101# and use the crystal to warp directly into the flagship."/>
+    <int name="area" value="43"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="4695">
+    <string name="name" value="Mission: Tokyo Fleet Ambush"/>
+    <string name="parent" value="Cradle to the Future"/>
+    <int name="order" value="2"/>
+    <string name="0" value="To change the dynamics of the war, the Zipangu Army planned on brought its spacecraft high up the barrier to break through BWZ, and touch down to Tokyo and release the ultimate robot. To protect Old Fox Flagship, I better return to #m802000101# and use the crystal to warp directly into the flagship."/>
+    <string name="1" value="The skies of Tokyo was a warzone. The aircrafts of the Army kept being struck down by Mavericks of the Army of Blaze. Even Old Fox Flagship was saddled with Mavericks, which meant I have to destroy as many Mavericks as possible before the flagship touches down. According to the Support AI, #o9400271#, which controls all aircrafts, might make an appearance as well."/>
+    <string name="2" value="I was able to destroy the Mechanized Unit of Maverick on Old Fox Flagship, but right in front of me appeared  #o9400271#, which controls all aircrafts. I&apos;ll need to destroy that in order for the ship to safely land on the ground."/>
+    <int name="area" value="43"/>
+  </imgdir>
+  <imgdir name="4696">
+    <string name="name" value="Battling Nibergen"/>
+    <string name="parent" value="Cradle to the Future"/>
+    <string name="0" value="I was able to destroy the Mechanized Unit of Maverick on Old Fox Flagship, but right in front of me appeared  #o9400271#, which controls all aircrafts. I&apos;ll need to destroy that in order for the ship to safely land on the ground."/>
+    <string name="1" value="#o9400271# appeared on the deck of the flagship. Although it was smaller in size compared to Old Fox Flagship, it seemed plenty powerful enough to be the leader of all aircrafts of the Army of Blaze."/>
+    <string name="2" value="After a bloody battle, I was able to destroy #o9400271#. Now that I eliminated #o9400263# and that, the army has lost their leaders on the ground and in the air. Next up, the appearance of the ultimate robot. Too bad #o9400270# did not make an appearance. I better report the results to #p9120025#."/>
+    <int name="area" value="43"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="4697">
+    <string name="name" value="Missing You"/>
+    <string name="0" value="After a bloody battle, I was able to destroy #o9400271#. Now that I eliminated #o9400263# and that, the army has lost their leaders on the ground and in the air. Next up, the appearance of the ultimate robot. Too bad #o9400270# did not make an appearance. I better report the results to #p9120025#."/>
+    <string name="1" value="Ashray, one of the three protectors of Zipangu, sacrificed herself by keeping the high levels of concentrated energy in her body in the world of nothing, the world that was created after Zipangu was destroyed. #p9120025# has been remembering Ashray&apos;s desires and wishes to protect Zipangu by altering its history to prevent the total destruction. Ashray&apos;s boyfriend, #o9400270#, however, wanted her as a regular human being in love with a girl, even if it meant turning his back on #p9120025# or Zipangu, so long as he doesn&apos;t lose her. His thoughts almost cost Zipangu its very existence, but Ashray managed to seal up #o9400270#&apos;s spirit in Kamuna, where the time stands still, therefore also containing Dunas&apos;s powers."/>
+    <string name="2" value="Ashray, one of the three protectors of Zipangu, sacrificed herself by keeping the high levels of concentrated energy in her body in the world of nothing, the world that was created after Zipangu was destroyed. #p9120025# has been remembering Ashray&apos;s desires and wishes to protect Zipangu by altering its history to prevent the total destruction. Ashray&apos;s boyfriend, #o9400270#, however, wanted her as a regular human being in love with a girl, even if it meant turning his back on #p9120025# or Zipangu, so long as he doesn&apos;t lose her. His thoughts almost cost Zipangu its very existence, but Ashray managed to seal up #o9400270#&apos;s spirit in Kamuna, where the time stands still, therefore also containing Dunas&apos;s powers."/>
+    <int name="area" value="43"/>
+  </imgdir>
+  <imgdir name="4698">
+    <string name="name" value="Asia"/>
+    <string name="0" value="#o9400270# is trying to resurrect from the seal. Once the spell escapes #m802000101#, he&apos;ll use the power of resurrection to destroy Zipangu. I&apos;ll need to do everything I can to prevent this from taking place."/>
+    <string name="1" value="My opponent is one of the three protectors of ancient Zipangu. I&apos;ll have to use every single one of the skills in my arsenal to even have a chance against him."/>
+    <string name="2" value="Ashray, one of the three protectors of Zipangu, sacrificed herself by keeping the high levels of concentrated energy in her body in the world of nothing, the world that was created after Zipangu was destroyed. #p9120025# has been remembering Ashray&apos;s desires and wishes to protect Zipangu by altering its history to prevent the total destruction. Ashray&apos;s boyfriend, #o9400270#, however, wanted her as a regular human being in love with a girl, even if it meant turning his back on #p9120025# or Zipangu, so long as he doesn&apos;t lose her. His thoughts almost cost Zipangu its very existence, but Ashray managed to seal up #o9400270#&apos;s spirit in Kamuna, where the time stands still, therefore also containing Dunas&apos;s powers."/>
+    <int name="area" value="43"/>
+  </imgdir>
+  <imgdir name="50000">
+    <string name="name" value="Worrying About Apocalypse"/>
+    <int name="area" value="43"/>
+    <string name="0" value="I hear a voice that&apos;s calling my name once more. Is this #p9120025#…? What must have happened in the future of Zipangu? I better head over to #m802000101# immediately."/>
+    <string name="1" value="I was successful in my effort to re-bound #o9400295#, only to find out that his mind has reappeared at the future Zipangu. In order to defeat him and bind him with spells that are more powerful than the last one, I&apos;ll have to enlist the help of #p2081200#. I better go pay a visit to #p2081200# first."/>
+    <string name="2" value="I was successful in my effort to re-bound #o9400295#, only to find out that his mind has reappeared at the future Zipangu. In order to defeat him and bind him with spells that are more powerful than the last one, I&apos;ll have to enlist the help of #p2081200#. I wound up explaining to #p2081200# the situation I was in."/>
+    <string name="parent" value="The Shadow of Dunas"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="50001">
+    <string name="name" value="Magic Power of Dark Green"/>
+    <int name="area" value="43"/>
+    <string name="0" value="I was successful in my effort to re-bound #o9400295#, only to find out that his mind has reappeared at the future Zipangu. In order to defeat him and bind him with spells that are more powerful than the last one, I&apos;ll have to enlist the help of #p2081200#. I wound up explaining to #p2081200# the situation I was in."/>
+    <string name="1" value="#p2081200# stated that she remembered #p9120025#&apos;s deeds, but she felt bad that she couldn&apos;t leave the place to help her. She then stored a significant amount of her magic power into this magic crystal, and handed it to me. This should be enough to re-contain #p9400295#, this time for good! I better hand this over to #o9120025# immediately."/>
+    <string name="2" value="I handed #p9120025# the magic crystal #p2081200# used to store her significant power of magic. #p9120025# then told me to go ahead and defeat #o9400295# while she prepares for the spell. I better quickly defeat it and return to #p9120025# on time, or else...! It&apos;s time for me to head over to Shibuya year 2012 and find #p9120033#, who&apos;s probably battling #o9400295#"/>
+    <string name="parent" value="The Shadow of Dunas"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="50002">
+    <string name="name" value="Dida, the Center of Controversy"/>
+    <int name="area" value="43"/>
+    <string name="0" value="While #p9120025# prepares for the binding spell, I better quickly defeat #o9400295# and return to #p9120025# on time, or else...! It&apos;s time for me to head over to Shibuya year 2012 and find #p9120033#, who&apos;s probably battling #o9400295#"/>
+    <string name="1" value="Shibuya in year 2102 is already plagued with war. Zipangu Army, which was frantically chasing the Army of Blaze, wound up completely defeated with the appearance of #o9400295#. Even the ultimate robot, Graviton Flame, received significant damage, and the future looked bleak. I met the pilot of Graviton Flame, #p9120033#, the kid I rescued at the park back in 2095, and he requested that I defeat #o9400295#."/>
+    <string name="2" value="I met the pilot of Graviton Flame, #p9120033#, the kid I rescued at the park back in 2095, and he requested that I defeat #o9400295#. According to him, the same type of operational unit used on Graviton Flame was floating around #o9400295#, and the unit seems to be the reason for #o9400295#&apos;s amazing strength."/>
+  </imgdir>
+  <imgdir name="50003">
+    <string name="name" value="I&apos;m Going to Stop It!"/>
+    <int name="area" value="43"/>
+    <string name="0" value="I met the pilot of Graviton Flame, #p9120033#, the kid I rescued at the park back in 2095, and he requested that I defeat #o9400295#. According to him, the same type of operational unit used on Graviton Flame was floating around #o9400295#, and the unit seems to be the reason for #o9400295#&apos;s amazing strength, but I don&apos;t have much time. If I don&apos;t defeat it immediately, then..!않으면…！"/>
+    <string name="1" value="I was unable to spot #o9400295#, but I did see the units that were floating around him. Was that really providing that much strength to #o9400295#?"/>
+    <string name="2" value="After a fierce battle, I managed to defeat #o9400295#. I better return to #p9120025# immediately."/>
+  </imgdir>
+  <imgdir name="50006">
+    <string name="name" value="The Secrets of the Unit"/>
+    <int name="area" value="43"/>
+    <string name="0" value="During the battle between #o9400295# and myself, a #bleftover of the operational unit#k was found on the ground. If someone investigates this evidence, maybe we&apos;ll find out why #o9400295# had his hands on the operational unit."/>
+    <string name="1" value="After showing #p9120027# the #bleftover of operational unit#k, he immediately took it to #p9120034# for investigation. According to him, it was a duplicate of the operational unit that #p9120027# retrieved from Core Blaze two years ago. The only time I can think of when they could have made duplicates was when Core Blaze was underwater. Anyway, I better parlay this information to #p9120025#."/>
+    <string name="2" value="According to #p9120034#, the #bleftover of operational unit#k, was a duplicate of the operational unit that #p9120027# retrieved from Core Blaze two years ago. The only time I can think of when they could have made duplicates was when Core Blaze was underwater. Anyway, I parlayed this information to #p9120025#."/>
+    <string name="parent" value="Robot Identity Crisis"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="50007">
+    <string name="name" value="Controlling "/>
+    <int name="area" value="43"/>
+    <string name="0" value="The only time I can think of when the enemies made duplicates of the operational unit retrieved by #p9120027# 2 years ago was when Core Blaze was underwater. Anyway, I parlayed this information to #p9120025#."/>
+    <string name="1" value="According to #p9120025#, we can make a duplicate unit of our own if we can somehow either steal or controll #o9400296#. He may possess the power to resurrect, but #o9400295# can&apos;t directly steal an object like #o9400296#. Since the robot possesses AI, however, there may be a way to control its behavior from afar. I better acquire more information on #o9400296#, starting by visiting #p9120027# once more."/>
+    <string name="2" value="According to #p9120025#, we can make a duplicate unit of our own if we can somehow either steal or controll #o9400296#. He may possess the power to resurrect, but #o9400295# can&apos;t directly steal an object like #o9400296#. Since the robot possesses AI, however, there may be a way to control its behavior from afar. I better acquire more information on #o9400296#, and I started by visiting #p9120027# once more."/>
+    <string name="parent" value="Robot Identity Crisis"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="50008">
+    <string name="name" value="The Father of &quot;Symbol of Peace&quot;"/>
+    <int name="area" value="43"/>
+    <string name="0" value="I need more information on #o9400296#, so I revisited #p9120027# and asked if there&apos;s a way I could remotely control #o9400296#."/>
+    <string name="1" value="According to #p9120034#, #o9400296# has access to control every mechanical device in Zipangu, but does not have access to itself. He then revealed that if I want more information, then I should ask the person that&apos;s actually responsible for developing #o9400296#, #p9120033#&apos;s father. \nI didn&apos;t know #p9120033#&apos;s father was the main developer of #o9400296#! I better talk to #p9120033# for more information on this."/>
+    <string name="2" value="According to #p9120034#, #o9400296# has access to control every mechanical device in Zipangu, but does not have access to itself. He then revealed that if I want more information, then I should ask the person that&apos;s actually responsible for developing #o9400296#, #p9120033#&apos;s father. \nI didn&apos;t know #p9120033#&apos;s father was the main developer of #o9400296#! I wound up talking to #p9120033# for more information on this."/>
+    <string name="parent" value="Robot Identity Crisis"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="50009">
+    <string name="name" value="AI and Love"/>
+    <int name="area" value="43"/>
+    <string name="0" value="I didn&apos;t know #p9120033#&apos;s father was the main developer of #o9400296#! I wound up talking to #p9120033# for more information on the robot."/>
+    <string name="1" value="When I presented to #p9120033# that #o9400296# might be controlled by someone from outside, he seemed resigned to reveal what has happened since. What I didn&apos;t realize was that #p9120033#&apos;s sister #p9120030#, who helped me back in 2095, has fallen into coma! What was more surprising is that the robot volunteered to become her life support. After finding out the cause of her illness in Zipangu, maybe #o9400296# started doing all these deeds in hopes of wiping out Zipangu, and maybe save her. At least, that&apos;s #p9120033#&apos;s theory on this. I guess I&apos;ll need to return to #p9120025# first."/>
+    <string name="2" value="#o9400296# volunteered to become the life support for the comatose #p9120030#, and after finding out the cause of her illness in Zipangu, maybe #o9400296# started doing all these deeds in hopes of wiping out Zipangu, and maybe save her. At least, that&apos;s #p9120033#&apos;s theory on this. I returned to #p9120025# and gave her the details on this."/>
+    <string name="parent" value="Robot Identity Crisis"/>
+    <int name="order" value="4"/>
+  </imgdir>
+  <imgdir name="50010">
+    <string name="name" value="Knowledge of the Spirit"/>
+    <int name="area" value="43"/>
+    <string name="0" value="#p9120033# suspects that #o9400296# may be moving these days to eliminate Zipangu as a whole, after finding out that the cause of #p9120030#&apos;s illness is due to Zipangu. At least, that&apos;s #p9120033#&apos;s theory on this. I returned to #p9120025# and gave her the details on this."/>
+    <string name="1" value="#p9120025# stated that it may be a possibility that #p9120030# is used to control #o9400296#, but we can&apos;t prove on that yet. Maybe #p2020005# of El Nath knows more about this. Let&apos;s visit #p2020005# to back up that theory."/>
+    <string name="2" value="#p9120025# stated that it may be a possibility that #p9120030# is used to control #o9400296#, but we can&apos;t prove on that yet. Maybe #p2020005# of El Nath knows more about this. To back up that theory, I paid a visit to #p2020005#."/>
+    <string name="parent" value="Robot Identity Crisis"/>
+    <int name="order" value="5"/>
+  </imgdir>
+  <imgdir name="50011">
+    <string name="name" value="The Distortion of Will"/>
+    <int name="area" value="43"/>
+    <string name="0" value="To prove the possibility that #p9120030# may be used to control #o9400296#, I paid a visit to #p2020005# and heard his opinion on this."/>
+    <string name="1" value="According to #p2020005#, anyone that mastered the art of resurrection can assume control of either a body devoid of spirit, or a body with a significantly weakened spirit with his/her own spirit. That meant that #o9400295# had infiltrated the body of comatose #p9120030#, and controlled #o9400296# by pretending to be the desire of #p9120030#! I better report this to #p9120025# right now!"/>
+    <string name="2" value="According to #p2020005#, anyone that mastered the art of resurrection can assume control of either a body devoid of spirit, or a body with a significantly weakened spirit with his/her own spirit. That meant that #o9400295# had infiltrated the body of comatose #p9120030#, and controlled #o9400296# by pretending to be the desire of #p9120030#! I hurriedly reported this to #p9120025#!"/>
+    <string name="parent" value="Robot Identity Crisis"/>
+    <int name="order" value="6"/>
+  </imgdir>
+  <imgdir name="50017">
+    <string name="name" value="Angel of Destruction"/>
+    <int name="area" value="43"/>
+    <string name="0" value="Finally, after a long journey, I was able to defeat #o9400296#. I triumphantly met up with #p9120025#."/>
+    <string name="1" value="The origin of #bThe Distortion#k that brought destruction to Zipangu… was in fact #b#o9400289# the Angel#k! The battle against #o9400296# really tok its toll on me, but I have one more battle to fight!"/>
+    <string name="2" value="After a long, arduous battle, I managed to eliminate #b#o9400289# the Angel#k, which was summoned from the 2nd dimension."/>
+  </imgdir>
+  <imgdir name="50022">
+    <string name="name" value="Zipangu - For a Better Tomorrow"/>
+    <int name="area" value="43"/>
+    <string name="0" value="Now that the injuries I sustained from the last battle has healed, I was worried sick about what happened to Zipangu. I better head over to #p9120025#."/>
+    <string name="1" value="Now that the injuries I sustained from the last battle has healed, I revisited #p9120025#. She slowly closed her eyes, and began telling me the aftermath of the battle."/>
+    <string name="2" value="By contributing mightily to the changing of Zipangu&apos;s future as a resident of Maple World, Acacia Chronicle disintegrated and Zipangu finally rid itself of the Spell of Acacia. This also meant the end of #p9120025#&apos;s duties as the protector of Zipangu.\n#p9120046#, the world after the destruction of Zipangu, is  where Ashray is, together again at least in spirits with #o9400295#. I wonder how those two would feel now that they are back together... and what happens to the future of Zipangu? There&apos;s no way to find out, now that future has become unpredictable again, but \n#p9120025# and I will be just fine, knowing that tomorrow will be a beautiful, unpredictable day worth waiting for.\n\n#eFin...#n"/>
+  </imgdir>
+  <imgdir name="50023">
+    <string name="name" value="Zipangu Overcoming Time"/>
+    <int name="area" value="43"/>
+    <string name="0" value="Now that the injuries I sustained from the last battle has healed, I was worried sick about what happened to Zipangu. I better head over to #p9120025#."/>
+    <string name="1" value="Now that the injuries I sustained from the last battle has healed, I revisited #p9120025#. She slowly closed her eyes, and began telling me the aftermath of the battle."/>
+    <string name="2" value="By contributing mightily to the changing of Zipangu&apos;s future as a resident of Maple World, Acacia Chronicle disintegrated and Zipangu finally rid itself of the Spell of Acacia. This also meant the end of #p9120025#&apos;s duties as the protector of Zipangu.\n#p9120046#, the world after the destruction of Zipangu, is  where Ashray is, together again at least in spirits with #o9400295#. I wonder how those two would feel now that they are back together... and what happens to the future of Zipangu? There&apos;s no way to find out, now that future has become unpredictable again, but \n#p9120025# and I will be just fine, knowing that tomorrow will be a beautiful, unpredictable day worth waiting for.\n\n#eFin...#n"/>
+  </imgdir>
 </imgdir>

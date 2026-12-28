@@ -9875,5 +9875,65 @@
       <string name="name" value="Forest Stone"/>
       <string name="desc" value="A rock full of the energy of Ellin Forest."/>
     </imgdir>
+    <imgdir name="4000340">
+      <string name="name" value="Ninto Scroll"/>
+      <string name="desc" value="A scroll that contains an enormous amount of valuable information."/>
+    </imgdir>
+    <imgdir name="4000342">
+      <string name="name" value="Samurai Knight Armor Piece"/>
+      <string name="desc" value="A fragment of a solid armor worn by Kacchuu Musha."/>
+    </imgdir>
+    <imgdir name="4000343">
+      <string name="name" value="Toad Oil"/>
+      <string name="desc" value="A small container that holds Toad oil."/>
+    </imgdir>
+    <imgdir name="4032151">
+      <string name="name" value="Operational Unit"/>
+      <string name="desc" value="The unit that serves as the catalyst to operating giant robots."/>
+    </imgdir>
+    <imgdir name="4032152">
+      <string name="name" value="Macromolecule Actualater"/>
+      <string name="desc" value="One of the pivotal parts that makes up the operational unit."/>
+    </imgdir>
+    <imgdir name="4032153">
+      <string name="name" value="Conductive Polymer Gain"/>
+      <string name="desc" value="One of the pivotal parts that makes up the operational unit."/>
+    </imgdir>
+    <imgdir name="4032154">
+      <string name="name" value="Calculating Domino"/>
+      <string name="desc" value="One of the pivotal parts that makes up the operational unit."/>
+    </imgdir>
+    <imgdir name="4032156">
+      <string name="name" value="Overlord Lens"/>
+      <string name="desc" value="A lens from Overlord. It&apos;s cracked."/>
+    </imgdir>
+    <imgdir name="4032158">
+      <string name="name" value="Twisted Radar"/>
+      <string name="desc" value="A twisted radar attached to the Protolord."/>
+    </imgdir>
+    <imgdir name="4032161">
+      <string name="name" value="Eruwater Laser Gun"/>
+      <string name="desc" value="A laser gu used by Eruwater"/>
+    </imgdir>
+    <imgdir name="4032164">
+      <string name="name" value="Portable Laser Guidance"/>
+      <string name="desc" value="A laser guidance system attached to Maverick. Does not incur any damage. Used as a guide"/>
+    </imgdir>
+    <imgdir name="4032180">
+      <string name="name" value="Eruwater Transmitter"/>
+      <string name="desc" value="A transmitter attached to Eruwater. Consists of a clear case with electronic device inside."/>
+    </imgdir>
+    <imgdir name="4032359">
+      <string name="name" value="Asia&apos;s Letter"/>
+      <string name="desc" value="A letter written by Asia addressed to Gritto."/>
+    </imgdir>
+    <imgdir name="4032360">
+      <string name="name" value="Gritto&apos;s Magic Crystal"/>
+      <string name="desc" value="A crystal that contains a portion of Gritto&apos;s magic powers."/>
+    </imgdir>
+    <imgdir name="4032361">
+      <string name="name" value="Operational Unit Particle"/>
+      <string name="desc" value="A particle of the operational unit that strengthened Dunas. What is this for…?"/>
+    </imgdir>
   </imgdir>
 </imgdir>
