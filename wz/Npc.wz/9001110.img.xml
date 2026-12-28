@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9001110.img">
+  <imgdir name="stand">
+    <uol name="0" value="../say/0"/>
+  </imgdir>
+  <imgdir name="say">
+    <imgdir name="speak">
+      <string name="0" value="n0"/>
+    </imgdir>
+    <canvas name="0" width="47" height="65" basedata="iVBORw0KGgoAAAANSUhEUgAAAC8AAABBCAYAAABB2f2GAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAR3SURBVGhD1ZqBkas8DITTAi24BVqgBVqgBVpIC7SQFtICLdBCWuCNDDLyWja2Ibn/X2bn3gCWvlUMuZl7j4evFfy/0foRB+k/EuKUwwIvn8NKiL+Q7c/SQmyY09P5rwM0OyQLBytZLPD6mqw5wLzMfxnAQUvw9f2ylgG2kzt8KsAv4DvTuKl7E+cB7wGi8BxgHgcvwI+mH4ATh9sdAL8tiE1/HLxn4JvwfRtOncElvMagBqCPiwP8YPoBOPVPTV3KCyCnL7dPbPENOsCXOXvqUkGAH03/dOq5PV2AH+795NRL+3nwX55+cuo1fZJb5+bpB1N38AXbBeXBY4Daoqyxb1uqwdtRgvOX0pUeya1zNcDYt10MXmyZD64rkQePAa7Ax8AZ/mJtKw9cwpMvNtig2V+AJwXw8zw7702qPIyDs4Tfr98iWdBBL5/F+XgK6g8OcTs8+fV+BeCy+RXJ9RTgLngVWoLfKTmMqwGS4DFJgLNDk7xeGyAKLq01rD20WtSjJkASns51fe8eYgTxATZPfbe+h/54qygPOtXiutvacvgs8Ld4TWogfEh4L4BYk6pbGiALnhvIJnEfIQ7n1y2Cj4GfNdH9sWvk/dqaVN3b4MnURDbC6xKI73nPi/UwjvZnuO4T1C3d996WOQsRM06awQlwnCb7k+SH97cVg7NzAgTwCKZJPngMz2Z4hiJ4Fn0KR+30M1EMjwVSigWQ8CSEP95L+pfWT+GPAMeDKuGlJHxMt8CnGvjghxFemnQGL4dxGf6siQbPAQgULddptY+aFfAyADaKHThhWeuoiavSRxG8Nn0smDowgOaSoxj+GwFqDu6dA0+KwteEqD1kP35uEFRTcvpobHr1wPol4CQPPvYAp4xAsQPXoblnCTwpGSA3RK2xVyk8KQgQC3IlDNZB14Cz7GKEPwtyh7n3ztEAV5FcMYS/YgQW0NNV4JjkVDwjXMy4TrppHp/WfAccZaeFcGjcCvjWoXOm2dya5o1NShRMA28QSsLL7cAPKILTOarTGnbzwiY5skW0N0EkRDF4zAD/hD6nCqaBAUQIe38KXAughZB1Gb4zzQBsSakfJTZg2FzwVAhpqmf3+rbfyfTnnmxZSA38LngMQf+nZugMTZmnLeENAsYUwKJxSho4ThOvi2fGbRGCH7pmHXuz0n+aYHgETMk2Q2ANXIPH67gWQ7AJ9DV269iZdewaO3naOp1piv76pzbOAZeW98lnh9bgvRbePNZpYPht+1yCT5kapuBlAA6fCkCTn4bWTp22TTW8bKyZG57Bcx356WXB+5NfEPBMagBsmAuP06d1z+kZwL9GCb+9LqvgsTiartfAk7X6Ft5Nnh7YHb5tZoTLkW2ATfhcLrwMwNZqH9tme9vYb9fmQa/MKniS10g25Gs58NJaPTKBEvizN+tA7/jtdxqCv/QbJcnBCtvzMXjl/sASvmvN/qVkvHv6tu43ylyp0PKctu/l3reTb1sLvizhPdjwTkWnL8G1f9NaY4x16h5seLeCLXGzs/QPUw7sr3c8mBQAAAAASUVORK5CYII=">
+      <vector name="origin" x="23" y="64"/>
+      <int name="z" value="0"/>
+    </canvas>
+  </imgdir>
+  <imgdir name="info">
+    <imgdir name="script">
+      <imgdir name="0">
+        <string name="script" value="outRabbitJump"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+</imgdir>

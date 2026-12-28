@@ -5300,4 +5300,262 @@
   <imgdir name="9700063">
     <string name="name" value="Xmas Event Flyeye"/>
   </imgdir>
+  <imgdir name="4230401">
+    <string name="name" value="Blind Eye"/>
+  </imgdir>
+  <imgdir name="5250003">
+    <string name="name" value="Violent Primitive Boar"/>
+  </imgdir>
+  <imgdir name="5250008">
+    <string name="name" value="Ephenia&apos;s Ancient Fairy"/>
+  </imgdir>
+  <imgdir name="5250009">
+    <string name="name" value="Ephenia&apos;s Shining Fairy"/>
+  </imgdir>
+  <imgdir name="5251000">
+    <string name="name" value="Poisoned Stone Bug"/>
+  </imgdir>
+  <imgdir name="8210006">
+    <string name="name" value="Prison Guard Boar"/>
+  </imgdir>
+  <imgdir name="8210007">
+    <string name="name" value="Prison Guard Rhino"/>
+  </imgdir>
+  <imgdir name="8211003">
+    <string name="name" value="Golden Bee"/>
+  </imgdir>
+  <imgdir name="8211004">
+    <string name="name" value="King Castle Golem"/>
+  </imgdir>
+  <imgdir name="8211005">
+    <string name="name" value="Rose Garden Item Dropper"/>
+  </imgdir>
+  <imgdir name="8211009">
+    <string name="name" value="King Castle Golem"/>
+  </imgdir>
+  <imgdir name="8830100">
+    <string name="name" value="Baby Balrog"/>
+  </imgdir>
+  <imgdir name="8840001">
+    <string name="name" value="Demon Gargoyle"/>
+  </imgdir>
+  <imgdir name="8840002">
+    <string name="name" value="Red Crocky"/>
+  </imgdir>
+  <imgdir name="8840003">
+    <string name="name" value="Prison Guard Boar"/>
+  </imgdir>
+  <imgdir name="8840004">
+    <string name="name" value="Prison Guard Rhino"/>
+  </imgdir>
+  <imgdir name="8840005">
+    <string name="name" value="Mini Castle Golem"/>
+  </imgdir>
+  <imgdir name="8840006">
+    <string name="name" value="Von Leon"/>
+  </imgdir>
+  <imgdir name="9010053">
+    <string name="name" value="Anniversary Treasure Balloon"/>
+  </imgdir>
+  <imgdir name="9010146">
+    <string name="name" value="Bronze Maple Coin"/>
+  </imgdir>
+  <imgdir name="9010147">
+    <string name="name" value="Silver Maple Coin"/>
+  </imgdir>
+  <imgdir name="9010148">
+    <string name="name" value="Gold Maple Coin"/>
+  </imgdir>
+  <imgdir name="9300776">
+    <string name="name" value="Master Gawyllacs"/>
+  </imgdir>
+  <imgdir name="9400258">
+    <string name="name" value="Maverick B"/>
+  </imgdir>
+  <imgdir name="9400262">
+    <string name="name" value="Summoned Overlord"/>
+  </imgdir>
+  <imgdir name="9400263">
+    <string name="name" value="Vergamot"/>
+  </imgdir>
+  <imgdir name="9400264">
+    <string name="name" value="Vergamot"/>
+  </imgdir>
+  <imgdir name="9400271">
+    <string name="name" value="Nibergen"/>
+  </imgdir>
+  <imgdir name="9400272">
+    <string name="name" value="Nibergen"/>
+  </imgdir>
+  <imgdir name="9400274">
+    <string name="name" value="Maverick S"/>
+  </imgdir>
+  <imgdir name="9400276">
+    <string name="name" value="Overlord"/>
+  </imgdir>
+  <imgdir name="9400280">
+    <string name="name" value="Attack"/>
+  </imgdir>
+  <imgdir name="9400285">
+    <string name="name" value="Maverick V"/>
+  </imgdir>
+  <imgdir name="9400290">
+    <string name="name" value="Summoned Auf Haven"/>
+  </imgdir>
+  <imgdir name="9400291">
+    <string name="name" value="Summoned Auf Haven"/>
+  </imgdir>
+  <imgdir name="9400292">
+    <string name="name" value="Summoned Auf Haven"/>
+  </imgdir>
+  <imgdir name="9400376">
+    <string name="name" value="Cursed Auf Haven"/>
+  </imgdir>
+  <imgdir name="9400377">
+    <string name="name" value="Auf Haven"/>
+  </imgdir>
+  <imgdir name="9400381">
+    <string name="name" value="Enraged Afterlord"/>
+  </imgdir>
+  <imgdir name="9400382">
+    <string name="name" value="Enraged Overlord"/>
+  </imgdir>
+  <imgdir name="9400383">
+    <string name="name" value="Enraged Protolord"/>
+  </imgdir>
+  <imgdir name="9400384">
+    <string name="name" value="Raging Maverick A"/>
+  </imgdir>
+  <imgdir name="9400385">
+    <string name="name" value="Raging Maverick Y"/>
+  </imgdir>
+  <imgdir name="9400386">
+    <string name="name" value="Raging Maverick B"/>
+  </imgdir>
+  <imgdir name="9400387">
+    <string name="name" value="Raging Maverick V"/>
+  </imgdir>
+  <imgdir name="9400388">
+    <string name="name" value="Furious Eruwater"/>
+  </imgdir>
+  <imgdir name="9400389">
+    <string name="name" value="Imperial Guard"/>
+  </imgdir>
+  <imgdir name="9400734">
+    <string name="name" value="Giant Tomato"/>
+  </imgdir>
+  <imgdir name="9400735">
+    <string name="name" value="snail"/>
+  </imgdir>
+  <imgdir name="9400736">
+    <string name="name" value="Snail"/>
+  </imgdir>
+  <imgdir name="9402170">
+    <string name="name" value="Dangerous Rocket"/>
+  </imgdir>
+  <imgdir name="9402171">
+    <string name="name" value="Dangerous Rocket"/>
+  </imgdir>
+  <imgdir name="9402172">
+    <string name="name" value="Dangerous Rocket"/>
+  </imgdir>
+  <imgdir name="9402173">
+    <string name="name" value="Dangerous Rocket"/>
+  </imgdir>
+  <imgdir name="9402174">
+    <string name="name" value="Dangerous Rocket"/>
+  </imgdir>
+  <imgdir name="9410071">
+    <string name="name" value="Pink Bean"/>
+  </imgdir>
+  <imgdir name="9410072">
+    <string name="name" value="Pink Bean"/>
+  </imgdir>
+  <imgdir name="9410073">
+    <string name="name" value="Pink Bean"/>
+  </imgdir>
+  <imgdir name="9410074">
+    <string name="name" value="Pink Bean"/>
+  </imgdir>
+  <imgdir name="9410081">
+    <string name="name" value="Birthday Cake"/>
+  </imgdir>
+  <imgdir name="9420016">
+    <string name="name" value="Green Mushmom"/>
+  </imgdir>
+  <imgdir name="9420603">
+    <string name="name" value="Dong Dong Chiang2"/>
+  </imgdir>
+  <imgdir name="9420604">
+    <string name="name" value="Angry Guard Dog"/>
+  </imgdir>
+  <imgdir name="9420605">
+    <string name="name" value="Dong Dong Chiang1 transform"/>
+  </imgdir>
+  <imgdir name="9420606">
+    <string name="name" value="Dong Dong Chiang2 transform"/>
+  </imgdir>
+  <imgdir name="9500250">
+    <string name="name" value="Versal Pig"/>
+  </imgdir>
+  <imgdir name="9500404">
+    <string name="name" value="Ad Balloon Die"/>
+  </imgdir>
+  <imgdir name="9500576">
+    <string name="name" value="Oversized Jack-o-Lantern"/>
+  </imgdir>
+  <imgdir name="9500607">
+    <string name="name" value="Just Dating Spore"/>
+  </imgdir>
+  <imgdir name="9500608">
+    <string name="name" value="Lovestruck Sweetheart Yeti"/>
+  </imgdir>
+  <imgdir name="9500611">
+    <string name="name" value="Smitten Panda"/>
+  </imgdir>
+  <imgdir name="9500612">
+    <string name="name" value="Infatuated Grizzly"/>
+  </imgdir>
+  <imgdir name="9600026">
+    <string name="name" value="Wulin Yaoseng"/>
+  </imgdir>
+  <imgdir name="9600042">
+    <string name="name" value="[F] ly"/>
+  </imgdir>
+  <imgdir name="9600055">
+    <string name="name" value="[S] nake&#10;"/>
+  </imgdir>
+  <imgdir name="9700039">
+    <string name="name" value="Golden Mushroom"/>
+  </imgdir>
+  <imgdir name="9700040">
+    <string name="name" value="White Lady"/>
+  </imgdir>
+  <imgdir name="9700044">
+    <string name="name" value="Green Snail"/>
+  </imgdir>
+  <imgdir name="9700045">
+    <string name="name" value="Purple Snail"/>
+  </imgdir>
+  <imgdir name="9700046">
+    <string name="name" value="Yellow Snail"/>
+  </imgdir>
+  <imgdir name="9700059">
+    <string name="name" value="Clown Lupin"/>
+  </imgdir>
+  <imgdir name="9700064">
+    <string name="name" value="Bomb box"/>
+  </imgdir>
+  <imgdir name="9700065">
+    <string name="name" value="bomb2"/>
+  </imgdir>
+  <imgdir name="9990000">
+    <string name="name" value="Test Dummy Plain"/>
+  </imgdir>
+  <imgdir name="9990001">
+    <string name="name" value="Test Dummy Weak"/>
+  </imgdir>
+  <imgdir name="9990002">
+    <string name="name" value="Test Dummy Strong"/>
+  </imgdir>
 </imgdir>

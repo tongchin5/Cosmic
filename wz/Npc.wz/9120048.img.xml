@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9120048.img">
+  <imgdir name="info">
+    <imgdir name="script">
+      <imgdir name="0">
+        <string name="script" value="giveIgnitionUnit"/>
+      </imgdir>
+    </imgdir>
+    <int name="hideName" value="1"/>
+    <int name="dcLeft" value="-5"/>
+    <int name="dcRight" value="5"/>
+    <int name="dcTop" value="-5"/>
+    <int name="dcBottom" value="5"/>
+  </imgdir>
+  <imgdir name="stand">
+    <canvas name="0" width="5" height="3" basedata="iVBORw0KGgoAAAANSUhEUgAAAAUAAAADCAYAAABbNsX4AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAnSURBVBhXY2BgYGBwcXH5D8MgPljgzJkzYNzR0fHf2Nj4PwOIQMcA9/waGpznguIAAAAASUVORK5CYII=">
+      <vector name="origin" x="2" y="3"/>
+      <int name="z" value="0"/>
+      <string name="delay" value="1500"/>
+    </canvas>
+    <canvas name="1" width="9" height="9" basedata="iVBORw0KGgoAAAANSUhEUgAAAAkAAAAJCAYAAADgkQYQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABtSURBVChTdY8BDcAgDASxMAuzUAtvoRamZRawMAtYwMIsYOGXNowMBp982rSXTxvCIOW9jbMmW1bvb78ELhZU0OERsqEUMlvtoG+CASRpNbHoFFwmmaBK93FwehMAppzdZ4wO/74TEQrQuS2rHoHphb+X8Ui7AAAAAElFTkSuQmCC">
+      <vector name="origin" x="2" y="9"/>
+      <int name="z" value="0"/>
+      <string name="delay" value="100"/>
+    </canvas>
+    <canvas name="2" width="10" height="10" basedata="iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACESURBVChThY8LDcMwDERLoRRKoRRM4SiEQrAESymEgimMwpucOZXW7mPpFCd+ZzvLkiF8/aRZH3HALnxLRT7uDjrhdG4PaMJtCuhpfAeziHDlGYbo/Fohk3iIwoRi5Hfwb0crhe6O1TqB+44mDejondoaVhTw/de7GUMyLDXHndA1fgFPUyvOQyIiC9YAAAAASUVORK5CYII=">
+      <vector name="origin" x="2" y="9"/>
+      <int name="z" value="0"/>
+      <string name="delay" value="100"/>
+    </canvas>
+    <canvas name="3" width="9" height="9" basedata="iVBORw0KGgoAAAANSUhEUgAAAAkAAAAJCAYAAADgkQYQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACLSURBVChTbZABDUMhDERr4VuYBSzUwlnAAhawgIVv4VvAQi1g4bZjI59su+RoWl4uTc3MDIxjuXGkvdf/DjzASBdHVv30b3AHwPBBdtUdXNAEwMgkCQY28LDKkU4OKEHAUpCn5trxOwl/k/R4zvQil5nws5MDvHqfLq2x1KqkG5CSO5cdMgTdN3rpCUREwR2174beAAAAAElFTkSuQmCC">
+      <vector name="origin" x="2" y="9"/>
+      <int name="z" value="0"/>
+      <string name="delay" value="100"/>
+    </canvas>
+    <canvas name="4" width="9" height="9" basedata="iVBORw0KGgoAAAANSUhEUgAAAAkAAAAJCAYAAADgkQYQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABySURBVChTdY8BDcAgDASxMAuzUAtvoRawgIVZQMss1AJafukGbED2yaehPT5tCJOUZZt7XT6cvQBGQln25vp+wfpzJ2nKIrU6/ECfeG86QK8NmsH/JBdUGVMiYvSUdScAPM1uHzkTCgfH60SEAgzuw6oL4byGJSdogQ4AAAAASUVORK5CYII=">
+      <vector name="origin" x="2" y="9"/>
+      <int name="z" value="0"/>
+      <string name="delay" value="100"/>
+    </canvas>
+    <canvas name="5" width="7" height="7" basedata="iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHCAYAAADEUlfTAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABdSURBVBhXhY1RDcAwCERroRZmAQtnAU9YmIVZqAUs1EIt3HJN1rRfI3k5wgtQylbOXm+OqtznU4hO+tcvqQ0Jkk35cFz/mwAIF87jp0RmsmUyImgA1zkz4wQCh3wBuYROf+G55nUAAAAASUVORK5CYII=">
+      <vector name="origin" x="2" y="7"/>
+      <int name="z" value="0"/>
+      <string name="delay" value="100"/>
+    </canvas>
+  </imgdir>
+</imgdir>

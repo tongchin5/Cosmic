@@ -37200,4 +37200,265 @@ Please protect Zipangu! Defeat the final enemy!"/>
   <imgdir name="1033110">
     <string name="name" value="Music Box"/>
   </imgdir>
+  <imgdir name="22001">
+    <string name="name" value="Shanks"/>
+  </imgdir>
+  <imgdir name="1061020">
+    <string name="name" value="Mu Young"/>
+  </imgdir>
+  <imgdir name="1540205">
+    <string name="func" value="Blackjack Master"/>
+    <string name="n0" value="No cheating! Play fair, now."/>
+    <string name="name" value="Fuzz"/>
+  </imgdir>
+  <imgdir name="2091103">
+    <string name="name" value="Wukong"/>
+    <string name="d0" value="I am Wukong, the fastest and the swiftest!"/>
+    <string name="d1" value="I am Wukong, the fastest and the swiftest!"/>
+    <string name="n0" value="Bored!"/>
+    <string name="n1" value="Anything exciting going on?"/>
+  </imgdir>
+  <imgdir name="2091105">
+    <string name="name" value="Sondal"/>
+    <string name="d0" value="Are you feeling stiff? A good fight with me will loosen you up."/>
+    <string name="d1" value="Are you feeling stiff? A good fight with me will loosen you up."/>
+    <string name="n0" value="The wind is calm..."/>
+    <string name="n1" value="Ahem..."/>
+  </imgdir>
+  <imgdir name="2091110">
+    <string name="name" value="Timmy"/>
+    <string name="d0" value="I want to be the strongest! Doesn&apos;t everyone?"/>
+    <string name="d1" value="I want to be the strongest! Doesn&apos;t everyone?"/>
+    <string name="n0" value="Whew..."/>
+    <string name="n1" value="SIGH..."/>
+  </imgdir>
+  <imgdir name="2131008">
+    <string name="name" value="Perzen"/>
+    <string name="func" value="Magician&apos;s Representative"/>
+    <string name="d0" value="Some things just cannot be avoided. This must be done to protect Victoria Island. "/>
+    <string name="d1" value="We must protect Victoria Island from the Black Mage. If this place falls to him, then..."/>
+  </imgdir>
+  <imgdir name="2133007">
+    <string name="name" value="Ephenia"/>
+  </imgdir>
+  <imgdir name="2140004">
+    <string name="name" value="Johanna"/>
+    <string name="func" value="General Store"/>
+    <string name="s0" value="I have a collection of items that will prove useful for those visiting the temple."/>
+    <string name="s1" value="Are you looking for any specific items?"/>
+  </imgdir>
+  <imgdir name="2160000">
+    <string name="name" value="Murt"/>
+    <string name="d0" value="The Lion King&apos;s curse has left me a ghost. But if you bring me the treasure I seek, I will give you something helpful..."/>
+    <string name="d1" value="The Lion King&apos;s curse has left me a ghost. But if you bring me the treasure I seek, I will give you something helpful..."/>
+  </imgdir>
+  <imgdir name="9000083">
+    <string name="name" value="Inkabelle"/>
+    <string name="func" value="Coin Shop"/>
+    <string name="n0" value="Hello! I&apos;m Inkabelle, Inkwell&apos;s other sister!"/>
+    <string name="n1" value="Let&apos;s celebrate MapleRoyals&apos; 11th Anniversary!"/>
+  </imgdir>
+  <imgdir name="9000095">
+    <string name="name" value="Witchy Woman"/>
+    <string name="n0" value="Are you having a good time this Halloween?"/>
+    <string name="n1" value="Have you found any Halloween Candies or Dark Tokens?"/>
+  </imgdir>
+  <imgdir name="9000291">
+    <string name="name" value="Manager Yeti"/>
+    <string name="func" value="11th Anniversary Guide"/>
+    <string name="n0" value="Hope you have a great time!"/>
+    <string name="n1" value="Let&apos;s celebrate MapleRoyals&apos; 11th Anniversary!"/>
+    <string name="d0" value="Share the good times and enjoy the festival!"/>
+  </imgdir>
+  <imgdir name="9001109">
+    <string name="name" value="Guide Moon Bunny"/>
+    <string name="n1" value="Yaah, this is very clear!"/>
+    <string name="n0" value="Follow me this way if you wish to go to the Playground!"/>
+  </imgdir>
+  <imgdir name="9001110">
+    <string name="n0" value="Enter through the tree if you want to visit the moon bunnies playground."/>
+    <string name="name" value="Guide Moon Bunny"/>
+  </imgdir>
+  <imgdir name="9030200">
+    <string name="func" value="Item Seller"/>
+    <string name="name" value="Albert"/>
+    <string name="s0" value="Got extra mesos to spare? Grab yourself a good deal here!"/>
+    <string name="s1" value="Roll up! Roll up! Get your megaphones, owls, teleport rocks and more here!"/>
+  </imgdir>
+  <imgdir name="9071000">
+    <string name="n0" value="If you&apos;re an adventurer looking for challenge, participate in the Monster Carnival!"/>
+    <string name="n1" value="Aren&apos;t you curious to see who the strongest adventurer is amongst your friends?"/>
+    <string name="name" value="Spiegelmann"/>
+  </imgdir>
+  <imgdir name="9120035">
+    <string name="name" value="Old Fox Flagship AI"/>
+    <string name="n0" value="…"/>
+    <string name="n1" value="…"/>
+    <string name="d0" value="(A support AI for Old Fox Flagship)"/>
+    <string name="d1" value="(A support AI for Old Fox Flagship)"/>
+  </imgdir>
+  <imgdir name="9120038">
+    <string name="name" value="Dida"/>
+    <string name="d0" value="I&apos;ll be taking care of Marr."/>
+    <string name="d1" value="Marr… you&apos;ll be alright"/>
+    <string name="n0" value="I&apos;ll be taking care of Marr."/>
+    <string name="n1" value="Marr… you&apos;ll be alright"/>
+  </imgdir>
+  <imgdir name="9120048">
+    <string name="name" value="Faint Beam of Light"/>
+  </imgdir>
+  <imgdir name="9120050">
+    <string name="name" value="Entrance Lock"/>
+    <string name="d0" value="We are currently blocking the entrance of anyone trying to enter this area."/>
+    <string name="d1" value="We are currently blocking the entrance of anyone trying to enter this area."/>
+    <string name="n0" value="We are currently blocking the entrance of anyone trying to enter this area."/>
+    <string name="n1" value="We are currently blocking the entrance of anyone trying to enter this area."/>
+  </imgdir>
+  <imgdir name="9220017">
+    <string name="name" value="Lara"/>
+  </imgdir>
+  <imgdir name="9250002">
+    <string name="name" value="Captain Nareth"/>
+    <string name="n0" value="Hmmm ... where&apos;s Huorampong?"/>
+    <string name="n1" value="Where is ... this? And who ... am I ?"/>
+  </imgdir>
+  <imgdir name="9250021">
+    <string name="name" value="Yue Lao"/>
+    <string name="n0" value="เธอต้องการเช็คจำนวน Game Point ที่มีอยู่หรือเปล่า? "/>
+    <string name="d1" value="เธอต้องการแลก Game Point เป็น Maple Point มั้ย?"/>
+  </imgdir>
+  <imgdir name="9250031">
+    <string name="name" value="Lung Ton"/>
+    <string name="func" value="Storage Keeper"/>
+    <string name="n0" value="If you have anything inconvenient to carry around, let me keep it for you."/>
+    <string name="n1" value="I will keep everything safe and sound."/>
+  </imgdir>
+  <imgdir name="9300015">
+    <string name="name" value="Tian Jiang"/>
+    <string name="n0" value="Happy New Year!!"/>
+  </imgdir>
+  <imgdir name="9310034">
+    <string name="name" value="Dabao"/>
+    <string name="n0" value="Even kung-fu masters should take care of their skin."/>
+    <string name="n1" value="We train our inner chakra as well as our bones and muscles."/>
+    <string name="s0" value="My scalp shines like a polished gem. That is the result of a proper skin-care routine."/>
+  </imgdir>
+  <imgdir name="9310035">
+    <string name="name" value="Liaofan"/>
+    <string name="func" value="Salon owner"/>
+    <string name="n0" value="I&apos;m really good at shaving heads."/>
+    <string name="n1" value="Religious practice is all about the heart and has nothing to do with hair."/>
+    <string name="d0" value="No hair no worries, but a beard is a must."/>
+    <string name="d1" value="No hair no worries, but a beard is a must."/>
+    <string name="s0" value="I know I have no hair of my own, but I guarantee that I can cut yours!"/>
+  </imgdir>
+  <imgdir name="9310056">
+    <string name="name" value="David"/>
+    <string name="func" value="English teacher"/>
+    <string name="n0" value="Hello! My name&apos;s David.Welcome~"/>
+    <string name="n1" value="Are you ready? GO GO!"/>
+  </imgdir>
+  <imgdir name="9310057">
+    <string name="name" value="Dr. P"/>
+    <string name="func" value="The Chief of English School "/>
+    <string name="n0" value="Hello~ I&apos;m Dr. P. Do you think the English hard to study?"/>
+    <string name="n1" value="Welcome to challenge my town! There are huge prizes..."/>
+  </imgdir>
+  <imgdir name="9310060">
+    <string name="name" value="Sungwon"/>
+  </imgdir>
+  <imgdir name="9310061">
+    <string name="name" value="Advanced Happy Treasure Box"/>
+  </imgdir>
+  <imgdir name="9310082">
+    <string name="name" value="Please double click on Adventure TV to view official website news."/>
+  </imgdir>
+  <imgdir name="9330086">
+    <string name="n0" value="I&apos;ve got something that you can&apos;t get in any other places."/>
+    <string name="n1" value="For limited time only!"/>
+    <string name="name" value="Cracker Shooter Shop"/>
+  </imgdir>
+  <imgdir name="9330095">
+    <string name="name" value="Patty"/>
+    <string name="n0" value="Be sure to meet Pink Bean."/>
+  </imgdir>
+  <imgdir name="9330104">
+    <string name="name" value="Pink Bean"/>
+    <string name="n0" value="I&apos;ll exchange delicious cake for Cake Throwing-Stars"/>
+  </imgdir>
+  <imgdir name="9330105">
+    <string name="name" value="Patty"/>
+    <string name="n0" value="How&apos;s Pink Bean? Are they happy now?"/>
+  </imgdir>
+  <imgdir name="9330115">
+    <string name="name" value="Vicky &amp; Kecky"/>
+    <string name="n0" value="Want to attempt the Festival Challenge?!"/>
+  </imgdir>
+  <imgdir name="9390221">
+    <string name="name" value="Javert"/>
+    <string name="n0" value="You sure? You won&apos;t see these items anywhere else"/>
+    <string name="n1" value="I only accept Commerci Denaros. I don&apos;t take kindly to all these weird coins!"/>
+  </imgdir>
+  <imgdir name="9999800">
+    <string name="name" value="Gachapon"/>
+    <string name="n0" value="Hey Hey Hey!"/>
+    <string name="n1" value="Do you feel lucky?"/>
+    <string name="n2" value="Welcome!"/>
+    <string name="func" value="Chair Gachapon"/>
+  </imgdir>
+  <imgdir name="9999801">
+    <string name="name" value="Chocolate"/>
+  </imgdir>
+  <imgdir name="9999802">
+    <string name="name" value="Strawberry"/>
+  </imgdir>
+  <imgdir name="9999805">
+    <string name="name" value="Inkabelle"/>
+    <string name="func" value="Coin Shop"/>
+    <string name="n0" value="Hello! I&apos;m Inkabelle, Inkwell&apos;s other sister!"/>
+    <string name="n1" value="Let&apos;s celebrate MapleRoyals&apos; 11th Anniversary!"/>
+  </imgdir>
+  <imgdir name="9999806">
+    <string name="func" value="Monster Slayer"/>
+    <string name="name" value="Jaeger"/>
+    <string name="n0" value="Fight what you are afraid of."/>
+    <string name="n1" value="We find purpose in protecting the weak."/>
+    <string name="n2" value="Mourn... I wish."/>
+  </imgdir>
+  <imgdir name="9999808">
+    <string name="name" value="Chang&apos;e"/>
+    <string name="func" value="Goddess of the Moon"/>
+    <string name="n0" value="Bless you all!"/>
+    <string name="n1" value="Let us celebrate Mid-Autumn Festival!"/>
+  </imgdir>
+  <imgdir name="9999811">
+    <string name="name" value="Waddles"/>
+    <string name="n0" value="Want to try your skills in the extra-frosty challenge?"/>
+    <string name="n1" value="Nice and cold... It&apos;s my favourite time of the year!"/>
+  </imgdir>
+  <imgdir name="9999812">
+    <string name="d0" value="Honestly, most people these days lack pure soul. It&apos;s so rare now."/>
+    <string name="d1" value="Music is the echo of your soul! Your true self! Your spirit! That&apos;s what I need!"/>
+    <string name="func" value="Special Shop"/>
+    <string name="n0" value="Have you got any 10th Anniversary Coins? Wanna Trade?"/>
+    <string name="n1" value="You can obtain 10th Anniversary Coins by taking part in this year&apos;s events!"/>
+    <string name="name" value="Inkwell"/>
+  </imgdir>
+  <imgdir name="9999813">
+    <string name="name" value="Amos the Strong"/>
+  </imgdir>
+  <imgdir name="9999815">
+    <string name="d1" value="Found any Anniversary Coins on your travels?"/>
+    <string name="d0" value="Happy 13th Anniversary!!"/>
+    <string name="n1" value="Found any Anniversary Coins on your travels?"/>
+    <string name="n0" value="Happy 13th Anniversary!!"/>
+    <string name="func" value="Coin Shop"/>
+    <string name="name" value="Cassandra"/>
+  </imgdir>
+  <imgdir name="9999900">
+    <string name="func" value="Pet Food Merchant"/>
+    <string name="n0" value="Pet food for your precious pet!! Special offer!!"/>
+    <string name="n1" value="Do you need to get some food for your pet?"/>
+    <string name="name" value="Roofus"/>
+  </imgdir>
 </imgdir>

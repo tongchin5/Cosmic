@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="8840004.img">
+  <imgdir name="info">
+    <int name="firstAttack" value="1"/>
+    <int name="level" value="127"/>
+    <int name="bodyAttack" value="1"/>
+    <int name="maxHP" value="12500000"/>
+    <int name="maxMP" value="400000"/>
+    <int name="speed" value="-30"/>
+    <int name="PADamage" value="2750"/>
+    <int name="PDDamage" value="1200"/>
+    <int name="PDRate" value="20"/>
+    <int name="MADamage" value="2450"/>
+    <int name="MDDamage" value="1250"/>
+    <int name="MDRate" value="20"/>
+    <int name="acc" value="500"/>
+    <int name="eva" value="225"/>
+    <int name="pushed" value="3450"/>
+    <float name="fs" value="10.0"/>
+    <int name="summonType" value="1"/>
+    <int name="category" value="1"/>
+    <int name="hpRecovery" value="100000"/>
+    <string name="mobType" value="6H"/>
+    <int name="boss" value="1"/>
+    <int name="partyBonusMob" value="1"/>
+    <imgdir name="attack">
+      <imgdir name="0">
+        <int name="action" value="1"/>
+        <int name="attackRatio" value="100"/>
+        <int name="type" value="2"/>
+        <int name="bulletSpeed" value="160"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="stand">
+    <canvas name="0" width="161" height="115" basedata="iVBORw0KGgoAAAANSUhEUgAAAKEAAABzCAYAAADwp2KSAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABfSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAswEhzgABJx8izgAAAABJRU5ErkJggg==">
+      <vector name="origin" x="98" y="115"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="150"/>
+      <string name="source" value="Mob/8210007.img/stand/0"/>
+    </canvas>
+    <canvas name="1" width="159" height="114" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ8AAAByCAYAAABNwQO8AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABdSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPgYG7kAAW321VoAAAAASUVORK5CYII=">
+      <vector name="origin" x="97" y="114"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="150"/>
+      <string name="source" value="Mob/8210007.img/stand/1"/>
+    </canvas>
+    <canvas name="2" width="157" height="113" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ0AAABxCAYAAADPoKEvAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABcSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAqwEVtAAB+PwfJgAAAABJRU5ErkJggg==">
+      <vector name="origin" x="96" y="113"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="150"/>
+      <string name="source" value="Mob/8210007.img/stand/2"/>
+    </canvas>
+    <canvas name="3" width="155" height="114" basedata="iVBORw0KGgoAAAANSUhEUgAAAJsAAAByCAYAAABEKqPGAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABbSURBVHhe7cExAQAAAMKg9U9tCy+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgYRSZAAEqmAyKAAAAAElFTkSuQmCC">
+      <vector name="origin" x="95" y="114"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="150"/>
+      <string name="source" value="Mob/8210007.img/stand/3"/>
+    </canvas>
+    <canvas name="4" width="157" height="115" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ0AAABzCAYAAACCaAAkAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABdSURBVHhe7cExAQAAAMKg9U9tCj+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAK4GGp4AAeDIv4cAAAAASUVORK5CYII=">
+      <vector name="origin" x="96" y="115"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="150"/>
+      <string name="source" value="Mob/8210007.img/stand/4"/>
+    </canvas>
+    <canvas name="5" width="159" height="116" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ8AAAB0CAYAAACbmOChAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABeSURBVHhe7cExAQAAAMKg9U9tCy+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgYyCzAAGuSmMXAAAAAElFTkSuQmCC">
+      <vector name="origin" x="97" y="116"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="150"/>
+      <string name="source" value="Mob/8210007.img/stand/5"/>
+    </canvas>
+  </imgdir>
+  <imgdir name="move">
+    <canvas name="0" width="159" height="116" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ8AAAB0CAYAAACbmOChAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABeSURBVHhe7cExAQAAAMKg9U9tCy+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgYyCzAAGuSmMXAAAAAElFTkSuQmCC">
+      <vector name="origin" x="97" y="116"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="62" y="0"/>
+      <int name="delay" value="150"/>
+      <string name="source" value="Mob/8210007.img/stand/5"/>
+    </canvas>
+    <canvas name="1" width="161" height="115" basedata="iVBORw0KGgoAAAANSUhEUgAAAKEAAABzCAYAAADwp2KSAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABfSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAswEhzgABJx8izgAAAABJRU5ErkJggg==">
+      <vector name="origin" x="98" y="115"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="180"/>
+      <string name="source" value="Mob/8210007.img/move/1"/>
+    </canvas>
+    <canvas name="2" width="159" height="114" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ8AAAByCAYAAABNwQO8AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABdSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPgYG7kAAW321VoAAAAASUVORK5CYII=">
+      <vector name="origin" x="97" y="114"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="180"/>
+      <string name="source" value="Mob/8210007.img/move/2"/>
+    </canvas>
+    <canvas name="3" width="155" height="116" basedata="iVBORw0KGgoAAAANSUhEUgAAAJsAAAB0CAYAAACSc0DbAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABdSURBVHhe7cExAQAAAMKg9U9tB2+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgMcAGXMAAfHUDLoAAAAASUVORK5CYII=">
+      <vector name="origin" x="95" y="116"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="180"/>
+      <string name="source" value="Mob/8210007.img/move/3"/>
+    </canvas>
+    <canvas name="4" width="159" height="117" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ8AAAB1CAYAAABQxDMEAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABfSURBVHhe7cEBDQAAAMKg909tDwcUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAuQEjMAABp2clwQAAAABJRU5ErkJggg==">
+      <vector name="origin" x="97" y="117"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="180"/>
+      <string name="source" value="Mob/8210007.img/move/4"/>
+    </canvas>
+    <canvas name="5" width="161" height="115" basedata="iVBORw0KGgoAAAANSUhEUgAAAKEAAABzCAYAAADwp2KSAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABfSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAswEhzgABJx8izgAAAABJRU5ErkJggg==">
+      <vector name="origin" x="98" y="115"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="180"/>
+      <string name="source" value="Mob/8210007.img/move/5"/>
+    </canvas>
+    <canvas name="6" width="159" height="114" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ8AAAByCAYAAABNwQO8AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABdSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPgYG7kAAW321VoAAAAASUVORK5CYII=">
+      <vector name="origin" x="97" y="114"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="180"/>
+      <string name="source" value="Mob/8210007.img/move/6"/>
+    </canvas>
+    <canvas name="7" width="155" height="116" basedata="iVBORw0KGgoAAAANSUhEUgAAAJsAAAB0CAYAAACSc0DbAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABdSURBVHhe7cExAQAAAMKg9U9tB2+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgMcAGXMAAfHUDLoAAAAASUVORK5CYII=">
+      <vector name="origin" x="95" y="116"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="180"/>
+      <string name="source" value="Mob/8210007.img/move/7"/>
+    </canvas>
+    <canvas name="8" width="159" height="117" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ8AAAB1CAYAAABQxDMEAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABfSURBVHhe7cEBDQAAAMKg909tDwcUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAuQEjMAABp2clwQAAAABJRU5ErkJggg==">
+      <vector name="origin" x="97" y="117"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="180"/>
+      <string name="source" value="Mob/8210007.img/move/8"/>
+    </canvas>
+  </imgdir>
+  <imgdir name="attack1">
+    <imgdir name="info">
+      <imgdir name="range">
+        <int name="r" value="300"/>
+        <vector name="sp" x="-79" y="-55"/>
+      </imgdir>
+      <imgdir name="ball">
+        <canvas name="0" width="102" height="101" basedata="iVBORw0KGgoAAAANSUhEUgAAAGYAAABlCAYAAAC/S5bMAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAA/SURBVHhe7cGBAAAAAMOg+VPf4ARVAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwDoV0AAdiI2KcAAAAASUVORK5CYII=">
+          <vector name="origin" x="40" y="49"/>
+          <int name="delay" value="60"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/ball/0"/>
+        </canvas>
+        <canvas name="1" width="98" height="102" basedata="iVBORw0KGgoAAAANSUhEUgAAAGIAAABmCAYAAAAwNEQYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAA+SURBVHhe7cExAQAAAMKg9U9tCj+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACArwGclgABq8ac3gAAAABJRU5ErkJggg==">
+          <vector name="origin" x="52" y="55"/>
+          <int name="delay" value="60"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/ball/1"/>
+        </canvas>
+        <canvas name="2" width="101" height="105" basedata="iVBORw0KGgoAAAANSUhEUgAAAGUAAABpCAYAAAAjvu20AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABASURBVHhe7cEBDQAAAMKg909tDwcUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMChAaYdAAHokIP1AAAAAElFTkSuQmCC">
+          <vector name="origin" x="46" y="58"/>
+          <int name="delay" value="60"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/ball/2"/>
+        </canvas>
+        <canvas name="3" width="90" height="105" basedata="iVBORw0KGgoAAAANSUhEUgAAAFoAAABpCAYAAAC6RjQBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAA7SURBVHhe7cEBAQAAAIIg/69uSEABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAkQGUEQABv1W/sQAAAABJRU5ErkJggg==">
+          <vector name="origin" x="41" y="56"/>
+          <int name="delay" value="60"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/ball/3"/>
+        </canvas>
+        <canvas name="4" width="101" height="101" basedata="iVBORw0KGgoAAAANSUhEUgAAAGUAAABlCAYAAABUfC3PAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAA/SURBVHhe7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4MgAn8kAAVGuskoAAAAASUVORK5CYII=">
+          <vector name="origin" x="51" y="55"/>
+          <int name="delay" value="60"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/ball/4"/>
+        </canvas>
+        <canvas name="5" width="98" height="102" basedata="iVBORw0KGgoAAAANSUhEUgAAAGIAAABmCAYAAAAwNEQYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAA+SURBVHhe7cExAQAAAMKg9U9tCj+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACArwGclgABq8ac3gAAAABJRU5ErkJggg==">
+          <vector name="origin" x="50" y="55"/>
+          <int name="delay" value="60"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/ball/5"/>
+        </canvas>
+      </imgdir>
+      <imgdir name="hit">
+        <canvas name="0" width="98" height="86" basedata="iVBORw0KGgoAAAANSUhEUgAAAGIAAABWCAYAAAA0TkO1AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAA3SURBVHhe7cEBAQAAAIIg/69uSEABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMC7AYQGAAHXvSKFAAAAAElFTkSuQmCC">
+          <vector name="origin" x="47" y="45"/>
+          <int name="delay" value="120"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/hit/0"/>
+        </canvas>
+        <canvas name="1" width="140" height="122" basedata="iVBORw0KGgoAAAANSUhEUgAAAIwAAAB6CAYAAABtC7s6AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABZSURBVHhe7cExAQAAAMKg9U9tCU+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+BgLaQABIPaNBwAAAABJRU5ErkJggg==">
+          <vector name="origin" x="71" y="60"/>
+          <int name="delay" value="120"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/hit/1"/>
+        </canvas>
+        <canvas name="2" width="138" height="112" basedata="iVBORw0KGgoAAAANSUhEUgAAAIoAAABwCAYAAADBjugbAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABTSURBVHhe7cExAQAAAMKg9U/tbQegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3gDx8AABpgT3zQAAAABJRU5ErkJggg==">
+          <vector name="origin" x="68" y="55"/>
+          <int name="delay" value="120"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/hit/2"/>
+        </canvas>
+        <canvas name="3" width="153" height="124" basedata="iVBORw0KGgoAAAANSUhEUgAAAJkAAAB8CAYAAAB61RKLAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABhSURBVHhe7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAODbACj7AAE0vyeNAAAAAElFTkSuQmCC">
+          <vector name="origin" x="75" y="61"/>
+          <int name="delay" value="120"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/hit/3"/>
+        </canvas>
+        <canvas name="4" width="158" height="129" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ4AAACBCAYAAAAxBQM1AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABmSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM4GPwgAAQ5AYhwAAAAASUVORK5CYII=">
+          <vector name="origin" x="76" y="63"/>
+          <int name="delay" value="120"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/hit/4"/>
+        </canvas>
+        <canvas name="5" width="162" height="135" basedata="iVBORw0KGgoAAAANSUhEUgAAAKIAAACHCAYAAACVk4KeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABsSURBVHhe7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgFMDVk4AAbycfdkAAAAASUVORK5CYII=">
+          <vector name="origin" x="77" y="66"/>
+          <int name="delay" value="120"/>
+          <string name="source" value="Mob/8210007.img/attack1/info/hit/5"/>
+        </canvas>
+      </imgdir>
+      <int name="attach" value="1"/>
+      <int name="attackAfter" value="960"/>
+    </imgdir>
+    <canvas name="0" width="160" height="114" basedata="iVBORw0KGgoAAAANSUhEUgAAAKAAAAByCAYAAADUOdoJAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABeSURBVHhe7cExAQAAAMKg9U9tB2+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIDfAB2BAAHwWgRnAAAAAElFTkSuQmCC">
+      <vector name="origin" x="97" y="114"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/0"/>
+    </canvas>
+    <canvas name="1" width="157" height="113" basedata="iVBORw0KGgoAAAANSUhEUgAAAJ0AAABxCAYAAADPoKEvAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABcSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAqwEVtAAB+PwfJgAAAABJRU5ErkJggg==">
+      <vector name="origin" x="96" y="113"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/1"/>
+    </canvas>
+    <canvas name="2" width="155" height="112" basedata="iVBORw0KGgoAAAANSUhEUgAAAJsAAABwCAYAAAAJ4gLNAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABaSURBVHhe7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHg0D78AAXgvPOgAAAAASUVORK5CYII=">
+      <vector name="origin" x="95" y="112"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/2"/>
+    </canvas>
+    <canvas name="3" width="165" height="118" basedata="iVBORw0KGgoAAAANSUhEUgAAAKUAAAB2CAYAAACpgVNbAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABiSURBVHhe7cExAQAAAMKg9U9tCU+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4G0wvQABGFGofQAAAABJRU5ErkJggg==">
+      <vector name="origin" x="97" y="121"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/3"/>
+    </canvas>
+    <canvas name="4" width="211" height="178" basedata="iVBORw0KGgoAAAANSUhEUgAAANMAAACyCAYAAADYr/omAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACoSURBVHhe7cEBAQAAAIIg/69uSEABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwLMBS6gAAaWJyUgAAAAASUVORK5CYII=">
+      <vector name="origin" x="129" y="183"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="90"/>
+      <string name="source" value="Mob/8210007.img/attack1/4"/>
+    </canvas>
+    <canvas name="5" width="205" height="175" basedata="iVBORw0KGgoAAAANSUhEUgAAAM0AAACvCAYAAABegFo4AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACiSURBVHhe7cEBDQAAAMKg909tDwcUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwL0BMVkAAY0MNUEAAAAASUVORK5CYII=">
+      <vector name="origin" x="114" y="182"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="90"/>
+      <string name="source" value="Mob/8210007.img/attack1/5"/>
+    </canvas>
+    <canvas name="6" width="192" height="169" basedata="iVBORw0KGgoAAAANSUhEUgAAAMAAAACpCAYAAAB9JzKVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACVSURBVHhe7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAWwP7uAABEa4hRwAAAABJRU5ErkJggg==">
+      <vector name="origin" x="97" y="179"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="90"/>
+      <string name="source" value="Mob/8210007.img/attack1/6"/>
+    </canvas>
+    <canvas name="7" width="180" height="177" basedata="iVBORw0KGgoAAAANSUhEUgAAALQAAACxCAYAAABtAJeBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACTSURBVHhe7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4MAA8pAAAWyOn48AAAAASUVORK5CYII=">
+      <vector name="origin" x="82" y="189"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="90"/>
+      <string name="source" value="Mob/8210007.img/attack1/7"/>
+    </canvas>
+    <canvas name="8" width="182" height="181" basedata="iVBORw0KGgoAAAANSUhEUgAAALYAAAC1CAYAAADyZAWqAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACXSURBVHhe7cExAQAAAMKg9U9tCy+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICrAQOLAAHmKxJEAAAAAElFTkSuQmCC">
+      <vector name="origin" x="83" y="194"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="90"/>
+      <string name="source" value="Mob/8210007.img/attack1/8"/>
+    </canvas>
+    <canvas name="9" width="188" height="175" basedata="iVBORw0KGgoAAAANSUhEUgAAALwAAACvCAYAAABHC7SeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACXSURBVHhe7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAODeAALdAAHAknqBAAAAAElFTkSuQmCC">
+      <vector name="origin" x="118" y="183"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="90"/>
+      <vector name="sp" x="-79" y="-55"/>
+      <string name="source" value="Mob/8210007.img/attack1/9"/>
+    </canvas>
+    <canvas name="10" width="176" height="142" basedata="iVBORw0KGgoAAAANSUhEUgAAALAAAACOCAYAAACRx4KDAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB3SURBVHhe7cEBDQAAAMKg90/t7AEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwA2HHQABPLGQ0QAAAABJRU5ErkJggg==">
+      <vector name="origin" x="114" y="147"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="90"/>
+      <string name="source" value="Mob/8210007.img/attack1/10"/>
+    </canvas>
+    <canvas name="11" width="137" height="131" basedata="iVBORw0KGgoAAAANSUhEUgAAAIkAAACDCAYAAAC5vzivAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABdSURBVHhe7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4N4AGP4AASsWd5gAAAAASUVORK5CYII=">
+      <vector name="origin" x="78" y="123"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/11"/>
+    </canvas>
+    <canvas name="12" width="120" height="121" basedata="iVBORw0KGgoAAAANSUhEUgAAAHgAAAB5CAYAAADyOOV3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABPSURBVHhe7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4NONZAAF21xUZAAAAAElFTkSuQmCC">
+      <vector name="origin" x="64" y="115"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/12"/>
+    </canvas>
+    <canvas name="13" width="111" height="113" basedata="iVBORw0KGgoAAAANSUhEUgAAAG8AAABxCAYAAADbGf2LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABHSURBVHhe7cEBAQAAAIIg/69uSEABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAiQHEbQAB5ykI8gAAAABJRU5ErkJggg==">
+      <vector name="origin" x="58" y="113"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/13"/>
+    </canvas>
+    <canvas name="14" width="117" height="114" basedata="iVBORw0KGgoAAAANSUhEUgAAAHUAAAByCAYAAABtAZ4EAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABLSURBVHhe7cExAQAAAMKg9U9tB2+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgN8A0NoAAd612GkAAAAASUVORK5CYII=">
+      <vector name="origin" x="57" y="114"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/14"/>
+    </canvas>
+    <canvas name="15" width="117" height="115" basedata="iVBORw0KGgoAAAANSUhEUgAAAHUAAABzCAYAAACmXU2hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABLSURBVHhe7cExAQAAAMKg9U/tawigAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgD0q8AARYCgncAAAAASUVORK5CYII=">
+      <vector name="origin" x="55" y="115"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/15"/>
+    </canvas>
+    <canvas name="16" width="161" height="115" basedata="iVBORw0KGgoAAAANSUhEUgAAAKEAAABzCAYAAADwp2KSAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABfSURBVHhe7cExAQAAAMKg9U9tDB+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAswEhzgABJx8izgAAAABJRU5ErkJggg==">
+      <vector name="origin" x="98" y="115"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-57" y="-112"/>
+      <vector name="rb" x="57" y="3"/>
+      <int name="delay" value="120"/>
+      <string name="source" value="Mob/8210007.img/attack1/16"/>
+    </canvas>
+    <uol name="17" value="../stand/0"/>
+    <uol name="18" value="../stand/1"/>
+    <uol name="19" value="../stand/2"/>
+    <uol name="20" value="../stand/3"/>
+    <uol name="21" value="../stand/4"/>
+    <uol name="22" value="../stand/5"/>
+  </imgdir>
+  <imgdir name="hit1">
+    <canvas name="0" width="204" height="132" basedata="iVBORw0KGgoAAAANSUhEUgAAAMwAAACECAYAAADcKcTzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB+SURBVHhe7cEBAQAAAIIg/69uSEABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPBupVMAAR7etxoAAAAASUVORK5CYII=">
+      <vector name="origin" x="94" y="143"/>
+      <vector name="head" x="-26" y="-88"/>
+      <vector name="lt" x="-94" y="-143"/>
+      <vector name="rb" x="110" y="-11"/>
+      <int name="delay" value="600"/>
+      <string name="source" value="Mob/8210007.img/hit1/0"/>
+    </canvas>
+  </imgdir>
+  <imgdir name="die1">
+    <canvas name="0" width="204" height="132" basedata="iVBORw0KGgoAAAANSUhEUgAAAMwAAACECAYAAADcKcTzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB+SURBVHhe7cEBAQAAAIIg/69uSEABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPBupVMAAR7etxoAAAAASUVORK5CYII=">
+      <vector name="origin" x="94" y="143"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210007.img/hit1/0"/>
+    </canvas>
+    <canvas name="1" width="202" height="120" basedata="iVBORw0KGgoAAAANSUhEUgAAAMoAAAB4CAYAAACzZ23WAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB1SURBVHhe7cExAQAAAMKg9U9tCU+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4Ge0cAAZh6X3MAAAAASUVORK5CYII=">
+      <vector name="origin" x="79" y="133"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210007.img/die1/1"/>
+    </canvas>
+    <canvas name="2" width="215" height="134" basedata="iVBORw0KGgoAAAANSUhEUgAAANcAAACGCAYAAABOrx/nAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACHSURBVHhe7cExAQAAAMKg9U9tBn+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgM8Awr0AAdaANAsAAAAASUVORK5CYII=">
+      <vector name="origin" x="85" y="142"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210007.img/die1/2"/>
+    </canvas>
+    <canvas name="3" width="215" height="150" basedata="iVBORw0KGgoAAAANSUhEUgAAANcAAACWCAYAAABNeR18AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACUSURBVHhe7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeDfiNAAFMH9BNAAAAAElFTkSuQmCC">
+      <vector name="origin" x="79" y="144"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210007.img/die1/3"/>
+    </canvas>
+    <canvas name="4" width="222" height="135" basedata="iVBORw0KGgoAAAANSUhEUgAAAN4AAACHCAYAAAB55ueIAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACLSURBVHhe7cExAQAAAMKg9U9tBn+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4DNTeAAFP/7NxAAAAAElFTkSuQmCC">
+      <vector name="origin" x="78" y="128"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210007.img/die1/4"/>
+    </canvas>
+    <canvas name="5" width="222" height="117" basedata="iVBORw0KGgoAAAANSUhEUgAAAN4AAAB1CAYAAAAhvF+aAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB8SURBVHhe7cGBAAAAAMOg+VNf4QBVAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACXAZZcAAGkqKZeAAAAAElFTkSuQmCC">
+      <vector name="origin" x="73" y="112"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210007.img/die1/5"/>
+    </canvas>
+    <canvas name="6" width="218" height="109" basedata="iVBORw0KGgoAAAANSUhEUgAAANoAAABtCAYAAADH0n8WAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABzSURBVHhe7cEBDQAAAMKg909tDwcUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMChAXPEAAFDFhS3AAAAAElFTkSuQmCC">
+      <vector name="origin" x="72" y="104"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210007.img/die1/6"/>
+    </canvas>
+    <canvas name="7" width="75" height="58" basedata="iVBORw0KGgoAAAANSUhEUgAAAEsAAAA6CAYAAAD4MKSOAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAoSURBVHhe7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAAAAAAAAAIAfA0QyAAGE2W9XAAAAAElFTkSuQmCC">
+      <vector name="origin" x="83" y="55"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210006.img/die1/7"/>
+    </canvas>
+    <canvas name="8" width="67" height="59" basedata="iVBORw0KGgoAAAANSUhEUgAAAEMAAAA7CAYAAAAguzffAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAmSURBVGhD7cExAQAAAMKg9U9tDQ+gAAAAAAAAAAAAAAAAAAAAODA9/wABSbjKkAAAAABJRU5ErkJggg==">
+      <vector name="origin" x="76" y="56"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210006.img/die1/8"/>
+    </canvas>
+    <canvas name="9" width="71" height="58" basedata="iVBORw0KGgoAAAANSUhEUgAAAEcAAAA6CAYAAADiDEQAAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAnSURBVHhe7cExAQAAAMKg9U/tbwagAAAAAAAAAAAAAAAAAAAAAN4AQJIAAWR43tQAAAAASUVORK5CYII=">
+      <vector name="origin" x="76" y="56"/>
+      <vector name="head" x="-26" y="-88"/>
+      <string name="source" value="Mob/8210006.img/die1/9"/>
+    </canvas>
+  </imgdir>
+</imgdir>

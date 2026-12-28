@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9400274.img">
+  <imgdir name="info">
+    <int name="bodyAttack" value="1"/>
+    <int name="level" value="143"/>
+    <int name="maxHP" value="820000"/>
+    <int name="maxMP" value="550"/>
+    <int name="flySpeed" value="40"/>
+    <int name="PADamage" value="640"/>
+    <int name="PDDamage" value="1110"/>
+    <int name="MADamage" value="640"/>
+    <int name="MDDamage" value="850"/>
+    <int name="acc" value="270"/>
+    <int name="eva" value="43"/>
+    <int name="exp" value="8320"/>
+    <int name="undead" value="0"/>
+    <int name="pushed" value="50000"/>
+    <float name="fs" value="10.0"/>
+    <string name="elemAttr" value="S1H2"/>
+    <int name="summonType" value="0"/>
+    <imgdir name="skill">
+      <imgdir name="0">
+        <int name="skill" value="121"/>
+        <int name="action" value="1"/>
+        <int name="level" value="1"/>
+        <int name="effectAfter" value="0"/>
+      </imgdir>
+      <imgdir name="1">
+        <int name="skill" value="126"/>
+        <int name="action" value="1"/>
+        <int name="level" value="1"/>
+        <int name="effectAfter" value="0"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="fly">
+    <uol name="0" value="../../9400258/fly/0"/>
+    <uol name="1" value="../../9400258/fly/1"/>
+    <uol name="2" value="../../9400258/fly/2"/>
+    <uol name="3" value="../../9400258/fly/3"/>
+    <uol name="4" value="../../9400258/fly/4"/>
+    <uol name="5" value="../../9400258/fly/5"/>
+    <uol name="6" value="../../9400258/fly/6"/>
+    <uol name="7" value="../../9400258/fly/7"/>
+  </imgdir>
+  <imgdir name="stand">
+    <uol name="0" value="../../9400257/stand/0"/>
+    <uol name="1" value="../../9400257/stand/1"/>
+    <uol name="2" value="../../9400257/stand/2"/>
+    <uol name="3" value="../../9400257/stand/3"/>
+    <uol name="4" value="../../9400257/stand/4"/>
+    <uol name="5" value="../../9400257/stand/5"/>
+    <uol name="6" value="../../9400257/stand/6"/>
+  </imgdir>
+  <imgdir name="regen">
+    <uol name="0" value="../../9400256/regen/0"/>
+    <uol name="1" value="../../9400257/regen/1"/>
+    <uol name="2" value="../../9400257/regen/2"/>
+    <uol name="3" value="../../9400257/regen/3"/>
+    <uol name="4" value="../../9400257/regen/4"/>
+    <uol name="5" value="../../9400257/regen/5"/>
+    <uol name="6" value="../../9400257/regen/6"/>
+    <uol name="7" value="../../9400257/regen/7"/>
+    <uol name="8" value="../../9400257/regen/8"/>
+    <uol name="9" value="../../9400257/regen/9"/>
+  </imgdir>
+  <imgdir name="attack1">
+    <imgdir name="info">
+      <imgdir name="range">
+        <vector name="lt" x="-221" y="-104"/>
+        <vector name="rb" x="36" y="2"/>
+      </imgdir>
+      <imgdir name="hit">
+        <uol name="0" value="../../../../9400256/attack1/info/hit/0"/>
+        <uol name="1" value="../../../../9400256/attack1/info/hit/1"/>
+        <uol name="2" value="../../../../9400256/attack1/info/hit/2"/>
+        <uol name="3" value="../../../../9400256/attack1/info/hit/3"/>
+        <canvas name="4" width="75" height="71" basedata="iVBORw0KGgoAAAANSUhEUgAAAEsAAABHCAYAAABPjLqRAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADiSURBVHhe7dsBDoIgGAbQrtCdumSnpbnJ+sdKYcE0fG9ja0aWX4CIdbsNlFJ6lNt6GblvrkzLujotoJHAGgkMgHksZzVntgazhvVM6Z7LrMfYRQxpKcvjsg6rMihhbchhCaqBoAAAAAD+l3Vo4MzifTML9x/kQTzeCoqlrM9KqwIA3j/WMyOoFOec5XNVfnrxBKqPvbriFQkHAErWuSrFkOKlQFmPL3/TODKsU88BzxTUCF3Dz2EdPWaNfP/ugY34kLXil2XM3CGsBrELCqtSDqvcDuzSdSoJCg4zsvuN3PeWF3rmSAsmN9cSAAAAAElFTkSuQmCC">
+          <vector name="origin" x="47" y="76"/>
+          <int name="z" value="0"/>
+          <int name="delay" value="60"/>
+        </canvas>
+        <int name="attach" value="1"/>
+      </imgdir>
+      <int name="type" value="0"/>
+      <int name="attackAfter" value="800"/>
+      <int name="knockback" value="1"/>
+      <int name="PADamage" value="680"/>
+    </imgdir>
+    <uol name="0" value="../../9400257/attack1/0"/>
+    <uol name="1" value="../../9400257/attack1/1"/>
+    <uol name="2" value="../../9400257/attack1/2"/>
+    <uol name="3" value="../../9400257/attack1/3"/>
+    <uol name="4" value="../../9400257/attack1/4"/>
+    <uol name="5" value="../../9400257/attack1/5"/>
+    <uol name="6" value="../../9400257/attack1/6"/>
+    <uol name="7" value="../../9400257/attack1/7"/>
+  </imgdir>
+  <imgdir name="attack2">
+    <imgdir name="info">
+      <imgdir name="range">
+        <vector name="lt" x="-277" y="-80"/>
+        <vector name="rb" x="36" y="2"/>
+      </imgdir>
+      <imgdir name="hit">
+        <uol name="0" value="../../../../9400256/attack2/info/hit/0"/>
+        <uol name="1" value="../../../../9400256/attack2/info/hit/1"/>
+        <uol name="2" value="../../../../9400256/attack2/info/hit/2"/>
+        <uol name="3" value="../../../../9400256/attack2/info/hit/3"/>
+        <uol name="4" value="../../../../9400256/attack2/info/hit/4"/>
+        <uol name="5" value="../../../../9400256/attack2/info/hit/5"/>
+        <uol name="6" value="../../../../9400256/attack2/info/hit/0"/>
+        <uol name="7" value="../../../../9400256/attack2/info/hit/1"/>
+        <uol name="8" value="../../../../9400256/attack2/info/hit/8"/>
+        <canvas name="9" width="63" height="50" basedata="iVBORw0KGgoAAAANSUhEUgAAAD8AAAAyCAYAAADrwQMBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJYSURBVGhD7ZiLcYMwDIZZoSt0hayQFbJ1d6Jn/JJ++a2QAOa/0zUlRtYnCdtkWQ6s9W/5oYbfX1YIPlUCNth1fTGbCj5hOO6ymhb81q1bt76usP/OuPpODX/rqsJT1TTtHYDtM/1LTJ2ETyV02L+70cA+XAIezoYTgNBoOF6jzadbjLt9C3jr6IlJwPtyIpC0i1g3CVvXF/ppFfXRE+cmd7OBfMJ7tEmAT0JTAgQ4vpuTCqUM/XmVxoTv1PB/CwZKu6CYABJghC5VPpOIjM/sGDoOr1flbvTPuzVMgP2bTQAJzIKXoNH4ePm9HwPJwhiG5JzJtkf4GGSYHIJEcAkxfh/tpuBHreA8B08TYJMkAysA4HxUAo77wnmafHbLTcqrzytujD37NXCcI6UWP2joQy0SgF3hObT/TOGp+fUiBI3+S0rAq84Y3SIByOr7//m+Hw9EyoAL1e/2NaxCAuhnn4BoSnijDHx3F6kECcDjrqx6Ah59tohV/1vwRqINpVVb3lxHvyWJOT/V+jnnJCBMxFtb3mtveOfT+gK45ARsTAzonPCOIQWVnSQBHxPwxueTxLQLfBADqsAbZRNwevg4aXESFpxszz3gqzENi0K3TiISAPCtfnLCmLT+ihpxvmcCtvv3rrpWCXi/4rMkHBZAI1b9CI8nQfU6cFiR6tP93r75Ne4ipxWpvofHH0BV5/3DS1Sfg08Ez9v/LUfej8oEj9dqKiTg/FWvAYRnn+/34ZSG408hsqBV92wcVxt/eEFFzw/UIwZ/5T07JdbCs8EbsQTMBE51JfB/Ujwj3MTIg68AAAAASUVORK5CYII=">
+          <vector name="origin" x="33" y="66"/>
+          <int name="z" value="0"/>
+          <int name="delay" value="96"/>
+        </canvas>
+        <int name="attach" value="1"/>
+      </imgdir>
+      <int name="type" value="0"/>
+      <int name="attackAfter" value="640"/>
+      <int name="PADamage" value="640"/>
+    </imgdir>
+    <uol name="0" value="../../9400257/attack2/0"/>
+    <uol name="1" value="../../9400257/attack2/1"/>
+    <uol name="2" value="../../9400257/attack2/2"/>
+    <uol name="3" value="../../9400257/attack2/3"/>
+    <uol name="4" value="../../9400257/attack2/4"/>
+    <uol name="5" value="../../9400257/attack2/5"/>
+    <uol name="6" value="../../9400257/attack2/6"/>
+    <uol name="7" value="../../9400257/attack2/7"/>
+    <uol name="8" value="../../9400257/attack2/8"/>
+    <uol name="9" value="../../9400257/attack2/9"/>
+    <uol name="10" value="../../9400257/attack2/10"/>
+    <uol name="11" value="../../9400257/attack2/11"/>
+    <uol name="12" value="../../9400257/attack2/12"/>
+    <uol name="13" value="../../9400257/attack2/13"/>
+    <uol name="14" value="../../9400257/attack2/14"/>
+    <uol name="15" value="../../9400257/attack2/15"/>
+  </imgdir>
+  <imgdir name="attack3">
+    <imgdir name="info">
+      <imgdir name="range">
+        <vector name="lt" x="-631" y="-93"/>
+        <vector name="rb" x="57" y="0"/>
+      </imgdir>
+      <imgdir name="hit">
+        <uol name="0" value="../../../../9400257/attack3/info/hit/0"/>
+        <uol name="1" value="../../../../9400257/attack3/info/hit/1"/>
+        <uol name="2" value="../../../../9400257/attack3/info/hit/2"/>
+        <uol name="3" value="../../../../9400257/attack3/info/hit/3"/>
+        <uol name="4" value="../../../../9400257/attack3/info/hit/4"/>
+        <canvas name="5" width="100" height="46" basedata="iVBORw0KGgoAAAANSUhEUgAAAGQAAAAuCAYAAADeIbxeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJkSURBVHhe7ZrtlYIwFERpwRZogRZswRZsgRZowRZowRZoYWuZPZOX+BB3/UJIPMz9tSsYYS4vJJAKOO8qUQTBBTBISCEEF8BQTzeIPAQXElIOSUgz3SDyEFwAPxJSCMGFKqQcVCGFEStEQkpBQgrjcg8BGk0OM0MH8R5CIQcJyQwdRCHnBug0OcwMHdBFBfT2h8iKFUbPmXpbAz8HoFK3lQlmbw5aCgn/HIGdhGSC2ZuDik97KWQ42E1FVbI2ln+4oVsvZR+c90DfSMj6WP7Mng4uQromlYykrEfK27Kng4uQ8GEL1BKyIpY7M2f2sRhcCPuwU7AkKcvjuTNzu39ccvcNI1NiUVwIM7dCmGwMQ68WaGoJWR7LnFkzc2Z/IyR1W+fr8hEfx/Nm1pPu6nqHMNrqgJ2qZEFij8Tq6NLo6iZvlxL6tDAmvtlJzMZzZsZ37tmTHTugClXy587iLTxjZsuMH1z4qpJlebo6EqqS5Xi5OhKjL7VAfzsCEG/hQphpqI7nBk7+xS5WyV5VMhPPlFmGkdVz1ZHwBoYjMDzu68RdRnm2lumLeXoDYSb5/1hZPMSzTHM8exLycpbeUBoRvNnQhplc2PNHrt4gp/hPDNPEFZ4fs/vQI6lRo0egn2d4Q3huzOyDL/+84SPLzt9sibtYZulNLLP7kBDiUtLLFPuB6X7C8At44Zd+sQQpZa/lp/8TV5Gss3BEUu6zqowxtgRVC7XHpAXTYUloDqKUGmg3L4UZWBaZZCSAUzyQ02alFJcB0PGAOIEs44BWhOds596Vd+52cNuR8jXn+xUHOZOlzvEXYoRuvKV6THsAAAAASUVORK5CYII=">
+          <vector name="origin" x="53" y="44"/>
+          <int name="z" value="0"/>
+          <int name="delay" value="0"/>
+        </canvas>
+        <canvas name="6" width="96" height="28" basedata="iVBORw0KGgoAAAANSUhEUgAAAGAAAAAcCAYAAACeeLqCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGXSURBVGhD7ZnRlYMgEEVtIS3YAi3Ygi2khW1hW7CFtGALaSG1vD3PAVFWs6IQsnHuV6LA0TvDiFIB90ulFGFwrwEohw1ArwEoxOAe6C7AvQ5PKnmhc7of/4QNlLzMnAN9Ddw0CC+Crul8cuCbZcjMWinZoGs6XzqosyAzdLyY7EDHEw1Q6aooE3Qrjrvfie5PMkIahNSI3yH7l5NcGnAWPFr5vdBI2YXzKW7peMWtnQUtcDOrjZRoxCud0u0Tr36aPK6A0VmQAHFKl3S6obxLh75x0fqzg7KKLz10SacbXAYR01J0AFtRTHRFkY5dfEdlZJ7IdBnh0E8dLUV7WCo90f6CQeIieHJs8o6rnt3upPOVLw/tpie4MllJ0hndHXQmAw6fKTjgscFOAB2JqycvXLFIEPgJla/RbZpBPxC6EUd0lUj+FBsEAzTpB//n0Im4ybyv4oOgM8FhMz+/fIcNQg18nT4IdCAuXiTf4Tbzx43lE1Lcgd3K5Jq3zAUUhPcs9x5sLZbAXUx4/FN526R7y4tKTOp7/AEVCdA+Y/CzKwAAAABJRU5ErkJggg==">
+          <vector name="origin" x="51" y="26"/>
+          <int name="z" value="0"/>
+          <int name="delay" value="0"/>
+        </canvas>
+        <int name="attach" value="1"/>
+      </imgdir>
+      <int name="type" value="0"/>
+      <int name="conMP" value="10"/>
+      <int name="magic" value="1"/>
+      <int name="disease" value="123"/>
+      <int name="level" value="9"/>
+      <int name="attackAfter" value="700"/>
+    </imgdir>
+    <uol name="0" value="../../9400257/attack3/0"/>
+    <uol name="1" value="../../9400257/attack3/1"/>
+    <uol name="2" value="../../9400257/attack3/2"/>
+    <uol name="3" value="../../9400257/attack3/3"/>
+    <uol name="4" value="../../9400257/attack3/4"/>
+    <uol name="5" value="../../9400257/attack3/5"/>
+    <uol name="6" value="../../9400257/attack3/6"/>
+    <uol name="7" value="../../9400257/attack3/7"/>
+    <uol name="8" value="../../9400257/attack3/8"/>
+    <uol name="9" value="../../9400257/attack3/9"/>
+    <uol name="10" value="../../9400257/attack3/10"/>
+    <uol name="11" value="../../9400257/attack3/11"/>
+    <uol name="12" value="../../9400257/attack3/12"/>
+    <uol name="13" value="../../9400257/attack3/13"/>
+    <uol name="14" value="../../9400257/attack3/14"/>
+    <uol name="15" value="../../9400257/attack3/15"/>
+    <uol name="16" value="../../9400257/attack3/16"/>
+    <uol name="17" value="../../9400257/attack3/17"/>
+  </imgdir>
+  <imgdir name="attack4">
+    <imgdir name="info">
+      <imgdir name="range">
+        <vector name="lt" x="-404" y="-98"/>
+        <vector name="rb" x="57" y="0"/>
+      </imgdir>
+      <imgdir name="hit">
+        <uol name="0" value="../../../../9400257/attack4/info/hit/0"/>
+        <uol name="1" value="../../../../9400257/attack4/info/hit/1"/>
+        <uol name="2" value="../../../../9400257/attack4/info/hit/2"/>
+        <uol name="3" value="../../../../9400257/attack4/info/hit/3"/>
+        <uol name="4" value="../../../../9400257/attack4/info/hit/4"/>
+        <uol name="5" value="../../../../9400257/attack4/info/hit/5"/>
+        <int name="attach" value="1"/>
+      </imgdir>
+      <int name="type" value="0"/>
+      <int name="attackAfter" value="640"/>
+      <int name="disease" value="120"/>
+      <int name="level" value="1"/>
+      <int name="conMP" value="10"/>
+      <int name="magic" value="1"/>
+    </imgdir>
+    <uol name="0" value="../../9400257/attack4/0"/>
+    <uol name="1" value="../../9400257/attack4/1"/>
+    <uol name="2" value="../../9400257/attack4/2"/>
+    <uol name="3" value="../../9400257/attack4/3"/>
+    <uol name="4" value="../../9400257/attack4/4"/>
+    <uol name="5" value="../../9400257/attack4/5"/>
+    <uol name="6" value="../../9400257/attack4/6"/>
+    <uol name="7" value="../../9400257/attack4/7"/>
+    <uol name="8" value="../../9400257/attack4/8"/>
+    <uol name="9" value="../../9400257/attack4/9"/>
+    <uol name="10" value="../../9400257/attack4/10"/>
+    <uol name="11" value="../../9400257/attack4/11"/>
+    <uol name="12" value="../../9400257/attack4/12"/>
+    <uol name="13" value="../../9400257/attack4/13"/>
+    <uol name="14" value="../../9400257/attack4/14"/>
+  </imgdir>
+  <imgdir name="skill1">
+    <uol name="0" value="../../9400258/skill1/0"/>
+    <uol name="1" value="../../9400258/skill1/1"/>
+    <uol name="2" value="../../9400258/skill1/2"/>
+    <uol name="3" value="../../9400258/skill1/3"/>
+    <uol name="4" value="../../9400258/skill1/4"/>
+    <uol name="5" value="../../9400258/skill1/5"/>
+    <uol name="6" value="../../9400258/skill1/6"/>
+    <uol name="7" value="../../9400258/skill1/7"/>
+    <uol name="8" value="../../9400258/skill1/8"/>
+    <uol name="9" value="../../9400258/skill1/9"/>
+    <uol name="10" value="../../9400258/skill1/10"/>
+    <uol name="11" value="../../9400258/skill1/11"/>
+    <uol name="12" value="../../9400258/skill1/12"/>
+    <uol name="13" value="../../9400258/skill1/13"/>
+    <uol name="14" value="../../9400258/skill1/14"/>
+  </imgdir>
+  <imgdir name="hit1">
+    <uol name="0" value="../../9400258/hit1/0"/>
+  </imgdir>
+  <imgdir name="jump">
+    <uol name="0" value="../../9400257/jump/0"/>
+  </imgdir>
+  <imgdir name="die1">
+    <uol name="0" value="../../9400257/die1/0"/>
+    <uol name="1" value="../../9400257/die1/1"/>
+    <uol name="2" value="../../9400257/die1/2"/>
+    <uol name="3" value="../../9400257/die1/3"/>
+    <uol name="4" value="../../9400257/die1/4"/>
+    <uol name="5" value="../../9400257/die1/5"/>
+    <uol name="6" value="../../9400257/die1/6"/>
+    <uol name="7" value="../../9400257/die1/7"/>
+    <canvas name="8" width="5" height="189" basedata="iVBORw0KGgoAAAANSUhEUgAAAAUAAAC9CAYAAAB79rf9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADOSURBVFhH7deBDYMgEAVQVnAFV3AF99/AFW4FmuNQOfhVEBOjuZ+QtI+W3rUpyTnnnPPeD7z48ZYWpJGXQiIaeSWwDEQ08bqOs2wsUsHRKzXKRsCyTp+jdFS0CXvvQovF8oXAv/bbUd+KEOO1hlGd24xTFfJbGfcK6jD55IDh3ATnJpSyjpCfdCA8cysp72hH2Hszwm/+7w93K64bCp5Hi8VieTDwXurAeP1WIQEkxrPxKk5nPBvikQ0OdxdQNrIhdMWiTik+7wi1KRu34Q+wEIpOvnEnvgAAAABJRU5ErkJggg==">
+      <vector name="origin" x="-19" y="169"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="180"/>
+      <vector name="head" x="15" y="-87"/>
+    </canvas>
+  </imgdir>
+</imgdir>

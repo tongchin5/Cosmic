@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="1061020.img">
+  <imgdir name="stand">
+    <canvas name="0" width="1" height="1" basedata="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAANSURBVBhXY/jPwCAIAAQSARHz4HU/AAAAAElFTkSuQmCC">
+      <vector name="origin" x="38" y="83"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="150"/>
+    </canvas>
+  </imgdir>
+  <imgdir name="info">
+    <imgdir name="script">
+      <imgdir name="0">
+        <string name="script" value="balog_perion"/>
+      </imgdir>
+    </imgdir>
+    <uol name="default" value="../../1061014/stand/0"/>
+    <int name="hideName" value="1"/>
+    <int name="talkMouseOnly" value="1"/>
+  </imgdir>
+</imgdir>
