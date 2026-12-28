@@ -17296,6 +17296,18 @@
       <string name="mapName" value="Festival Hub"/>
       <string name="streetName" value="Maple Festival"/>
     </imgdir>
+    <imgdir name="970002000">
+      <string name="mapName" value="Great Maple Tree"/>
+      <string name="streetName" value="Maple Festival"/>
+    </imgdir>
+    <imgdir name="960000070">
+      <string name="streetName" value="Maple Festival"/>
+      <string name="mapName" value="Birthday Challenge"/>
+    </imgdir>
+    <imgdir name="960000071">
+      <string name="mapName" value="Birthday Challenge"/>
+      <string name="streetName" value="Maple Festival"/>
+    </imgdir>
   </imgdir>
   <imgdir name="singapore">
     <imgdir name="540000000">
