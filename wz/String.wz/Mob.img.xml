@@ -5189,4 +5189,13 @@
   <imgdir name="9700053">
     <string name="name" value="Candle"/>
   </imgdir>
+  <imgdir name="5251001">
+    <string name="name" value="Stampeding Boar"/>
+  </imgdir>
+  <imgdir name="5251010">
+    <string name="name" value="Sprite"/>
+  </imgdir>
+  <imgdir name="5251011">
+    <string name="name" value="Sprite Item Dropper"/>
+  </imgdir>
 </imgdir>

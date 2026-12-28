@@ -17501,6 +17501,10 @@
       <string name="mapName" value="Depressing Audience Room"/>
       <string name="streetName" value="Lion King&apos;s Castle"/>
     </imgdir>
+    <imgdir name="930000501">
+      <string name="streetName" value="Forest of Poison Haze"/>
+      <string name="mapName" value="Oozing Cave"/>
+    </imgdir>
   </imgdir>
   <imgdir name="singapore">
     <imgdir name="540000000">
