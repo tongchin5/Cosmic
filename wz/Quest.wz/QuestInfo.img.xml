@@ -25197,4 +25197,50 @@ Return to Altaire Camp."/>
     <string name="1" value="Now that the injuries I sustained from the last battle has healed, I revisited #p9120025#. She slowly closed her eyes, and began telling me the aftermath of the battle."/>
     <string name="2" value="By contributing mightily to the changing of Zipangu&apos;s future as a resident of Maple World, Acacia Chronicle disintegrated and Zipangu finally rid itself of the Spell of Acacia. This also meant the end of #p9120025#&apos;s duties as the protector of Zipangu.\n#p9120046#, the world after the destruction of Zipangu, is  where Ashray is, together again at least in spirits with #o9400295#. I wonder how those two would feel now that they are back together... and what happens to the future of Zipangu? There&apos;s no way to find out, now that future has become unpredictable again, but \n#p9120025# and I will be just fine, knowing that tomorrow will be a beautiful, unpredictable day worth waiting for.\n\n#eFin...#n"/>
   </imgdir>
+  <imgdir name="50004">
+    <string name="name" value="A Rush of Core Blaze"/>
+    <int name="area" value="43"/>
+    <string name="0" value="After a fierce battle, I managed to defeat #o9400295# and returned to #p9120025#."/>
+    <string name="1" value="I notified #p9120025# that I successfully defeated #o9400295# and that he also had his hands on the operational unit.  Although #p9120025# seemed pleased that I defeated #o9400295#, she wondered why he wanted his hands on those units. Meanwhile, #m802000101# goes through another round of earthquake. This time, it must be #b#o9400296##k. The binding spell of #o9400295# will have to do with just #p9120025#, as I make my way down to Shibuya of 2102."/>
+    <string name="2" value="Although #p9120025# seemed pleased that I defeated #o9400295#, she wondered why he wanted his hands on those units. Meanwhile, #m802000101# goes through another round of earthquake. This time, it must be #b#o9400296##k. The binding spell of #o9400295# will have to do with just #p9120025#, as I make my way down to Shibuya of 2102."/>
+  </imgdir>
+  <imgdir name="50005">
+    <string name="name" value="Activating Core Blaze"/>
+    <int name="area" value="43"/>
+    <string name="0" value="After a fierce battle, I managed to defeat #o9400295# and returned to #p9120025#."/>
+    <string name="1" value="I notified #p9120025# that I successfully defeated #o9400295# and that he also had his hands on the operational unit.  Although #p9120025# seemed pleased that I defeated #o9400295#, she wondered why he wanted his hands on those units. As she tried to jumpstart the binding spell, the spirit of #o9400295# escaped #m802000101# as a whole. I am guessing I was late in returning to #p9120025# after defeating #o9400295#.\n Meanwhile, #m802000101# goes through another round of earthquake. This time, it must be #b#o9400296##k. The whereabouts of #o9400295# is concerning, but I must stop #o9400296# first, or else... I better make my way down to Shibuya of 2102 right now!"/>
+    <string name="2" value="Even though #p9120025# seemed relieved that I had successfully defeated #o9400295#, she wondered why he wanted his hands on those units. As she tried to jumpstart the binding spell, the spirit of #o9400295# escaped #m802000101# as a whole. I am guessing I was late in returning to #p9120025# after defeating #o9400295#.\n Meanwhile, #m802000101# goes through another round of earthquake. This time, it must be #b#o9400296##k. The whereabouts of #o9400295# is concerning, but I must stop #o9400296# first, or else... I better make my way down to Shibuya of 2102 right now!"/>
+  </imgdir>
+  <imgdir name="50012">
+    <string name="name" value="Magic, Science, and Space"/>
+    <int name="area" value="43"/>
+    <string name="0" value="#o9400295# had in fact infiltrated the body of comatose #p9120030#, and controlled #o9400296# by pretending to be the desire of #p9120030#! I hurriedly reported this to #p9120025#!"/>
+    <string name="1" value="#o9400295# had entered the body of #p9120030# to control #o9400296# all this time. A combination of his knowledge of magic, with the robot&apos;s knowledge on technology, and Nano Plants that were collected from space caused the creation of Time Warp of their own. I suspect that the time warp was used to bring Maverick into the park back in 2085. \nThis means #o9400295# is still alive and well! I&apos;ll need to head over to Shibuya year 2102 to stop him once and for all."/>
+    <string name="2" value="#o9400295# is still alive and well! When I headed over to Shibuya year 2102 to stop him once and for all, I wound up running into #p9120033#, who was also headed towards Roppongi Mall. #p9120033# promised to follow me later."/>
+    <string name="parent" value="Robot Identity Crisis"/>
+    <int name="order" value="7"/>
+  </imgdir>
+  <imgdir name="50019">
+    <string name="name" value="World Crumbles"/>
+    <int name="area" value="43"/>
+    <string name="0" value="This… was the end! With my one last blow, #o9400289# was eliminated for good, but the merge between the 2nd dimension and Zipangu had already started! This means Zipangu will soon be destroyed, as evidenced by the Spell of Acacia!"/>
+    <string name="1" value="With my one last blow, #o9400289# was eliminated for good, but the merge between the 2nd dimension and Zipangu had already started! This means Zipangu will soon be destroyed, as evidenced by the Spell of Acacia! While this was going on, I heard #o9400295# calling for #p9120046#, but I didn&apos;t get to see it with my eyes. Where is he? Unable to find out the whereabouts of  #o9400295#, and the future of Zipangu afterwards, I had to leave the crumbling building to save my own life."/>
+    <string name="2" value="Unable to find out the whereabouts of  #o9400295#, and the future of Zipangu afterwards, I had to leave the crumbling building to save my own life."/>
+    <int name="autoStart" value="1"/>
+  </imgdir>
+  <imgdir name="50020">
+    <string name="name" value="Reunion and Rebirth"/>
+    <int name="area" value="43"/>
+    <string name="0" value="This… was the end! With my one last blow, #o9400289# was eliminated for good, but the merge between the 2nd dimension and Zipangu had already started! This means Zipangu will soon be destroyed, as evidenced by the Spell of Acacia!"/>
+    <string name="1" value="With my one last blow, #o9400289# was eliminated for good, but the merge between the 2nd dimension and Zipangu had already started! This means Zipangu will soon be destroyed, as evidenced by the Spell of Acacia! While this was going on, I heard #o9400295# calling for #p9120046#, and what I saw from the edge of 2nd dimension was..."/>
+    <string name="2" value="I heard #o9400295# call #p9120046# out, and the lady I saw at the edge of 2nd dimension was… #p9120046#."/>
+    <int name="autoStart" value="1"/>
+  </imgdir>
+  <imgdir name="50034">
+    <string name="name" value="Lullaby of Destruction"/>
+    <int name="area" value="43"/>
+    <string name="0" value="The lady I saw on the edge of 2nd dimension was #p9120046#. I had to make sure to listen and clarify the truth that she knew, along with her wishes."/>
+    <string name="1" value="The words that were coming out of #p9120046#&apos;s mouth, from spilling the truth to declaring her wishes, and that amazing power of hers. \n It was finally over. It was now time for us to return, where #p9120025# awaits."/>
+    <string name="2" value="After barely escaping the crumbling building, I managed to return to #p9120025#."/>
+  </imgdir>
 </imgdir>

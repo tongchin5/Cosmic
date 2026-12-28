@@ -58630,4 +58630,43 @@
       <int name="exp" value="15625000"/>
     </imgdir>
   </imgdir>
+  <imgdir name="50004">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="50005">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="50012">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="50019">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="175000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50020">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="175000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50034">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="175000"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

@@ -80612,4 +80612,113 @@
       <int name="npc" value="9120025"/>
     </imgdir>
   </imgdir>
+  <imgdir name="50004">
+    <imgdir name="1">
+      <int name="npc" value="9120047"/>
+      <string name="endscript" value="q50004e"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9120025"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="50003"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <int name="lvmin" value="146"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50005">
+    <imgdir name="1">
+      <int name="npc" value="9120047"/>
+      <string name="endscript" value="q50005e"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9120025"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="50003"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <int name="lvmin" value="146"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50012">
+    <imgdir name="0">
+      <int name="npc" value="9120025"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="50011"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <int name="lvmin" value="146"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9120047"/>
+      <string name="endscript" value="q50012e"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50019">
+    <imgdir name="1">
+      <int name="npc" value="9120025"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9120051"/>
+      <string name="startscript" value="q50019s"/>
+      <imgdir name="fieldEnter">
+        <int name="0" value="802000807"/>
+      </imgdir>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="50012"/>
+          <int name="state" value="0"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="50017"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <int name="lvmin" value="150"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50020">
+    <imgdir name="0">
+      <int name="npc" value="9120049"/>
+      <string name="startscript" value="q50020s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="50017"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="50012"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="fieldEnter">
+        <int name="0" value="802000809"/>
+      </imgdir>
+      <int name="lvmin" value="150"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9120046"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50034">
+    <imgdir name="0">
+      <int name="npc" value="9120046"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="50020"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <string name="startscript" value="q50034s"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9120025"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

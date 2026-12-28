@@ -68679,4 +68679,176 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
       <string name="10" value="(As she made that statement #p9120025#, flashed a smile of peace. Her eyes did not contain the sadness that always seemed to be with her. All I could see is her determination to save her friend.)"/>
     </imgdir>
   </imgdir>
+  <imgdir name="50004">
+    <imgdir name="0">
+      <string name="1" value="So how was battling against #o9400270#... ...!? \n(I reported to #p9120025# everything, from defeating #o9400270#, to #o9400270# somehow finding a way to acquire the operational unit.)"/>
+      <string name="2" value="...Is that so...? #o9400270# getting his hands on the operational unit...? But why... and how did he do that in the first place?"/>
+      <string name="3" value="(He remained silent for a bit, then shakes his head in bewilderment)...I&apos;m sorry. I really do not have any clue where this is going. \n(As soon as #p9120025# mentioned that, #m802000101# violently shook again)\nNo way...!"/>
+      <string name="4" value="(#p9120025# hurriedly brought out the copy of Acacia Chronicle, and started reading.)\n......This finally means #b#o9400296##k has begun to move."/>
+      <string name="5" value="#r#o9400296##k is a name for the #bAI#k that caused the destruction of Zipangu. It was initially built as a sign of peace for this area, but over time, these AI robots begun to recognize acknowledge their own self, and soon they revolted against people. That #o9400296# is now on the move."/>
+      <string name="6" value="The moment #o9400296# was created, it was set up at the tallest buliding of Roppongi, #bRoppongi Mall#k. That spot is currently served as home to Core Blaze, the army of robots. I think that&apos;s where #o9400296# began to lose itself. Now we really don&apos;t have much time."/>
+      <string name="7" value="In any case, for soundly defeating #o9400270#, its memories are currently on the way back to the grasp of barrier it was initially set in. The preparations for the binding spell is complete. Once the time is right, I will start the spell of re-bounding #o9400270#&apos;s spirit. In the mean time, I want you to immediately defeat #o9400296#...!"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you. In year 2102, Roppongi Mall serves as the enemy headquarters, which means we can&apos;t just go in there ourselves. I advise you to head over to that era, and enter the mall through an underground path.  \nSince the mall is the headquarters, you may encounter a number of monsters you wil have never seen. None of them should ever be underestimated. Good luck!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="As long as #o9400296# roams around, the destruction of Zipangu is inevitable!"/>
+      </imgdir>
+      <string name="0" value="I must warn you, Hero of Zipangu, that according to my best reading and understanding of the Acacia Chronicle, what you do next will have severe impacts on the course of the future. Are you certain that you wish to walk down this path? You must bring Core Blaze down immediately!
+
+[Completing this quest will seal your fate, and affect the rest of the storyline.]"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="(I re-entered Shibuya of 2102. What I see down there is... #p9120033#!) \n......You are......!"/>
+      <string name="1" value="...Ah, so you&apos;re sent here to defeat #o9400296#. Seriously, I&apos;m so sorry...\n(As he uttered those words, #p9120033# couldn&apos;t bear looking at me in the eye)"/>
+      <string name="2" value="The enemy headquarters is located at the center of Roppongi, at #bRoppongi Mall#k. Of course, you won&apos;t be able to enter the face-on. At the main lobby, an army of robots called #o9400287# stand by, serving as security. Your first task is to enter the building wile faking those robots out.\n(As he mentioned these, #p9120033# handed me a single copy of globe.)"/>
+      <string name="3" value="The truth is, there have been underground pathways that leads from Shibuya to Roppongi Mall. Using this will allow you to enter the building without being noticed by #o9400287#. This is the map that&apos;ll lead you to there. It&apos;s just a straight line, so you should have no trouble entering there, but I&apos;ll give you the map nontheless."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Please head over to Shibuya in year 2102, and use the undergroud path to enter the mall. Since the mall is the headquarters, you may encounter a number of monsters you wil have never seen. Please do not underestimate them. Good luck!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50005">
+    <imgdir name="0">
+      <string name="1" value="So how did it go? What about #o9400270#......!? \n(I wound up telling the story of  myself defeating #o9400270# and how he somehow found a way to acquire the unit.)"/>
+      <string name="2" value="...I see... #o9400270# with the operational unit... but how did he get it exactly?"/>
+      <string name="3" value="(She then bit her lips and thought for a bit, then just shook her head.)...I&apos;m sorry, but I really cannot pinpoint where it might have come from...! \n(The moment #p9120025# ended her conversation, #m802000101# shook again)\nNo way...!"/>
+      <string name="4" value="(#p9120025# hurriedly brought out the copy of Acacia Chronicle, and started reading from it.)\n......It&apos;s finally time for #b#o9400296##k to make his move."/>
+      <string name="5" value="#r#o9400296##k is a name for the #bAI#k that caused the destruction of Zipangu. It was initially built as a sign of peace for this area, but over time, these AI robots begun to recognize acknowledge their own self, and soon they revolted against people. That #o9400296# is now on the move."/>
+      <string name="6" value="The moment #o9400296# was created, it was set up at the tallest buliding of Roppongi, #bRoppongi Mall#k. That spot is currently served as home to Core Blaze, the army of robots. I think that&apos;s where #o9400296# began to lose itself. Now we really don&apos;t have much time."/>
+      <string name="7" value="In any case, for soundly defeating #o9400270#, its memories are currently on the way back to the grasp of barrier it was initially set in. The preparations for the binding spell is complete. Once the time is right, I will start the spell of re-bounding #o9400270#&apos;s spirit. In the mean time, I want you to immediately defeat #o9400296#...!"/>
+      <string name="8" value="No way! \n(#p9120025# placed her hands on the magic pentagrams, and started reciting a spell)\n......I knew it......!"/>
+      <string name="9" value="#o9400270#... #o9400270#... I think this time, instead of his memories, #rhis whole spirit managed to escape#k...!"/>
+      <string name="10" value="...I believe you may have spent too much time getting back here after defeating #o9400270#. The fatigue that should have set in was cured as well, so he wound up basically tearing apart the binding spell.\n#o9400270#...where is he...!? \n(#p9120025# gazed upon the sky)"/>
+      <string name="11" value="I am concerned about the whereabouts of #o9400270#, but with little to no clue, there&apos;s not much time we can waste right now. I will be busy chasing his spirit&apos;s whereabouts here, and you... I need you to go defeat #o9400296# immediately...!"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you. In year 2102, Roppongi Mall serves as the enemy headquarters, which means we can&apos;t just go in there ourselves. I advise you to head over to that era, and enter the mall through an underground path.  \nSince the mall is the headquarters, you may encounter a number of monsters you wil have never seen. None of them should ever be underestimated. Good luck!"/>
+        <string name="1" value="I must warn you, Hero of Zipangu, that according to my best reading and understanding of the Acacia Chronicle, what you do next will have impacts on the course of the future. Are you certain that you wish to walk down this path? You must pay visits to a handful of persons around Maple World, to find out more about Core Blaze and the Army of Blaze.
+
+[Completing this quest will seal your fate, and affect the rest of the storyline.]"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="As long as #o9400296# roams free, the destruction of Zipangu is inevitable!"/>
+      </imgdir>
+      <string name="0" value="I must warn you, Hero of Zipangu, that according to my best reading and understanding of the Acacia Chronicle, what you do next will have impacts on the course of the future. Are you certain that you wish to walk down this path? You must pay visits to a handful of persons around Maple World, to find out more about Core Blaze and the Army of Blaze.
+
+[Completing this quest will seal your fate, and affect the rest of the storyline.]"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="(I re-entered Shibuya of 2102. What I see down there is... #p9120033#!) \n......You are......!"/>
+      <string name="1" value="...Ah, so you&apos;re sent here to defeat #o9400296#. Seriously, I&apos;m so sorry...\n(As he uttered those words, #p9120033# couldn&apos;t bear looking at me in the eye)"/>
+      <string name="2" value="The enemy headquarters is located at the center of Roppongi, at #bRoppongi Mall#k. Of course, you won&apos;t be able to enter the face-on. At the main lobby, an army of robots called #o9400287# stand by, serving as security. Your first task is to enter the building wile faking those robots out.\n(As he mentioned these, #p9120033# handed me a single copy of globe.)"/>
+      <string name="3" value="The truth is, there have been underground pathways that leads from Shibuya to Roppongi Mall. Using this will allow you to enter the building without being noticed by #o9400287#. This is the map that&apos;ll lead you to there. It&apos;s just a straight line, so you should have no trouble entering there, but I&apos;ll give you the map nontheless."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Please head over to Shibuya in year 2102, and use the undergroud path to enter the mall. Since the mall is the headquarters, you may encounter a number of monsters you wil have never seen. Please do not underestimate them. Good luck!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50012">
+    <imgdir name="0">
+      <string name="0" value="I see... so it is possible... (#p9120025#&apos;s voice begins to crack, and looks down on the ground)."/>
+      <string name="1" value="Now it makes sense... \nSo you mean #r#o9400270# is currently inside #p9120030##k, pretending to be her doctor and in effect controlling #o9400296#......!"/>
+      <string name="2" value="...#p9120033#&apos;s theory that #p9120030#&apos;s sickness brought chaos to #o9400296# makes more sense now. Every piece of puzzle fits now. \n(Since the AI lost control after #p9120030# fell into a coma, it&apos;s only true that it would listen to the words of #p9120030#&apos;s doctor. I didn&apos;t know what to say, so I just waited for her to continue.)"/>
+      <string name="3" value="So... THAT&apos;s why #rMaverick appeared at the park back in 2095#k!\n(WHAT...!?)"/>
+      <string name="4" value="...The Army of Core Blaze had been gathering up #bNano Plants#k to destroy BWZ. Nano Plant is a condensed form of energy from space. Now combine that with the knowledge of magic from #o9400270#, and the vast amount of knowledge on technology saved up by #o9400296#, and it would be possible to build a time-warp device of their own."/>
+      <string name="5" value="I know this may sound preposterous, but I am pretty sure that even during the time I was at #m261000000#, the magic of time warp had been in the works. That&apos;s how I learned mine, as well. There&apos;s really nothing that&apos;s considered impossible."/>
+      <string name="6" value="But unlike the the time warp that uses the magician&apos;s own power of magic, time-warping an object devoid of magical powers like Maverick would have required massive amount of energy. Did you... notice anything strange when you were battling Maverick at a park in 2095?"/>
+      <string name="7" value="(With #p9120025#&apos;s question, I begin to jot down the memory lane and... maybe I have! Maybe that energy-transferring device I found at the park was... for that...?)"/>
+      <string name="8" value="What I think is that the after expending most of the energy in Shibuya in 2102, he recovered through #m802000101#, and moved his whole spirit back to the past before I was able to re-contain the spirit with the spell. That&apos;s how he transferred the comatose body of #p9120030#, and began directly giving out orders to the out-of-control #o9400296# as her &quot;doctor&quot;...!"/>
+      <string name="9" value="(So #o9400270# is still alive... at Roppongi...in 2102...!!! That&apos;s when I knew and breathed in a sigh of relief. It is now time to end it all with one last battle!)"/>
+      <imgdir name="yes">
+        <string name="0" value="In 2102, Roppongi Mall is the enemy headquarters, which means you can&apos;t directly enter the premise. You must first head to Shibuya of 2102 and take the underground passage that leads to the inside of Roppongi Mall. \nBeing that it&apos;s enemy headquarters, you may encounter enemies that you&apos;ll be unfamiliar with. Do not underestimate any one of them. Best of luck to you!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="As long as #o9400296# is alive and running, the destruction of Zipangu is inevitable."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="...You... you are...!"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="First head over to Shibuya of 2102 and take the underground passage that leads to the inside of Roppongi Mall. \nBeing that it&apos;s enemy headquarters, you may encounter enemies that you&apos;ll be unfamiliar with. Do not underestimate any one of them. Best of luck to you!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50019">
+    <imgdir name="0">
+      <string name="0" value="(#o9400289# is finally defeated! And from what I see down there... is that the 2nd dimension? Is that the merging of this dimension and Zipangu??)"/>
+      <string name="1" value="#bThis... this will allow me to finally meet #p9120046#. #k"/>
+      <string name="2" value="(I hear a voice from somewhere. This... this is...!! I keep looking around, wondering if anyone is going to pop out, but all I see is my comrades.)"/>
+      <string name="3" value="#bAh......#p9120046#, so she&apos;s... there. #k"/>
+      <string name="4" value="(Wait a minute, this voice of sadness...is this really... #o9400270#!? But where??)"/>
+      <string name="5" value="(If #o9400270# was involved in this, then the one that helped summon #o9400289# may have been #o9400270# as well. Regardless, there&apos;s no way to spot #o9400270#)"/>
+      <string name="6" value="(The view of the 2nd dimension begins to fade away. The merging of Zipangu and the dimension probably stopped the moment I defeated #o9400289#)"/>
+      <string name="7" value="(The building started to shake violently. This building may not last much longer. I told my comrades to escape immediately. If I emerge from that exit, then we&apos;ll be able to exit and return to #m802000101#)"/>
+      <string name="8" value="#p9120030#! #p9120030#! Where are you? Where are you???"/>
+      <string name="9" value="(Wait... so that&apos;s #p9120033#&apos;s voice!? So he had been in search of #p9120030#!? If so, then why is he looking for #p9120030# here right now? Anyway, not only that, but the building is already on the verge of collapse. Staying here may cause much more problems than leaving. Do I have to return to #p9120025#...?)"/>
+      <imgdir name="yes">
+        <string name="0" value="(The floor under my feet collapsed. I can&apos;t stand waiting here anymore. If I don&apos;t return to #p9120025# right now, then...!)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="(For a moment, I imagine staying put in this building. Then I begin to wonder if that&apos;s really a good thing. While this was going on in my head, the building is collapsing at a faster rate.)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="......! Hello! Are you okay? I can&apos;t believe you&apos;re really alive after this!\n(When I woke up, #p9120025# was next to me with a look of concern. Was I knocked out all this time...?)"/>
+      <string name="1" value="Thank goodness you collapsed AFTER reaching here. I see that with the rough shape you&apos;re in, I figured you finally defeated #o9400289#. \n(I told #p9120025# everything I knew)"/>
+      <string name="2" value="...I suppose that summoning #o9400289# probably did require a help from #o9400270#. If you think of it that way, that solves a piece of puzzle.\nBut why was #p9120033# looking for #p9120030#? I&apos;ll have to read into Arcasia Chronic for more information.\nIn the mean time, you should really tend to your injuries for today. Thank you, thank you, and thank you."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50020">
+    <imgdir name="0">
+      <string name="0" value="(#o9400289# is finally defeated! And from what I see down there... is that the 2nd dimension? Is that the merging of this dimension and Zipangu??)"/>
+      <string name="1" value="#p9120030#! \n(A familiar voice greets my ears. That&apos;s... #p9120033#! What&apos;s he doing here......!? \n Heading towards the direction #p9120033# is running to, a girl that I just saw is lying down on the ground. Maybe she is...)"/>
+      <string name="2" value="#p9120030#...are you alright? \n(#p9120033# picked up the girl that was horizontally spread out. The face... her old face was definitely there, but she looks like life has been sucked out of her. Did she...? Panicking, I ran to #p9120033#&apos;s side)"/>
+      <string name="3" value="It&apos;s you...! Thank you for finally defeating it. \n(#p9120033# held #p9120030# in his arms, and started murmuring something.)"/>
+      <string name="4" value="Ah... what I was looking for was... #p9120030#. In order for me to free #p9120030# from #o9400296#&apos;s grasp, I figured the only time I could do it is to remove her during your battle. I feel like I used you for this. I&apos;m so sorry..."/>
+      <string name="5" value="......! I don&apos;t think we have enough time for chit chat.  \n(#p9120033# takes one look at #p9120030#. Because her life support, #o9400296#, is destroyed, it may have also affected #p9120030# as well. Her breathing began to get heavy. We can&apos;t leave her like this! We must leave this place immediately, or else...)"/>
+      <string name="6" value="#bThis... this... this will finally let me meet #p9120046#. #k"/>
+      <string name="7" value="(All of a sudden, I hear a voice. This is... no way... is this #o9400270#!? \n #o9400270#&apos;s voice is indeed being called out from inside #p9120030#...!!)"/>
+      <string name="8" value="#bAh......#p9120046#, so she was there... all this time. #k"/>
+      <imgdir name="yes">
+        <string name="0" value="(A heartbreaking voice. As I look around, right on the boundaries of 2nd dimension and Zipangu, I see a shadow that resembles that of a person. Who is that...!?)"/>
+        <string name="1" value="...It was #o9400270#. I actually wanted to meet him.... \n(#p9120030#&apos;s body began to faintly glow, with a ball of crystal floating one by one. It began to dance towards the shadowy figure, as if pulled by it, and lit up the shadow of that being. \n Wait... #bthat lady is#k...!)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="(All of a sudden, I hear a voice. This is... no way... is this #o9400270#!? #o9400270#&apos;s voice is indeed being called out from inside #p9120030#...!!)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="My name is #p9120046#....... \nOne of the holy trinity of protectors of Zipangu, the others being #p9120025# and #o9400270#."/>
+      <string name="1" value="...The residents of Zipangu... and the residents in the world of Maple. Even if this was listed in Acacia Chronicle, our very existence was probably the reason for the destruction of Zipangu to speed up. \nWe are supposed to protect Zipangu at all cost, and yet we were the very reason that led to the destruction of Zipangu. We can&apos;t do any worse than this. (#p9120046#&apos;s face turns sour at the thought of that)."/>
+      <string name="2" value="I do not believe a simple apology is enough for all this. That&apos;s why I&apos;m taking #bhis spirit#k with me. The world I am in, the #bworld of nothing#k is a place where nothing can directly affect Zipangu.\n(When someone taps the faint beam of light that dances next to #p9120046#, it turns into a solid beam of light that can be contained in one hand. Is that... #o9400270#&apos;s spirit by chance!?)"/>
+      <string name="3" value="And... as for her, here&apos;s my power to her. \n(#p9120046# took a look at #p9120030#, who was barely hanging on in #p9120033#&apos;s arms. Her eyes then filled with sadness for a bit, followed by a peaceful look.)"/>
+      <string name="4" value="Your life shouldn&apos;t end this early....... \n(#p9120046#&apos;s fingertips glowed like nothing else. That glow of light got absorbed right into the heart of #p9120030#)"/>
+      <string name="5" value="...#p9120030#? #p9120030#! \n(#p9120030#&apos;s cheeks slowly turned rosy red. #p9120033# let out a scream of joy)"/>
+      <string name="6" value="(So that&apos;s what it was?...#p9120046#&apos;s #bmagic of immortality#k is basically a power that controls the body. Did she just share that with #p9120030#?!)"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50034">
+    <imgdir name="0">
+      <string name="0" value="(The building starts to rumble even louder. The whole place is shaking very violently.)"/>
+      <string name="1" value="(The view of the 2nd dimension begins to fade away. The merging of Zipangu and the dimension probably stopped the moment I defeated #o9400289#)"/>
+      <string name="2" value="... I really don&apos;t think there&apos;s much time left. \n(#p9120046# begins to fade away, with her hands firmly grasping onto the spirit of #o9400270#)\n#p9120025#... please stay healthy. And... thank you all."/>
+      <string name="3" value="(#p9120046# and the spirit of #o9400270# seemed to have been sucked back into the dimension. I was then snapped out of that view by #p9120033#&apos;s screams)\nThis place looks like it&apos;ll collapse any minute now. You need to escape immediately!"/>
+      <string name="4" value="(Holding #p9120030# onto his arms, #p9120033# begins to run. The building is beginning to fall apart. Staying in this premise any longer will prove to be dangerous. Do I have to return to #p9120025#?)"/>
+      <imgdir name="yes">
+        <string name="0" value="(The floor under my feet collapsed. I can&apos;t stand waiting here anymore. If I don&apos;t return to #p9120025#...! I told my comrades to escape immediately. If I emerge from that exit, then we&apos;ll be able to exit and return to #m802000101#)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="(For a moment, I imagine staying put in this building. Then I begin to wonder if that&apos;s really a good thing. While this was going on in my head, the building is collapsing at a faster rate.)"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="......! Hello! Are you okay? I can&apos;t believe you made it!\n(When I woke up, #p9120025# was next to me with a look of concern. Was I knocked out all this time...?)"/>
+      <string name="1" value="Thank goodness you collapsed AFTER reaching here. I see that with the rough shape you&apos;re in, I figured you finally defeated #o9400289#. \n(I told #p9120025# everything I knew)"/>
+      <string name="2" value="......! #p9120046#......#p9120046#!? Is that true!? (#p9120025# came up to me with a serious look, but he must have then noticed something, because he started looking down a bit.)"/>
+      <string name="3" value="I&apos;ll... read into it through Acacia Chronicle. \n For now, you should just tend to your wounds. Again... thank you."/>
+    </imgdir>
+  </imgdir>
 </imgdir>
