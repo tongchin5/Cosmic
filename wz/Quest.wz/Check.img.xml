@@ -84684,7 +84684,7 @@
     </imgdir>
     <imgdir name="1">
       <string name="endscript" value="q1130e"/>
-      <string name="npc" value="2050013"/>
+      <int name="npc" value="2050013"/>
       <imgdir name="item">
         <imgdir name="0">
           <int name="count" value="1"/>
@@ -84868,7 +84868,7 @@
     </imgdir>
     <imgdir name="1">
       <string name="endscript" value="q1135e"/>
-      <string name="npc" value="2050013"/>
+      <int name="npc" value="2050013"/>
       <imgdir name="item">
         <imgdir name="0">
           <int name="count" value="1"/>
