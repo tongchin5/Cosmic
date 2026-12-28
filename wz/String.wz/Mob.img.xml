@@ -5252,4 +5252,22 @@
   <imgdir name="9700043">
     <string name="name" value="Red Eggy Pop"/>
   </imgdir>
+  <imgdir name="9700054">
+    <string name="name" value="GM Event Mask Fish"/>
+  </imgdir>
+  <imgdir name="9700055">
+    <string name="name" value="GM Event Krappy"/>
+  </imgdir>
+  <imgdir name="9700056">
+    <string name="name" value="GM Event Flower Fish"/>
+  </imgdir>
+  <imgdir name="9700057">
+    <string name="name" value="GM Event Krip"/>
+  </imgdir>
+  <imgdir name="9700058">
+    <string name="name" value="GM Event Bubble Fish"/>
+  </imgdir>
+  <imgdir name="9700066">
+    <string name="name" value="Invisible Item Dropper"/>
+  </imgdir>
 </imgdir>

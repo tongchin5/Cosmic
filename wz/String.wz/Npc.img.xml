@@ -37167,4 +37167,34 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="n1" value="Heh... are you sure you want to give this a try?"/>
     <string name="func" value="Beauty Assistant"/>
   </imgdir>
+  <imgdir name="9000071">
+    <string name="name" value="Jean"/>
+    <string name="n1" value="Do you want to leave the event..?"/>
+    <string name="n0" value="Where&apos;s my lil bro...?"/>
+    <string name="func" value="Event Assistant"/>
+  </imgdir>
+  <imgdir name="9999803">
+    <string name="name" value="Witch Kitty"/>
+    <string name="func" value="Halloween Gauntlet Coordinator"/>
+    <string name="n2" value="Happy Halloween!"/>
+    <string name="n0" value="Trick or treat?"/>
+    <string name="n1" value="Have you heard about the Halloween Gauntlet?"/>
+  </imgdir>
+  <imgdir name="9999804">
+    <string name="func" value="Halloween Gauntlet Coordinator"/>
+    <string name="n0" value="Trick or treat?"/>
+    <string name="n1" value="Have you heard about the Halloween Gauntlet?"/>
+    <string name="n2" value="Happy Halloween!"/>
+    <string name="name" value="Witch Kitty"/>
+  </imgdir>
+  <imgdir name="9999809">
+    <string name="name" value="Waddles"/>
+    <string name="n0" value="If you want to give up, talk to me and I&apos;ll swim you out of here."/>
+    <string name="n1" value="You&apos;ll need to be patient and time your jumps carefully if you want to make it to the end."/>
+  </imgdir>
+  <imgdir name="9999810">
+    <string name="n0" value="Great work making it all the way out here."/>
+    <string name="n1" value="Not many people pass through this way, so it can get lonely sometimes."/>
+    <string name="name" value="Wobbles"/>
+  </imgdir>
 </imgdir>
