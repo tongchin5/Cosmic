@@ -5240,4 +5240,7 @@
   <imgdir name="9400738">
     <string name="name" value="Drunken Lupin"/>
   </imgdir>
+  <imgdir name="8900000">
+    <string name="name" value="Pierre"/>
+  </imgdir>
 </imgdir>

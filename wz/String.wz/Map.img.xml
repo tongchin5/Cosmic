@@ -6936,6 +6936,18 @@
     <imgdir name="682000000">
       <string name="streetName" value="Phantom Forest"/>
       <string name="mapName" value="Haunted House"/>
+    <imgdir name="682000720">
+      <string name="mapName" value="Pierre&apos;s Tea Party"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
+    <imgdir name="682000721">
+      <string name="mapName" value="Pierre&apos;s Tea Party Exit"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
+    <imgdir name="682000722">
+      <string name="mapName" value="Pierre&apos;s Tea Party Entrance"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
     </imgdir>
     <imgdir name="682000001">
       <string name="streetName" value="Phantom Forest"/>
