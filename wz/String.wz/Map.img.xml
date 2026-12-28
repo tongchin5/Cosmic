@@ -2887,6 +2887,99 @@
       <string name="streetName" value="Snow Island"/>
       <string name="mapName" value="Palace of the Master"/>
     </imgdir>
+    <imgdir name="109030501">
+      <string name="streetName" value="GM Event"/>
+      <string name="help0" value="#e[Ola Ola]#n\n\nHi there, thank you for participating in our event game. Here&apos;s a little introduction about the game.\n\n[Ola Ola] is a game where participants climb ladders to reach the top. Climb your way up and move to the next level by choosing the correct portal out of the numerous portals available.\nThe game consists of three levels, and the time limit is #b6 MINUTES#k. During [Ola Ola], you #bwon&apos;t be able to jump, teleport, haste, or boost your speed using potions or items#k.\nThere are also trick portals that&apos;ll lead you to a strange place, so please be aware of those.\n\nIf you have any other question regarding this event, feel free to ask during the game.\n"/>
+      <string name="mapName" value="Spooky Ola Ola &lt;Level 1&gt;"/>
+    </imgdir>
+    <imgdir name="109030502">
+      <string name="mapName" value="Spooky Ola Ola &lt;Level 2&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109030503">
+      <string name="mapName" value="Spooky Ola Ola &lt;Level 3&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109040010">
+      <string name="help0" value="#e[MapleStory Physical Fitness Test]#n\r\n\Hi there, thank you for participating in our event game. Here&apos;s a little introduction about the game.\r\n[Spooky Physical Fitness Test] is a race through an obstacle course#k much like the Forest of Patience. You can win by overcoming various obstacles and reaching the final destination within the time limit.\r\nThe game consists of #rfour levels#k, and the time limit is #b15 MINUTES#k. During the [Spooky Physical Fitness Test], you will not be able to use #bteleport or haste#k.\r\nIf you have any other questions regarding the game, feel free to ask during the game."/>
+      <string name="mapName" value="Spooky Physical Fitness Test &lt;Waiting Room&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109040011">
+      <string name="mapName" value="Spooky Physical Fitness Challenge &lt;Level 1&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109040012">
+      <string name="mapName" value="Spooky Physical Fitness Challenge &lt;Level 2&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109040013">
+      <string name="mapName" value="Spooky Physical Fitness Challenge &lt;Level 3&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109040014">
+      <string name="mapName" value="Spooky Physical Fitness Challenge &lt;Level 4&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109030601">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Winter Ola Ola &lt;Level 1&gt;"/>
+    </imgdir>
+    <imgdir name="109030602">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Winter Ola Ola &lt;Level 2&gt;"/>
+    </imgdir>
+    <imgdir name="109030603">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Winter Ola Ola &lt;Level 3&gt;"/>
+    </imgdir>
+    <imgdir name="109030701">
+      <string name="help0" value="#e[Ola Ola]#n\n\nHi there, thank you for participating in our event game. Here&apos;s a little introduction about the game.\n\n[Ola Ola] is a game where participants climb ladders to reach the top. Climb your way up and move to the next level by choosing the correct portal out of the numerous portals available.\nThe game consists of three levels, and the time limit is #b6 MINUTES#k. During [Ola Ola], you #bwon&apos;t be able to jump, teleport, haste, or boost your speed using potions or items#k.\nThere are also trick portals that&apos;ll lead you to a strange place, so please be aware of those.\n\nIf you have any other question regarding this event, feel free to ask during the game.\n"/>
+      <string name="mapName" value="Easter Ola Ola &lt;Level 1&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109030702">
+      <string name="mapName" value="Easter Ola Ola &lt;Level 2&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109030703">
+      <string name="mapName" value="Easter Ola Ola &lt;Level 3&gt;"/>
+      <string name="streetName" value="GM Event"/>
+    </imgdir>
+    <imgdir name="109030801">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Anniversary Ola Ola &lt;Level 1&gt;"/>
+      <string name="help0" value="#e[Ola Ola]#n\n\nHi there, thank you for participating in our event game. Here&apos;s a little introduction about the game.\n\n[Ola Ola] is a game where participants climb ladders to reach the top. Climb your way up and move to the next level by choosing the correct portal out of the numerous portals available.\nThe game consists of three levels, and the time limit is #b6 MINUTES#k. During [Ola Ola], you #bwon&apos;t be able to jump, teleport, haste, or boost your speed using potions or items#k.\nThere are also trick portals that&apos;ll lead you to a strange place, so please be aware of those.\n\nIf you have any other question regarding this event, feel free to ask during the game.\n"/>
+    </imgdir>
+    <imgdir name="109030802">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Anniversary Ola Ola &lt;Level 2&gt;"/>
+    </imgdir>
+    <imgdir name="109030803">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Anniversary Ola Ola &lt;Level 3&gt;"/>
+    </imgdir>
+    <imgdir name="109040020">
+      <string name="streetName" value="GM Event"/>
+      <string name="help0" value="#e[MapleStory Physical Fitness Test]#n\r\n\Hi there, thank you for participating in our event game. Here&apos;s a little introduction about the game.\r\n[Spooky Physical Fitness Test] is a race through an obstacle course#k much like the Forest of Patience. You can win by overcoming various obstacles and reaching the final destination within the time limit.\r\nThe game consists of #rfour levels#k, and the time limit is #b15 MINUTES#k. During the [Spooky Physical Fitness Test], you will not be able to use #bteleport or haste#k.\r\nIf you have any other questions regarding the game, feel free to ask during the game."/>
+      <string name="mapName" value="Anniversary Physical Fitness Test &lt;Waiting Room&gt;"/>
+    </imgdir>
+    <imgdir name="109040021">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Anniversary Physical Fitness Test &lt;Level 1&gt;"/>
+    </imgdir>
+    <imgdir name="109040022">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Anniversary Physical Fitness Test &lt;Level 2&gt;"/>
+    </imgdir>
+    <imgdir name="109040023">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Anniversary Physical Fitness Test &lt;Level 3&gt;"/>
+    </imgdir>
+    <imgdir name="109040024">
+      <string name="streetName" value="GM Event"/>
+      <string name="mapName" value="Anniversary Physical Fitness Test &lt;Level 4&gt;"/>
+    </imgdir>
   </imgdir>
   <imgdir name="ossyria">
     <imgdir name="200000000">

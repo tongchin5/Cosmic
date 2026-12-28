@@ -37093,4 +37093,10 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="d0" value="Happy 13th Anniversary!!"/>
     <string name="d1" value="Found any Anniversary Coins on your travels?"/>
   </imgdir>
+  <imgdir name="9000072">
+    <string name="func" value="Event Assistant"/>
+    <string name="n0" value="Where&apos;s my brother...?"/>
+    <string name="n1" value="Do you have to leave the event...?"/>
+    <string name="name" value="Paul"/>
+  </imgdir>
 </imgdir>
