@@ -72442,4 +72442,87 @@ Herb Garden"/>
       <string name="1" value="Look for ones around your level, or level 90 and above. Pink Bean Santa will have more meat for you to cook every day of the event. If you miss a day, don&apos;t worry! Pink Bean Santa will save that meat for you!"/>
     </imgdir>
   </imgdir>
+  <imgdir name="5000">
+    <imgdir name="0">
+      <string name="0" value="Hello Maplers!  Most of you may have already recognized me, but, anyway, this is Charles. Another fun event I&apos;ve prepared today is our German Festival. But before you start, as a test to prove how capable you are, you will need to go fight monsters and get 50 malts they drop. Then I will give you the opportunity to participate in the event. Do you want to brave it out?"/>
+      <imgdir name="yes">
+        <string name="0" value="How courageous of you! Kill the monsters and secure 50 malts right now! Make sure you need to show them to me afterwards."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Yeah, don&apos;t risk your life here. It might not be worth it for you. Go train harder to become a brave Mapler. If you feel like coming back for tryout later, come talk to me soon because this opportunity will be gone soon. "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congrats! I knew you wouldn&apos;t let me down. I will give you a reward."/>
+      <imgdir name="yes">
+        <string name="0" value="Here&apos;s your reward. Come visit me anytime if you want to move on to the next quest. Happy Mapling!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Don&apos;t fear monsters! Go out there and fight until you secure 50 malts in your hands."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5002">
+    <imgdir name="0">
+      <string name="0" value="It seems like you have passed the test.  Not too tough, huh? Anyway, We&apos;re here to celebrate the German Festival but all these drunken monsters are ruining the beer tent. Can you help me to get rid of them to protect the beer tent? I&apos;m not sure it will motivate you enough but, as always, there will be rewards after this event. So keep it up and let me know if you want to give it a try."/>
+      <imgdir name="yes">
+        <string name="0" value="Alright! Then, you have to kill 50 drunken ribbon pigs, 50 drunken blue mushrooms, 50 drunken evil eyes, 50 drunken slimes, and 50 drunken lupins. As I said, anything can happen inside of the beer tent, so get ready and good luck!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Yeah, don&apos;t risk your life here. It might not be worth it for you. Go train harder to become a brave Mapler.  If you feel like coming back for tryout later, come talk to me soon because this opportunity will be gone soon."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congrats! I knew you wouldn&apos;t let me down. I will give you a reward."/>
+      <imgdir name="yes">
+        <string name="0" value="Now you must be curious about the rewards. Here it is. The German sausage hat. This gear will be a great help for you. If you are planning to participate in this event again next time, you won&apos;t get this item but EXP, mesos, and a number of mugs of non-alcohol beer. I will look forward to meeting you again. Happy Mapling!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="You haven&apos;t defeated euongh number of monsters that I asked of you.  You have to kill 50 drunken ribbon pigs, 50 drunken blue mushrooms, 50 drunken evil eyes, 50 drunken slimes, 50 drunken lupins and come back to me."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5003">
+    <imgdir name="0">
+      <string name="0" value="Welcome back! I really appreciate what you did last time, but there&apos;re still so many drunken monsters ruining this beer tent. So.. could you please do that again for me? I&apos;m sure you&apos;ll be rewarded after this event."/>
+      <imgdir name="yes">
+        <string name="0" value="Alright! Then, you have to kill 50 drunken ribbon pigs, 50 drunken blue mushrooms, 50 drunken evil eyes, 50 drunken slimes, and 50 drunken lupins. Bring me 50 Empty Beer Mugs too! As I said, anything can happen inside of the beer tent, so get ready and good luck!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Yeah, don&apos;t risk your life here. It might not be worth it for you. I understand.. If you feel like coming back for tryout later, come talk to me soon because this opportunity will be gone soon."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congrats! I knew you wouldn&apos;t let me down. I will give you a reward."/>
+      <imgdir name="yes">
+        <string name="0" value="Here&apos;s your reward, some EXP, mesos, and 50 mugs of non-alcohol beer. I will look forward to meeting you again. Happy Mapling!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="You haven&apos;t completed everything I asked of you. You have to kill 50 drunken ribbon pigs, 50 drunken blue mushrooms, 50 drunken evil eyes, 50 drunken slimes, 50 drunken lupins. And bring me 50 Empty Beer Mugs too, then come back to me."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="You haven&apos;t completed everything I asked of you. You have to kill 50 drunken ribbon pigs, 50 drunken blue mushrooms, 50 drunken evil eyes, 50 drunken slimes, 50 drunken lupins. And bring me 50 Empty Beer Mugs too, then come back to me."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5004">
+    <imgdir name="0">
+      <string name="0" value="What&apos;s going on? What? You lost the ticket to the beer tent?? How can you lose it? Okay, I&apos;ll give you another one right now. "/>
+      <imgdir name="yes">
+        <string name="0" value=" I need to look for it, so please talk to me in a little bit."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value=" Well, then you won&apos;t need the ticket. Good bye."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Here it is. Please make sure not to lose it again."/>
+    </imgdir>
+  </imgdir>
 </imgdir>
