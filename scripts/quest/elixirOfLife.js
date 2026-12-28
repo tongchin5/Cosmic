@@ -8,6 +8,12 @@ function start(mode, type, selection) {
         qm.dispose();
         return;
     }
+    var Elixir = Java.type('server.quest.ElixirOfLife');
+    if (!Elixir.isEligible(qm.getPlayer())) {
+        qm.sendOk("I only employ strong adventurers who have reached level 120 and completed their 4th job advancement. Magicians need not apply.");
+        qm.dispose();
+        return;
+    }
     qm.forceStartQuest();
     qm.dispose();
 }
@@ -19,6 +25,11 @@ function end(mode, type, selection) {
     }
 
     var Elixir = Java.type('server.quest.ElixirOfLife');
+    if (!Elixir.isEligible(qm.getPlayer())) {
+        qm.sendOk("I only employ strong adventurers who have reached level 120 and completed their 4th job advancement. Magicians need not apply.");
+        qm.dispose();
+        return;
+    }
     var reqs = Elixir.getRequirements(qm.getQuest());
     if (reqs == null) {
         qm.dispose();
@@ -33,11 +44,17 @@ function end(mode, type, selection) {
         }
     }
 
+    var reward = Elixir.rollReward();
+    if (!qm.canHold(reward[0], reward[1])) {
+        qm.sendOk("Make sure you have a free spot in your inventory before I brew this.");
+        qm.dispose();
+        return;
+    }
+
     for (var i = 0; i < reqs.length; i++) {
         qm.gainItem(reqs[i][0], -reqs[i][1]);
     }
 
-    var reward = Elixir.rollReward();
     qm.gainItem(reward[0], reward[1]);
     qm.forceCompleteQuest();
     qm.sendOk("Excellent work! I brewed this from your ingredients. #v" + reward[0] + "# #t" + reward[0] + "# x" + reward[1]);

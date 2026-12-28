@@ -40,6 +40,9 @@ function action(mode, type, selection) {
         }
 
         if (status == 0) {
+            if (!cm.isQuestCompleted(1125)) {
+                cm.setQuestProgress(1150, "start");
+            }
             cm.sendOk("I came from far-away places looking for people powerful enough to join my expedition against the evil that lays waste on this land. Are you, by any chance, one of those people?");
             cm.dispose();
         }

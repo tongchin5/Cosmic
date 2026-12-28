@@ -86032,12 +86032,6 @@
       <int name="lvmin" value="33"/>
       <string name="startscript" value="q15286s"/>
       <int name="interval" value="0"/>
-      <int name="infoNumber" value="15310"/>
-      <imgdir name="infoex">
-        <imgdir name="0">
-          <string name="value" value="1"/>
-        </imgdir>
-      </imgdir>
       <imgdir name="quest">
         <imgdir name="0">
           <int name="id" value="15312"/>

@@ -6,14 +6,14 @@ function end(mode, type, selection) {
     if (!qm.haveItem(4000121, 500)) { qm.sendOk("You do not have all the required items."); qm.dispose(); return; }
     if (!qm.haveItem(4039008, 200)) { qm.sendOk("You do not have all the required items."); qm.dispose(); return; }
     if (!qm.haveItem(4000039, 600)) { qm.sendOk("You do not have all the required items."); qm.dispose(); return; }
+    if (!qm.canHold(4039009, 1)) { qm.sendOk("Make sure you have a free spot in your inventory."); qm.dispose(); return; }
     qm.gainItem(4011007, -1);
     qm.gainItem(4021009, -1);
     qm.gainItem(4000121, -500);
     qm.gainItem(4039008, -200);
     qm.gainItem(4000039, -600);
     qm.gainItem(4039009, 1);
-    var Quest = Java.type("server.quest.Quest");
-    Quest.getInstance(1130).complete(qm.getPlayer(), qm.getNpc());
+    qm.forceCompleteQuest();
     qm.dispose();
 }
 function start(mode, type, selection) {

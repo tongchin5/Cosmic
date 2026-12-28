@@ -12019,6 +12019,7 @@
   </imgdir>
   <imgdir name="04000429">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="27" height="29">
         <vector name="origin" x="-2" y="30"/>
       </canvas>
@@ -12031,6 +12032,7 @@
   </imgdir>
   <imgdir name="04000430">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="32" height="29">
         <vector name="origin" x="0" y="29"/>
       </canvas>
@@ -12043,6 +12045,7 @@
   </imgdir>
   <imgdir name="04000431">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="27" height="31">
         <vector name="origin" x="-3" y="31"/>
       </canvas>
@@ -12055,6 +12058,7 @@
   </imgdir>
   <imgdir name="04000432">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="29" height="31">
         <vector name="origin" x="-1" y="31"/>
       </canvas>
@@ -12067,6 +12071,7 @@
   </imgdir>
   <imgdir name="04000433">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="27" height="27">
         <vector name="origin" x="-3" y="28"/>
       </canvas>
@@ -12079,6 +12084,7 @@
   </imgdir>
   <imgdir name="04000434">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="34" height="29">
         <vector name="origin" x="1" y="30"/>
       </canvas>
@@ -12091,6 +12097,7 @@
   </imgdir>
   <imgdir name="04000674">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="31" height="31">
         <vector name="origin" x="-1" y="31"/>
       </canvas>
@@ -12104,6 +12111,7 @@
   </imgdir>
   <imgdir name="04000340">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="29" height="31">
         <vector name="origin" x="-1" y="31"/>
       </canvas>
@@ -12115,6 +12123,7 @@
   </imgdir>
   <imgdir name="04000342">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="27" height="31">
         <vector name="origin" x="-2" y="31"/>
       </canvas>
@@ -12137,6 +12146,7 @@
   </imgdir>
   <imgdir name="04000393">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="28" height="29">
         <vector name="origin" x="-1" y="29"/>
       </canvas>
@@ -12149,6 +12159,7 @@
   </imgdir>
   <imgdir name="04000394">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="30" height="29">
         <vector name="origin" x="0" y="29"/>
       </canvas>
@@ -12161,6 +12172,7 @@
   </imgdir>
   <imgdir name="04000395">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="32" height="31">
         <vector name="origin" x="0" y="31"/>
       </canvas>
@@ -12173,6 +12185,7 @@
   </imgdir>
   <imgdir name="04000396">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="26" height="29">
         <vector name="origin" x="-1" y="29"/>
       </canvas>
@@ -12185,6 +12198,7 @@
   </imgdir>
   <imgdir name="04000397">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="28" height="28">
         <vector name="origin" x="-1" y="28"/>
       </canvas>
@@ -12197,6 +12211,7 @@
   </imgdir>
   <imgdir name="04000402">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="30" height="31">
         <vector name="origin" x="-1" y="31"/>
       </canvas>
@@ -12209,6 +12224,7 @@
   </imgdir>
   <imgdir name="04000403">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="30" height="31">
         <vector name="origin" x="0" y="31"/>
       </canvas>
@@ -12221,6 +12237,7 @@
   </imgdir>
   <imgdir name="04000406">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="27" height="29">
         <vector name="origin" x="-1" y="29"/>
       </canvas>
@@ -12233,6 +12250,7 @@
   </imgdir>
   <imgdir name="04000407">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="27" height="29">
         <vector name="origin" x="-1" y="29"/>
       </canvas>
@@ -12245,6 +12263,7 @@
   </imgdir>
   <imgdir name="04000337">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="26" height="31">
         <vector name="origin" x="-3" y="31"/>
       </canvas>
@@ -12256,6 +12275,7 @@
   </imgdir>
   <imgdir name="04000338">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="29" height="28">
         <vector name="origin" x="0" y="28"/>
       </canvas>
@@ -12267,6 +12287,7 @@
   </imgdir>
   <imgdir name="04000344">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="27" height="31">
         <vector name="origin" x="-2" y="31"/>
       </canvas>
@@ -12278,6 +12299,7 @@
   </imgdir>
   <imgdir name="04000345">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="35" height="28">
         <vector name="origin" x="1" y="28"/>
       </canvas>
@@ -12289,6 +12311,7 @@
   </imgdir>
   <imgdir name="04000346">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="29" height="31">
         <vector name="origin" x="-2" y="31"/>
       </canvas>
@@ -12300,6 +12323,7 @@
   </imgdir>
   <imgdir name="04000625">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="30" height="31">
         <vector name="origin" x="-2" y="31"/>
       </canvas>
@@ -12313,6 +12337,7 @@
   </imgdir>
   <imgdir name="04000626">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="29" height="30">
         <vector name="origin" x="-2" y="30"/>
         <int name="z" value="0"/>
@@ -12328,6 +12353,7 @@
   </imgdir>
   <imgdir name="04000627">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="31" height="32">
         <vector name="origin" x="-1" y="32"/>
       </canvas>
@@ -12341,6 +12367,7 @@
   </imgdir>
   <imgdir name="04000629">
     <imgdir name="info">
+      <int name="quest" value="1"/>
       <canvas name="icon" width="28" height="30">
         <vector name="origin" x="-2" y="30"/>
       </canvas>

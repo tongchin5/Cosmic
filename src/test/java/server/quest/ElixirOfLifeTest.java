@@ -41,6 +41,19 @@ class ElixirOfLifeTest {
     }
 
     @Test
+    void eligibilityMatchesQuest59000JobWhitelist() {
+        org.junit.jupiter.api.Assertions.assertFalse(ElixirOfLife.isEligible(119, 112));
+        org.junit.jupiter.api.Assertions.assertFalse(ElixirOfLife.isEligible(120, 110));
+        org.junit.jupiter.api.Assertions.assertFalse(ElixirOfLife.isEligible(120, 111));
+        org.junit.jupiter.api.Assertions.assertFalse(ElixirOfLife.isEligible(120, 212));
+        org.junit.jupiter.api.Assertions.assertFalse(ElixirOfLife.isEligible(120, 1212));
+        org.junit.jupiter.api.Assertions.assertFalse(ElixirOfLife.isEligible(120, 2212));
+        org.junit.jupiter.api.Assertions.assertTrue(ElixirOfLife.isEligible(120, 0));
+        org.junit.jupiter.api.Assertions.assertTrue(ElixirOfLife.isEligible(120, 112));
+        org.junit.jupiter.api.Assertions.assertTrue(ElixirOfLife.isEligible(120, 522));
+    }
+
+    @Test
     void rewardRollMatchesExpectedPotionRanges() {
         boolean sawChaos = false;
         boolean sawTonic = false;

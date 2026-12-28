@@ -42,10 +42,15 @@ function start() {
             }
         }
         if (active == -1) {
-            var day = Math.floor(Date.now() / 86400000);
-            active = ids[(player.getId() + day) % ids.length];
+            cm.sendOk("You have completed all of my research requests. Thank you for your help!");
+            cm.dispose();
+            return;
         }
-        cm.startQuest(active);
+        if (!cm.startQuest(active)) {
+            cm.sendOk("I do not have any more work for you right now.");
+            cm.dispose();
+            return;
+        }
     }
 
     var reqs = Elixir.getRequirements(active);
@@ -66,11 +71,17 @@ function start() {
         return;
     }
 
+    var reward = Elixir.rollReward();
+    if (!cm.canHold(reward[0], reward[1])) {
+        cm.sendOk("Make sure you have a free spot in your inventory before I brew this.");
+        cm.dispose();
+        return;
+    }
+
     for (var i = 0; i < reqs.length; i++) {
         cm.gainItem(reqs[i][0], -reqs[i][1]);
     }
 
-    var reward = Elixir.rollReward();
     cm.gainItem(reward[0], reward[1]);
     cm.completeQuest(active);
     cm.sendOk("Excellent work! I brewed this from your ingredients. #v" + reward[0] + "# #t" + reward[0] + "# x" + reward[1]);

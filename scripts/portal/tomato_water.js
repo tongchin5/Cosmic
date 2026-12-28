@@ -1,4 +1,5 @@
 function enter(pi) {
-    pi.warp(674012000, 0);
+    pi.playPortalSound();
+    pi.warp(pi.getMap().getReturnMap().getId(), 0);
     return true;
 }

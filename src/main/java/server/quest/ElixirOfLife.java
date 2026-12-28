@@ -1,7 +1,6 @@
 package server.quest;
 
 import client.Character;
-import client.Job;
 import provider.Data;
 import provider.DataTool;
 import provider.wz.XMLDomMapleData;
@@ -94,15 +93,18 @@ public final class ElixirOfLife {
     }
 
     public static boolean isEligible(Character chr) {
-        if (chr == null || chr.getLevel() < MIN_LEVEL) {
+        return chr != null && isEligible(chr.getLevel(), chr.getJob().getId());
+    }
+
+    static boolean isEligible(int level, int jobId) {
+        if (level < MIN_LEVEL) {
             return false;
         }
-        Job job = chr.getJob();
-        if (job.isA(Job.MAGICIAN)) {
-            return false;
-        }
-        int jobId = job.getId();
-        return jobId == 0 || jobId % 100 >= 2; // 4th job (or Beginner)
+        // Matches the MapleRoyals quest 59000 job whitelist: Beginner or Explorer 4th job, excluding Magicians.
+        return switch (jobId) {
+            case 0, 112, 122, 132, 312, 322, 412, 422, 512, 522 -> true;
+            default -> false;
+        };
     }
 
     // Returns {itemId, quantity}: 1-2 Chaos Elixir (+20 HP) or 3-5 Tonic of Creation (+10 HP), average 35 HP

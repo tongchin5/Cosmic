@@ -1,9 +1,9 @@
 /* The Long Road quest 1126 */
 function end(mode, type, selection) {
     if (mode != 1) { qm.dispose(); return; }
-
-    var Quest = Java.type("server.quest.Quest");
-    Quest.getInstance(1126).complete(qm.getPlayer(), qm.getNpc());
+    if (!qm.haveItem(4039006, 200)) { qm.sendOk("You do not have all the required items."); qm.dispose(); return; }
+    qm.gainItem(4039006, -200);
+    qm.forceCompleteQuest();
     qm.dispose();
 }
 function start(mode, type, selection) {

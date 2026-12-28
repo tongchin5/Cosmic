@@ -4,6 +4,7 @@ function start(mode, type, selection) {
 }
 
 function end(mode, type, selection) {
-    qm.forceCompleteQuest();
+    var Quest = Java.type("server.quest.Quest");
+    Quest.getInstance(10690).complete(qm.getPlayer(), qm.getNpc());
     qm.dispose();
 }
