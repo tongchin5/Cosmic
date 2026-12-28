@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="2091112.img">
+  <imgdir name="info">
+    <imgdir name="speak">
+      <string name="0" value="n0"/>
+      <string name="1" value="n1"/>
+    </imgdir>
+    <imgdir name="script">
+      <imgdir name="0">
+        <string name="script" value="lnyRedTiger"/>
+      </imgdir>
+    </imgdir>
+    <int name="dcLeft" value="-75"/>
+    <int name="dcTop" value="-182"/>
+    <int name="dcRight" value="95"/>
+    <int name="dcBottom" value="0"/>
+  </imgdir>
+  <imgdir name="stand">
+    <canvas name="0" width="188" height="184">
+      <vector name="origin" x="81" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="1" width="188" height="184">
+      <vector name="origin" x="81" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="2" width="188" height="184">
+      <vector name="origin" x="81" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="3" width="188" height="184">
+      <vector name="origin" x="81" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="4" width="188" height="185">
+      <vector name="origin" x="81" y="184"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="5" width="190" height="186">
+      <vector name="origin" x="82" y="185"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="6" width="188" height="185">
+      <vector name="origin" x="81" y="184"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="7" width="188" height="185">
+      <vector name="origin" x="81" y="184"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <uol name="8" value="0"/>
+    <uol name="9" value="1"/>
+    <uol name="10" value="2"/>
+    <uol name="11" value="3"/>
+    <canvas name="12" width="188" height="185">
+      <vector name="origin" x="81" y="184"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="13" width="190" height="186">
+      <vector name="origin" x="82" y="185"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="14" width="188" height="185">
+      <vector name="origin" x="81" y="184"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <uol name="15" value="7"/>
+  </imgdir>
+  <imgdir name="say">
+    <canvas name="0" width="188" height="184">
+      <vector name="origin" x="81" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="1" width="188" height="184">
+      <vector name="origin" x="81" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="2" width="188" height="184">
+      <vector name="origin" x="81" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="3" width="188" height="184">
+      <vector name="origin" x="81" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="4" width="186" height="184">
+      <vector name="origin" x="79" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="5" width="187" height="184">
+      <vector name="origin" x="80" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+    <canvas name="6" width="187" height="184">
+      <vector name="origin" x="80" y="183"/>
+      <int name="z" value="0"/>
+      <int name="delay" value="120"/>
+    </canvas>
+  </imgdir>
+</imgdir>

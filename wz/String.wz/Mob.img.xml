@@ -5043,4 +5043,111 @@
   <imgdir name="8211008">
     <string name="name" value="Garden Golem"/>
   </imgdir>
+  <imgdir name="9410070">
+    <string name="name" value="Pink Bean"/>
+  </imgdir>
+  <imgdir name="9410075">
+    <string name="name" value="Birthday Cake"/>
+  </imgdir>
+  <imgdir name="9420602">
+    <string name="name" value="Dong Dong Chiang"/>
+  </imgdir>
+  <imgdir name="9600037">
+    <string name="name" value="[A] pple
+"/>
+  </imgdir>
+  <imgdir name="9600038">
+    <string name="name" value="[B] ear
+"/>
+  </imgdir>
+  <imgdir name="9600039">
+    <string name="name" value="[C] heese
+"/>
+  </imgdir>
+  <imgdir name="9600040">
+    <string name="name" value="[D] oughnut
+"/>
+  </imgdir>
+  <imgdir name="9600041">
+    <string name="name" value="[E] arth
+"/>
+  </imgdir>
+  <imgdir name="9600043">
+    <string name="name" value="[G] old
+"/>
+  </imgdir>
+  <imgdir name="9600044">
+    <string name="name" value="[H] alloween
+"/>
+  </imgdir>
+  <imgdir name="9600045">
+    <string name="name" value="[Ｉ] ce
+
+"/>
+  </imgdir>
+  <imgdir name="9600046">
+    <string name="name" value="[J] ewelry
+"/>
+  </imgdir>
+  <imgdir name="9600047">
+    <string name="name" value="[K] ing
+"/>
+  </imgdir>
+  <imgdir name="9600048">
+    <string name="name" value="[L] ove
+
+"/>
+  </imgdir>
+  <imgdir name="9600049">
+    <string name="name" value="[M] ountain
+"/>
+  </imgdir>
+  <imgdir name="9600050">
+    <string name="name" value="[N] ote
+"/>
+  </imgdir>
+  <imgdir name="9600051">
+    <string name="name" value="[O] range
+"/>
+  </imgdir>
+  <imgdir name="9600052">
+    <string name="name" value="[P] olice
+"/>
+  </imgdir>
+  <imgdir name="9600053">
+    <string name="name" value="[Q] uiz
+"/>
+  </imgdir>
+  <imgdir name="9600054">
+    <string name="name" value="[R] ose
+"/>
+  </imgdir>
+  <imgdir name="9600056">
+    <string name="name" value="[T] ea
+"/>
+  </imgdir>
+  <imgdir name="9600057">
+    <string name="name" value="[U] FO
+"/>
+  </imgdir>
+  <imgdir name="9600058">
+    <string name="name" value="[V] IP
+"/>
+  </imgdir>
+  <imgdir name="9600059">
+    <string name="name" value="[W] ood
+"/>
+  </imgdir>
+  <imgdir name="9600060">
+    <string name="name" value="[X] &apos;mas
+"/>
+  </imgdir>
+  <imgdir name="9600061">
+    <string name="name" value="[Y] oung
+"/>
+  </imgdir>
+  <imgdir name="9600062">
+    <string name="name" value="[Z] zz…
+"/>
+  </imgdir>
 </imgdir>

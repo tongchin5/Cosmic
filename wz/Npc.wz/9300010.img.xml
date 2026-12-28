@@ -46,10 +46,7 @@
     </imgdir>
   </imgdir>
   <imgdir name="say2">
-    <canvas name="0" width="71" height="86">
-      <vector name="origin" x="33" y="85"/>
-      <int name="delay" value="900"/>
-    </canvas>
+    <uol name="0" value="../say1/0"/>
     <canvas name="1" width="75" height="86">
       <vector name="origin" x="33" y="85"/>
       <int name="delay" value="900"/>
@@ -62,10 +59,7 @@
       <vector name="origin" x="33" y="85"/>
       <int name="delay" value="900"/>
     </canvas>
-    <canvas name="4" width="75" height="86">
-      <vector name="origin" x="33" y="85"/>
-      <int name="delay" value="900"/>
-    </canvas>
+    <uol name="4" value="1"/>
     <canvas name="5" width="75" height="86">
       <vector name="origin" x="33" y="85"/>
       <int name="delay" value="900"/>

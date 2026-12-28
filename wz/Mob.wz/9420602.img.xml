@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9420602.img">
+  <imgdir name="info">
+    <string name="fixedDamage" value="8888"/>
+    <int name="level" value="20"/>
+    <int name="bodyAttack" value="1"/>
+    <int name="maxHP" value="2666400"/>
+    <int name="maxMP" value="50000"/>
+    <int name="speed" value="-20"/>
+    <int name="PADamage" value="1"/>
+    <int name="PDDamage" value="1"/>
+    <int name="PDRate" value="30"/>
+    <int name="MADamage" value="1"/>
+    <int name="MDDamage" value="1"/>
+    <int name="MDRate" value="30"/>
+    <int name="acc" value="50"/>
+    <int name="eva" value="1"/>
+    <int name="pushed" value="50"/>
+    <float name="fs" value="10.0"/>
+    <int name="summonType" value="1"/>
+    <imgdir name="speak">
+      <int name="chatBalloon" value="0"/>
+      <string name="0" value="Happy new year!"/>
+    </imgdir>
+    <imgdir name="revive">
+      <int name="0" value="9420605"/>
+    </imgdir>
+    <int name="hpTagColor" value="1"/>
+    <int name="hpTagBgcolor" value="5"/>
+    <int name="boss" value="1"/>
+    <int name="firstAttack" value="1"/>
+    <imgdir name="skill">
+      <imgdir name="0">
+        <int name="action" value="1"/>
+        <int name="effectAfter" value="0"/>
+        <int name="level" value="186"/>
+        <int name="skill" value="200"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="move">
+    <uol name="0" value="../../9410066/move/0"/>
+    <uol name="1" value="../../9410066/move/1"/>
+    <uol name="2" value="../../9410066/move/2"/>
+    <uol name="3" value="../../9410066/move/3"/>
+    <uol name="4" value="../../9410066/move/4"/>
+    <uol name="5" value="../../9410066/move/5"/>
+    <uol name="6" value="../../9410066/move/6"/>
+    <uol name="7" value="../../9410066/move/7"/>
+    <uol name="8" value="../../9410066/move/8"/>
+    <uol name="9" value="../../9410066/move/9"/>
+  </imgdir>
+  <imgdir name="stand">
+    <uol name="0" value="../../9410066/stand/0"/>
+    <uol name="1" value="../../9410066/stand/1"/>
+    <uol name="2" value="../../9410066/stand/2"/>
+    <uol name="3" value="../../9410066/stand/3"/>
+    <uol name="4" value="../../9410066/stand/4"/>
+    <uol name="5" value="../../9410066/stand/5"/>
+    <uol name="6" value="../../9410066/stand/6"/>
+    <uol name="7" value="../../9410066/stand/7"/>
+  </imgdir>
+  <imgdir name="attack1">
+    <imgdir name="info">
+      <imgdir name="range">
+        <vector name="rb" x="0" y="0"/>
+        <vector name="lt" x="-300" y="-100"/>
+      </imgdir>
+      <imgdir name="hit">
+        <uol name="0" value="../../../../9410066/attack1/info/hit/0"/>
+        <uol name="1" value="../../../../9410066/attack1/info/hit/1"/>
+        <uol name="2" value="../../../../9410066/attack1/info/hit/2"/>
+      </imgdir>
+      <int name="attackAfter" value="6000"/>
+      <int name="conMP" value="1"/>
+      <int name="deadlyAttack" value="1"/>
+      <int name="type" value="0"/>
+      <int name="magic" value="1"/>
+    </imgdir>
+    <uol name="0" value="../../9410066/attack1/0"/>
+    <uol name="1" value="../../9410066/attack1/1"/>
+    <uol name="2" value="../../9410066/attack1/2"/>
+    <uol name="3" value="../../9410066/attack1/3"/>
+    <uol name="4" value="../../9410066/attack1/4"/>
+    <uol name="5" value="../../9410066/attack1/5"/>
+    <uol name="6" value="../../9410066/attack1/6"/>
+    <uol name="7" value="../../9410066/attack1/7"/>
+    <uol name="8" value="../../9410066/attack1/8"/>
+    <uol name="9" value="../../9410066/attack1/9"/>
+  </imgdir>
+  <imgdir name="hit1">
+    <uol name="0" value="../../9410066/hit1/0"/>
+  </imgdir>
+  <imgdir name="die1">
+    <uol name="0" value="../../9410066/die1/0"/>
+    <uol name="1" value="../../9410066/die1/1"/>
+    <uol name="2" value="../../9410066/die1/2"/>
+    <uol name="3" value="../../9410066/die1/3"/>
+    <uol name="4" value="../../9410066/die1/4"/>
+    <uol name="5" value="../../9410066/die1/5"/>
+    <uol name="6" value="../../9410066/die1/6"/>
+    <uol name="7" value="../../9410066/die1/7"/>
+  </imgdir>
+</imgdir>

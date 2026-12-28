@@ -17292,6 +17292,10 @@
       <string name="streetName" value="Hidden Street"/>
       <string name="mapName" value="Developers&apos; Headquarters"/>
     </imgdir>
+    <imgdir name="970001000">
+      <string name="mapName" value="Festival Hub"/>
+      <string name="streetName" value="Maple Festival"/>
+    </imgdir>
   </imgdir>
   <imgdir name="singapore">
     <imgdir name="540000000">

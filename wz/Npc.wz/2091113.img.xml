@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="2091113.img">
+  <imgdir name="info">
+    <int name="dcBottom" value="4"/>
+    <int name="dcRight" value="182"/>
+    <int name="dcTop" value="-400"/>
+    <int name="dcLeft" value="-144"/>
+    <imgdir name="script">
+      <imgdir name="0">
+        <string name="script" value="lnyTroJan"/>
+      </imgdir>
+    </imgdir>
+    <canvas name="default" width="163" height="202">
+      <vector name="origin" x="72" y="200"/>
+      <int name="z" value="0"/>
+    </canvas>
+  </imgdir>
+  <imgdir name="stand">
+    <canvas name="0" width="326" height="404">
+      <vector name="origin" x="144" y="400"/>
+      <vector name="head" x="-42" y="-388"/>
+      <vector name="lt" x="-144" y="-400"/>
+      <vector name="rb" x="182" y="4"/>
+      <string name="_hash" value="fb5614cdb53d16f590afc2280c58a22d7017087cb19325a0fa2bc6f43891f827"/>
+      <int name="z" value="0"/>
+    </canvas>
+  </imgdir>
+</imgdir>

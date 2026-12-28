@@ -36967,4 +36967,105 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="s0" value="If only I could lift a sword."/>
     <string name="s1" value="Why am I cursed to remain here?!"/>
   </imgdir>
+  <imgdir name="2091107">
+    <string name="name" value="Alang"/>
+    <string name="d0" value="There&apos;s an exciting day ahead of us! Let&apos;s go, let&apos;s go!"/>
+    <string name="d1" value="There&apos;s an exciting day ahead of us! Let&apos;s go, let&apos;s go!"/>
+    <string name="n0" value="One two, one two!"/>
+    <string name="n1" value="Devotion!"/>
+  </imgdir>
+  <imgdir name="2091109">
+    <string name="name" value="Bonsun"/>
+    <string name="d0" value="How have you adjusted to life at the dojo? We&apos;re all looking forward to training with you!"/>
+    <string name="d1" value="How have you adjusted to life at the dojo? We&apos;re all looking forward to training with you!"/>
+    <string name="n0" value="I wonder what Mr. Red Tiger is doing right now."/>
+    <string name="n1" value="Devotion!"/>
+  </imgdir>
+  <imgdir name="2091111">
+    <string name="name" value="Gold Dragon"/>
+    <string name="d0" value="Come to me anytime you have questions or concerns!"/>
+    <string name="d1" value="Come to me anytime you have questions or concerns!"/>
+    <string name="n0" value="Ha ha!"/>
+    <string name="n1" value="Welcome!"/>
+  </imgdir>
+  <imgdir name="2091112">
+    <string name="name" value="Red Tiger"/>
+    <string name="d0" value="We&apos;re looking forward to having you here and seeing you grow."/>
+    <string name="d1" value="We&apos;re looking forward to having you here and seeing you grow."/>
+    <string name="n0" value="All right!"/>
+    <string name="n1" value="Anything special?"/>
+  </imgdir>
+  <imgdir name="2091113">
+    <string name="d1" value="I want to be the strongest! Doesn&apos;t everyone?"/>
+    <string name="d0" value="I want to be the strongest! Doesn&apos;t everyone?"/>
+    <string name="name" value="Tro-Jan"/>
+  </imgdir>
+  <imgdir name="9330085">
+    <string name="n0" value="Wanna have some fun in traditional color?"/>
+    <string name="n1" value="It&apos;s Dong Dong Chiang time!!"/>
+    <string name="name" value="Yuan Bao Fo"/>
+  </imgdir>
+  <imgdir name="9330094">
+    <string name="name" value="Patty"/>
+    <string name="n0" value="I just want Pink Bean to be happy..."/>
+  </imgdir>
+  <imgdir name="9330096">
+    <string name="name" value="Patty"/>
+    <string name="n0" value="Do your best to please Pink Bean!"/>
+  </imgdir>
+  <imgdir name="9330097">
+    <string name="name" value="do"/>
+  </imgdir>
+  <imgdir name="9330098">
+    <string name="name" value="re"/>
+  </imgdir>
+  <imgdir name="9330099">
+    <string name="name" value="mi"/>
+  </imgdir>
+  <imgdir name="9330100">
+    <string name="name" value="fa"/>
+  </imgdir>
+  <imgdir name="9330101">
+    <string name="name" value="so"/>
+  </imgdir>
+  <imgdir name="9330102">
+    <string name="name" value="la"/>
+  </imgdir>
+  <imgdir name="9330103">
+    <string name="name" value="ti"/>
+  </imgdir>
+  <imgdir name="9330106">
+    <string name="name" value="Choco Treat"/>
+    <string name="n0" value="Do you know how to proceed with the quest?"/>
+    <string name="func" value="Feast Helper"/>
+  </imgdir>
+  <imgdir name="9330108">
+    <string name="name" value="Madrick"/>
+    <string name="n0" value="(awakening from snooze…) Oh, I hope you have a rewarding fishing trip."/>
+    <string name="func" value="Fishing Manager"/>
+  </imgdir>
+  <imgdir name="9330110">
+    <string name="func" value="Feast Helper"/>
+    <string name="n0" value="Do you know how to proceed with the quest?"/>
+    <string name="name" value="Choco Treat"/>
+  </imgdir>
+  <imgdir name="9330111">
+    <string name="func" value="Feast Helper"/>
+    <string name="n0" value="Do you know how to proceed with the quest?"/>
+    <string name="name" value="Choco Treat"/>
+  </imgdir>
+  <imgdir name="9330112">
+    <string name="func" value="Feast Helper"/>
+    <string name="n0" value="Do you know how to proceed with the quest?"/>
+    <string name="name" value="Choco Treat"/>
+  </imgdir>
+  <imgdir name="9330113">
+    <string name="func" value="Feast Helper"/>
+    <string name="n0" value="Do you know how to proceed with the quest?"/>
+    <string name="name" value="Choco Treat"/>
+  </imgdir>
+  <imgdir name="9400794">
+    <string name="name" value="Lucky Coin Shop"/>
+    <string name="func" value="Lunar New Year Special Supply"/>
+  </imgdir>
 </imgdir>
