@@ -10063,5 +10063,9 @@
       <string name="name" value="Murt&apos;s Letter"/>
       <string name="desc" value="A letter that Murt wrote to his far away family. How does a ghost write a letter...?"/>
     </imgdir>
+    <imgdir name="4039051">
+      <string name="name" value="Santa&apos;s Sack of Presents"/>
+      <string name="desc" value="A sack full of presents for all citizens of the Maple World. It should contain presents for everyone I have to visit!"/>
+    </imgdir>
   </imgdir>
 </imgdir>

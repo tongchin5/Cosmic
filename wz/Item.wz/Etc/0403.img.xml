@@ -15345,4 +15345,19 @@
       <int name="tradeBlock" value="1"/>
     </imgdir>
   </imgdir>
+  <imgdir name="04039051">
+    <imgdir name="info">
+      <int name="quest" value="1"/>
+      <canvas name="icon" width="28" height="31">
+        <vector name="origin" x="-3" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="28" height="31">
+        <vector name="origin" x="-3" y="31"/>
+      </canvas>
+      <int name="notSale" value="1"/>
+      <int name="tradeBlock" value="1"/>
+      <int name="slotMax" value="200"/>
+      <int name="price" value="1"/>
+    </imgdir>
+  </imgdir>
 </imgdir>
