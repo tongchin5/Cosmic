@@ -18441,5 +18441,9 @@
       <string name="streetName" value="Hidden Street"/>
       <string name="mapName" value="Tomato Farm 2"/>
     </imgdir>
+    <imgdir name="674030001">
+      <string name="mapName" value="MV Exit"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
   </imgdir>
 </imgdir>
