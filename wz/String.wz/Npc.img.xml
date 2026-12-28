@@ -37068,4 +37068,11 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="name" value="Lucky Coin Shop"/>
     <string name="func" value="Lunar New Year Special Supply"/>
   </imgdir>
+  <imgdir name="9120051">
+    <string name="name" value="A Voice from Somewhere"/>
+    <string name="d0" value="……"/>
+    <string name="d1" value="……"/>
+    <string name="n0" value="……"/>
+    <string name="n1" value="……"/>
+  </imgdir>
 </imgdir>
