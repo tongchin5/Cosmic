@@ -58867,4 +58867,73 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="8085">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="64000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8086">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="85000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8087">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="130000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8088">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="145000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8089">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="160000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8090">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="180000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8091">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="500000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8092">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1300000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8093">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="4000000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1082165"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

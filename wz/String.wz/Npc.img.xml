@@ -37128,4 +37128,11 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="d0" value="You&apos;re not trying to avoid me, are you?"/>
     <string name="d1" value="You&apos;re not trying to avoid me, are you?"/>
   </imgdir>
+  <imgdir name="9300016">
+    <string name="name" value="Takeshi"/>
+    <string name="n0" value="Another soul falls victim to the criminals of this town..."/>
+    <string name="n1" value="When will this needless violence end?"/>
+    <string name="d0" value="Another soul falls victim to the criminals of this town..."/>
+    <string name="d1" value="The streets and alleys are safe again, and you are one of the sentinels who helped fill the darkness in this town with order and light. Thank you for your service."/>
+  </imgdir>
 </imgdir>

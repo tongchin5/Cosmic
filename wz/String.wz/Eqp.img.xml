@@ -8606,6 +8606,9 @@
         <string name="name" value="MISSING NAME"/>
         <string name="desc" value="MISSING INFO"/>
       </imgdir>
+      <imgdir name="1082165">
+        <string name="name" value="Black Work Gloves"/>
+      </imgdir>
     </imgdir>
     <imgdir name="Hair">
       <imgdir name="30000">

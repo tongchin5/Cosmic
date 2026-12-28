@@ -69072,4 +69072,206 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="8085">
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="They are simply too many... and expanding on their operations too quickly. It is hopeless. Every day I am overrun with work, my desk filled to the brim with paperwork. All the while my fellow agents are out there, risking their lives in the name of law and justice."/>
+      <string name="2" value="We need more manpower... More people in the field, patrolling the streets. We need to end the corruption, and put an end to extortion! If only brave people would volunteer... But then again, why would they risk their lives?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Lately, The Boss and his henchmen have been working hard on recruiting new extras and gang leaders. There is safety in numbers, and they know it! I think we should start there... by thinning out their ranks. I’m not proud of this, but I’m afraid I have to ask you to go and take care of some Extra A’s!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+      <string name="3" value="What’s that? You think you could lend a hand? You want to help restore order and light to this great town? It will be dirty work, and off the records, but it would be for the good of the law-abiding citizens of this town... And beware, it will be dangerous! So, what do you say? Do you still want to help me in dealing with these criminals?"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of 200 Extra A? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+      </imgdir>
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <string name="1" value="Incredible work. I can’t believe you managed to take care of all those thugs. The Showa P.D. and the citizens of this town are eternally grateful! But sadly, it’s not as easy as that... There’s still more work to be done, so talk to me again when you are ready."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8086">
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="You have returned! And you are most certainly a welcome sight! Since I last called upon you, the criminals have definitely become weakened, but they are by no means weak! They have amped up the training of their footsoldiers, who are becoming stronger by the day. We need to put an end to this!"/>
+      <string name="2" value="You know we could really use your help... We are struggling to keep these thugs off the streets and out of peoples’ homes! Are you willing to help out once more?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Go! And this time, put some Extra B’s behind bars! Or deal with them any way you see fit... Should they resist... I mean!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of 200 Extra B? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+      </imgdir>
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <string name="1" value="Incredible work. I can’t believe you managed to take care of all those thugs. The Showa P.D. and the citizens of this town are eternally grateful! But sadly, it’s not as easy as that... There’s still more work to be done, so talk to me again when you are ready."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8087">
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="You have returned! And you are most certainly a welcome sight! Since I last called upon you, the criminals have definitely become weakened, but they are by no means weak! They have amped up the training of their footsoldiers, who are becoming stronger by the day. We need to put an end to this!"/>
+      <string name="2" value="You know we could really use your help once more... We are struggling to keep these thugs off the streets and out of peoples’ homes! Are you willing to help out once more?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Go! And this time, put some Extra C’s behind bars! Or deal with them any way you see fit... Should they resist... I mean!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of 200 Extra C? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+      </imgdir>
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <string name="1" value="Incredible work. I can’t believe you managed to take care of all those thugs. The Showa P.D. and the citizens of this town are eternally grateful! But sadly, it’s not as easy as that... There’s still more work to be done, so talk to me again when you are ready."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8088">
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="You have returned! And you are most certainly a welcome sight! Since I last called upon you, the criminals have definitely become weakened, but they are by no means weak! They have amped up the training of their footsoldiers, who are becoming stronger by the day. We need to put an end to this!"/>
+      <string name="2" value="You know we could really use your help once more... We are struggling to keep these thugs off the streets and out of peoples’ homes! Are you willing to help out once more?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Go! And this time, put some Leader A’s behind bars! Or deal with them any way you see fit... Should they resist... I mean!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <string name="1" value="Incredible work. I can’t believe you managed to take care of all those thugs. The Showa P.D. and the citizens of this town are eternally grateful! But sadly, it’s not as easy as that... There’s still more work to be done, so talk to me again when you are ready."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of 200 Leader A? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8089">
+    <imgdir name="1">
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <string name="1" value="Incredible work. I can’t believe you managed to take care of all those thugs. The Showa P.D. and the citizens of this town are eternally grateful! But sadly, it’s not as easy as that... There’s still more work to be done, so talk to me again when you are ready."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of 200 Leader B? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="You have returned! And you are most certainly a welcome sight! Since I last called upon you, the criminals have definitely become weakened, but they are by no means weak! They have amped up the training of their footsoldiers, who are becoming stronger by the day. We need to put an end to this!"/>
+      <string name="2" value="You know we could really use your help once more... We are struggling to keep these thugs off the streets and out of peoples’ homes! Are you willing to help out once more?"/>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Go! And this time, put some Leader B’s behind bars! Or deal with them any way you see fit... Should they resist... I mean!"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8090">
+    <imgdir name="1">
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <string name="1" value="Incredible work. I can’t believe you managed to take care of all those thugs. The Showa P.D. and the citizens of this town are eternally grateful! But sadly, it’s not as easy as that... There’s still more work to be done, so talk to me again when you are ready."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of 200 Extra D? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="You have returned! And you are most certainly a welcome sight! Since I last called upon you, the criminals have definitely become weakened, but they are by no means weak! They have amped up the training of their footsoldiers, who are becoming stronger by the day. We need to put an end to this!"/>
+      <string name="2" value="You know we could really use your help once more... We are struggling to keep these thugs off the streets and out of peoples’ homes! Are you willing to help out once more?"/>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Go! And this time, put some Extra D’s behind bars! Or deal with them any way you see fit... Should they resist... I mean!"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8091">
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="You have returned! And you are most certainly a welcome sight! Since I last called upon you, the criminals have definitely become weakened, but they are by no means weak! They have amped up the training of their footsoldiers, who are becoming stronger by the day. We need to put an end to this!"/>
+      <string name="2" value="You know we could really use your help once more... We are struggling to keep these thugs off the streets and out of peoples’ homes! Are you willing to help out once more?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Go! And this time, put some Male Bosses behind bars! Or deal with them any way you see fit... Should they resist... I mean! Also, beware of their guard dogs!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of 10 Male boss and 100 Bain? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+      </imgdir>
+      <string name="1" value="Incredible work. I can’t believe you managed to take care of all those thugs. The Showa P.D. and the citizens of this town are eternally grateful! But sadly, it’s not as easy as that... There’s still more work to be done, so talk to me again when you are ready."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8092">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of the Female Boss? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+      </imgdir>
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <string name="1" value="Excellent! We need all the help we can get! Go! And this time, I want you to take down Female Boss! This would put a huge dent in their crime-machine, as she is the one responsible for overseeing their daily operations. She is a very high priority target, and resides in the innermost parts of their hideout, away from the light of day."/>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="You have returned! And you are most certainly a welcome sight! Since I last called upon you, the criminals have definitely become weakened, but they are by no means weak! We have thinned out their numbers of footsoldiers, but their inner circle remains intact, and fully operational! These are the people who make the big decisions."/>
+      <string name="2" value="You know we could really use your help once more... We are struggling to keep these thugs off the streets and out of peoples’ homes! Are you willing to help out once more?"/>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Go! And this time, I want you to take down Female Boss! This would put a huge dent in their crime-machine, as she is the one responsible for overseeing their daily operations. She is a very high priority target, and resides in the innermost parts of their hideout, away from the light of day."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8093">
+    <imgdir name="0">
+      <string name="0" value="Ah. Tragic, isn’t it? Another soul falls victim to the criminals of this town... When will this needless violence end?"/>
+      <string name="1" value="You have returned! And you are most certainly a welcome sight! Since I last called upon you, the criminals have definitely become weakened, but they are by no means weak! We have thinned out their numbers of footsoldiers, but their great leader is still conducting his operations from deep within the Hideout. He has wreaked total and utter havoc on this town ever since he realised he was starting to lose the fight against us. We have to put an end to this!"/>
+      <string name="2" value="You know we could really use your help one last time... Are you really prepared to do this? It will be a very difficult fight."/>
+      <imgdir name="no">
+        <string name="0" value="Ah, well I don&apos;t blame you. It&apos;s a dangerous task, after all... If you ever feel up to it, come see me."/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! We need all the help we can get! Go! And this time, as your final task, I want you to take down The Boss and his Bodyguards. This will be an immensely difficult task, because they are very dangerous and armed to the teeth! Our hope is that it would once and for all restore order and peace to this town..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Back already? Did you do what I asked?"/>
+      <string name="1" value="Incredible work. I can’t believe you managed to take down The Boss and his Bodyguards. This is a very big victory for the The Showa P.D. and the citizens of this town! We are seeing minimal numbers of crime these past few days. It seems like with your help, we have managed to restore some order in this town! Sure, there will always be work for us, but this is really a tremendous achievement!"/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you taken care of The Boss? No? Well, I have no right to tell you to hurry, but report back to me when you are done!"/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Have you taken care of The Boss? You have? Where is the proof? You need to bring me his Flashlight."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

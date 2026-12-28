@@ -25333,4 +25333,86 @@ Return to Altaire Camp."/>
     <string name="2" value="Finally, the missing prayer beads have been found. #b#p9310041##k was very happy."/>
     <int name="area" value="48"/>
   </imgdir>
+  <imgdir name="8085">
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400100#  #r#a80851##k"/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+    <string name="parent" value="Law and Order"/>
+    <int name="order" value="1"/>
+    <int name="area" value="48"/>
+    <string name="name" value="Law and Order"/>
+  </imgdir>
+  <imgdir name="8086">
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400101#  #r#a80861##k"/>
+    <int name="area" value="48"/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+    <string name="parent" value="Law and Order"/>
+    <string name="name" value="Law and Order II"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="8087">
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400102#  #r#a80871##k"/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+    <int name="area" value="48"/>
+    <string name="parent" value="Law and Order"/>
+    <string name="name" value="Law and Order III"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="8088">
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400110#  #r#a80881##k"/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+    <int name="area" value="48"/>
+    <string name="parent" value="Law and Order"/>
+    <string name="name" value="Law and Order IV"/>
+    <int name="order" value="4"/>
+  </imgdir>
+  <imgdir name="8089">
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400111#  #r#a80891##k"/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+    <int name="area" value="48"/>
+    <string name="parent" value="Law and Order"/>
+    <string name="name" value="Law and Order V"/>
+    <int name="order" value="5"/>
+  </imgdir>
+  <imgdir name="8090">
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400103#  #r#a80901##k"/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+    <int name="area" value="48"/>
+    <string name="parent" value="Law and Order"/>
+    <string name="name" value="Law and Order VI"/>
+    <int name="order" value="6"/>
+  </imgdir>
+  <imgdir name="8091">
+    <string name="name" value="Law and Order VII"/>
+    <int name="order" value="7"/>
+    <string name="parent" value="Law and Order"/>
+    <int name="area" value="48"/>
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400120#  #r#a80911##k
+#o8140500#  #r#a80912##k"/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+  </imgdir>
+  <imgdir name="8092">
+    <string name="name" value="Law and Order VIII"/>
+    <string name="parent" value="Law and Order"/>
+    <int name="area" value="48"/>
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+    <int name="order" value="8"/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400121#  #r#a80921##k"/>
+  </imgdir>
+  <imgdir name="8093">
+    <string name="parent" value="Law and Order"/>
+    <int name="area" value="48"/>
+    <string name="name" value="Law and Order IX"/>
+    <string name="0" value="Takeshi, the officer leading the investigation against the Hideout Criminals in Showa Town, needs help..."/>
+    <string name="2" value="I set out to do what Takeshi asked of me, and took care of the criminals. When I returned, he seemed truly grateful to have me aboard in the fight against the criminals of Showa Town..."/>
+    <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400300#  #r#a80931##k"/>
+    <int name="order" value="9"/>
+  </imgdir>
 </imgdir>
