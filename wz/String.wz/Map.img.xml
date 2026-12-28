@@ -17864,6 +17864,14 @@
     <imgdir name="683000000">
       <string name="streetName" value="Hidden Street"/>
       <string name="mapName" value="Sweet Cake Hill Entrance"/>
+    <imgdir name="686000000">
+      <string name="mapName" value="Clash of Cakes"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
+    <imgdir name="686000001">
+      <string name="mapName" value="Cake Boss Exit"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
     </imgdir>
     <imgdir name="683000100">
       <string name="streetName" value="Mini Dungeon"/>
