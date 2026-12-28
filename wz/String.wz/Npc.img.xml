@@ -37135,4 +37135,10 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="d0" value="Another soul falls victim to the criminals of this town..."/>
     <string name="d1" value="The streets and alleys are safe again, and you are one of the sentinels who helped fill the darkness in this town with order and light. Thank you for your service."/>
   </imgdir>
+  <imgdir name="9137215">
+    <string name="n1" value="I should get to where the event is ..."/>
+    <string name="func" value="Event Assistant"/>
+    <string name="n0" value="Where are my bros?"/>
+    <string name="name" value="Billy"/>
+  </imgdir>
 </imgdir>
