@@ -5243,4 +5243,13 @@
   <imgdir name="8900000">
     <string name="name" value="Pierre"/>
   </imgdir>
+  <imgdir name="9700041">
+    <string name="name" value="Yellow Eggy Pop"/>
+  </imgdir>
+  <imgdir name="9700042">
+    <string name="name" value="Green Eggy Pop"/>
+  </imgdir>
+  <imgdir name="9700043">
+    <string name="name" value="Red Eggy Pop"/>
+  </imgdir>
 </imgdir>
