@@ -26433,4 +26433,184 @@ According to #p2161002#, the Lion King can be found in the Audience Room, locate
     <string name="1" value="I did it! I delivered all thirty presents to all the corners of Maple World! Christmas is saved! I should head back to Santa as soon as possible and share the news!"/>
     <string name="2" value="Santa was delighted to hear the news! His warm laughter echoed throughout Happyville, lifting the spirits of all who could hear! As a reward for my efforts, he gave me a very special ring, imbued with his magical powers!"/>
   </imgdir>
+  <imgdir name="50100">
+    <string name="0" value="I heard Santa&apos;s got his hands full this holiday season... and something about being short-staffed. Perhaps I should head over to Happyville and see what it&apos;s all about?"/>
+    <string name="1" value=""/>
+    <string name="2" value="Santa filled me in on the situation. Here&apos;s the deal: the big man has more work on his hands that he knows what to do with, and  fears he will not have time to reach some of the citizens of Maple World... I agreed to help Santa deliver the presents to all THIRTY Maple World inhabitants! Oh boy, this is going to be fun... At least Santa promised me a most special present, if I could finish the task!"/>
+    <string name="name" value="Santa&apos;s Little Helper"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <int name="area" value="50"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="50101">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Teo"/>
+    <int name="order" value="2"/>
+    <string name="0" value="I heard Santa&apos;s got his hands full this holiday season... and something about being short-staffed. Perhaps I should head over to Happyville and see what it&apos;s all about?"/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! First on my list is Teo! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Teo! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50102">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Rina"/>
+    <int name="order" value="3"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Rina! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Rina! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Rina! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50103">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Rowen"/>
+    <int name="order" value="4"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Rowen the Fairy! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Rowen the Fairy! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Rowen the Fairy! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50104">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Mike"/>
+    <int name="order" value="5"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Mike! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Mike! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Mike! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50105">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Maid"/>
+    <int name="order" value="6"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Maid! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Maid! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Maid! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50106">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Gwin"/>
+    <int name="order" value="7"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Gwin! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Gwin! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Gwin! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50107">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Hughes the Fuse"/>
+    <int name="order" value="8"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Hughes the Fuse! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Hughes the Fuse! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Hughes the Fuse! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50108">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Moira"/>
+    <int name="order" value="9"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Moira! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Moira! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Moira! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50109">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Shammos"/>
+    <int name="order" value="10"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Shammos! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Shammos! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Shammos! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50110">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Gunny"/>
+    <int name="order" value="11"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Gunny! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Gunny! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Gunny! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50111">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Nanuke"/>
+    <int name="order" value="12"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Nanuke! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Nanuke! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Nanuke! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50112">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Manager Karl"/>
+    <int name="order" value="13"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Manager Karl! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Manager Karl! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Manager Karl! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50113">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Winston"/>
+    <int name="order" value="14"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Winston! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Winston! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Winston! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50114">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Robinson"/>
+    <int name="order" value="15"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Robinson! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Robinson! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Robinson! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50115">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Corba"/>
+    <int name="order" value="16"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Corba! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Corba! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Corba! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50116">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Wiz the Librarian"/>
+    <int name="order" value="17"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Wiz the Librarian! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Wiz the Librarian! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Wiz the Librarian! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50117">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Le Petit Prince"/>
+    <int name="order" value="18"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Le Petit Prince! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Le Petit Prince! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Le Petit Prince! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50118">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Temple Keeper"/>
+    <int name="order" value="19"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Temple Keeper! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Temple Keeper! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Temple Keeper! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
+  <imgdir name="50119">
+    <int name="area" value="50"/>
+    <string name="parent" value="Delivering Santa&apos;s Presents"/>
+    <string name="name" value="A Present for Adobis"/>
+    <int name="order" value="20"/>
+    <string name="0" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Adobis! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="1" value="Time to spread the Christmas cheer to all the Maple World! Next on my list is Adobis! I should seek them out and deliver them the present that Santa gave to me."/>
+    <string name="2" value="I delivered the present to Adobis! I could see the sparkle in their eyes as I handed it over... It convinced me that I was doing the right thing! Let&apos;s see who&apos;s next on my list..."/>
+  </imgdir>
 </imgdir>

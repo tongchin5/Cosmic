@@ -60186,4 +60186,169 @@
       <int name="pop" value="5"/>
     </imgdir>
   </imgdir>
+  <imgdir name="50100">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4039051"/>
+        </imgdir>
+      </imgdir>
+      <int name="nextQuest" value="50101"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50101">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50102"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50102">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50103"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50103">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50104"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50104">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50105"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50105">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50106"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50106">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50107"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50107">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50108"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50108">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50109"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50109">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50110"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50110">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50111"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50111">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50112"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50112">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50113"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50113">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50114"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50114">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50115"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50115">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50116"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50116">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50117"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50117">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50118"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50118">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50119"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50119">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <int name="nextQuest" value="50120"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

@@ -71321,4 +71321,400 @@ Go buy #bHoroscope Boots#k, #bHoroscope Overall#k, and a #bHoroscope Hat#k from 
     <imgdir name="1">
     </imgdir>
   </imgdir>
+  <imgdir name="50100">
+    <imgdir name="0">
+      <string name="0" value="Ho Ho Ho! Why, hello there my child! Can you feel the Christmas Spirit?"/>
+      <string name="1" value="Christmas is upon us once more! The jolliest, merriest, most marvelous time of the year! Here in Happyville, the joys of labor fill us all! That&apos;s a company saying!  Nonetheless, we find ourselves with more work on our hands than usual, and Mrs. Claus and I are getting worried..."/>
+      <string name="2" value="Will we be able to deliver presents to all those who are deserving of one...? All those who seem to be okay, who eat their spinach every day? See here... just one wishlist I received this morning:\n\n\r&quot;Dear Santa Claus, I&apos;m Ronnie, away from town, here&apos;s a list I&apos;ve jotted down... I want a giraffe, and a duck, and a whale, a cow, and a pig with a seven-foot tail, a tiger that roars, and a leopard with spots, a barrel of monkeys, a pony who trots... I want a baboon, and a dog who will bark, a walrus, a herring, a hog, and a shark...&quot;\n\n\rHo ho ho... dear little Ronnie, away from town... how can I not let you down?"/>
+      <string name="3" value="The list goes on and on... I think you are beginning to understand the conundrum, my dear #h #.../r/n#L0##bBut Santa! I can help you! Let me deliver the presents to all those who deserve to feel the Christmas spirit, wherever they may be!#k#l"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="ask" value="1"/>
+      <string name="4" value="Ho ho....ho? What&apos;s that you say? You would do that?  Ha!  What a brilliant plan! Let me think... You can help me deliver presents before Christmas, and in turn, I will give YOU your very own special present! How about that?"/>
+      <imgdir name="yes">
+        <string name="0" value="Ho ho ho! Oh joyous day! You have lifted a burden from my shoulders, truly! Thank you."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="50101">
+    <imgdir name="0">
+      <string name="0" value="#h #! I have given you the list of #bTHIRTY#k kind folks to whom you&apos;ll need to deliver a present...! The first person on the list is... ah that&apos;s right, it&apos;s Teo! Are you ready to start delivering these precious presents?"/>
+      <imgdir name="yes">
+        <string name="0" value="Please check your #bQuest Tab#k to see who&apos;s next on your list! Ho ho ho, Christmas is saved! Now go, my child! Let us bring joy to a million souls! "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="You haven&apos;t found Teo yet. I&apos;m counting on you to help me deliver these presents, so please get going!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50102">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Rina is next on the list. Bye for now!#k#l"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50103">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Rowen the Fairy is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50104">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Mike is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+      <int name="ask" value="1"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50105">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Maid is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50106">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Gwin is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50107">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Hughes the Fuse is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50108">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Moira is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50109">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Shammos is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50110">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Gunny is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50111">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Nanuke is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50112">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Manager Karl is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50113">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Winston is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50114">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Robinson is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50115">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Corba is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50116">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Wiz the Librarian is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50117">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Le Petit Prince is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50118">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Temple Keeper is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50119">
+    <imgdir name="0">
+      <string name="0" value="Thank you so much for bringing me the present! I wasn&apos;t expecting to receive any this year, at all~ I won&apos;t forget what you did for me!\r\n#L0##bNo problem! But now I must go and deliver more presents, looks like Adobis is next on the list. Bye for now!#k#l"/>
+      <string name="1" value="Good luck delivering the rest of the presents! Thanks again!"/>
+      <int name="ask" value="1"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Looks like you have more presents to deliver, you should check your quest log to see who you need to go to next!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>
