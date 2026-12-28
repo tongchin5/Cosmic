@@ -37099,4 +37099,33 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="n1" value="Do you have to leave the event...?"/>
     <string name="name" value="Paul"/>
   </imgdir>
+  <imgdir name="2161007">
+    <string name="name" value="Jenn&apos;s Brother"/>
+    <string name="n0" value="*Sob...*"/>
+    <string name="n1" value="*Sigh* I want to go home..."/>
+    <string name="d0" value="I want to go home... I want to see my brother."/>
+    <string name="d1" value="I want to go home... I want to see my brother."/>
+  </imgdir>
+  <imgdir name="2161008">
+    <string name="name" value="Von Leon"/>
+    <string name="func" value="Lion King"/>
+    <string name="n0" value="Whew..."/>
+    <string name="n1" value="How depressing..."/>
+    <string name="d0" value="Words have no meaning. Only actions matter... This is what the years have taught me. "/>
+    <string name="d1" value="Words have no meaning. Only actions matter... This is what the years have taught me. "/>
+  </imgdir>
+  <imgdir name="2161009">
+    <string name="name" value="Ifia"/>
+    <string name="func" value="Queen"/>
+    <string name="d0" value="The flowers, butterflies, and people are all gone. All that remains is the burning flame... What&apos;s become of our beautiful castle?"/>
+    <string name="d1" value="He&apos;ll return to his old self. I know it. He really is a kind, gentle, warm-hearted king..."/>
+  </imgdir>
+  <imgdir name="2161010">
+    <string name="name" value="Luden"/>
+    <string name="func" value="Chief Knight"/>
+    <string name="n0" value="The residents must be saved. We must do whatever it takes..."/>
+    <string name="n1" value="Never give up..."/>
+    <string name="d0" value="You&apos;re not trying to avoid me, are you?"/>
+    <string name="d1" value="You&apos;re not trying to avoid me, are you?"/>
+  </imgdir>
 </imgdir>

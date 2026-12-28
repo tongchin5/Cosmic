@@ -17465,6 +17465,42 @@
       <string name="mapName" value="Glorious Maple Hill"/>
       <string name="streetName" value="Hidden Street"/>
     </imgdir>
+    <imgdir name="921130000">
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+      <string name="mapName" value="Castle Back Alley"/>
+    </imgdir>
+    <imgdir name="921131000">
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+      <string name="mapName" value="Castle Safe Zone"/>
+    </imgdir>
+    <imgdir name="921132000">
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+      <string name="mapName" value="Victorious Shout"/>
+    </imgdir>
+    <imgdir name="921133000">
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+      <string name="mapName" value="Ani&apos;s Jail"/>
+    </imgdir>
+    <imgdir name="921140000">
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+      <string name="mapName" value="Secret Corridor"/>
+    </imgdir>
+    <imgdir name="921140001">
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+      <string name="mapName" value="Depressing Audience Room"/>
+    </imgdir>
+    <imgdir name="921140100">
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+      <string name="mapName" value="Dangerous Roof of the First Tower"/>
+    </imgdir>
+    <imgdir name="921140002">
+      <string name="mapName" value="Secret Corridor"/>
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+    </imgdir>
+    <imgdir name="921140003">
+      <string name="mapName" value="Depressing Audience Room"/>
+      <string name="streetName" value="Lion King&apos;s Castle"/>
+    </imgdir>
   </imgdir>
   <imgdir name="singapore">
     <imgdir name="540000000">
