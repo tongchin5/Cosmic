@@ -69884,4 +69884,96 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="50162">
+    <imgdir name="0">
+      <string name="0" value="*Sob*... I was supposed to deliver my Cupid Arrows to the Nanas across Maple World for Valentine’s Day, but the monsters around here stole them from me."/>
+      <string name="1" value="Could you help get back the arrows from the monsters around Cloud Park for me and then deliver them to each Nana across Maple World?"/>
+      <imgdir name="yes">
+        <string name="0" value="Really? Thank you... please bring 10 Cupid&apos;s Lost Arrow to each Nana. You can find Nana in Henesys, Perion, Kerning, Ellinia, Ludbrium and Orbis. Come back to me once you have delivered them all!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh… okay. I&apos;ll have to try and find them myself I suppose…"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="50163">
+    <imgdir name="0">
+      <string name="0" value="Alfonse Green hasn&apos;t supplied me with Cupid Arrows this year, I don&apos;t know what I&apos;m going to do..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh!  You brought the Cupid&apos;s Arrows I needed!  Thank you so much!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I still need 10 Cupid&apos;s Arrows.  Alfonse Green was supposed to bring them to me but he&apos;s nowhere to be seen…"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50164">
+    <imgdir name="0">
+      <string name="0" value="Alfonse Green hasn&apos;t supplied me with Cupid Arrows this year, I don&apos;t know what I&apos;m going to do..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh!  You brought the Cupid&apos;s Arrows I needed!  Thank you so much!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I still need 10 Cupid&apos;s Arrows.  Alfonse Green was supposed to bring them to me but he&apos;s nowhere to be seen…"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50165">
+    <imgdir name="0">
+      <string name="0" value="Alfonse Green hasn&apos;t supplied me with Cupid Arrows this year, I don&apos;t know what I&apos;m going to do..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh!  You brought the Cupid&apos;s Arrows I needed!  Thank you so much!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I still need 10 Cupid&apos;s Arrows.  Alfonse Green was supposed to bring them to me but he&apos;s nowhere to be seen…"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50166">
+    <imgdir name="0">
+      <string name="0" value="Alfonse Green hasn&apos;t supplied me with Cupid Arrows this year, I don&apos;t know what I&apos;m going to do..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh!  You brought the Cupid&apos;s Arrows I needed!  Thank you so much!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I still need 10 Cupid&apos;s Arrows.  Alfonse Green was supposed to bring them to me but he&apos;s nowhere to be seen…"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50167">
+    <imgdir name="0">
+      <string name="0" value="Alfonse Green hasn&apos;t supplied me with Cupid Arrows this year, I don&apos;t know what I&apos;m going to do..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh!  You brought the Cupid&apos;s Arrows I needed!  Thank you so much!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I still need 10 Cupid&apos;s Arrows.  Alfonse Green was supposed to bring them to me but he&apos;s nowhere to be seen…"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50168">
+    <imgdir name="0">
+      <string name="0" value="Alfonse Green hasn&apos;t supplied me with Cupid Arrows this year, I don&apos;t know what I&apos;m going to do..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh!  You brought the Cupid&apos;s Arrows I needed!  Thank you so much!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I still need 10 Cupid&apos;s Arrows.  Alfonse Green was supposed to bring them to me but he&apos;s nowhere to be seen…"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

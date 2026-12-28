@@ -25820,4 +25820,59 @@ Return to Altaire Camp."/>
 
 #eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
   </imgdir>
+  <imgdir name="50162">
+    <string name="0" value="Alfonse Green seems to be in distress.  Maybe I should travel to Cloud Park in Orbis and find out why."/>
+    <string name="1" value="Alfonse Green has had his Cupid&apos;s Arrows stolen by the monsters around the Orbis Cloud Park. He intended to deliver them to all the Nanas around Maple World for Valentine’s Day this year.  My task is to get them back and deliver 10 Cupid&apos;s Lost Arrow to each Nana.  Looks like I will need 60 Cupid’s Lost Arrow all together to help Alfonse Green."/>
+    <string name="2" value="I successfully delivered 10 Cupid&apos;s Lost Arrow to each Nana around Maple World! Valentine’s Day is saved!"/>
+    <int name="area" value="50"/>
+    <string name="name" value="Cupid&apos;s Lost Arrows"/>
+  </imgdir>
+  <imgdir name="50163">
+    <string name="0" value="Nana of Ellinia needs 10 Cupid&apos;s Lost Arrow."/>
+    <string name="1" value="I still need to bring Nana of Ellinia 10 Cupid&apos;s Lost Arrow, I should retrieve them from monsters around Orbis Park."/>
+    <string name="2" value="I returned 10 Cupid&apos;s Lost Arrows to Nana of Ellinia."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Cupid Arrows for Nana in Ellinia"/>
+  </imgdir>
+  <imgdir name="50164">
+    <string name="0" value="Nana of Orbis needs 10 Cupid&apos;s Lost Arrow."/>
+    <string name="1" value="I still need to bring Nana of Orbis 10 Cupid&apos;s Lost Arrow, I should retrieve them from monsters around Orbis Park."/>
+    <string name="2" value="I returned 10 Cupid&apos;s Lost Arrows to Nana of Orbis."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Cupid Arrows for Nana in Orbis"/>
+  </imgdir>
+  <imgdir name="50165">
+    <string name="0" value="Nana of Ludibrium needs 10 Cupid&apos;s Lost Arrow."/>
+    <string name="1" value="I still need to bring Nana of Ludibrium 10 Cupid&apos;s Lost Arrow, I should retrieve them from monsters around Orbis Park."/>
+    <string name="2" value="I returned 10 Cupid&apos;s Lost Arrows to Nana of Ludibrium."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Cupid Arrows for Nana in Ludibrium"/>
+  </imgdir>
+  <imgdir name="50166">
+    <string name="0" value="Nana of Perion needs 10 Cupid&apos;s Lost Arrow."/>
+    <string name="1" value="I still need to bring Nana of Perion 10 Cupid&apos;s Lost Arrow, I should retrieve them from monsters around Orbis Park."/>
+    <string name="2" value="I returned 10 Cupid&apos;s Lost Arrows to Nana of Perion."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Cupid Arrows for Nana in Perion"/>
+  </imgdir>
+  <imgdir name="50167">
+    <string name="0" value="Nana of Henesys needs 10 Cupid&apos;s Lost Arrow."/>
+    <string name="1" value="I still need to bring Nana of Henesys 10 Cupid&apos;s Lost Arrow, I should retrieve them from monsters around Orbis Park."/>
+    <string name="2" value="I returned 10 Cupid&apos;s Lost Arrows to Nana of Henesys."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Cupid Arrows for Nana in Henesys"/>
+  </imgdir>
+  <imgdir name="50168">
+    <string name="0" value="Nana of Kerning needs 10 Cupid&apos;s Lost Arrow."/>
+    <string name="1" value="I still need to bring Nana of Kerning 10 Cupid&apos;s Lost Arrow, I should retrieve them from monsters around Orbis Park."/>
+    <string name="2" value="I returned 10 Cupid&apos;s Lost Arrows to Nana of Kerning."/>
+    <int name="area" value="50"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="name" value="Cupid Arrows for Nana in Kerning"/>
+  </imgdir>
 </imgdir>
