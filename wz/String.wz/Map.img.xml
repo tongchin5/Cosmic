@@ -18409,5 +18409,13 @@
       <string name="mapName" value="Lobby of Everlasting Love"/>
       <string name="streetName" value="Event"/>
     </imgdir>
+    <imgdir name="690010000">
+      <string name="mapName" value="Treasure Island"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
+    <imgdir name="690010020">
+      <string name="streetName" value="Hidden Street"/>
+      <string name="mapName" value="Treasure Island Exit"/>
+    </imgdir>
   </imgdir>
 </imgdir>
