@@ -84485,4 +84485,84 @@
       <int name="npc" value="9209101"/>
     </imgdir>
   </imgdir>
+  <imgdir name="1125">
+    <imgdir name="0">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="start"/>
+        </imgdir>
+      </imgdir>
+      <int name="infoNumber" value="1150"/>
+      <int name="npc" value="9201106"/>
+      <int name="level" value="50"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="2071000"/>
+      <string name="endscript" value="q1125e"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3540">
+    <imgdir name="0">
+      <int name="npc" value="1002101"/>
+      <string name="startscript" value="q3540s"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="3507"/>
+          <int name="state" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="0"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="8836">
+    <imgdir name="0">
+      <string name="startscript" value="q8836s"/>
+      <string name="end" value="2027012800"/>
+      <int name="normalAutoStart" value="1"/>
+      <int name="npc" value="9201003"/>
+      <int name="interval" value="360"/>
+      <int name="lvmin" value="30"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="endscript" value="q8836e"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2022049"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="2022271"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="1"/>
+          <int name="id" value="2022272"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="count" value="1"/>
+          <int name="id" value="2022279"/>
+        </imgdir>
+      </imgdir>
+      <int name="npc" value="9201003"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9547">
+    <imgdir name="0">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="end"/>
+        </imgdir>
+      </imgdir>
+      <int name="infoNumber" value="17060"/>
+      <int name="npc" value="9200001"/>
+      <string name="startscript" value="q9547s"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9200001"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

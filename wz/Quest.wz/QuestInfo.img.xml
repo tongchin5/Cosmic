@@ -26853,4 +26853,37 @@ According to #p2161002#, the Lion King can be found in the Audience Room, locate
     <int name="autoPreComplete" value="1"/>
     <string name="name" value="Santa&apos;s Lost Sack of Presents"/>
   </imgdir>
+  <imgdir name="1125">
+    <string name="0" value=""/>
+    <string name="1" value="Adonis gave me my first task, to go see Chumji in Korean Folk Town. He explained that it will not be easy to follow the road through this perilous journey to obtain the item I am after.
+Turning back is still an option, but it leaves me to face the treacherous road over the lava."/>
+    <string name="2" value="Adonis gave me my first task, to go see Chumji in Korean Folk Town. He explained that it will not be easy to follow the road through this perilous journey to obtain the item I am after.
+Turning back is still an option, but it leaves me to face the treacherous road over the lava."/>
+    <int name="area" value="11"/>
+    <string name="name" value="The Long Road Begins"/>
+    <string name="parent" value="The Long Road"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="3540">
+    <string name="name" value="In Search for the Lost Memory"/>
+    <int name="area" value="46"/>
+    <string name="2" value="It had been a long time since I last met with #p1002101#.  He said he remembered back when I was just a beginner and I knew nothing. He was happy to see how I&apos;ve grown.  I was touched that he still remembered our first meeting from such a long time ago."/>
+    <string name="1" value="It had been a long time since I last met with #p1002101#.  He said he remembered back when I was just a beginner and I knew nothing. He was happy to see how I&apos;ve grown.  I was touched that he still remembered our first meeting from such a long time ago."/>
+    <string name="0" value="According to the Memory Keeper, in order to find my lost memory, I need to go back to the starting point of my adventure.  Starting point of my adventure? Let&apos;s see... Wouldn&apos;t that be when I left Maple Island to Victoria Island for the first time?  I should go see \n#b#p1002101##k in Lith Harbour."/>
+  </imgdir>
+  <imgdir name="8836">
+    <string name="0" value="Mom and Dad needs some help with Christmas preparations. I better go see them."/>
+    <string name="1" value="Mom and Dad needs help gathering up food for the Christmas feast. In return for helping them I will get some allowance that will come to good use."/>
+    <string name="2" value="I gathered up food for Mom and Dad, but it&apos;s not over yet. For the entire holiday they will need food. I should go see them in a while again."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Christmas Dinner"/>
+    <int name="autoStart" value="1"/>
+  </imgdir>
+  <imgdir name="9547">
+    <string name="name" value="The Egg Hunt Finale"/>
+    <int name="area" value="50"/>
+    <string name="0" value="I have all the easter eggs that Mad Bunny asked me to locate! I should go and talk to him..."/>
+    <string name="1" value="&lt;Not used&gt;"/>
+    <string name="2" value="I gave all the easter eggs to Mad Bunny! He seemed very happy with how this year&apos;s easter egg hunt turned out! And he gave me a nice reward too!"/>
+  </imgdir>
 </imgdir>
