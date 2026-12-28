@@ -25875,4 +25875,27 @@ Return to Altaire Camp."/>
     <int name="autoPreComplete" value="1"/>
     <string name="name" value="Cupid Arrows for Nana in Kerning"/>
   </imgdir>
+  <imgdir name="5100">
+    <string name="0" value="Rumor has it that Jack Barricade is looking for a way to power down the Crimson Guardians around the gate to the Crimsonwood Keep! Perhaps I can help him in his research...
+
+#eQuest was created by#n#b Joong#k#e and it won first place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Paving the Way"/>
+    <string name="1" value="Jack asked me to take care of 30 of the mighty, lumbering Crimson Guardians and bring him 1 Crimson Heart. The hearts are supposedly rare crystals containing strange energies that power the Guardians.
+Jack wants to learn more about the crystals so that perhaps one day he can find an effective way of destroying them."/>
+    <string name="2" value="*Phew* I managed to take down 30 whole Crimson Guardians! Boy, those monsters are big and scary! As a token of his appreciation, Jack gave me some very handy magic scrolls!
+
+#eQuest was created by#n#b Joong#k#e and it won first place in the 2018 Design a Quest Forum Event!"/>
+    <int name="area" value="45"/>
+  </imgdir>
+  <imgdir name="5101">
+    <string name="0" value="Rumor has it that Jack Barricade is looking for a way to power down the Crimson Guardians around the gate to the Crimsonwood Keep! Perhaps I can help him in his research...
+
+#eQuest was created by#n#b Joong#k#e and it won first place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Jack asked me to take care of 30 of the mighty, lumbering Crimson Guardians and bring him 1 Crimson Heart. The hearts are supposedly rare crystals containing strange energies that power the Guardians. Jack wants to learn more about the crystals so that perhaps one day he can find an effective way of destroying them."/>
+    <string name="2" value="*Phew* I managed to take down 30 whole Crimson Guardians! Boy, those monsters are big and scary! As a token of his appreciation, Jack gave me some very handy magic scrolls!
+
+#eQuest was created by#n#b Joong#k#e and it won first place in the 2018 Design a Quest Forum Event!"/>
+    <int name="area" value="45"/>
+    <string name="name" value="Paving the Way"/>
+  </imgdir>
 </imgdir>

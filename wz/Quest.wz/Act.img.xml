@@ -59637,4 +59637,40 @@
       <int name="pop" value="1"/>
     </imgdir>
   </imgdir>
+  <imgdir name="5100">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="-1"/>
+          <int name="id" value="4032012"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2030020"/>
+          <int name="count" value="3"/>
+        </imgdir>
+      </imgdir>
+      <int name="exp" value="200000"/>
+      <int name="pop" value="7"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5101">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="-1"/>
+          <int name="id" value="4032012"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="2030020"/>
+        </imgdir>
+      </imgdir>
+      <int name="exp" value="75000"/>
+      <int name="pop" value="2"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

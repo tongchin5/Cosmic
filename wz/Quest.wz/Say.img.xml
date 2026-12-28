@@ -69976,4 +69976,42 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="5100">
+    <imgdir name="0">
+      <string name="0" value="Traveller! If you could spare a minute... I could really use your help!"/>
+      <string name="1" value="As you may know, there are large, lumbering behemoths guarding the gate to the Crimsonwood Keep. Well, as it stands, myself and many other adventurers have a hard time slipping past them unscathed, which is detrimental to many expeditions to the Inner Keep. I have been looking for ways to disable the guardians but it&apos;s proving to be a real challenge."/>
+      <string name="2" value="For one, the guardians don&apos;t exactly like being experimented upon, and what&apos;s more, they are not like other creatures. They are truly unique in that they are neither living, nor undead or robotic. Instead, they seem to be powered by these strange magic crystals called Crimson Hearts... of which I must learn more in order to fully understand how to effectively combat these monsters!"/>
+      <string name="3" value="So what do you think? Would you be able to help me out by bringing me a sample of the crystal I mentioned?"/>
+      <imgdir name="no">
+        <string name="0" value="*Sigh* Very well. Perhaps I will see you around..."/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Thank you so much! Any further information I can gather on the Crimsonwood Keep and its surrounding creatures is of tremendous value, and gaining knowledge of the Crimson Guardians and their hearts is a step in the right direction!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You have returned, and in one piece, too! What a relief! Did you manage to get your hands on a Crimson Heart?"/>
+      <string name="1" value="Oh, wonderful! This is precisely the stone I was looking for! And it shines with a particularly strong glow, too! A truly excellent specimen!"/>
+      <string name="2" value="Okay, you gave me a helping hand and for that I give you this! Please, consider it a token of my appreciation. Thank you again!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5101">
+    <imgdir name="0">
+      <string name="0" value="Traveller! If you could spare a minute... I could really use your help!"/>
+      <string name="1" value="As you may know, there are large, lumbering behemoths guarding the gate to the Crimsonwood Keep. Well, as it stands, myself and many other adventurers have a hard time slipping past them unscathed, which is detrimental to many expeditions to the Inner Keep. I have been looking for ways to disable the guardians but it&apos;s proving to be a real challenge."/>
+      <string name="2" value="For one, the guardians don&apos;t exactly like being experimented upon, and what&apos;s more, they are not like other creatures. They are truly unique in that they are neither living, nor undead or robotic. Instead, they seem to be powered by these strange magic crystals called Crimson Hearts... of which I must learn more in order to fully understand how to effectively combat these monsters!"/>
+      <string name="3" value="So what do you think? Would you be able to help me out by bringing me a sample of the crystal I mentioned?"/>
+      <imgdir name="no">
+        <string name="0" value="*Sigh* Very well. Perhaps I will see you around..."/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Thank you so much! Any further information I can gather on the Crimsonwood Keep and its surrounding creatures is of tremendous value, and gaining knowledge of the Crimson Guardians and their hearts is a step in the right direction!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You have returned, and in one piece, too! What a relief! Did you manage to get your hands on a Crimson Heart?"/>
+      <string name="1" value="Oh, wonderful! This is precisely the stone I was looking for! And it shines with a particularly strong glow, too! A truly excellent specimen!"/>
+      <string name="2" value="Okay, you gave me a helping hand and for that I give you this! Please, consider it a token of my appreciation. Thank you again!"/>
+    </imgdir>
+  </imgdir>
 </imgdir>
