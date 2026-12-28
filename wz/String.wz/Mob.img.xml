@@ -5198,4 +5198,16 @@
   <imgdir name="5251011">
     <string name="name" value="Sprite Item Dropper"/>
   </imgdir>
+  <imgdir name="9400405">
+    <string name="name" value="Kacchuu Musha"/>
+  </imgdir>
+  <imgdir name="9400407">
+    <string name="name" value="Kaede Toad"/>
+  </imgdir>
+  <imgdir name="9400408">
+    <string name="name" value="Castellan"/>
+  </imgdir>
+  <imgdir name="9400409">
+    <string name="name" value="Castellan Toad"/>
+  </imgdir>
 </imgdir>

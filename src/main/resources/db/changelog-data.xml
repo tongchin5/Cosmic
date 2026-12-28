@@ -71,4 +71,8 @@
         <sqlFile path="db/data/166-shaolin-quest-drops.sql"/>
     </changeSet>
 
+    <changeSet id="167" author="custom">
+        <sqlFile path="db/data/167-ninja-castle-quest-drops.sql"/>
+    </changeSet>
+
 </databaseChangeLog>

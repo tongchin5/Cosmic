@@ -69274,4 +69274,238 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="8163">
+    <imgdir name="0">
+      <string name="0" value="(Olaf breathes in deeply.)\n\rAhhh! Isn&apos;t this town great? Blue sky, blue sea... What more could a person ask for?"/>
+      <imgdir name="yes">
+        <string name="0" value="No place on Victoria Island can even begin to compare with Lith Harbor&apos;s beauty! But this town offers more than invigorating scenery..."/>
+        <string name="1" value="Lith Harbor is also a prime location for those just starting out on their training!"/>
+        <string name="2" value="The monsters nearby aren&apos;t too heavily populated or too strong."/>
+        <string name="3" value="See for yourself! I heartily recommend that you train on some Ribbon Pigs."/>
+        <string name="4" value="If you train diligently, I&apos;ll even give you some medicine or whatever else I can scrounge up."/>
+        <string name="5" value="Just bring me 1 #t4000017# and 20 #t04000002#s to prove that you&apos;ve been training. Got it?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hm, I guess you&apos;re strong enough already that you don&apos;t need my help. But since you&apos;re here, might as well take a deep breath and enjoy the fresh ocean air."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Back already? #t4000017#s aren&apos;t easy to find. You must find the fresh ocean air as invigorating as I do! "/>
+      <string name="1" value="Here&apos;s the reward I promised."/>
+      <string name="2" value="Stop by and visit every so often, even when you don&apos;t need my help. I promise you, the sight of the ocean with do you good!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Keep an eye out for 1 #t4000017# and 20 #t04000002#s."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8164">
+    <imgdir name="0">
+      <string name="0" value="Whew! I&apos;ve been simply exhausted lately! Do you have a few moments to let me vent?"/>
+      <imgdir name="yes">
+        <string name="0" value="We&apos;ve had so many visitors recently. I&apos;ve had zero downtime. It&apos;s just one thing after another, and I&apos;m so stressed out!"/>
+        <string name="1" value="I need to get rid of some of that stress, and what better way to do that than to eat good food while watching cherry blossoms gently fall?"/>
+        <string name="2" value="The cherry blossoms are easy to find... The good food? Well, that&apos;s where you come in. Can you bring me two delicious #b#t2022016# boxes#k from Blue Mushrooms?"/>
+        <string name="3" value="Two is too much food for a single person, you say? Oh, no... One of them is for you! I want company on my picnic, of course."/>
+        <string name="4" value="I&apos;ll be waiting! Just thinking about it calms me down."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah, you&apos;re probably as overworked as I am. Well, let me know if you have some free time."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You brought the bento boxes already? Boy, you must&apos;ve been hungry yourself."/>
+      <string name="1" value="That was very kind of you. Thank you. Ah, I already feel rejuvenated."/>
+      <string name="2" value="And take this as a token of my appreciation. Put it to good use."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Oh, you don&apos;t have 2 #b#t2022016# boxes#k yet. Too bad..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8165">
+    <imgdir name="0">
+      <string name="0" value="Muahaha! I&apos;m a top-spinning prodigy! I&apos;m the best top spinner in the world! Or so I thought... Do you have time to listen to a tragic story about a poor, innocent boy?"/>
+      <imgdir name="yes">
+        <string name="0" value="See, I&apos;m the best top spinner in town by far. So I thought I was the best in the world. But then I went to compete in a national competition and learned that I was merely a big fish in a minuscule pond..."/>
+        <string name="1" value="I lost in the first round. Then I lost again in the consolation round."/>
+        <string name="2" value="I was devastated! How could that have happened?! But then I realized... I was the only guy there using a store-bought top!"/>
+        <string name="3" value="I needed to make my own custom top. So I asked around, and the grown ups told me the best tops are made with the best wood: the dense, sturdy wood of #bGenin Dolls#k. So that&apos;s what I need."/>
+        <string name="4" value="But I&apos;m a toddler and a top-spinning genius, not a fighter..."/>
+        <string name="5" value="But you. You seem like you know how to handle yourself in combat."/>
+        <string name="6" value="Swear that you&apos;ll get me 50 #bGenin Dolls#k or else I&apos;ll start screaming! I&apos;ll be waiting right here, showing off my skills, until your return."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah, guess you&apos;re no one special. Alright, well, see you around I guess."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Aw shucks, you got me the stuff I asked for. I knew I could count on you. Here, I don&apos;t need this. You have it."/>
+      <string name="1" value="Now I&apos;ll build my own custom top and blow those other guys out of the water! Muahaha!"/>
+      <string name="2" value="Hey, I&apos;m a busy guy. I gotta jet. See ya."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I told you, if you don&apos;t get me 50 #bGenin Dolls#k I am going to scream and scream and cause a huge scene..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8166">
+    <imgdir name="0">
+      <string name="0" value="Hey, you. I&apos;ve got something to say. Got a minute?
+"/>
+      <imgdir name="yes">
+        <string name="0" value="Tsk, people talk about me behind my back, but I&apos;m not so bad. Especially if you do me a favor..."/>
+        <string name="1" value="Inside Ninja Castle, you&apos;ll find a lot of #b#o9400401##k running about. They carry #b#t04000338#s#k... I&apos;d, heh, greatly appreciate it if you could get me 100. "/>
+        <string name="2" value="The poison used in #b#t04000338#s#k is simply fantastic. Great, great quality stuff. Oopsies, shouldn&apos;t have said that. Tsk, anyway. Just get me 100 #b#t04000338#s#k. You will, of course, be compensated."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Tsk, you&apos;ve got to learn about life. If you&apos;re not wise, you&apos;ll always get the short end of the stick."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Done already? Very nice. Very nice indeed. Okay, now it&apos;s my turn to give YOU something."/>
+      <string name="1" value="Now, you know what&apos;ll happen if you tell anyone about this, right? Don&apos;t breathe a word of it... Or else."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Tsk, you didn&apos;t collect 100 #b#t04000338#s#k yet... Better hurry up if you know what&apos;s good for you. I mean, eh, thanks for your help!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8167">
+    <imgdir name="0">
+      <string name="0" value="Excuse me. Would you... Would you do me a favor?"/>
+      <string name="1" value="It&apos;s about my father, who runs the clothing store. His name is Kamedeya, but he doesn&apos;t exactly have the best reputation..."/>
+      <string name="2" value="That&apos;s because he&apos;s teamed up with the castellan of Ninja Castle to engage in illegal poison trafficking."/>
+      <string name="3" value="He&apos;s collecting poison used by #o9400401# and selling it on the black market. He gives a portion of the profits to the castellan and they both profit."/>
+      <string name="4" value="But my father&apos;s being tricked! He has to be! My father was always a good-hearted, kind man! The castellan was also known for his gentle manners and love for the people. Something&apos;s happened to both of them and I am determined to get to the bottom of this!"/>
+      <string name="5" value="But I need your help. I&apos;ve tried to ask others, but everyone is too scared to even look in the direction of Ninja Castle because of the deadly ninjas inside... "/>
+      <string name="6" value="I&apos;d go myself, but I got into an argument with the gatekeeper and have been banned from the castle. So please, could you help? Please, please, please?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you! According to what I&apos;ve heard, someone is already investigating the castle. I&apos;d like you to meet up with that person. I don&apos;t know who it is, though, or why they&apos;re there, or where they are, or anything. I&apos;m sorry I can&apos;t be more help."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh, no worries. I&apos;m asking you to risk your life, after all. I&apos;ll just have to find someone who&apos;s braver. Thank you anyway."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="What brings you to a place like this...?"/>
+      <string name="1" value="What did you say!? You think there&apos;s something wrong with the castellan?! How did you--"/>
+      <string name="2" value="Ah, that kid #p9110103# must&apos;ve told you. Well, then, I guess you can be trusted. I&apos;ll fill you in. You see, someone&apos;s asked me to investigate the castle, too, and that&apos;s exactly what I&apos;ve been doing."/>
+      <string name="3" value="Just wait here for a minute while I go and report this unexpected occurrence. I&apos;ll be right back. Talk to me in just a few minutes."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="You didn&apos;t discover anything yet? Oh, please do go find the other person investigating Ninja Castle!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8168">
+    <imgdir name="0">
+      <string name="0" value="Excellent timing. I just got back."/>
+      <string name="1" value="I spoke to #bthe One Who Has Come#k  about us working together and he has agreed, so I will lend you my aid."/>
+      <string name="2" value="The deeper we venture into the castle, the more dangerous it will get. I&apos;ll look bad if I send someone incompetent, no offense, so I have to test your skills first. Plus, I don&apos;t want you to get hurt."/>
+      <string name="3" value="So, do you accept my test?"/>
+      <imgdir name="yes">
+        <string name="0" value="Good answer."/>
+        <string name="1" value="This should be fairly easy. Please bring me 50 #b#t04000344#s#k, which drop off the #b#o9400406##k."/>
+        <string name="2" value="When you have them, deliver them to the #b#p9110108##k. He&apos;s been asking for them for a while, but I haven&apos;t quite catch up with him myself."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh, come on. Be brave!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ah, I sense that you bring with you something... magnificent!"/>
+      <string name="1" value="Indeed, you carry with you #t04000344#s. I can tell."/>
+      <string name="2" value="#p9110114# must have sent you. Poor soul. I know he&apos;s tried to deliver these to me a few times already, but I never stay in one place for long. "/>
+      <string name="3" value="So! You are working with #p9110114# at the behest of the lady #p9110103#? And by delivering the #t04000344#s, you have passed Nagare&apos;s test. Yes, I know all. I have eyes everywhere. And I find you more than capable for this job."/>
+      <string name="4" value="As for what&apos;s going on in the castle... Let&apos;s just say I&apos;ve... ordered an investigation. \r\n(He and his falcon share a knowing look.) \r\nAnyway, stay patient and keep training. I will contact you when they return with news."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Deliver 50 #b#t04000344#s#k dropped by #b#o9400406##k to the #b#p9110108##k."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8169">
+    <imgdir name="0">
+      <string name="0" value="Sorry to have kept you waiting. I&apos;ve discovered what&apos;s happening in the castle."/>
+      <string name="1" value="Things don&apos;t look too good. The castle is being ruled by a monster of some sort, and he has a bunch of underlings with him. The castle&apos;s like a maze, and a lot of people who go in never find their way back out..."/>
+      <string name="2" value="So I&apos;d like to ask you to do something for me. There are #b#o9400403##k and #b#o9400405##k in the castle. I&apos;d like you to collect the #b#t04000340#s#k and #b#t04000342##k from them."/>
+      <string name="3" value="I think the #b#t04000340#s#k may contain the secret to defeating the fake castellan. Perhaps it contains instructions for a powerful attack? Anyway, I want to pass one out to everyone, so get me 50 of them. A single #b#t04000342##k should be sufficient, though, I think."/>
+      <string name="4" value="Gather all the stuff and bring them to the One we&apos;re serving. Can you do it?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent. My soul will not be at rest until this castle is freed!"/>
+        <string name="1" value="What? You don&apos;t know who the One is? Well, I certainly can&apos;t tell you, not where someone could overhear. You&apos;ll just have to find out in person. The One will await you outside the castle, so keep an eye out."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Very well. Stay safe on your way out of the castle."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Everything has turned into such a mess..."/>
+      <string name="1" value="Are you perchance the one that #p9110114# told me about?"/>
+      <string name="2" value="Yes! Of course you are! I can tell by the expression in your eyes. Thank you so much for your help."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Collect 50 #b#t04000340#s#k from the #b#o9400403##k and 1 #b#t04000342##k from the #b#o9400405##k. Then you must deliver it to... someone."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8170">
+    <imgdir name="0">
+      <string name="0" value="I am called Anz. I am the only daughter of the castellan. But I am not your enemy."/>
+      <string name="1" value="The castellan who runs the castle right now is not the true castellan! That monster is NOT my father!"/>
+      <string name="2" value="No, indeed not. That creature who rules the castle is the #bEmperor Toad#k, who transformed into the likeness of my father. My real father has disappeared. I am afraid what may have become of him..."/>
+      <string name="3" value="In any case, I see you&apos;ve brought with you the items #p9110108# asked you to collect. Good. If you are strong enough to perform that task, then I have one more favor to ask of you. Please defeat the #bEmperor Toad#k inside the castle."/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you. You will likely find the #b Emperor Toad#k at the very top of the tower. You may encounter him in his transformed state, but fight him an he will undoubtedly reveal his true nature. When you defeat him, bring back the #bmoney#k he has accumulated from his illegal dealings."/>
+        <string name="1" value="Prepare yourself, for the Emperor Toad will put up a challenging fight!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I understand. It is a difficult feat that I ask..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You&apos;re back! Are you hurt?"/>
+      <string name="1" value="This is... The #t04000346#?! That means we&apos;ve won! You&apos;ve eliminated him! Thank you! Thank you so much!"/>
+      <string name="2" value="(A falcon swoops down from the sky, dropping a letter into #p9110106#&apos;s outstretched hand.)"/>
+      <string name="3" value="This is from...the #p9110108#. It says... It says they found my father! He was imprisoned in the castle, but they found him! He&apos;s all right! \r\n(Her eyes seem to fill with tears.)"/>
+      <string name="4" value="I apologize. I can&apos;t help but get emotional. I appreciate all that you&apos;ve done, and I want to thank you again for everything."/>
+      <string name="5" value="It isn&apos;t much, but it&apos;s the least I can do. You retrieved it for us, so you should take it. Here. \r\n(She hands you the #t04000346#, which is filled with money!)"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="It seems you still haven&apos;t defeated the #bEmperor Toad#k. Please defeat him and return with the #bmoney#k he has illegally collected."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8171">
+    <imgdir name="0">
+      <string name="0" value="#p9110112#&apos;s daughter, #p9110103#, was the one who first sent you to investigate the castle, right?"/>
+      <string name="1" value="I have a hunch her father was brainwashed. We need something to snap him out of it. Here, take the #b#t04000345##k to #p9110103#. I think it will help #p9110112# snap back to his normal self."/>
+      <imgdir name="yes">
+        <string name="0" value="Hurry. She will be so happy."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="#p9110103# is probably frantic with worry. Get some rest and then please talk to me."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Was I right?! Is there something strange going on at the castle?!"/>
+      <string name="1" value="(You hand the #t04000345# to #p9110103# and explain everything that happened.)"/>
+      <string name="2" value="So the #o9400408# was a fake?! And my father is being brainwashed?! I knew it! Hmm, the #t04000345# should snap him out of it."/>
+      <string name="3" value="The #t04000345# holds tremendous sentimental value. I made it for him so he&apos;d have something to rest his arms on while fishing. The fake emperor must&apos;ve stolen it from him when they went fishing together! Once he sees it, I&apos;m positive my father will return to his normal self!"/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="You can obtain the #b#t04000345##k when you defeat the #bPhantom of the Giant Ghost Ship#k. If you have acquired it, go talk to #p9110103#."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

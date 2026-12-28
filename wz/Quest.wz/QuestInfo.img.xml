@@ -25415,4 +25415,85 @@ Return to Altaire Camp."/>
     <string name="1" value="Takeshi asked me to ”take care” of some thugs of the Hideout... he said it was the only way to tackle their criminal activities for now! \n\n#o9400300#  #r#a80931##k"/>
     <int name="order" value="9"/>
   </imgdir>
+  <imgdir name="8163">
+    <string name="name" value="Around Lith Harbor"/>
+    <string name="parent" value="MapleStory Basic Knowledge"/>
+    <string name="0" value="#b#p1002101##k at Lith Harbor wants to tell Maplers who have completed their 1st job advancement all the great things Lith Harbor has to offer. Perhaps you should go hear him out."/>
+    <string name="1" value="#b#p1002101##k says the Ribbon Pigs are great if you want to train around Lith Harbor. If you hunt Ribbon Pigs and bring him proof, he just might give you something useful. \n\n#t4000017# #b#c4000017#/1#k\n#t04000002# #b#c04000002##k/20"/>
+    <string name="2" value="#b#p1002101##k commented on how strong you&apos;ve gotten and gave you two types of pills. Put them to good use.\r\n\r\nAfter reaching level 20, you can talk to Kino Konoko in the Mushroom Shrine to begin the next quest."/>
+    <int name="area" value="30"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="8164">
+    <string name="name" value="Relaxing at the Mushroom Shrine"/>
+    <string name="parent" value="MapleStory Basic Knowledge"/>
+    <string name="0" value="#p9110002# at the Mushroom Shrine has something to ask you. Talk to her and find out what she has to say."/>
+    <string name="1" value="#b#p9110002##k says she wants to take a day off to have a picnic near the shrine, where the cherry blossoms are in full blossom. Bring her some food for her much deserved break.\r\nYou can get Maple Special Bento boxes by hunting Blue Mushrooms.\n\n#t2022016# #b#c2022016#/2#k"/>
+    <string name="2" value="As a token of appreciation, #b#p9110002##k gave you an item which will help you in your future adventures.\r\nAfter reaching level 30, you can talk to Shururu at the Ninja Castle to begin the next quest."/>
+    <int name="area" value="48"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="8165">
+    <string name="name" value="Playing Around in Ninja Town"/>
+    <string name="parent" value="MapleStory Basic Knowledge"/>
+    <string name="0" value="#bShururu#k in Ninja Town is obsessed with making a new top. Find out if there is anything you can do to help."/>
+    <string name="1" value="#bShururu#k says the wood used by ninjas is some of the best in existence. Gather some Genin Dolls for him. \n\n#tGenin Doll 4000337# #b#cGenin Doll#/30#k"/>
+    <string name="2" value="#bShururu#k was ecstatic when you brought him the materials for his new top. You&apos;re just glad he didn&apos;t scream. Screaming toddlers give you a headache."/>
+    <int name="area" value="48"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="8166">
+    <string name="name" value="A Little Mischief"/>
+    <string name="0" value="#p9110112# is looking for help. Go and find out what this is about."/>
+    <string name="1" value="You have been given a top secret mission from #p9110112#. Gather 100 #b#t04000338#s#k from #b#o9400401##k? What will he do with them? \n\n#t04000338# #b#c04000338##k/100"/>
+    <string name="2" value="You delivered 100 #t04000338#s to #p9110112#. He probably isn&apos;t planning on using it for anything bad... Or is he?"/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8167">
+    <string name="name" value="Helping Others"/>
+    <string name="parent" value="The Secret of Ninja Castle"/>
+    <string name="0" value="#p9110112#&apos;s daughter, #p9110103#, seems pensive. Find out what&apos;s making her worry."/>
+    <string name="1" value="#p9110103# has asked you to find someone to help you investigate Ninja Castle. But where will you find someone to help you investigate such an unsettling castle?"/>
+    <string name="2" value="You found someone who is willing to investigate the castle with you!"/>
+    <int name="area" value="48"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="8168">
+    <string name="name" value="Cooperation"/>
+    <string name="parent" value="The Secret of Ninja Castle"/>
+    <string name="0" value="#p9110114# seems willing to accept you as an ally. Find out the details."/>
+    <string name="1" value="Now you must prove your abilities. Collect 50 #b#t04000344#s#k from the #b#o9400406##k and deliver them to the #b#p9110108##k. \n\n#t04000344# #b#c04000344##k/50"/>
+    <string name="2" value="You collected 50 #t04000344#s and delivered them to #p9110108#."/>
+    <int name="area" value="48"/>
+    <int name="order" value="2"/>
+  </imgdir>
+  <imgdir name="8169">
+    <string name="name" value="Collecting Info"/>
+    <string name="parent" value="The Secret of Ninja Castle"/>
+    <string name="0" value="Ask #p9110108# to share the current situation with you."/>
+    <string name="1" value="#p9110108# has requested that you collect 50 #b#t04000340#s#k from #b#o9400403##k and 1 #b#t04000342##k from the #b#o9400405##k to deliver to someone. But who...? \n\n#t04000340# #b#c04000340##k/50\n#k#t04000342# #b#c04000342##k/1
+"/>
+    <string name="2" value="You have collected 50 #t04000340# and 1 #t04000342#, and delivered them to #p9110106#."/>
+    <int name="area" value="48"/>
+    <int name="order" value="3"/>
+  </imgdir>
+  <imgdir name="8170">
+    <string name="name" value="Defeat the Great Offender"/>
+    <string name="parent" value="The Secret of Ninja Castle"/>
+    <string name="0" value="#p9110106# seems like she has something to say."/>
+    <string name="1" value="#p9110106# has requested that you defeat the #bmonster#k at the tower. Don’t forget to return with #bthe monster’s money#k when you successfully defeat the monster. \n\nMonster’s money #b#c04000346##k/1
+"/>
+    <string name="2" value="You defeated #o9400409# and delivered the #t04000346# to #p9110106#."/>
+    <int name="area" value="48"/>
+    <int name="order" value="4"/>
+  </imgdir>
+  <imgdir name="8171">
+    <string name="name" value="A Peaceful World"/>
+    <string name="parent" value="The Secret of Ninja Castle"/>
+    <string name="0" value="Something still doesn&apos;t feel complete. Talk to #p9110106# to see if she has any insight."/>
+    <string name="1" value="You completely forgot about #p9110103# initial request! #p9110106# says you should give her the #t04000345#, which will help her father return to normal. \n\n#t04000345# #b#c04000345##k/1"/>
+    <string name="2" value="You delivered the #t04000345# to #p9110103#. Who knew the #t04000345# meant so much to her? #p9110112# is sure to return to his normal self once he sees it!"/>
+    <int name="area" value="48"/>
+    <int name="order" value="5"/>
+  </imgdir>
 </imgdir>

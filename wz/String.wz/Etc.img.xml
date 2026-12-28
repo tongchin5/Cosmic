@@ -9979,5 +9979,25 @@
       <string name="name" value="Guoqing letter"/>
       <string name="desc" value="Guoqing’s letter to Xuzhu reporting that he is safe."/>
     </imgdir>
+    <imgdir name="4000337">
+      <string name="name" value="Genin Doll"/>
+      <string name="desc" value="A wooden Genin doll."/>
+    </imgdir>
+    <imgdir name="4000338">
+      <string name="name" value="Chunin Poison Dart"/>
+      <string name="desc" value="A dart with a poisoned tip used primarily by Chunin."/>
+    </imgdir>
+    <imgdir name="4000344">
+      <string name="name" value="Kunoichi Dagger"/>
+      <string name="desc" value="A Kunoichi&apos;s favored weapon."/>
+    </imgdir>
+    <imgdir name="4000345">
+      <string name="name" value="Castellan&apos;s Stolen Armrest"/>
+      <string name="desc" value="An armrest that has the word &quot;Kamedeya&quot; stitched on it for some reason."/>
+    </imgdir>
+    <imgdir name="4000346">
+      <string name="name" value="Emperor Toad Wallet"/>
+      <string name="desc" value="A wallet that belonged to Emperor Toad. It&apos;s bursting with riches."/>
+    </imgdir>
   </imgdir>
 </imgdir>
