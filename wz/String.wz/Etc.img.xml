@@ -10107,5 +10107,9 @@
       <string name="name" value="An Empty Beer Mug"/>
       <string name="desc" value="A mug that has no beer in it."/>
     </imgdir>
+    <imgdir name="4009996">
+      <string name="name" value="Bobby&apos;s Coupon"/>
+      <string name="desc" value="A coupon Bobby Buzzcut gave me for helping him out, he said he&apos;d change my look for me at anytime."/>
+    </imgdir>
   </imgdir>
 </imgdir>

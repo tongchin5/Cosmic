@@ -27264,4 +27264,19 @@ Herb Garden"/>
     <string name="2" value="I got a new beer tent ticket from Charles."/>
     <int name="area" value="50"/>
   </imgdir>
+  <imgdir name="1080">
+    <string name="0" value="I heard Bobby Buzzcut will give you a haircut in exchange for some items... I should find out how much he&apos;s charging!"/>
+    <string name="1" value="Bobby Buzzcut said he wanted a whole heap of items... 200 Orange Mushroom Caps, 100 Squishy Liquid, 100 of each Snail Shell and last but not least, 77 Spores. Well, I better start hunting!"/>
+    <string name="2" value="I gathered all the items for Bobby Buzzcut. He said he&apos;d cut my hair or change my look any time."/>
+    <int name="area" value="20"/>
+    <string name="name" value="A Favour for Bobby"/>
+    <string name="demandSummary" value="#i4000001:# #t4000001:# #c4000001# / 200
+#i4000004:# #t4000004:# #c4000004# / 100
+#i4000019:# #t4000019:# #c4000019# / 100
+#i4000000:# #t4000000:# #c4000000# / 100
+#i4000016:# #t4000016:# #c4000016# / 100
+#i4000011:# #t4000011:# #c4000011# / 77"/>
+    <string name="rewardSummary" value="#Wbasic#
+#i4009996:#  #t4009996:# x 1"/>
+  </imgdir>
 </imgdir>

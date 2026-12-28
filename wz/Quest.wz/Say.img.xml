@@ -72525,4 +72525,28 @@ Herb Garden"/>
       <string name="0" value="Here it is. Please make sure not to lose it again."/>
     </imgdir>
   </imgdir>
+  <imgdir name="1080">
+    <imgdir name="1">
+      <string name="0" value="You&apos;re back! And you got the stuff! And the thangs, too! Sweet!!! Alright! Hit me up whenever you wanna get fixed up! I&apos;ll do my best, pinky promise!"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Hmmm, you haven&apos;t got the items I need yet. Please find me 200 Orange Mushroom Caps, 100 Squishy Liquid, 100 of each Snail Shell and last but not least, 77 Spores."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Here ya go, a coupon just for you! Keep this around just so that I know you helped me out!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Hiya there! Are ya here to get cut or cut? I do many kinds of cutting! Well, I try my best anyway! Hair... eyelids... irises, it&apos;s all the same to me! With my trusty tools here, I&apos;ll make you look like a new person! Well, if ya want it, that is! All I&apos;m asking is that you get me some items first... I need them... for stuff and thangs. Think we got a deal?"/>
+      <imgdir name="no">
+        <string name="0" value="Aww snap... well, if you change your mind, I&apos;ll be here waiting."/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Alrighty, then! Woo! Let&apos;s get going, I ain&apos;t got much of that patience...!"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

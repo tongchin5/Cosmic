@@ -61068,4 +61068,40 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="1080">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4009996"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4000001"/>
+          <int name="count" value="-200"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="id" value="4000004"/>
+          <int name="count" value="-100"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="4000019"/>
+          <int name="count" value="-100"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="4000000"/>
+          <int name="count" value="-100"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="4000016"/>
+          <int name="count" value="-100"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="id" value="4000011"/>
+          <int name="count" value="-77"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

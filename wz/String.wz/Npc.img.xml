@@ -37161,4 +37161,10 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="n1" value="Pink Bean Santa brought a lot of presents."/>
     <string name="d0" value="Merry Christmas! Hehe! Pink Bean Santa prepared a ton of presents for everyone!"/>
   </imgdir>
+  <imgdir name="2009">
+    <string name="name" value="Bobby Buzzcut"/>
+    <string name="n0" value="I found these tools. Do you think they&apos;ll do the trick?&quot;"/>
+    <string name="n1" value="Heh... are you sure you want to give this a try?"/>
+    <string name="func" value="Beauty Assistant"/>
+  </imgdir>
 </imgdir>
