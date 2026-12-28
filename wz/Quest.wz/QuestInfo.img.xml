@@ -25898,4 +25898,62 @@ Jack wants to learn more about the crystals so that perhaps one day he can find 
     <int name="area" value="45"/>
     <string name="name" value="Paving the Way"/>
   </imgdir>
+  <imgdir name="2887">
+    <string name="name" value="The Unknown Cause"/>
+    <int name="area" value="30"/>
+    <string name="0" value="You eliminated the #o2230115#s and brought samples to the Dark Lord. He has one more task for you."/>
+    <string name="1" value="Tell Matthias about the Muddy Swamp Monsters&apos; transformation."/>
+    <string name="2" value="Matthias said that he doesn&apos;t know much about the Muddy Swamp Monsters, but there have been lots of other monster transformations happening throughout Victoria Island."/>
+  </imgdir>
+  <imgdir name="4476">
+    <int name="autoStart" value="1"/>
+    <string name="0" value="Extra! Extra! Read all about it!~ Fresh off the press newspapers for sale only in Henesys!"/>
+    <string name="1" value="Apparently there are newspapers for sale from the News Stand in Henesys, I should check it out."/>
+    <string name="name" value="Extra! Extra!"/>
+    <int name="area" value="50"/>
+    <string name="2" value="I visited the News Stand in Henesys, looks like they had some newspapers for sale."/>
+  </imgdir>
+  <imgdir name="4529">
+    <string name="name" value="Lost Mallet"/>
+    <string name="0" value="You&apos;ve lost the tool you need to summon #b#o9420520##k. Maybe #b#p9270044##k will give you another one?"/>
+    <string name="1" value="#b#p9270044##k wants you to hunt some monsters while he finds you another #bWrench#k."/>
+    <string name="2" value="Now you&apos;re ready to confront #b#o9420520##k! Be careful not to lose the #bMallet#k again. "/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="6037">
+    <string name="0" value="You have now reached the apex of the Maple world, the one who is considered the ultimate Beginner.To commemorate your sterling accomplishment of reaching level 200, \n#b#p2022003##k has something for you..."/>
+    <string name="1" value="It&apos;s the one thing that countless beginners, who have taken their mind and body to the very limit, strived for, but couldn&apos;t get... but now, #p2022003# is introducing me to #t1902002#... I heard only the very best in the world of Maple can be friends with #t1902002#."/>
+    <string name="2" value="At a point where I never thought I could go any higher, I made a new friend that certainly put me over the top."/>
+    <int name="area" value="10"/>
+    <string name="name" value="Dragon Rider"/>
+  </imgdir>
+  <imgdir name="9060">
+    <string name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="name" value="A Happy Maple New Year!"/>
+    <string name="0" value="I hear Maple Admin wants my help with something... Supposedly it has to do with the New Year! I&apos;d better hurry!"/>
+    <string name="1" value="Maple Admin told me about the snowstorm and losing a gift she had intended to give me. I better go see her right away, to better understand how to retrieve the lost gift..."/>
+    <string name="2" value="Maple Admin explained the situation.
+
+I need to go see King #bAbdullah#k of Ariant, but before I do so, I first need to pick out a Horoscope costume from the Cash Shop, consisting of #bHoroscope Boots#k, #bHoroscope Overall#k, and a #bHoroscope Hat#k.
+
+The hat was of utmost importance, and I better choose it very carefully..."/>
+  </imgdir>
+  <imgdir name="29938">
+    <string name="2" value="I could answer all of Shanks&apos; questions! I sure do know and abide by the rules and regulations! I earned the #b&lt;Well-Behaved Child&gt;#k title."/>
+    <int name="area" value="51"/>
+    <int name="medalCategory" value="2"/>
+    <string name="name" value="Well-Behaved Child Medal"/>
+    <int name="viewMedalItem" value="1142152"/>
+    <string name="0" value="Shanks has a couple of questions for me. Says it&apos;s for my own good, and that I&apos;ll receive something nice if I participate. "/>
+    <string name="1" value="Shanks has a couple of questions for me. Says it&apos;s for my own good, and that I&apos;ll receive something nice if I participate. "/>
+  </imgdir>
+  <imgdir name="31036">
+    <string name="name" value="Stop and Smell the Roses"/>
+    <int name="area" value="33"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="#bIfia#k on the #bRoof of the Fifth Tower#k of the Lion King&apos;s Castle has more to share. She wants you to meet someone..."/>
+    <string name="1" value="Ifia asked you to talk to #bCecilia#k, the caretaker of the Rose Garden."/>
+    <string name="2" value="You spoke to to Cecilia on behalf of Ifia."/>
+  </imgdir>
 </imgdir>

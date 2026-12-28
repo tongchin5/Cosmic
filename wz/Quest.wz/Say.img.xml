@@ -70014,4 +70014,161 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
       <string name="2" value="Okay, you gave me a helping hand and for that I give you this! Please, consider it a token of my appreciation. Thank you again!"/>
     </imgdir>
   </imgdir>
+  <imgdir name="2887">
+    <imgdir name="0">
+      <string name="0" value="Tell Matthias about the Muddy Swamp Monsters. The Cygnus Knights might have some special insight into this phenomenon..."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Make haste! This is only the beginning..."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="You dare turn me down? Fool!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Yes? What do you want?"/>
+      <imgdir name="yes">
+        <string name="0" value="No, this is the first I&apos;ve heard about the Muddy Swamp Monsters. But I&apos;m hearing about this happening to other monsters all over Victoria Island. I&apos;ll look into it."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Speak with Matthias about the transformation of the Muddy Swamp Monsters."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4476">
+    <imgdir name="0">
+      <string name="0" value="Extra! Extra! Read all about it!~ "/>
+      <imgdir name="yes">
+        <string name="0" value="Fresh off the press newspapers for sale only in Henesys! Get them while they&apos;re hot!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Fresh off the press newspapers for sale only in Henesys! Sure you aren&apos;t interested?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="4529">
+    <imgdir name="1">
+      <string name="0" value="Still hunting? Quickly now... The battle with #b#o9420520##k is but a heartbeat away."/>
+      <imgdir name="yes">
+        <string name="0" value="Okay, here you go. Be more careful this time. We may not get another chance at this..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Well, you&apos;ll never find #b#o9420520##k without the Mallet. I&apos;ll have it ready for you when you&apos;re done hunting."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="What? You lost the #bMallet#k? You MUST have that #bMallet#k and a #bSoul Lantern#k to find #b#o9420520##k."/>
+      <string name="1" value="We can&apos;t give up now. But to teach you to be more careful with important things, I have a mission for you..."/>
+      <imgdir name="yes">
+        <string name="0" value="Go hunt #b50 #o9420519#s#k while I look for another Mallet."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="You&apos;ll never locate #b#o9420520##k without the #bMallet#k and a #bSoul Lantern#k."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="6037">
+    <imgdir name="0">
+      <string name="0" value="I know who you are. You were born a beginner a long time ago on an island where true potential is yet to be discovered, persevered the now instead of the future around the world, and... I also bestowed you of a name worthy of a great beginner."/>
+      <string name="1" value="Now that you have reached the very top of the beginners, I&apos;ll introduce to you a new companion. Many beginners who have dedicated their lives to remain an explorer of untapped power, strived for it, but couldn&apos;t get it, and now you have the opportunity to get it... What do you think... do you want #t1902002#?"/>
+      <imgdir name="yes">
+        <string name="0" value="It may not be a human, but #t1902002# is much more proud than the humans... but, if it&apos;s someone like you, who&apos;s reached the level only a select few can ever reach, then it should serve you with the utmost loyalty."/>
+        <string name="1" value="If you are ready to engage in a powerful friendship with an unknown being, then let me know."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I don&apos;t think you are ready. No one in Maple can defeat you, so why fear the change? As a beginner who has endured without unleashing your potential, this should seem enticing to you..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Once you are ready to accept your new companion, step up. You will now be encountering a mysterious being totally unlike anything you&apos;ve ever faced."/>
+      <imgdir name="yes">
+        <string name="0" value="You are the one who has already exceeded the boundaries and the limits of a human being... the only time the proud #t1902002# bows its head is to you. Hopefully you&apos;ll experience new, amazing adventures that are surely to await you with #t1902002#..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I don&apos;t think you are ready to fully embrace #t1902002#, yet. In order for you to meet #t1902002#, you&apos;ll first have to have some experience with #t1902001#. Until you bring me #b#t1902001##k and #b#t1912000##k, I am afraid I won&apos;t be able to introduce you to #t1902002#."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9060">
+    <imgdir name="0">
+      <string name="0" value="Hi there #h #, perfect timing!
+
+You see I was in the middle of delivering a batch of presents to all of you Maplers when I got caught in this terrible snow storm..."/>
+      <imgdir name="yes">
+      </imgdir>
+      <imgdir name="no">
+      </imgdir>
+      <string name="1" value="Your present was unfortunately lost in the storm and it has been very difficult to track it down. With the help of my team, I have analysed the available evidence in an attempt to figure out which monster stole it from us.
+
+We are not certain where it disappeared to, but I believe I know someone who may have the information we need..."/>
+      <string name="2" value="If you are willing to help come talk to me when you are ready."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="So you came after all! I was beginning to think you didn&apos;t care about your present, ha...!"/>
+      <string name="1" value="As I mentioned earlier, there is someone that might have the information we need to in order to find your lost present..."/>
+      <string name="2" value="You must pay a visit to the King of Ariant, #bAbdullah VIII#k. Now, you may not have known this, but the King is very superstitious, and around this time of the year he will refuse to see you unless you come dressed appropriately."/>
+      <string name="3" value="What you must do is the following:
+
+Go into the Cash Shop and pick out a Horoscope costume.
+
+You must equip yourself with a #bHoroscope Overall#k, #bHoroscope Boots#k, and the most important one... listen carefully now...
+
+There are many different #bHoroscope Hats#k in the Cash Shop and each one is special in its own way. Whichever hat you choose, know that your choice will affect the stars, and perhaps fate itself. Supposedly it has something to do with the Astral Plane...
+
+So, choose carefully!"/>
+      <string name="4" value="... You got all of that now?
+
+Go buy #bHoroscope Boots#k, #bHoroscope Overall#k, and a #bHoroscope Hat#k. Equip them and get ready for your meeting with King Abdullah."/>
+      <imgdir name="no">
+        <string name="0" value="I will say it once more.
+
+Go buy #bHoroscope Boots#k, #bHoroscope Overall#k, and a #bHoroscope Hat#k from the #rCash Shop#. Equip them and go and see King #bAbdullah#k in his palace in Ariant."/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! Good luck, and let&apos;s hope we find those lost presents!"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29938">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="31036">
+    <imgdir name="0">
+      <string name="0" value="Forgive me, but I have one last request...  Please talk to \n#bCecilia#k. She was the caretaker of my beloved Rose Garden. I&apos;m certain she must be very lonely.\r\n#fNpc/2162000.img/stand/0#"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Thank you. Just have a word with her, would you?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Is it too much to ask?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Hm? Who are you? What would a living person like you be doing here?"/>
+      <string name="1" value="I bet Ifia put you up to this... She&apos;s always had such a good heart. And I suppose you do, too. It gets...rather lonely around here."/>
+      <string name="2" value="This place used to be so beautiful. His Highness gave this place to Ifia as his gift, but just like the rest of this accursed castle, it&apos;s fallen to the monsters."/>
+      <string name="3" value="I spent my life caring for this place. To see the garden trampled so, it just...it makes my blood boil! Or it would, if I had any."/>
+      <imgdir name="yes">
+        <string name="0" value="Let this be a lesson to you. Appreciate the beauty in your life, because who knows what will happen to it when you pass on. And if you&apos;re unlucky like me...you get to see it destroyed firsthand."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Please give Cecilia my regards."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

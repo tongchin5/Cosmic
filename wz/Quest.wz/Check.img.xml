@@ -82127,4 +82127,117 @@
       <int name="npc" value="9201096"/>
     </imgdir>
   </imgdir>
+  <imgdir name="2887">
+    <imgdir name="0">
+      <int name="npc" value="1052001"/>
+      <int name="lvmin" value="45"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2886"/>
+          <int name="state" value="2"/>
+          <int name="order" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="1103002"/>
+      <int name="order" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4476">
+    <imgdir name="0">
+      <int name="npc" value="9250052"/>
+      <string name="end" value="2027012800"/>
+      <int name="lvmin" value="25"/>
+      <int name="normalAutoStart" value="1"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9250052"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4529">
+    <imgdir name="1">
+      <int name="npc" value="9270044"/>
+      <imgdir name="mob">
+        <imgdir name="0">
+          <int name="id" value="9420519"/>
+          <int name="count" value="50"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9270044"/>
+      <int name="lvmin" value="70"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="4528"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031942"/>
+          <int name="count" value="0"/>
+        </imgdir>
+      </imgdir>
+      <int name="interval" value="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="6037">
+    <imgdir name="0">
+      <int name="npc" value="2022003"/>
+      <int name="lvmin" value="200"/>
+      <imgdir name="job">
+        <int name="0" value="0"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="2022003"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1902001"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9060">
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <int name="lvmin" value="30"/>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9010000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29938">
+    <imgdir name="0">
+      <string name="end" value="2010012200"/>
+      <int name="lvmin" value="10"/>
+      <int name="normalAutoStart" value="1"/>
+      <int name="npc" value="9000040"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9000040"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31036">
+    <imgdir name="0">
+      <int name="npc" value="2161001"/>
+      <int name="lvmin" value="170"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="3178"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="2162000"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

@@ -59673,4 +59673,67 @@
       <int name="pop" value="2"/>
     </imgdir>
   </imgdir>
+  <imgdir name="4476">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="nextQuest" value="4477"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4529">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031942"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="6037">
+    <imgdir name="0">
+      <string name="0" value="나는 그대를 알고 있지. 아주 오래 전 고원의 마을에서 전사로 태어났고 설원의 땅에서 그 강함을 인정받았으며... 메이플 월드 모든 전사들의 사제인 나에게서 새로운 이름을 지음받은 그대... &apos;만렙&apos;"/>
+      <string name="1" value="이제는 더 이상 오를 곳이 없는 지고의 경지에 이른 그대에게 새로운 동반자를 소개하겠다. 정신과 육체를 극한까지 단련한 수많은 전사들이 원했지만, 누구도 소유도 된 적이 없는 존재. 드래크로니안을... 어떤가. 그를 원하는가?"/>
+      <imgdir name="yes">
+        <string name="0" value="인간이 아니되, 인간보다 더 높은 자존심을 가진 드래크로니안이지만... 초월의 경지에 이른 그대라면 그의 주인이 될 자격이 충분하지. 미지의 존재와 우정을 나눌 준비가 되었거든, 다시 나를 찾아오라."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="아직 마음의 준비가 되지 않은 모양이군... 이미 메이플 월드의 누구도 그대를 이길 수 없는데, 무엇을 두려워 하는가."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1902002"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="1902001"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9060">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="29938">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="31036">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="682200"/>
+    </imgdir>
+  </imgdir>
 </imgdir>
