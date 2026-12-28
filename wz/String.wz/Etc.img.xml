@@ -9935,5 +9935,49 @@
       <string name="name" value="Operational Unit Particle"/>
       <string name="desc" value="A particle of the operational unit that strengthened Dunas. What is this for…?"/>
     </imgdir>
+    <imgdir name="4000393">
+      <string name="name" value="Black Bear&apos;s Nails"/>
+      <string name="desc" value="The nails of the Black Bear&apos;s front paws. They are never filed, so they are long and sharp."/>
+    </imgdir>
+    <imgdir name="4000394">
+      <string name="name" value="White Tiger&apos;s Tail"/>
+      <string name="desc" value="The beautiful White Tiger Tail. In the past, only warlords can have it."/>
+    </imgdir>
+    <imgdir name="4000395">
+      <string name="name" value="Giant Eagle&apos;s Feather"/>
+      <string name="desc" value="The feather of the Giant Eagle&apos;s wings. It is said to control the powers of the wind."/>
+    </imgdir>
+    <imgdir name="4000396">
+      <string name="name" value="Burglar&apos;s Wrist Guard"/>
+      <string name="desc" value="The wrist guard often used by the Burglars to protect their wrists while climbing."/>
+    </imgdir>
+    <imgdir name="4000397">
+      <string name="name" value="Burglar&apos;s Leg Bindings"/>
+      <string name="desc" value="The leg bindings often used by the Burglars to prevent pant legs from flapping in the wind."/>
+    </imgdir>
+    <imgdir name="4000402">
+      <string name="name" value="Silver Heart"/>
+      <string name="desc" value="The core that powers the Silver Monk. It&apos;s pure silver, so it&apos;s rarely studied for other mechanisms."/>
+    </imgdir>
+    <imgdir name="4000403">
+      <string name="name" value="Jade Prayer Beads"/>
+      <string name="desc" value="Prayer beads blessed by a revered monk, 108 beads in total. They were stolen by the monsters near the temple because of poor custody."/>
+    </imgdir>
+    <imgdir name="4000406">
+      <string name="name" value="Golden Heart"/>
+      <string name="desc" value="The core that powers the Gold Monk. It&apos;s pure gold, so it&apos;s rarely studied for other mechanisms."/>
+    </imgdir>
+    <imgdir name="4000407">
+      <string name="name" value="Bronze Heart"/>
+      <string name="desc" value="The core that powers the Bronze Monk. It&apos;s also studied for other mechanisms."/>
+    </imgdir>
+    <imgdir name="4031786">
+      <string name="name" value="Xuzhu&apos;s Letter"/>
+      <string name="desc" value="Xuzhu’s letter to Guoqing asking for his whereabouts."/>
+    </imgdir>
+    <imgdir name="4031787">
+      <string name="name" value="Guoqing letter"/>
+      <string name="desc" value="Guoqing’s letter to Xuzhu reporting that he is safe."/>
+    </imgdir>
   </imgdir>
 </imgdir>

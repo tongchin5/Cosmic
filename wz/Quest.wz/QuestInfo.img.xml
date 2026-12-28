@@ -25243,4 +25243,94 @@ Return to Altaire Camp."/>
     <string name="1" value="The words that were coming out of #p9120046#&apos;s mouth, from spilling the truth to declaring her wishes, and that amazing power of hers. \n It was finally over. It was now time for us to return, where #p9120025# awaits."/>
     <string name="2" value="After barely escaping the crumbling building, I managed to return to #p9120025#."/>
   </imgdir>
+  <imgdir name="8530">
+    <string name="name" value="Entering Shaolin Temple"/>
+    <string name="0" value="I heard you want to look for #b#p9310041# in #b#m702050000##k."/>
+    <string name="1" value="#b#p9310041##k said that there have been an increase in monsters and robbers on the mountain road, attacking many pilgrims and tourists. I hope I can clear it and bring him:\n#r#t4000393# 50#k, #r#t4000394# 40#k, #r#t4000395# 30#k, #r#t4000396# 20#k, #r#t4000397# 10#k, and I will take you to #b#m702100000##k.  \n\n#t4000393#  #b#c4000393##k / 50\n#t4000394#  #b#c4000394##k / 40\n#t4000395#  #b#c4000395##k / 30\n#t4000396#  #b#c4000396##k / 20\n#t4000397#  #b#c4000397##k / 10"/>
+    <string name="2" value="I cleaned up a lot of monsters on the mountain road, collected the items, and finally I could visit Shaolin."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8531">
+    <string name="name" value="The Secret of the Shaolin Temple 1"/>
+    <string name="parent" value="The Secret of the Shaolin Temple"/>
+    <int name="order" value="1"/>
+    <string name="0" value="The warrior #b#p9310048##k looks like a great master."/>
+    <string name="1" value="#b#p9310048##k thinks the secret for the demons appearing is in the secret library. Eliminate #b100 #o9600020##k and collect 50 #t4000407##k, then return so the result can be analyzed.\n\n #o9600020# #r#a85311##k \n #t4000407# #b#c4000407##k/50"/>
+    <string name="2" value="#b#o9600020##k was very happy with the help to defeat #b#o9600020##k and bringing back #b#t4000407##k, I should go see him again in a little while."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8532">
+    <string name="name" value="The Secret of the Shaolin Temple 2"/>
+    <string name="parent" value="The Secret of the Shaolin Temple"/>
+    <int name="order" value="2"/>
+    <string name="1" value="#b#p9310048##k analyzed the structure of #t4000407##k and think we require something stronger. Please defeat 80 #o9600024##k, collect 50 #t4000402##k and bring them to #b#p9310046# in the secret library.  \n\n#t4000402# #b#c4000402##k/50\n#o9600024# #r#a85321#"/>
+    <string name="2" value="I hope we are able to find out why the monsters are appearing after defeating #o9600024#, collecting #t4000402# and bringing them to Master #b#p9310046#."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8533">
+    <string name="name" value="The Secret of the Shaolin Temple 3"/>
+    <string name="parent" value="The Secret of the Shaolin Temple"/>
+    <int name="order" value="3"/>
+    <string name="1" value="Master #b#p9310046# is uncertain about his findings. We need Master #b#p9310047# to confirm our findings. Please bring 50 #t4000406##k to Master #b#p9310047# to help him proceed with his experiment. Meanwhile, please defeat 50 #o9600019##k.\n\n#t4000406# #b#c4000406##k/50\n#o9600019# #r#a85331#"/>
+    <string name="2" value="I collected enough #t4000406# and gave them to Master #p9310047#, return to him again in a little while."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8534">
+    <string name="name" value="The Secret of the Shaolin Temple 4"/>
+    <string name="parent" value="The Secret of the Shaolin Temple"/>
+    <int name="order" value="4"/>
+    <string name="1" value="#b#p9310047# Master #k told me that the key is to control the organs. Collect #r30 #t4000406#, 30 #t4000402#, 30 #t4000407##k, and hand it to #b#p9310048##k. \n\n#t4000406# #b#c4000406##k/30\n#t4000402# #b#c4000402##k/30\n#t4000407# #b#c4000407##k/30"/>
+    <string name="2" value="After #b#p9310048##k studied the core of the three kinds of organs, he found the secret of the monsters. Find a few people and head to the top of the pavilion to investigate the #bDharma portrait#k."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8536">
+    <string name="name" value="Mayor’s request"/>
+    <string name="0" value="Seems like #b#p9310049##k in Lushan Town needs your help."/>
+    <string name="1" value="So #b#p9310049##k and abbot #b#p9310053##k are old friends and wishes to meet as they have not met for a long time. However, there have been a lot of monsters outside the town recently, and it is dangerous for the elderly to go out. Please defeat 100 #o9600012##k and 50 #o9600013##k. \n\n#o9600012# #r#a85361##k\n#o9600013# #r#a85362##k"/>
+    <string name="2" value="I defeated a lot of #b#o9600012##k and #b#o9600013##k, the town is much safer now. I hope both of them have a pleasant meeting."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8537">
+    <string name="name" value="Wish"/>
+    <string name="0" value="There are often people who need help in #b#m702010000##k. "/>
+    <string name="1" value="I saw #b#p9310042##k in #b#m702010000##k. She had been under attack and became injured while she was making a votive offering on behalf of her husband. I need to help her buy food and medicine.\n\n#t2010002# #b#c2010002##k/50\n#t2000011# #b#c2000011##k/20\n#t2050003# #b#c2050003##k/10"/>
+    <string name="2" value="I helped #b#p9310042##k to buy medicine and food in Lushan Town, so she could make her votive offering on behalf of her husband."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8538">
+    <string name="name" value="Missing condisciple 1"/>
+    <string name="parent" value="Missing condisciple"/>
+    <int name="order" value="1"/>
+    <string name="0" value="Seems like #b#p9310052##k has run into a problem."/>
+    <string name="1" value="#b#p9310052##k’s condisciple has not come back within the promised time and is very worried about him. He hopes I can help to look for his brother #b#p9310040##k."/>
+    <string name="2" value="#b#p9310040##k the monk was found in #b#m702030000##k, but he still seems to be practicing. He heard that the younger brother is worried. Let me get a letter back to #b#p9310052##k."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8539">
+    <string name="name" value="Missing condisciple 2"/>
+    <string name="parent" value="Missing condisciple"/>
+    <int name="order" value="2"/>
+    <string name="0" value="Monk #b#p9310040##k has something important to deliver."/>
+    <string name="1" value="In order not to worry the younger brother, He asked me to bring a letter to #b#p9310052#."/>
+    <string name="2" value="I have passed #p9310040#’s letter to #b#p9310052#. He should be rest assured."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8540">
+    <string name="name" value="Prayer Beads 1"/>
+    <string name="parent" value="Prayer Beads"/>
+    <int name="order" value="1"/>
+    <string name="0" value="Shaolin abbot seems to be having some troubles."/>
+    <string name="1" value="The Shaolin abbot told me that the 108 demon-stained beads housed in the temple are the magical weapons to suppress the monsters, but recently it was discovered that they had been stolen. After much hard work a few had been retrieved, but there are still many missing. For details, ask #b#p9310051# who is responsible for this matter."/>
+    <string name="2" value="#b#p9310051##k has explained the situation, it is indeed serious."/>
+    <int name="area" value="48"/>
+  </imgdir>
+  <imgdir name="8541">
+    <string name="name" value="Prayer Beads 2"/>
+    <string name="parent" value="Prayer Beads"/>
+    <int name="order" value="2"/>
+    <string name="0" value="#b#p9310051##k needs help."/>
+    <string name="1" value="#b#p9310051##k Told me that the monsters have suddenly increased recently. The 8 beads that have been retrieved were found on the monsters. So the remaining 100 should also be hidden by #b#o9600017##k. Find 100 jade beads and give them to #b#p9310041#. \n\n#t4000403# #b#c4000403##k/100"/>
+    <string name="2" value="Finally, the missing prayer beads have been found. #b#p9310041##k was very happy."/>
+    <int name="area" value="48"/>
+  </imgdir>
 </imgdir>

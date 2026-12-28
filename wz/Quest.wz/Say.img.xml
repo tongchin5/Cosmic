@@ -68851,4 +68851,225 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
       <string name="3" value="I&apos;ll... read into it through Acacia Chronicle. \n For now, you should just tend to your wounds. Again... thank you."/>
     </imgdir>
   </imgdir>
+  <imgdir name="8530">
+    <imgdir name="0">
+      <string name="0" value="Recently there have been an increase in monsters and strongmen on the mountain. If you can clear them out and bring what I want, it will be easier to reach the #bMain Hall#k."/>
+      <imgdir name="yes">
+        <string name="0" value="Why are you still here? Hurry, bring me #b50 #t4000393#, 40 #t4000394#, 30 #t4000395#, 20 #t4000396#, 10 #t4000397##k, and I will take you to #m702100000#."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Go away, I’m not free."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh, you really came back. Let me show you around."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Talk to me when you have all the items."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8531">
+    <imgdir name="0">
+      <string name="0" value="You look strong, care to help?"/>
+      <imgdir name="yes">
+        <string name="0" value="Based on my observations, the reason for the monsters appearing is in the secret library. We will know the reason after you have defeated #b100 #o9600020##k and brought me #b50 #t4000407##k."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="If you refuse to help, then I guess this is the end of Shaolin…"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="That looks just about right! Come back to me when you’re ready for the next quest."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Defeating 100 #o9600020# and bringing 50 #t4000407# isn’t a difficult task, right?"/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Defeating 100 #o9600020# and bringing 50 #t4000407# isn’t a difficult task, right?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8532">
+    <imgdir name="0">
+      <string name="0" value="Ah, you have come. I have analyzed the #b#t4000407##k, but I am unable to gather further information because the specimen is poor. Do you think you can help me out again?"/>
+      <imgdir name="yes">
+        <string name="0" value="We need #b50 #t4000402##k and defeat #b80 #o9600024##k this time. Oh yes, #b#p9310046##k on the third floor has better insights. Please pass #b#t4000402##k directly to him."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="If you are so strong, why would you not help me. This means disaster for Shaolin..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="So, #b#p9310048##k sent you here. All right, let me take a look. Come back to me later."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Are you sure you have everything? #b80 #o9600024#, 50 #t4000402##k."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Are you sure you have everything? #b80 #o9600024#, 50 #t4000402##k."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8533">
+    <imgdir name="0">
+      <string name="0" value="You are just right on time. I have made a new important discovery, but I have not been able to confirm the findings. I still require your help."/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you for your help. Defeat #b50 #o9600019##k, gather #b50 #t4000406##k  and pass them to condisciple #b#p9310047##k. He has done the most research on various organ structures, he should be able to find the true reason."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="If you are so strong, why would you not help me. This means disaster for Shaolin..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="This is very interesting. Let me take a look. Come back to me later."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Are you sure you have everything? Look for #bChengxin#k after you have defeated 50 Small Gold Monk Demon and collected 50 Gold Heart&apos;s."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Are you sure you have everything? Look for #bChengxin#k after you have defeated 50 Small Gold Monk Demon and collected 50 Gold Heart&apos;s."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8534">
+    <imgdir name="0">
+      <string name="0" value="I think I found the reason. If you wish to know the truth, do you think you can lend a hand?"/>
+      <imgdir name="yes">
+        <string name="0" value="In fact, the key still lies in the complexity of these structures. Bring #b30 #t4000406#, 30 #t4000402#, and 30 #t4000407##k to #b#p9310048##k. He will know the truth."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="If you are so strong, why would you not help me. This means disaster for Shaolin..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="The key is in the heart. I understand now. Please go to the Dharma portrait enshrined at the top of the pavilion, and you should be able to find the truth."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="If you want to know the truth, please collect 30 of each core as soon as possible."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8536">
+    <imgdir name="0">
+      <string name="0" value="Hello, the adventurer from afar. I am the mayor here, they all call me #p9310049#. Can you do me a favour?"/>
+      <imgdir name="yes">
+        <string name="0" value="The abbot of Shaolin and I are old friends since many years ago. We have not seen each other for a long time, and I would like to visit him, but for some reason there are a lot of monsters outside the town. I am an old man, it&apos;s not very safe for me to travel. Please eliminate #b100 #o9600012##k and #b50 #o9600013##k, that should make my travel safe."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ah, it turns out you have important things to do. I hope you can help me when you have a moment to spare."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ah, you really are powerful. Such powerful monsters have been eliminated by you, now I can safely leave town. Thank you very much."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Oops, there are still a lot of monsters, please continue to help. I just need 100  #o9600012# demons defeated and 50 #o9600013#."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8537">
+    <imgdir name="0">
+      <string name="0" value="Are you an adventurer? You look strong, do you think you can help me?"/>
+      <imgdir name="yes">
+        <string name="0" value="My husband made a wish in Shaolin Temple and it came true. Before he left for his vacation, he told me to make a votive offering in Shaolin Temple. However, I am injured because I was attacked by the monsters. Do you think you can bring me some medication and food? The general shop in Lushan Town should sell them."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh dear, are you sure you don’t want to help?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Thanks to you, my husband can finally stop his nagging."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I see you have not found Holy Water, Egg and Mana Elixir Pill? I’m pretty sure the town sells them."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8538">
+    <imgdir name="0">
+      <string name="0" value="I need your help. Do you think you can help me? "/>
+      <imgdir name="yes">
+        <string name="0" value="My fellow monk brother was out practicing and has not come back since. I am worried about him. Do you think you can look for #b#p9310040##k and bring him this letter?"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Amitābha. I shall not bother you since it’s a small matter.Come back if you have time on your hands."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Thank you. I guess I have left my younger brother worried about me. Please look for me later."/>
+      <imgdir name="yes">
+        <string name="0" value="Amitābha, is there something I can help you with?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Amitābha, is there something I can help you with?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8539">
+    <imgdir name="0">
+      <string name="0" value="I have some urgent matters to attend to, and am unable to return to the temple on time. Please pass this letter to my condisciple."/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you for your help."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I shall not bother you since it’s a small matter."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ah, isn’t this the letter from Guoqing. Thank you for bringing his letter. Please accept these gift as a token of appreciation."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Please pass the letter to him as soon as possible. I do not wish for him to worry about me. "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8540">
+    <imgdir name="0">
+      <string name="0" value="Amitābha, I have heard of your kind help towards #b#p9310049##k. I have an important request. Do you think you can accept this one?"/>
+      <imgdir name="yes">
+        <string name="0" value="Since you have agreed to help. The 108 magical prayer beads we kept in the temple recently disappeared. Even though the monks all searched the temple, they failed to find all of them. Please find #b#p9310051# for more information."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="The importance of this cannot be overestimated. Please reconsider."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="This matter is of great importance. Please listen carefully."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="This matter is very important. Please proceed with caution."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8541">
+    <imgdir name="1">
+      <string name="0" value="Yes, it’s the Jade Prayer Beads. Thank you, please accept this small gift."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you not found the Jade Prayer Beads?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="The 8 recovered prayer beads were found on the demons. The 100 unrecovered prayer beads are still hidden by the #b#o9600017##k. Please find the 100 prayer beads and return back to the temple. The temple shall be grateful for your help."/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you for your help. Please quickly find the 100 jade beads."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I shall think of other ways then."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

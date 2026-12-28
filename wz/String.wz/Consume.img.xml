@@ -9188,5 +9188,9 @@ When consumed, it permanently increases MaxHP by 50."/>
   <imgdir name="2002036">
     <string name="name" value="Chaos Elixir"/>
     <string name="desc" value="An elixir as black as the night, brewed by Reuel. It emanates a dark energy. [Gives +20 MaxHP.]"/>
+  <imgdir name="2022141">
+    <string name="name" value="Zhen Shen Buzi"/>
+    <string name="desc" value="With the super-Chinese flavor of the spirit of the four sacred beasts, recover all HP, MP and recover from any abnormal state."/>
+  </imgdir>
   </imgdir>
 </imgdir>
