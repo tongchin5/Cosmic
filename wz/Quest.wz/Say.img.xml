@@ -72549,4 +72549,935 @@ Herb Garden"/>
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="8253">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="8714">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Are you trying to trick me? It clearly looks like you haven&apos;t got everything I asked for yet. Could you hurry? I need these roses for the final decorations!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8770">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o2220100##k, #z4039028# from #b#o9400001##k, and #z4039029# from #b#o4230300##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8771">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o2300100##k, #z4039028# from #b#o3110102##k, and #z4039029# from #b#o4230506##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8772">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o5200000##k, #z4039028# from #b#o3230100##k, and #z4039029# from #b#o4230126##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8773">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o2230109##k, #z4039028# from #b#o3210206##k, and #z4039029# from #b#o4130100##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8774">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o2100107##k, #z4039028# from #b#o9400542##k, and #z4039029# from #b#o4230118##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8775">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o1120100##k, #z4039028# from #b#o9600003##k, and #z4039029# from #b#o5130100##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8776">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o2110200##k, #z4039028# from #b#o3110303##k, and #z4039029# from #b#o4230121##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8777">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o9600002##k, #z4039028# from #b#o3230305##k, and #z4039029# from #b#o9400102##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8778">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o2100102##k, #z4039028# from #b#o4230201##k, and #z4039029# from #b#o5100003##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8779">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o2230110##k, #z4039028# from #b#o9600007##k, and #z4039029# from #b#o5120504##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8780">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o9400000##k, #z4039028# from #b#o4230101##k, and #z4039029# from #b#o5130103##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8781">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the ingredients I requested? You&apos;ll need to find the following ingredients from #z4039027# from #b#o9400547##k, #z4039028# from #b#o4230100##k, and #z4039029# from #b#o4230400##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="8835">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you found the mysterious Gift Box yet?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9529">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9530">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9531">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9532">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9533">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9534">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9535">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9536">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9537">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9538">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9539">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9540">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9541">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9542">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9543">
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+    </imgdir>
+  </imgdir>
+  <imgdir name="9544">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9545">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9546">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Hey! Do you think you can trick me? Where&apos;s the egg you&apos;re supposed to find?! Don&apos;t bother me until you&apos;ve found it. I have a lot of other stuff to deal with!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10670">
+    <imgdir name="0">
+      <string name="0" value="Hi there! Did you hear that MapleStory is celebrating its 7th Anniversary? Time flies, doesn&apos;t it? To mark the occassion, I made a bunch of Jigsaw Puzzles. Do you want to try them?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="There are 7 pieces to a puzzle. Want to know where the Puzzle Pieces are? Come now, I can&apos;t just tell you how to solve the puzzle!\nYou will get Puzzle Pieces through the 7th Anniversary celebration activities. You can get more details about finding Puzzle Pieces in the #bIn Progress Tab of the Quest Window#k or the #b&apos;Puzzle King Guide&apos;#k I gave you."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Once you finish putting together the puzzle, you can get a #b#t2028004##k! You sure you don&apos;t want to try it? One traveler told me he got great #bweapons and scrolls#k!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Wow, you&apos;re already done with your puzzle? That&apos;s great! Okay, here&apos;s your #b#t2028004##k."/>
+      <imgdir name="yes">
+        <string name="0" value="Aren&apos;t you excited to see what&apos;s in the box?"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="default">
+          <string name="0" value="There are 7 pieces to a puzzle. Want to know where the Puzzle Pieces are? Come now, I can&apos;t just tell you how to solve the puzzle!\nYou will get Puzzle Pieces through the 7th Anniversary celebration activities. You can get more details about finding Puzzle Pieces in the #bIn Progress Tab of the Quest Window#k or the #b&apos;Puzzle King Guide&apos;#k I gave you."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="There are 7 pieces to a puzzle. Want to know where the Puzzle Pieces are? Come now, I can&apos;t just tell you how to solve the puzzle!\nYou will get Puzzle Pieces through the 7th Anniversary celebration activities. You can get more details about finding Puzzle Pieces in the #bIn Progress Tab of the Quest Window#k or the #b&apos;Puzzle King Guide&apos;#k I gave you.&#10;"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="You lost your #b#t4161053##k? Tsk, don&apos;t be so careless! Here, I&apos;ll give you another one. Be careful not to lose it this time, okay?"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10690">
+    <imgdir name="0">
+      <string name="0" value="Do you know what May 17th is? That&apos;s right, it&apos;s MapleRoyals&apos; Anniversary! Can you believe it!? 6 years already! To celebrate, I&apos;ve collaborated with Gaga and Cake Boss Daniel to create some incredible events and challenges for you and all your friends to enjoy! We&apos;ve been hard at work for nearly two months! In hingsight, perhaps we should have started a bit earlier... Well hey, we&apos;re busy too, you know! And Gaga needed some time to recover after being abducted by aliens and being put in the cold vacuum of space and all. Anywho, what do you say? Would you like to attempt one of the challenges we&apos;ve prepared?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Please bring me #b66 Clover 6 Cards that look like #i04032657##k. You should find them pretty easily if you hunt nearby monsters. \nYou can get the cards from monsters at your level.&#10;"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmph. That&apos;s fine. If you change your mind, come see me. "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Great! Full of 6s. I feel so...wonderful just looking at them."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="You haven&apos;t collected 66 #b#t04032657#s#k yet? They&apos;re easy to find! I could get them, but what fun would that be? Hurry up! "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10691">
+    <imgdir name="0">
+      <string name="0" value="Do you know what May 17th is? That&apos;s right, it&apos;s MapleRoyals&apos; Anniversary! Can you believe it!? 6 years already! To celebrate, I&apos;ve collaborated with Gaga and Cake Boss Daniel to create some incredible events and challenges for you and all your friends to enjoy! We&apos;ve been hard at work for nearly two months! In hingsight, perhaps we should have started a bit earlier... Well hey, we&apos;re busy too, you know! And Gaga needed some time to recover after being abducted by aliens and being put in the cold vacuum of space and all. Anywho, what do you say? Would you like to attempt one of the challenges we&apos;ve prepared?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Please bring me #b66 Heart 6 Cards that look like #i04032656##k.You should find them pretty easily if you hunt nearby monsters. \nYou can get the cards from monsters at your level."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmph. That&apos;s fine. If you change your mind, come see me. "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Great! Full of 6s. I feel so...wonderful just looking at them."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="You haven&apos;t collected 66 #b#t04032656#s#k yet? They&apos;re easy to find! I could get them, but what fun would that be? Hurry up! "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10692">
+    <imgdir name="0">
+      <string name="0" value="Do you know what May 17th is? That&apos;s right, it&apos;s MapleRoyals&apos; Anniversary! Can you believe it!? 6 years already! To celebrate, I&apos;ve collaborated with Gaga and Cake Boss Daniel to create some incredible events and challenges for you and all your friends to enjoy! We&apos;ve been hard at work for nearly two months! In hingsight, perhaps we should have started a bit earlier... Well hey, we&apos;re busy too, you know! And Gaga needed some time to recover after being abducted by aliens and being put in the cold vacuum of space and all. Anywho, what do you say? Would you like to attempt one of the challenges we&apos;ve prepared?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Please bring me #b66 Diamond 6 Cards that look like #i04032655##k.You should find them pretty easily if you hunt nearby monsters. \nYou can get the cards from monsters at your level."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmph. That&apos;s fine. If you change your mind, come see me. "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Great! Full of 6s. I feel so...wonderful just looking at them."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="You haven&apos;t collected 66 #b#t04032655#s#k yet? They&apos;re easy to find! I could get them, but what fun would that be? Hurry up! "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10693">
+    <imgdir name="0">
+      <string name="0" value="Do you know what May 17th is? That&apos;s right, it&apos;s MapleRoyals&apos; Anniversary! Can you believe it!? 6 years already! To celebrate, I&apos;ve collaborated with Gaga and Cake Boss Daniel to create some incredible events and challenges for you and all your friends to enjoy! We&apos;ve been hard at work for nearly two months! In hingsight, perhaps we should have started a bit earlier... Well hey, we&apos;re busy too, you know! And Gaga needed some time to recover after being abducted by aliens and being put in the cold vacuum of space and all. Anywho, what do you say? Would you like to attempt one of the challenges we&apos;ve prepared?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Please bring me #b66 Spade 6 Cards that look like #i04032654##k.You should find them pretty easily if you hunt nearby monsters. \nYou can get the cards from monsters at your level."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hmph. That&apos;s fine. If you change your mind, come see me. "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Great! Full of 6s. I feel so...wonderful just looking at them."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="You haven&apos;t collected 66 #b#t04032654#s#k yet? They&apos;re easy to find! I could get them, but what fun would that be? Hurry up! "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10695">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="19013">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19014">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19015">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal and coupon!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19016">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on obtaining a new title! I&apos;ll add the medal to your Medal Collection now. If you ever lose the medal, come back to me to reobtain it."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19017">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19018">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal and coupon!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19019">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal and coupon!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19020">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal and coupon!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19021">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal and coupon!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="19022">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal and coupon!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29531">
+    <imgdir name="0">
+      <string name="0" value="#v1142323:# #e#b#t1142323##k\n\n- Must acquire 80 or more Monster Card sets.#n\nWould you like to test yourself to see whether you have what it takes to be the owner of this medal?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="You can collect up to 5 cards of the same type, and you can learn about the monster in detail when you acquire the cards. Some cards have special powers that can help you in your adventures. Come and see me when you collect #b80 card sets#k."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hm, what a shame. You&apos;d receive useful information on monsters, which would help you in your adventures."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Let&apos;s see if you have what it takes to be called a #bRenowned Collector#k. How many cards have you collected?"/>
+      <imgdir name="yes">
+        <string name="0" value="On behalf of the God of Honor, I, Dalair, announce to the world that you are the owner of the #bRenowned Collector#k title.  If you want to try out for a new title, come back and see me any time."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="You must have at least  #b80#k card sets to receive the #bRenowned Collector Medal#k. Come and see me when you&apos;ve collected at least 80 card sets."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29532">
+    <imgdir name="0">
+      <string name="0" value="#v1142324:# #e#b#t1142324##k\n\n- Must acquire 150 or more Monster Card sets.#n\nWould you like to test yourself to see whether you have what it takes to be the owner of this medal?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="You can collect up to 5 cards of the same type, and you can learn about the monster in detail when you acquire the cards. Some cards have special powers that can help you in your adventures. Come and see me when you collect #b150 card sets#k."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hm, what a shame. You&apos;d receive useful information on monsters, which would help you in your adventures."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Let&apos;s see if you have what it takes to be called a #bAmazing Collector#k. How many cards have you collected?"/>
+      <imgdir name="yes">
+        <string name="0" value="On behalf of the God of Honor, I, Dalair, announce to the world that you are the owner of the #bAmazing Collector#k title.  If you want to try out for a new title, come back and see me any time."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="You must have at least  #b150#k card sets to receive the #bAmazing Collector Medal#k. Come and see me when you&apos;ve collected at least 150 card sets."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29533">
+    <imgdir name="0">
+      <string name="0" value="#v1142325:# #e#b#t1142325##k\n\n- Must acquire 250 or more Monster Card sets.#n\nWould you like to test yourself to see whether you have what it takes to be the owner of this medal?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="You can collect up to 5 cards of the same type, and you can learn about the monster in detail when you acquire the cards. Some cards have special powers that can help you in your adventures. Come and see me when you collect #b 250 card sets#k."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hm, what a shame. You&apos;d receive useful information on monsters, which would help you in your adventures."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Let&apos;s see if you have what it takes to be called a #bMaster Collector#k. How many cards have you collected?"/>
+      <imgdir name="yes">
+        <string name="0" value="On behalf of the God of Honor, I, Dalair, announce to the world that you are the owner of the #bMaster Collector#k title.  If you want to try out for a new title, come back and see me any time."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="You must have at least  #b250#k card sets to receive the #bMaster Collector Medal#k. Come and see me when you&apos;ve collected at least 250 card sets."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29534">
+    <imgdir name="0">
+      <string name="0" value="#v1142326:# #e#b#t1142326##k\n\n- Must acquire 400 or more Monster Card sets.#n\nWould you like to test yourself to see whether you have what it takes to be the owner of this medal?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="You can collect up to 5 cards of the same type, and you can learn about the monster in detail when you acquire the cards. Some cards have special powers that can help you in your adventures. Come and see me when you collect #b400 card sets#k."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Hm, what a shame. You&apos;d receive useful information on monsters, which would help you in your adventures."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Let&apos;s see if you have what it takes to be called a #bLegendary Collector#k. How many cards have you collected?"/>
+      <imgdir name="yes">
+        <string name="0" value="On behalf of the God of Honor, I, Dalair, announce to the world that you are the owner of the #bLegendary Collector#k title.  If you want to try out for a new title, come back and see me any time."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="You must have at least  #b400#k card sets to receive the #bLegendary Collector Medal#k. Come and see me when you&apos;ve collected at least 400 card sets."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29934">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29935">
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="#v1142180:# #e#b#t1142180##k\n\n - Must kill 10 Ergoths.\n\n#nWould you like test yourself to see if you deserve this medal?"/>
+      <imgdir name="no">
+        <string name="0" value="You&apos;re not ready yet. Come see me again when you are!"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Ergoth is a mighty foe. You must defeat him 10 times. I wish you the best of luck. There are no time restrictions, so let me know when you have completed the task!"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29936">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29937">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29939">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29940">
+    <imgdir name="0">
+      <string name="0" value="#v1142102# #e#b#t1142102##k\n\n - Complete 1000 Quests\n\n#nDo you want to test your skills to see if you&apos;re worthy of this title?"/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I wish you the best.  There isn&apos;t a specific time limit, so whenever you think you&apos;re ready, come back and see me.  Also, you should know that unless you complete or quit this quest first, you won&apos;t be able to try out for another title."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Come back when you&apos;re ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You successfully completed 1000 quests! That&apos;s an outstanding accomplishment."/>
+      <string name="1" value="Take this."/>
+      <imgdir name="yes">
+        <string name="0" value="On behalf of the God of Honor, I, Dalair, announce to the world that you are the owner of this honorable title.  If you want to try out for a new title, come back and see me any time."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="In order to become a Quest Virtuoso, you must complete 1000 quests. If you think that&apos;s too much, you can quit now and try for another title."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29941">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29942">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29943">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your medal!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29944">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your Medal, and Holiday Latte Chair!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29945">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your Medal, and Holiday Latte Chair!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="29946">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Congratulations on completing the challenge! Here&apos;s your Medal, and Cocoa Teacup Chair!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31037">
+    <imgdir name="0">
+      <string name="0" value="Sorry, I don&apos;t mean to be so gloomy. You were nice enough to come visit me, after all."/>
+      <string name="1" value="You know, this place used to have the most lovely roses in the kingdom, but after the eternal winter set on...well, you can imagine what happened."/>
+      <string name="2" value="Do you know who I really feel bad for? The kids. So many children got caught in the war and chaos. They didn&apos;t deserve that, and yet they got the worst of it. Their souls now lay trapped for eternity within the Rose Garden."/>
+      <imgdir name="stop">
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Wonderful! I&apos;ll only be able to let you into the Rose Garden #ronce per day#k, so make sure you are fully prepared before going in. Oh, one more thing, you might be lucky enough to come across Golden Bees while inside. Their Shiny Flower Powder is in high demand these days, so consider taking some Bug Catching Nets in with you. &#10;&#10;I&apos;ll be waiting for you inside the Rose Garden when you are ready."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh. That&apos;s a pity. Well...thanks for keeping me company, at least."/>
+      </imgdir>
+      <string name="3" value="You must be quite strong to come all this way. Hmm... I have an idea.. Ifia doesn&apos;t know how bad things really are here at the Rose Garden. If you could deliver her some flowers from the Rose Garden, I reckon that would really cheer her up."/>
+      <string name="4" value="The thing is, the roses that currently grow withini the Rose Garden are frozen and lack any essence of life. However, if we can free some of the trapped souls, we can use their Freed Soul Crystals to infuse with the roses to restore that essense of life."/>
+      <string name="5" value="Ifia will only be convinced that all is well with the Rose Garden if she can feel the scent of fresh roses. Are you up to the task?"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Once we get the flowers from the Rose Garden, we should deliver them to Ifia quickly before they deteriorate. You can only enter the Rose Garden once per day so make sure you are fully prepared before going in, and don&apos;t forget your Bug Catching Nets, just in case!"/>
+      <imgdir name="yes">
+        <string name="0" value="Wow! Is this not the most beautiful bouquet? Cecilia is such a wonderful woman. I still remember teaching her to care for the flowers. The castle staff said it was beneath me, but I could not resist tending the garden when I had the chance. I&apos;m glad to see the Rose Garden is still producing the best flowers!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="Once we get the flowers from the Rose Garden, we should deliver them to Ifia quickly before they deteriorate. You can only enter the Rose Garden once per day so make sure you are fully prepared before going in, and don&apos;t forget your Bug Catching Nets, just in case!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="31295">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value=""/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="#h #, did you get the materials I asked for? Without the Purification Totems and the mesos to purchase the materials for the ritual, I won&apos;t be able to extract Von Leon&apos;s soul from that medallion. Return to me when you have all the materials."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="#h #, did you get the materials I asked for? Without the Purification Totems and the mesos to purchase the materials for the ritual, I won&apos;t be able to extract Von Leon&apos;s soul from that medallion. Return to me when you have all the materials."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="50016">
+    <imgdir name="0">
+      <string name="0" value="Normally, this would be a passage I&apos;d like to guide you to, but this injury will make me a nuisance to your trip. You go ahead first. I&apos;ll follow you soon after. I am actually looking for something."/>
+      <imgdir name="yes">
+        <string name="0" value="Now... please be careful."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I guess you are not sure what to do just yet."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Welcome...! \n(#p9120025# seems more than a bit surprised)"/>
+      <string name="1" value="(I notify her of my successful battle against #o9400296#)\n Is that right...? So #o9400296# is now no more...(#p9120025# gives me a serious look) This would mean Zipangu would be..."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="He seems to be getting even more powerful than before. Be careful!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59050">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="59051">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="59060">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="59100">
+    <imgdir name="0">
+      <string name="0" value="Hiya #h #! Do you know what time it is? Why it&apos;s time for the yearly Mid-Autumn Festival, celebrated and loved by many around the world! It&apos;s time to celebrate the autumn harvest, and come together to pray and give thanks to the Gods for the plentiful harvests, and let&apos;s not forget: to observe the beautifully round and bright moon!"/>
+      <string name="1" value="The legend is told in many forms, and noone may quite agree on how it should be told... But the one I&apos;ve always liked the most goes a little something like this...&#10;&#10;A long time ago, in the very distant past when the Earth was young, a mythical Emperor ruled, and there were ten suns that took turns lighting up the Earth. The Emperor had declared that only one of them could play in the skies at a time, lest they cause irreparable damage to the Earth below. One day however, when the suns had grown weary of waiting for their turn, they all decided to rise into the sky in unison, all at once. This caused the Earth to become much too warm, and made life very difficult. Plants burned and people suffered. That is, until one day, when the great archer Hou Yi, took his bow, and shot down nine of the ten suns, so that only one remained in the sky!"/>
+      <string name="2" value="As a reward, the Queen Mother of the West, a Goddess who was married to the Emperor, gave Hou Yi an elixir of immortality. Hou Yi wanted to become immortal, but he was torn, as he did not want to leave his wife, Chang&apos;e. Not able to make his mind up, he did not drink the elixir, and instead hid it in his house while he meant to ponder the decision.&#10;&#10;One day, an apprentice broke into Hou Yi&apos;s and Change&apos;s house, and threatened Chang&apos;e. He wanted her to hand the elixir over. She refused, and drank the elixir herself. Immediately, Chang&apos;e flew out of the window of the house, and up towards the heavens above. She flew to the Moon, where he was rumored to have remained ever since. Upon learning what had happened, a great sadness came over Hou Yi, who started leaving his wife&apos;s favourite fruits and cake in their garden, as a sign of affection and forgiveness."/>
+      <string name="3" value="People believed Chang&apos;e had remained on the Moon since that day, working with her sole companion, a Jade Rabbit, to produce another Elixir of Immortality. That is, until now! For Chang&apos;e has blessed us with her presence in the Maple World! She waits for adventurer&apos;s in towns around the Maple World, and is said to accept offerings of Fruit and Mooncakes! Coincidentally, all monsters have begun dropping these exact items! What do you say, do you wish to participate in this event?"/>
+      <imgdir name="yes">
+        <string name="0" value="Glad to hear it! If you collect enough Fruit Gifts and Mooncakes, and head over to Chang&apos;e, Goddess of the Moon, she may bless us all with her divine powers! If we are lucky, that is! Now get hunting, sport!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh, well if you change your mind, come back and see me anytime!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Greetings #h #! I am Chang&apos;e, Goddess of the Moon. Let us celebrate Mid-Autumn Festival together! If you bring me #b8 Fruit Gifts#k and #b8 Mooncakes#k, I will give you my blessing.&#10;&#10;#v4009900# #z4009900#  #b#c4009900#/8#k&#10;#v4009901# #z4009901#  #b#c4009901#/8#k"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="59200">
+    <imgdir name="0">
+      <string name="0" value="Hello adventurer! You seem to be doing well so far. There&apos;s something interesting I&apos;d like to show you that provides you access to NX to enhance your adventures! Talk to Mong from Kong in Kerning City to visit the Internet Cafe and learn about the details, then return to me afterwards!"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="You have not done everything that I have asked of you. Be sure to head to Kerning City&apos;s Internet Cafe and use the computer to learn about NX."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="60000">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="60010">
+    <imgdir name="0">
+      <string name="0" value="Ready for your daily attendance quest?"/>
+      <imgdir name="no">
+        <string name="0" value="Talk to me again when you are ready!"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Then please kill 1 snail today!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
 </imgdir>

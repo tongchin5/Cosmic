@@ -27279,4 +27279,635 @@ Herb Garden"/>
     <string name="rewardSummary" value="#Wbasic#
 #i4009996:#  #t4009996:# x 1"/>
   </imgdir>
+  <imgdir name="8253">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="2" value="You completed #p9209007#&apos;s quest and created some Growth Powder."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8714">
+    <string name="0" value=" I heard Angelique is planning something extraordinary this year... something to do with roses. I&apos;d better go see her."/>
+    <string name="1" value="Angelique asked me to procure one yellow, one red, one white and one blue valentine&apos;s rose for her. She said they could be found from various kinds of monsters, and are essential in finalising the decorations for this year’s Valentine&apos;s Day celebrations!"/>
+    <string name="2" value="I delivered the four roses to Angelique, and she seemed very content! As a reward, she gave me some lovely jewelry!"/>
+    <string name="name" value="Perfect Decorations"/>
+    <int name="area" value="50"/>
+    <string name="rewardSummary" value="#Wbasic#&#10;#i1112141:# #t1112141:#&#10;#i1112252:# #t1112252:#"/>
+  </imgdir>
+  <imgdir name="8770">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o2220100##k, #z4039028# from #b#o9400001##k, and #z4039029# from #b#o4230300##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8771">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o2300100##k, #z4039028# from #b#o3110102##k, and #z4039029# from #b#o4230506##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8772">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o5200000##k, #z4039028# from #b#o3230100##k, and #z4039029# from #b#o4230126##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8773">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o2230109##k, #z4039028# from #b#o3210206##k, and #z4039029# from #b#o4130100##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8774">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o2100107##k, #z4039028# from #b#o9400542##k, and #z4039029# from #b#o4230118##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8775">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o1120100##k, #z4039028# from #b#o9600003##k, and #z4039029# from #b#o5130100##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8776">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o2110200##k, #z4039028# from #b#o3110303##k, and #z4039029# from #b#o4230121##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8777">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o9600002##k, #z4039028# from #b#o3230305##k, and #z4039029# from #b#o9400102##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8778">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o2100102##k, #z4039028# from #b#o4230201##k, and #z4039029# from #b#o5100003##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8779">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o2230110##k, #z4039028# from #b#o9600007##k, and #z4039029# from #b#o5120504##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8780">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o9400000##k, #z4039028# from #b#o4230101##k, and #z4039029# from #b#o5130103##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8781">
+    <string name="0" value="#b#p9209007##k has a quest to help your chicken grow!"/>
+    <string name="1" value="#b#p9209007##k asked me to gather the ingredients for creating Growth Powder. She said I could find the #z4039027# from #b#o9400547##k, #z4039028# from #b#o4230100##k, and #z4039029# from #b#o4230400##k:&#10;&#10;#v4039027# #z4039027#  #b#c4039027#/1#k&#10;#v4039028# #z4039028#  #b#c4039028#/3#k&#10;#v4039029# #z4039029#  #b#c4039029#/5#k"/>
+    <string name="2" value="#b#p9209007##k combined the ingredients I gathered and created some Growth Powder. She told me that I should check back tomorrow for another quest."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Creating Growth Powder"/>
+  </imgdir>
+  <imgdir name="8835">
+    <string name="0" value="Mrs. Claus requires your help better go see her right away."/>
+    <string name="1" value="Hunt monsters around the Maple World, and look for a special Mystery Gift Box! Once you find it, bring it to Mrs. Claus and she will help you open it to reveal what&apos;s inside! Make sure to come back daily, as Mrs. Claus can only help you once per day, and every box will bring something new! And if you manage to do the event for at least 20 days, you&apos;ll get a 1.5x EXP coupon (14 days)."/>
+    <string name="2" value="You did it! You found a Mystery Gift Box and with the help of Mrs. Claus, you were able to open it! Make sure to return tomorrow and open a new box!"/>
+    <string name="area" value="50"/>
+    <string name="name" value="Christmas Advent Calendar"/>
+    <int name="autoStart" value="1"/>
+  </imgdir>
+  <imgdir name="9529">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the mushrooms around Henesys with the BLUE Caps!\n#i4039015##t4039015# #b#c4039015#/1#k."/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="name" value="Finding the Swirly Egg"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="9530">
+    <string name="name" value="Finding the Swirly Egg"/>
+    <int name="area" value="50"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the enchanted Wooden Guardians of the Shaolin Temple around Mount Song!&#10;\n#i4039015##t4039015# #b#c4039015#/1#k."/>
+  </imgdir>
+  <imgdir name="9531">
+    <string name="name" value="Finding the Swirly Egg"/>
+    <int name="area" value="50"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the big fellas carrying around Anchors in the Singapore harbour!&#10;\n#i4039015##t4039015# #b#c4039015#/1#k."/>
+  </imgdir>
+  <imgdir name="9532">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the lumbering desert-sandmen with palmtrees on their heads!&#10;\n#i4039016##t4039016# #b#c4039016#/1#k."/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="name" value="Finding the Wavy Egg"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="9533">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the giant phantoms of the deep Clock Towers. The ones stitched together like Frankenstein&apos;s Monster.&#10;\n#i4039016##t4039016# #b#c4039016#/1#k."/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="name" value="Finding the Wavy Egg"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="9534">
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the king of the Thai Jungle. Big and scaly they are.&#10;\n#i4039016##t4039016# #b#c4039016#/1#k."/>
+    <string name="name" value="Finding the Wavy Egg"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="9535">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the white, mist-breathing reptiles of the darkest depths on Victoria Island.&#10;\n#i4039017##t4039017# #b#c4039017#/1#k."/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="name" value="Finding the Striped Egg"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="9536">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the giant, firebreathing hounds employed as guards by the Flaming Raccoon.&#10;\n#i4039017##t4039017# #b#c4039017#/1#k."/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <int name="area" value="50"/>
+    <string name="name" value="Finding the Striped Egg"/>
+  </imgdir>
+  <imgdir name="9537">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the corrupted Versalian Windreavers.&#10;\n#i4039017##t4039017# #b#c4039017#/1#k."/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <int name="area" value="50"/>
+    <string name="name" value="Finding the Striped Egg"/>
+  </imgdir>
+  <imgdir name="9538">
+    <string name="name" value="Finding the Dotted Egg"/>
+    <int name="area" value="50"/>
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the soft brown toys right above the Toy Factory. They are seemingly driven by a perpetual motion machine. A magical spring.&#10;\n#i4039018##t4039018# #b#c4039018#/1#k."/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+  </imgdir>
+  <imgdir name="9539">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <int name="area" value="50"/>
+    <string name="name" value="Finding the Dotted Egg"/>
+    <string name="1" value="I was tasked with seeking out the strongest of the dagger-wielding dragons in Minar.&#10;\n#i4039018##t4039018# #b#c4039018#/1#k."/>
+  </imgdir>
+  <imgdir name="9540">
+    <string name="name" value="Finding the Dotted Egg"/>
+    <int name="area" value="50"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="1" value="I was tasked with seeking out the cemetary phantoms of Zipangu. Little triangular hats they have.&#10;\n#i4039018##t4039018# #b#c4039018#/1#k."/>
+  </imgdir>
+  <imgdir name="9541">
+    <int name="area" value="50"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="name" value="Finding the Flowery Egg"/>
+    <string name="1" value="I was tasked with seeking out the gravity-defying extraterrestrials around Omega Sector. I&apos;ll recognise them when I see them, he said.&#10;\n#i4039019##t4039019# #b#c4039019#/1#k."/>
+  </imgdir>
+  <imgdir name="9542">
+    <int name="area" value="50"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="name" value="Finding the Flowery Egg"/>
+    <string name="1" value="I was tasked with seeking out the electrifying ten-limbed creature at the bottom of the sea.&#10;\n#i4039019##t4039019# #b#c4039019#/1#k."/>
+  </imgdir>
+  <imgdir name="9543">
+    <int name="area" value="50"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="name" value="Finding the Flowery Egg"/>
+    <string name="1" value="I was tasked with seeking out the smallest spore-producing creature on Victoria Island. Heck, they are even native to Maple Island.&#10;\n#i4039019##t4039019# #b#c4039019#/1#k."/>
+  </imgdir>
+  <imgdir name="9544">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <int name="area" value="50"/>
+    <string name="name" value="Finding the Golden Egg"/>
+    <string name="1" value=" was tasked with seeking out the Skeletal Beasts in Dragon Valley, past the Canyon.&#10;\n#i4039020##t4039020# #b#c4039020#/1#k."/>
+  </imgdir>
+  <imgdir name="9545">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <int name="area" value="50"/>
+    <string name="name" value="Finding the Golden Egg"/>
+    <string name="1" value="I was tasked with seeking out the enchanted ceramic beings guarding the entrance to the Monastery in Eastern China.&#10;\n#i4039020##t4039020# #b#c4039020#/1#k."/>
+  </imgdir>
+  <imgdir name="9546">
+    <string name="0" value="Mad Bunny has a task for me. Apparently it’s related to the Great Egg Hunt...?"/>
+    <string name="2" value="I managed to find the correct egg for Mad Bunny! He seemed very pleased, indeed!"/>
+    <int name="area" value="50"/>
+    <string name="name" value="Finding the Golden Egg"/>
+    <string name="1" value="I was tasked with seeking out the corrupted Versalian imitation of the Shadownight.&#10;\n#i4039020##t4039020# #b#c4039020#/1#k."/>
+  </imgdir>
+  <imgdir name="10670">
+    <string name="name" value="The 7th Anniversary Jigsaw Puzzle"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <int name="autoComplete" value="1"/>
+    <string name="0" value="Complete the 7th Anniversary Jigsaw Puzzle to receive a 14 day 1.2x EXP/Drop/Mesos coupon. Quest also required as part of the 7th Anniversary medal quest.\nTry it out!\n\n#i4009997:# #t4009997#"/>
+    <string name="1" value="Puzzle Piece A: Dropped by randomly appearing #eCakes.#n\n - Puzzle Piece B: Can be purchased from #eInkie#n.\n- Puzzle Piece C, D, and E: Complete #eCelebrate MapleRoyals&apos; 7th Anniversary#n.\n- Puzzle Piece F: Participate in #eEvent Party Quest#n.\n- Puzzle Piece G: Grow the #e7th Anniversary Maple Tree#n."/>
+    <string name="2" value="Complete the 7th Anniversary Jigsaw Puzzle to receive a box that contains various gifts. Also required as part of the 7th Anniversary medal quest."/>
+    <string name="demandSummary" value="#i4220175:# #t4220175:# #c4220175# / 1&#10;#i4161053:# #t4161053:# #c4161053# / 1&#10;"/>
+    <string name="rewardSummary" value="EXP 500&#10;#Wbasic#&#10;#i4009997:#  #t4009997:# x 1&#10;&#10;"/>
+  </imgdir>
+  <imgdir name="10690">
+    <string name="name" value="Celebrate MapleRoyals&apos; 6th Anniversary"/>
+    <int name="area" value="50"/>
+    <string name="0" value="Celebrate MapleStory&apos;s 6th Anniversary with Cassandra.&#10;&#10;6th Anniversary Puzzle Pieces can be obtained as a reward during the #b6th Anniversary Jigsaw Puzzle Quest#k."/>
+    <string name="1" value="You can obtain #b#t04032657#s#k by hunting monsters.&#10;&#10;6th Anniversary Puzzle Pieces can be obtained as a reward during the #b6th Anniversary Jigsaw Puzzle Quest#k.&#10;"/>
+    <string name="2" value="You delivered all #b#t04032657#s#k to Cassandra."/>
+    <string name="demandSummary" value="#i4032657:# #t4032657:# #c4032657# / 66&#10;"/>
+    <string name="rewardSummary" value="EXP 800&#10;#Wprob#&#10;#i4001442:# #t4001442:# 1 &#10;#i4001443:# #t4001443:# 1 &#10;#i4001444:# #t4001444:# 1 &#10;"/>
+  </imgdir>
+  <imgdir name="10691">
+    <string name="name" value="Celebrate MapleRoyals&apos; 6th Anniversary"/>
+    <int name="area" value="50"/>
+    <string name="0" value="Celebrate MapleStory&apos;s 6th Anniversary with Cassandra.&#10;&#10;6th Anniversary Puzzle Pieces can be obtained as a reward during the #b6th Anniversary Jigsaw Puzzle Quest#k."/>
+    <string name="1" value="You can obtain #b#t04032656#s#k by hunting monsters.&#10;&#10;6th Anniversary Puzzle Pieces can be obtained as a reward during the #b6th Anniversary Jigsaw Puzzle Quest#k.&#10;&#10;"/>
+    <string name="2" value="You delivered all #b#t04032656#s#k to Cassandra."/>
+    <string name="demandSummary" value="#i4032656:# #t4032656:# #c4032656# / 66&#10;&#10;"/>
+    <string name="rewardSummary" value="EXP 5,000&#10;#Wprob#&#10;#i4001442:# #t4001442:# 1 &#10;#i4001443:# #t4001443:# 1 &#10;#i4001444:# #t4001444:# 1 &#10;"/>
+  </imgdir>
+  <imgdir name="10692">
+    <string name="name" value="Celebrate MapleRoyals&apos; 6th Anniversary"/>
+    <int name="area" value="50"/>
+    <string name="0" value="Celebrate MapleStory&apos;s 6th Anniversary with Cassandra.&#10;&#10;6th Anniversary Puzzle Pieces can be obtained as a reward during the #b6th Anniversary Jigsaw Puzzle Quest#k.&#10;"/>
+    <string name="1" value="You can obtain #b#t04032655#s#k from hunting monsters.&#10;&#10;6th Anniversary Puzzle Pieces can be obtained as a reward during the #b6th Anniversary Jigsaw Puzzle Quest#k.&#10;"/>
+    <string name="2" value="You delivered all #b#t04032655#s#k to Cassandra."/>
+    <string name="demandSummary" value="#i4032655:# #t4032655:# #c4032655# / 66&#10;&#10;"/>
+    <string name="rewardSummary" value="EXP 16,200&#10;#Wprob#&#10;#i4001442:# #t4001442:# 1 &#10;#i4001443:# #t4001443:# 1 &#10;#i4001444:# #t4001444:# 1 &#10;"/>
+  </imgdir>
+  <imgdir name="10693">
+    <string name="name" value="Celebrate MapleRoyals&apos; 6th Anniversary"/>
+    <int name="area" value="50"/>
+    <string name="0" value="Celebrate MapleStory&apos;s 6th Anniversary with Cassandra.&#10;&#10;6th Anniversary Puzzle Pieces can be obtained as a reward during the #b6th Anniversary Jigsaw Puzzle Quest#k.&#10;"/>
+    <string name="1" value="You can obtain #b#t04032654#s#k by hunting monsters.&#10;&#10;6th Anniversary Puzzle Pieces can be obtained as a reward during the #b6th Anniversary Jigsaw Puzzle Quest#k.&#10;"/>
+    <string name="2" value="You delivered all #b#t04032654#s#k to Cassandra."/>
+    <string name="demandSummary" value="#i4032654:# #t4032654:# #c4032654# / 66&#10;&#10;"/>
+    <string name="rewardSummary" value="EXP 28,800&#10;#Wprob#&#10;#i4001442:# #t4001442:# 1 &#10;#i4001443:# #t4001443:# 1 &#10;#i4001444:# #t4001444:# 1 &#10;"/>
+  </imgdir>
+  <imgdir name="10695">
+    <string name="name" value="MapleStory&apos;s Family Loyalty Forever"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="What does it mean to be as close as family with someone?\nGo see Maple Admin."/>
+    <string name="1" value="You received an Attendance Stamp from Maple Admin in appreciation of always staying in Maple World."/>
+    <string name="2" value="You received an Attendance Stamp from Maple Admin in appreciation of always staying in Maple World."/>
+  </imgdir>
+  <imgdir name="19013">
+    <string name="name" value="Title Challenge - 6th Anniversary"/>
+    <int name="area" value="51"/>
+    <int name="medalCategory" value="3"/>
+    <int name="viewMedalItem" value="1142217"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="#b#eTitle Challenge - 6th Anniversary#n\nComplete the 6th Anniversary Jigsaw Puzzle, exchange 20 Slices of Big Puff Daddy and redeem 10 Gold Maple Leaves. Dalair, on behalf of the God of Honor, is looking for explorers who will participate actively in the Anniversary Events. They will receive the \r\n#b6th Anniversary#k#n title."/>
+    <string name="1" value="#b#eTitle - 6th Anniversary!#k#n&#10;#e1.#n Complete the 6th Anniversary Jigsaw Puzzle&#10;#bStatus : #R9826##k&#10;#e2.#n Exchange 20 Slices of Big Puff Daddy.&#10;#bStatus : #R9827# / 20#k&#10;#e3.#n Exchange 10 Golden Maple Leaves.&#10;#bStatus : #R9828# / 10#k"/>
+    <string name="2" value="#b#eTitle Challenge - 6th Anniversary#n#k\n\nYou have received the #b6th Anniversary#k title and the associated medal."/>
+  </imgdir>
+  <imgdir name="19014">
+    <string name="0" value="#b#eTitle Challenge - 7th Anniversary#n\nComplete the 7th Anniversary Jigsaw Puzzle, exchange 20 Slices of Big Puff Daddy and redeem 10 Gold Maple Leaves. Dalair, on behalf of the God of Honor, is looking for explorers who will participate actively in the Anniversary Events. They will receive the \r\n#b7th Anniversary#k#n title."/>
+    <string name="1" value="#b#eTitle - 7th Anniversary!#k#n&#10;#e1.#n Complete the 7th Anniversary Jigsaw Puzzle&#10;#bStatus : #R9826##k&#10;#e2.#n Exchange 20 Slices of Big Puff Daddy.&#10;#bStatus : #R9827# / 20#k&#10;#e3.#n Exchange 10 Golden Maple Leaves.&#10;#bStatus : #R9828# / 10#k"/>
+    <string name="2" value="#b#eTitle Challenge - 7th Anniversary#n#k\n\nYou have received the #b7th Anniversary#k title and the associated medal."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Title Challenge - 7th Anniversary"/>
+    <int name="viewMedalItem" value="1142218"/>
+  </imgdir>
+  <imgdir name="19015">
+    <string name="0" value="#b#eTitle Challenge - 8th Anniversary#n\nExchange 10 Slices of Big Puff Daddy, complete Maple Tree PQ 25 times, donate 5,000 Sunshine to the Maple Tree, and redeem 10 Gold Maple Leaves. Dalair, on behalf of the God of Honor, is looking for explorers who will participate actively in the Anniversary Events. They will receive the \r\n#b8th Anniversary#k#n title and #b1.2 Exp/Mesos/Drop coupon (14 days)#k"/>
+    <string name="1" value="#b#eTitle - 8th Anniversary!#k#n&#10;#e1.#n Exchange 10 Slices of Big Puff Daddy.&#10;#bStatus : #R9854# / 10#k&#10;#e2.#n Complete Maple Tree PQ 25 times.&#10;#bStatus : #R9855# / 25#k&#10;#e3.#n Donate 5,000 Sunshine to the Maple Tree.&#10;#bStatus : #R9856# / 5000#k&#10;#e4.#n Exchange 10 Golden Maple Leaves.&#10;#bStatus : #R9857# / 10#k"/>
+    <string name="2" value="#b#eTitle Challenge - 8th Anniversary#n#k\n\nYou have received the #b8th Anniversary#k title, the associated medal, and #b1.2 Exp/Mesos/Drop coupon (14 days)#k"/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Title Challenge - 8th Anniversary"/>
+    <int name="viewMedalItem" value="1142457"/>
+  </imgdir>
+  <imgdir name="19016">
+    <string name="0" value="You can earn a title when you discover 8 Mystical Artifacts."/>
+    <string name="1" value="You can earn a title when you discover 8 Mystical Artifacts."/>
+    <string name="2" value="You have earned a title for discovering 8 Mystical Artifacts."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="2021 Mystical Artifact Discoverer"/>
+    <int name="viewMedalItem" value="1142699"/>
+    <int name="autoComplete" value="1"/>
+  </imgdir>
+  <imgdir name="19017">
+    <string name="0" value="You can earn a title if you finish in the Top 5 for your class in Artifact Hunt 2021 ."/>
+    <string name="1" value="You can earn a title if you finish in the Top 5 for your class in Artifact Hunt 2021 ."/>
+    <string name="2" value="You have earned a title for finishing in the Top 5 for your class in Artifact Hunt 2021 ."/>
+    <int name="area" value="51"/>
+    <int name="autoComplete" value="1"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="2021 Artifact Hunt Top 5"/>
+    <int name="viewMedalItem" value="1142121"/>
+  </imgdir>
+  <imgdir name="19018">
+    <string name="0" value="#b#eTitle Challenge - 9th Anniversary#n\nExchange 10 Slices of Big Puff Daddy, complete Maple Tree PQ 25 times, donate 5,000 Sunshine to the Maple Tree, and redeem 10 Gold Maple Leaves. Dalair, on behalf of the God of Honor, is looking for explorers who will participate actively in the Anniversary Events. They will receive the \r\n#b9th Anniversary#k#n title and #b1.2 Exp/Mesos/Drop coupon (14 days)#k"/>
+    <string name="1" value="#b#eTitle - 9th Anniversary!#k#n&#10;#e1.#n Exchange 10 Slices of Big Puff Daddy.&#10;#bStatus : #R9854# / 10#k&#10;#e2.#n Complete Maple Tree PQ 25 times.&#10;#bStatus : #R9855# / 25#k&#10;#e3.#n Donate 5,000 Sunshine to the Maple Tree.&#10;#bStatus : #R9856# / 5000#k&#10;#e4.#n Exchange 10 Golden Maple Leaves.&#10;#bStatus : #R9857# / 10#k"/>
+    <string name="2" value="#b#eTitle Challenge - 9th Anniversary#n#k\n\nYou have received the #b9th Anniversary#k title, the associated medal, and #b1.2 Exp/Mesos/Drop coupon (14 days)#k"/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Title Challenge - 9th Anniversary"/>
+    <int name="viewMedalItem" value="1142458"/>
+  </imgdir>
+  <imgdir name="19019">
+    <string name="0" value="#b#eTitle Challenge - 10th Anniversary#n\nExchange 10 Slices of Big Puff Daddy, complete Maple Tree PQ 25 times, donate 5,000 Sunshine to the Maple Tree, redeem 10 Gold Maple Leaves, complete 10 Pink Bean Feasts, and complete the Birthday Challenge. Dalair, on behalf of the God of Honor, is looking for explorers who will participate actively in the Anniversary Events. They will receive the \r\n#b10th Anniversary#k#n title and #b1.2 Exp coupon (30 days)#k"/>
+    <string name="1" value="#b#eTitle - 10th Anniversary!#k#n&#10;#e1.#n Exchange 10 Slices of Big Puff Daddy.&#10;#bStatus : #R9854# / 10#k&#10;#e2.#n Complete Maple Tree PQ 25 times.&#10;#bStatus : #R9855# / 25#k&#10;#e3.#n Donate 5,000 Sunshine to the Maple Tree.&#10;#bStatus : #R9856# / 5000#k&#10;#e4.#n Exchange 10 Golden Maple Leaves.&#10;#bStatus : #R9857# / 10#k&#10;#e5.#n Complete Pink Bean&apos;s Feast 10 times.&#10;#bStatus : #R9858# / 10#k&#10;#e6.#n Complete the Birthday Challenge.&#10;#bStatus : #R9859# / 1#k"/>
+    <string name="2" value="#b#eTitle Challenge - 10th Anniversary#n#k\n\nYou have received the #b10th Anniversary#k title, the associated medal, and #b1.2 Exp coupon (30 days)#k"/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Title Challenge - 10th Anniversary"/>
+    <int name="viewMedalItem" value="1142724"/>
+  </imgdir>
+  <imgdir name="19020">
+    <string name="0" value="#b#eTitle Challenge - 11th Anniversary#n\nExchange 10 Slices of Big Puff Daddy, complete Maple Tree PQ 25 times, donate 5,000 Sunshine to the Maple Tree, redeem 10 Gold Maple Leaves, complete 10 Pink Bean Feasts, and complete the Birthday Challenge. Dalair, on behalf of the God of Honor, is looking for explorers who will participate actively in the Anniversary Events. They will receive the \r\n#b10th Anniversary#k#n title and #b1.2 Exp coupon (30 days)#k"/>
+    <string name="1" value="#b#eTitle - 11th Anniversary!#k#n&#10;#e1.#n Exchange 10 Slices of Big Puff Daddy.&#10;#bStatus : #R9854# / 10#k&#10;#e2.#n Complete Maple Tree PQ 25 times.&#10;#bStatus : #R9855# / 25#k&#10;#e3.#n Donate 5,000 Sunshine to the Maple Tree.&#10;#bStatus : #R9856# / 5000#k&#10;#e4.#n Exchange 10 Golden Maple Leaves.&#10;#bStatus : #R9857# / 10#k&#10;#e5.#n Complete Pink Bean&apos;s Feast 10 times.&#10;#bStatus : #R9858# / 10#k&#10;#e6.#n Complete the Birthday Challenge.&#10;#bStatus : #R9859# / 1#k"/>
+    <string name="2" value="#b#eTitle Challenge - 11th Anniversary#n#k\n\nYou have received the #b11th Anniversary#k title, the associated medal, and #b1.2 Exp coupon (30 days)#k"/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Title Challenge - 11th Anniversary"/>
+    <int name="viewMedalItem" value="1142725"/>
+  </imgdir>
+  <imgdir name="19021">
+    <string name="0" value="#b#eTitle Challenge - 12th Anniversary#n\nExchange 10 Slices of Big Puff Daddy, complete Maple Tree PQ 25 times, donate 5,000 Sunshine to the Maple Tree, redeem 10 Gold Maple Leaves, complete 10 Pink Bean Feasts, and complete the Birthday Challenge. Dalair, on behalf of the God of Honor, is looking for explorers who will participate actively in the Anniversary Events. They will receive the \r\n#b12th Anniversary#k#n title and #b1.2 Exp coupon (30 days)#k"/>
+    <string name="1" value="#b#eTitle - 12th Anniversary!#k#n&#10;#e1.#n Exchange 10 Slices of Big Puff Daddy.&#10;#bStatus : #R9854# / 10#k&#10;#e2.#n Complete Maple Tree PQ 25 times.&#10;#bStatus : #R9855# / 25#k&#10;#e3.#n Donate 5,000 Sunshine to the Maple Tree.&#10;#bStatus : #R9856# / 5000#k&#10;#e4.#n Exchange 10 Golden Maple Leaves.&#10;#bStatus : #R9857# / 10#k&#10;#e5.#n Complete Pink Bean&apos;s Feast 10 times.&#10;#bStatus : #R9858# / 10#k&#10;#e6.#n Complete the Birthday Challenge.&#10;#bStatus : #R9859# / 1#k"/>
+    <string name="2" value="#b#eTitle Challenge - 12th Anniversary#n#k\n\nYou have received the #b12th Anniversary#k title, the associated medal, and #b1.2 Exp coupon (30 days)#k"/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Title Challenge - 12th Anniversary"/>
+    <int name="viewMedalItem" value="1142972"/>
+  </imgdir>
+  <imgdir name="19022">
+    <string name="0" value="#b#eTitle Challenge - 13th Anniversary#n\nExchange 10 Slices of Big Puff Daddy, complete Maple Tree PQ 25 times, donate 5,000 Sunshine to the Maple Tree, redeem 10 Gold Maple Leaves, complete 10 Pink Bean Feasts, and complete the Birthday Challenge. Dalair, on behalf of the God of Honor, is looking for explorers who will participate actively in the Anniversary Events. They will receive the \r\n#b13th Anniversary#k#n title and #b1.2 Exp coupon (30 days)#k"/>
+    <string name="1" value="#b#eTitle - 13th Anniversary!#k#n&#10;#e1.#n Exchange 10 Slices of Big Puff Daddy.&#10;#bStatus : #R9854# / 10#k&#10;#e2.#n Complete Maple Tree PQ 25 times.&#10;#bStatus : #R9855# / 25#k&#10;#e3.#n Donate 5,000 Sunshine to the Maple Tree.&#10;#bStatus : #R9856# / 5000#k&#10;#e4.#n Exchange 10 Golden Maple Leaves.&#10;#bStatus : #R9857# / 10#k&#10;#e5.#n Complete Pink Bean&apos;s Feast 10 times.&#10;#bStatus : #R9858# / 10#k&#10;#e6.#n Complete the Birthday Challenge.&#10;#bStatus : #R9859# / 1#k"/>
+    <string name="2" value="#b#eTitle Challenge - 13th Anniversary#n#k\n\nYou have received the #b13th Anniversary#k title, the associated medal, and #b1.3 Exp coupon (30 days)#k"/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Title Challenge - 13th Anniversary"/>
+    <int name="viewMedalItem" value="1142973"/>
+  </imgdir>
+  <imgdir name="29531">
+    <string name="0" value="#b#eTitle Challenge - Renowned Collector#n\nCollect #k#b80 Monster Card sets#k. Dalair, on behalf of the God of Honor, is looking for explorers who know everything there is to know about the monsters in Maple World. He says anyone who collects more than 80 Monster Card sets will receive the #bRenowned Collector#k#n title."/>
+    <string name="1" value="#b#eTitle Challenge - Renowned Collector#n\n\n#kCollect the Monster Cards, which will help you understand the tendencies, habitats, and dropped items of various monsters. Some cards have special powers that will help you in your adventures.\n\n - Completed Sets : #b#R29535# / 80#k"/>
+    <string name="2" value="#b#eTitle Challenge - Renowned Collector#n#k\n\nYou have received the #bRenowned Collector#k title and the associated medal."/>
+    <int name="area" value="51"/>
+    <string name="demandSummary" value="Acquire at least 80 Monster Card sets."/>
+    <int name="medalCategory" value="2"/>
+    <string name="name" value="Renowned Collector"/>
+    <string name="rewardSummary" value="#Wbasic#&#10;#v1142323:##t1142323:# 1"/>
+    <int name="viewMedalItem" value="1142323"/>
+  </imgdir>
+  <imgdir name="29532">
+    <string name="0" value="#b#eTitle Challenge - Amazing Collector#n\nCollect #k#b150 Monster Card sets#k. Dalair, on behalf of the God of Honor, is looking for explorers who know everything there is to know about the monsters in Maple World. He says anyone who collects more than 150 Monster Card sets will receive the #bAmazing Collector#k#n title."/>
+    <string name="1" value="#b#eTitle Challenge - Amazing Collector#n\n\n#kCollect the Monster Cards, which will help you understand the tendencies, habitats, and dropped items of various monsters. Some cards have special powers that will help you in your adventures.\n\n - Completed Sets : #b#R29535# / 150#k"/>
+    <string name="2" value="#b#eTitle Challenge - Amazing Collector#n\n\n#kCollect the Monster Cards, which will help you understand the tendencies, habitats, and dropped items of various monsters. Some cards have special powers that will help you in your adventures.\n\n - Completed Sets : #b#R29535# / 150#k"/>
+    <int name="area" value="51"/>
+    <string name="demandSummary" value="Acquire at least 150 Monster Card sets."/>
+    <int name="medalCategory" value="2"/>
+    <string name="name" value="Amazing Collector"/>
+    <string name="rewardSummary" value="#Wbasic#&#10;#v1142324:##t1142324:# 1"/>
+    <int name="viewMedalItem" value="1142324"/>
+  </imgdir>
+  <imgdir name="29533">
+    <string name="0" value="#b#eTitle Challenge - Master Collector#n\nCollect #k#b250 Monster Card sets#k. Dalair, on behalf of the God of Honor, is looking for explorers who know everything there is to know about the monsters in Maple World. He says anyone who collects more than 250 Monster Card sets will receive the #bMaster Collector#k#n title."/>
+    <string name="1" value="#b#eTitle Challenge - Master Collector#n\n\n#kCollect the Monster Cards, which will help you understand the tendencies, habitats, and dropped items of various monsters. Some cards have special powers that will help you in your adventures.\n\n - Completed Sets : #b#R29535# / 250#k"/>
+    <string name="2" value="#b#eTitle Challenge - Master Collector#n#k\n\nYou have received the #bMaster Collector#k title and the associated medal."/>
+    <int name="area" value="51"/>
+    <string name="demandSummary" value="Acquire at least 250 Monster Card sets."/>
+    <int name="medalCategory" value="2"/>
+    <string name="name" value="Master Collector"/>
+    <string name="rewardSummary" value="#Wbasic#&#10;#v1142325:##t1142325:# 1"/>
+    <int name="viewMedalItem" value="1142325"/>
+  </imgdir>
+  <imgdir name="29534">
+    <string name="0" value="#b#eTitle Challenge - Legendary Collector#n\nCollect #k#b400 Monster Card sets#k. Dalair, on behalf of the God of Honor, is looking for explorers who know everything there is to know about the monsters in Maple World. He says anyone who collects more than 400 Monster Card sets will receive the #bLegendary Collector#k#n title."/>
+    <string name="1" value="#b#eTitle Challenge - Legendary Collector#n\n\n#kCollect the Monster Cards, which will help you understand the tendencies, habitats, and dropped items of various monsters. Some cards have special powers that will help you in your adventures.\n\n - Completed Sets : #b#R29535# / 400#k"/>
+    <string name="2" value="#b#eTitle Challenge - Legendary Collector#n#k\n\nYou have received the #bLegendary Collector#k title and the associated medal."/>
+    <int name="area" value="51"/>
+    <string name="demandSummary" value="Acquire at least 400 Monster Card sets."/>
+    <int name="medalCategory" value="2"/>
+    <string name="name" value="Legendary Collector"/>
+    <string name="rewardSummary" value="#Wbasic#&#10;#v1142326:##t1142326:# 1"/>
+    <int name="viewMedalItem" value="1142326"/>
+  </imgdir>
+  <imgdir name="29934">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2017&gt;#k title by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2017!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Christmas PQ 15 times.&#10;#bStatus : #R17011# / 15#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2017#k title for completing the challenges of Christmas 2017."/>
+    <int name="area" value="51"/>
+    <string name="name" value="Christmas Miracle 2017"/>
+    <int name="viewMedalItem" value="1142695"/>
+    <int name="medalCategory" value="3"/>
+    <int name="autoStart" value="1"/>
+  </imgdir>
+  <imgdir name="29935">
+    <string name="0" value="#b#eTitle Challenge - Ergoth&apos;s Bane#n\nDefeat Ergoth #k#b10 Times#k. Dalair, on behalf of the God of Honor, is looking for explorers who knows how to defeat Ergoth will receive the&#10;#bErgoth&apos;s Bane#k#n title."/>
+    <string name="1" value="Defeat Ergoth at least 10 times and use his Bane to further protect yourself against death.\n\n#o9300028#  #r#a299351##k"/>
+    <string name="2" value="#b#eTitle Challenge - Ergoth&apos;s Bane#n#k\n\nYou have received the #bErgoth&apos;s Bane#k title and the associated medal."/>
+    <int name="area" value="51"/>
+    <string name="demandSummary" value="Defeat Ergoth at least 10 times."/>
+    <int name="medalCategory" value="2"/>
+    <string name="name" value="Ergoth&apos;s Bane"/>
+    <string name="rewardSummary" value="#Wbasic#&#10;#v1142180:##t1142180:# 1"/>
+    <int name="viewMedalItem" value="1142180"/>
+  </imgdir>
+  <imgdir name="29936">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2018&gt;#k title by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2018!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Christmas PQ 15 times.&#10;#bStatus : #R17011# / 15#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2018#k title for completing the challenges of Christmas 2018."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2018"/>
+    <int name="viewMedalItem" value="1142696"/>
+  </imgdir>
+  <imgdir name="29937">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2019&gt;#k title by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2019!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Christmas PQ 15 times.&#10;#bStatus : #R17011# / 15#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2019#k title for completing the challenges of Christmas 2019."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2019"/>
+    <int name="viewMedalItem" value="1142697"/>
+  </imgdir>
+  <imgdir name="29939">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2020&gt;#k title by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2020!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Christmas PQ 15 times.&#10;#bStatus : #R17011# / 15#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2020#k title for completing the challenges of Christmas 2020."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2020"/>
+    <int name="viewMedalItem" value="1142698"/>
+  </imgdir>
+  <imgdir name="29940">
+    <string name="0" value="#b#eTitle Challenge - Quest Virtuoso#n\n#k A Warrior who completes 1000 quests... I don&apos;t even know if that&apos;s possible.  The Monk of Honor, Dalair, said a title called #e#bQuest Virtuoso#k#n will be given to the one who accomplishes this outstanding feat."/>
+    <string name="1" value="#b#eTitle Challenge - Quest Virtuoso#n\n\n#k - Completed Quests : #b#jcmpcnt##k / 1000\n                              #jgaugeQCnt# #jperQCnt# %"/>
+    <string name="2" value="#b#eTitle Challenge - Quest Virtuoso#n\n\n#k - Completed Quests : #b#jcmpcnt##k / 1000\n                               #jgaugeQCnt# #jperQCnt# %\n\nI finished 1000 quests, not including event quests!  On behalf of the God of Honor, Dalair awarded me with the title, &apos;#bQuest Virtuoso#k&apos;. "/>
+    <int name="area" value="51"/>
+    <int name="medalCategory" value="2"/>
+    <string name="name" value="Title Challenge - Quest Virtuoso"/>
+    <int name="viewMedalItem" value="1142102"/>
+  </imgdir>
+  <imgdir name="29941">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2021&gt;#k title by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2021!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Winter Dash 10 times.&#10;#bStatus : #R17011# / 10#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k&#10;#e5. #n Complete quest: Delivering Santa&apos;s Presents.&#10;#bStatus : #R17014#"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2021#k title for completing the challenges of Christmas 2021."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2021"/>
+    <int name="viewMedalItem" value="1142700"/>
+  </imgdir>
+  <imgdir name="29942">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2023&gt;#k title by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2022!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Winter Dash 10 times.&#10;#bStatus : #R17011# / 10#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k&#10;#e5. #n Complete quest: Delivering Santa&apos;s Presents.&#10;#bStatus : #R17014#"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2022#k title for completing the challenges of Christmas 2022."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2022"/>
+    <int name="viewMedalItem" value="1142701"/>
+  </imgdir>
+  <imgdir name="29943">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2023&gt;#k title by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2023!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Winter Dash 10 times.&#10;#bStatus : #R17011# / 10#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k&#10;#e5. #n Complete quest: Delivering Santa&apos;s Presents.&#10;#bStatus : #R17014#"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2023#k title for completing the challenges of Christmas 2023."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2023"/>
+    <int name="viewMedalItem" value="1142702"/>
+  </imgdir>
+  <imgdir name="29944">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2024&gt;#k title and #bHoliday Latte Chair#k by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2024!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Winter Dash 10 times.&#10;#bStatus : #R17011# / 10#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k&#10;#e5. #n Complete quest: Delivering Santa&apos;s Presents.&#10;#bStatus : #R17014#"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2024#k title and #bHoliday Latte Chair#k for completing the challenges of Christmas 2024."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2024"/>
+    <int name="viewMedalItem" value="1142703"/>
+  </imgdir>
+  <imgdir name="29945">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2025&gt;#k title and #bHoliday Latte Chair#k by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2024!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Winter Dash 10 times.&#10;#bStatus : #R17011# / 10#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k&#10;#e5. #n Complete quest: Delivering Santa&apos;s Presents.&#10;#bStatus : #R17014#"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2025#k title and #bHoliday Latte Chair#k for completing the challenges of Christmas 2025."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2025"/>
+    <int name="viewMedalItem" value="1142704"/>
+  </imgdir>
+  <imgdir name="29946">
+    <string name="0" value="You can earn the #b&lt;Christmas Miracle 2026&gt;#k title and #bCocoa Teacup Chair#k by completing all challenges in the event."/>
+    <string name="1" value="#b#eTitle - Christmas Miracle 2026!#k#n&#10;#e1.#n Spend 7,500 #t4031878# #i4031878# with Santa in Happyville.&#10;#bStatus : #R17010# / 7500#k&#10;#e2.#n Complete the Winter Dash 10 times.&#10;#bStatus : #R17011# / 10#k&#10;#e3.#n Exchange 10 Christmas Presents obtained from the Snowman.&#10;#bStatus : #R17012# / 10#k&#10;#e4.#n Donate 10,000 Nevermelting Snow to the Snow Blower in the Extra Frosty Snow Zone.&#10;#bStatus : #R17013# / 10000#k&#10;#e5. #n Complete quest: Delivering Santa&apos;s Presents.&#10;#bStatus : #R17014#"/>
+    <string name="2" value="You have earned the #bChristmas Miracle 2026#k title and #bCocoa Teacup Chair#k for completing the challenges of Christmas 2026."/>
+    <int name="area" value="51"/>
+    <int name="autoStart" value="1"/>
+    <int name="medalCategory" value="3"/>
+    <string name="name" value="Christmas Miracle 2026"/>
+    <int name="viewMedalItem" value="1142705"/>
+  </imgdir>
+  <imgdir name="31037">
+    <string name="name" value="The Queen&apos;s Bouquet"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Talk to Cecilia, the caretaker of the Rose Garden."/>
+    <string name="1" value="Cecilia wants you to enter the Rose Garden to obtain roses to give to Ifia. You can only enter the Rose Garden once per day so make sure you are fully prepared before going in, and don&apos;t forget your Bug Catching Nets, just in case!"/>
+    <string name="2" value="You delivered the rose bouquet to Ifia. Cecilia will want to keep Ifia happy, so return to Cecilia each day to obtain more rose bouquets!"/>
+  </imgdir>
+  <imgdir name="31295">
+    <string name="0" value="#p2020005# is interested in Von Leon&apos;s Medallion, I should pay him a visit."/>
+    <string name="1" value="#p2020005# told me that a piece of Von Leon&apos;s soul is trapped inside Von Leon&apos;s Medallion. He can release the soul fragment from the medallion with a ritual. If I bring him 500 Purification Totems and 500,000,000 Mesos, he can perform the ritual, remove the seal on the medallion, and then capture the power of Von Leon&apos;s soul fragment in an item I will be able to use. Von Leon&apos;s guards usually carry the totems. But that&apos;s A LOT of mesos! How expensive are the other materials he will need to buy for this ritual? And how dangerous will this ritual be?"/>
+    <string name="2" value="I gathered the materials #p2020005# needed to remove Von Leon&apos;s soul from Von Leon&apos;s Medallion. With the ritual successful, Alcaster was able to remove the power from the medallion and contain it within a special orb. Alcaster informed me that the orb can be used to transfer Von Leon&apos;s power into Von Leon&apos;s Belt, which will greatly increase it&apos;s power and mine!"/>
+    <int name="area" value="33"/>
+    <string name="name" value="Von Leon&apos;s Medallion"/>
+  </imgdir>
+  <imgdir name="50016">
+    <string name="name" value="Break of Blaze"/>
+    <int name="area" value="43"/>
+    <string name="0" value="#o9400295# is still alive and well! When I headed over to Shibuya year 2102 to stop him once and for all, I wound up running into #p9120033#, who was also headed towards Roppongi Mall. He wound up teaching me how to get to the mall. I anticipate a bloodbath on this encounter."/>
+    <string name="1" value="I was able to infiltrate the enemy&apos;s headquarters, Roppongi Mall. Inside is infested with army of Core Blaze…! If I don&apos;t reach #o9400296# alive, then…!"/>
+    <string name="2" value="Finally, after a long journey, I was able to defeat #o9400296#. I better report this to #p9120025# immediately!"/>
+  </imgdir>
+  <imgdir name="59050">
+    <string name="0" value="Shanks has a couple of questions for me. Says it&apos;s for my own good, and that I&apos;ll receive something nice if I participate. "/>
+    <string name="1" value="I could answer all of Shanks&apos; questions! I sure do know and abide by the rules and regulations! I earned the #b&lt;Well-Behaved Child&gt;#k title."/>
+    <string name="2" value="I could answer all of Shanks&apos; questions! I sure do know and abide by the rules and regulations! I earned the #b&lt;Well-Behaved Child&gt;#k title."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Safe Adventures"/>
+  </imgdir>
+  <imgdir name="59051">
+    <string name="0" value="Shanks has a couple of questions for me. Says it&apos;s for my own good, and that I&apos;ll receive something nice if I participate. "/>
+    <string name="1" value="I could answer all of Shanks&apos; questions! I sure do know and abide by the rules and regulations! I earned the #b&lt;Well-Behaved Child&gt;#k title."/>
+    <string name="2" value="I could answer all of Shanks&apos; questions! I sure do know and abide by the rules and regulations! I earned the #b&lt;Well-Behaved Child&gt;#k title."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Safe Adventures"/>
+    <int name="autoStart" value="1"/>
+  </imgdir>
+  <imgdir name="59060">
+    <string name="0" value="#bCody#k has a message for me."/>
+    <string name="1" value="#bCody#k has explained how I can exchange the #bToken of Teamwork#k for special cosmetic items."/>
+    <string name="2" value="#bCody#k explained that I can speak to him to exchange the #bToken of Teamwork#k for special cosmetic items.&#10;&#10;I can obtain a #bToken of Teamwork#k by completing certain Party Quests, and can be rewarded up to 3 times for each Party Quest every day:\r\n#i4039032# #bLudibrium Maze PQ #r(Lv. 51+)#k: \r\nRewards 1 x #i4039031#\r\n#i4039033# #bHenesys PQ #r(Lv. 10+)#k: \r\nRewards 2 x #i4039031#\r\n#i4039034# #bKerning PQ #r(Lv. 21+)#k: \r\nRewards 2 x #i4039031#\r\n#i4039035# #bEllin PQ #r(Lv 110+)#k: \r\nRewards 2 x #i4039031#\r\n#i4039036# #bLudibrium PQ #r(Lv. 35+)#k: \r\nRewards 3 x #i4039031#\r\n#i4039037# #bOrbis PQ #r(Lv. 51+)#k: \r\nRewards 3 x #i4039031#\r\n#i4039038# #bRomeo &amp; Juliet PQ #r(Lv. 70+)#k: \r\nRewards 3 x #i4039031#\r\n#i4039052# #bGuild PQ#k: \r\nRewards up to 9 #i4039031# per day."/>
+    <int name="area" value="50"/>
+    <string name="name" value="Token of Teamwork"/>
+    <int name="autoStart" value="1"/>
+  </imgdir>
+  <imgdir name="59100">
+    <string name="0" value="Autumn is upon us, and it&apos;s time to come together and celebrate! I hear Cody has got some more information for me."/>
+    <string name="1" value="The time has come again for the Mid-Autumn Festival, and Chang&apos;e has descended upon the Maple World! I may collect Fruit Gifts and Mooncakes for her, which are said to drop from monsters all over. If we all collaborate and praise her enough with our offerings, she may bless us all with her divine powers! Cody said I could find her in towns around the Maple World.&#10;&#10;#v4009900# #z4009900#  #b#c4009900#/8#k&#10;#v4009901# #z4009901#  #b#c4009901#/8#k"/>
+    <string name="2" value="I offered Chang&apos;e my gift of fruits and mooncakes, which she graciously accepted."/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="name" value="Mid-Autumn Festival!"/>
+  </imgdir>
+  <imgdir name="59200">
+    <string name="0" value="The #bMaple Administrator#k has something to show me about obtaining NX."/>
+    <string name="1" value="The #bMaple Administrator#k told me to check out the Internet Cafe in Kerning City to learn about NX. Once I&apos;ve done that, I should return with my findings."/>
+    <string name="2" value="I received 3 Scuffed Gachapon tickets that I can use at the Kerning City Internet Cafe Scuffed Gachapon machine for successfully learning about the voting for NX rules and passing the quiz."/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="name" value="Fair Endeavors of Voting for NX"/>
+  </imgdir>
+  <imgdir name="60000">
+    <string name="0" value="#bMaple Administrator#k has a daily task for me."/>
+    <string name="1" value="#bMaple Administrator#k has given me a daily task, I need to gather up the required items by the end of the day to be rewarded with a #b#t4031408##k to be used at #bChair Gachapon#k in Ludibrium.\n\nToday&apos;s task is to collect #b#R60002# #R60003##k."/>
+    <string name="2" value="#bMaple Administrator#k rewarded me with a #b#t4031408##k to be used at #bChair Gachapon#k in Ludibrium. I should check back tomorrow for another task!"/>
+    <int name="area" value="50"/>
+    <string name="name" value="Daily Gachapon Stamp Task"/>
+    <int name="autoStart" value="1"/>
+  </imgdir>
+  <imgdir name="60010">
+    <string name="0" value="The #bMaple Administrator#k is calling upon all citizens of the Maple World! Apparently, if I play actively for the duration of the event, she&apos;ll reward me handsomely!"/>
+    <string name="1" value="The #bMaple Administrator#k informed me that if I play actively for during the 28 days of the event I&apos;ll be able to get a reward on the 7th, 14th and 21st day of attendance. Furthermore, she told me that I&apos;ll be entered into a raffle, where 15 lucky winners will be given an additional 50,000 NX, and 3 very lucky winners will be given not only 50,000 NX, but also 25 RP!!&#10;&#10;All I have to do is defeat 500 monsters each day to get a stamp of attendance!&#10;&#10;Hunted Monsters: #r#jmon##k / #jmg# #k\n                             #jgaugeHunt# #jperHunt# %\n\n* Only monsters that are higher level than you count. (Characters level 120 or higher must hunt monsters that are level 120 or higher)."/>
+    <string name="2" value="I played actively today, and the #bMaple Administrator#k gave me a stamp of attendance!"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="name" value="Summer Roll Call"/>
+    <int name="monsterSlayer" value="1"/>
+  </imgdir>
 </imgdir>
