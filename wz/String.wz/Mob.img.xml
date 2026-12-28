@@ -5225,4 +5225,19 @@
   <imgdir name="9500609">
     <string name="name" value="Lovestruck King Slime"/>
   </imgdir>
+  <imgdir name="9400701">
+    <string name="name" value="Drunken Ribbon Pig"/>
+  </imgdir>
+  <imgdir name="9400702">
+    <string name="name" value="Drunken Blue Mushroom"/>
+  </imgdir>
+  <imgdir name="9400703">
+    <string name="name" value="Drunken Evil Eye"/>
+  </imgdir>
+  <imgdir name="9400737">
+    <string name="name" value="Drunken Slime"/>
+  </imgdir>
+  <imgdir name="9400738">
+    <string name="name" value="Drunken Lupin"/>
+  </imgdir>
 </imgdir>

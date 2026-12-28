@@ -18417,5 +18417,9 @@
       <string name="streetName" value="Hidden Street"/>
       <string name="mapName" value="Treasure Island Exit"/>
     </imgdir>
+    <imgdir name="674020000">
+      <string name="streetName" value="Hidden Street"/>
+      <string name="mapName" value="The Beer Tent"/>
+    </imgdir>
   </imgdir>
 </imgdir>
