@@ -25956,4 +25956,70 @@ The hat was of utmost importance, and I better choose it very carefully..."/>
     <string name="1" value="Ifia asked you to talk to #bCecilia#k, the caretaker of the Rose Garden."/>
     <string name="2" value="You spoke to to Cecilia on behalf of Ifia."/>
   </imgdir>
+  <imgdir name="5131">
+    <string name="name" value="Trading Souls"/>
+    <int name="area" value="30"/>
+    <string name="0" value="I have successfully restored Power, Space and Reality, next up should be Soul. I should look for Olaf for clues...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Olaf told me the conditions for restoring the Soul is A Soul for a Soul, I have sacrificed my Soul (exp to be exact...), now I should go back to him/her and see what happens next..."/>
+    <string name="2" value="By sacrificing my soul I have me the conditions of A Soul for a Soul and have accomplished the restoration. Now I should go to Mu Lung to search for clues on the Mind.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+  </imgdir>
+  <imgdir name="5132">
+    <string name="0" value="I have successfully restored Power, Space and Reality, next up should be Soul. I should look for my job instructor for clues...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <int name="area" value="30"/>
+    <string name="name" value="Trading Souls"/>
+    <string name="2" value="By sacrificing my soul I have me the conditions of A Soul for a Soul and have accomplished the restoration. Now I should go to Mu Lung to search for clues on the Mind.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Dances with Balrog told me the conditions for restoring the Soul is A Soul for a Soul, I have sacrificed my Soul (exp to be exact...), now I should go back to him/her and see what happens next..."/>
+  </imgdir>
+  <imgdir name="5133">
+    <string name="0" value="I have successfully restored Power, Space and Reality, next up should be Soul. I should look for my job instructor for clues...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="2" value="By sacrificing my soul I have me the conditions of A Soul for a Soul and have accomplished the restoration. Now I should go to Mu Lung to search for clues on the Mind.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <int name="area" value="30"/>
+    <string name="name" value="Trading Souls"/>
+    <string name="1" value="Grendel the Really Old told me the conditions for restoring the Soul is A Soul for a Soul, I have sacrificed my Soul (exp to be exact...), now I should go back to him/her and see what happens next..."/>
+  </imgdir>
+  <imgdir name="5134">
+    <string name="0" value="I have successfully restored Power, Space and Reality, next up should be Soul. I should look for my job instructor for clues...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="2" value="By sacrificing my soul I have me the conditions of A Soul for a Soul and have accomplished the restoration. Now I should go to Mu Lung to search for clues on the Mind.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <int name="area" value="30"/>
+    <string name="name" value="Trading Souls"/>
+    <string name="1" value="Athena Pierce told me the conditions for restoring the Soul is A Soul for a Soul, I have sacrificed my Soul (exp to be exact...), now I should go back to him/her and see what happens next..."/>
+  </imgdir>
+  <imgdir name="5135">
+    <string name="0" value="I have successfully restored Power, Space and Reality, next up should be Soul. I should look for my job instructor for clues...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="2" value="By sacrificing my soul I have me the conditions of A Soul for a Soul and have accomplished the restoration. Now I should go to Mu Lung to search for clues on the Mind.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <int name="area" value="30"/>
+    <string name="name" value="Trading Souls"/>
+    <string name="1" value="Dark Lord told me the conditions for restoring the Soul is A Soul for a Soul, I have sacrificed my Soul (exp to be exact...), now I should go back to him/her and see what happens next..."/>
+  </imgdir>
+  <imgdir name="5136">
+    <string name="0" value="I have successfully restored Power, Space and Reality, next up should be Soul. I should look for my job instructor for clues...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="2" value="By sacrificing my soul I have me the conditions of A Soul for a Soul and have accomplished the restoration. Now I  should go to Mu Lung to search for clues on the Mind.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <int name="area" value="30"/>
+    <string name="name" value="Trading Souls"/>
+    <string name="1" value="Kyrin told me the conditions for restoring the Soul is A Soul for a Soul, I have sacrificed my Soul (exp to be exact...), now I should go back to him/her and see what happens next..."/>
+  </imgdir>
 </imgdir>
