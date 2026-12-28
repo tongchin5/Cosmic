@@ -26022,4 +26022,215 @@ The hat was of utmost importance, and I better choose it very carefully..."/>
     <string name="name" value="Trading Souls"/>
     <string name="1" value="Kyrin told me the conditions for restoring the Soul is A Soul for a Soul, I have sacrificed my Soul (exp to be exact...), now I should go back to him/her and see what happens next..."/>
   </imgdir>
+  <imgdir name="3162">
+    <string name="name" value="Rescue the Residents!"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <int name="autoCancel" value="1"/>
+    <string name="0" value="The Lion King&apos;s minion, Ani, is kidnapping townspeople.
+
+Defeat Ani and rescue the town residents."/>
+    <string name="1" value="Defeat the minion of Lion King, Ani, and protect the peace in Maple World."/>
+    <string name="2" value="It wasn&apos;t as easy as you had expected.
+
+Ani, the prison guard, leaves the castle at the  top of every hour from 10 am to 10 pm to patrol. It might be wise to plan an attack once a day.
+"/>
+  </imgdir>
+  <imgdir name="3163">
+    <string name="name" value="The Adventure of Jenn the Locksmith"/>
+    <int name="area" value="33"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="#p2161003#, the locksmith, seems to have something urgent to tell you from the deep end of El Nath. What could it be?"/>
+    <string name="1" value="#p2161003# says he&apos;s come to find his brother but is now trapped. He&apos;d like for you, if you&apos;re strong enough, to come and rescue him. #p2161003# says he&apos;s in a castle deep inside El Nath. Who knew there was a castle in El Nath? Monsters there are said to have extremely high HP, so form a party to search for #p2161003#."/>
+    <string name="2" value="#p2161003#, the locksmith, says he was roaming around El Nath in search of his missing brother, and somehow ended up at the castle of the Red Lion King. He says he&apos;s surrounded by powerful monsters, so he couldn&apos;t rescue his brother. Instead, he has been looking for someone that could help him. But where is this place? And who is the Red Lion King? "/>
+  </imgdir>
+  <imgdir name="3164">
+    <string name="name" value="Jenn&apos;s Brother"/>
+    <int name="area" value="33"/>
+    <string name="0" value="#p2161003#, who has been searching for his brother, is in dire need of help. What is going on at the Red Lion King&apos;s castle? First, help #p2161003#."/>
+    <string name="1" value="#p2161003# requested that you rescue his brother, who is held captive on the Roof of the First Tower. Although the gate to the roof of the tower is always locked, #p2161003# can make a key that can open the gate. Use the key to open the gate and rescue #b#t4032831##k.\n\n#i4032831##t4032831#  #b#c4032831##k / 1"/>
+    <string name="2" value="You have rescued #t4032831# from the roof of the tower. Who kidnapped #t4032831#, and why? What is going on at the Red Lion King&apos;s castle?"/>
+  </imgdir>
+  <imgdir name="3165">
+    <string name="name" value="Key to the First Tower"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Although his brother was rescued, #p2161003# promised to stay behind to help others. In order to defeat #o8210010#, you must have #p2161003#&apos;s key. To obtain the #t4032832#, talk to #b#p2161003##k."/>
+    <string name="1" value="#p2161003# says he already knows what shape key he needs to make, and asks that you bring the materials. Defeat #o8210000# and find #t4000625#.\n\n#i4000625# #t4000625# #b#c4000625#/20#k"/>
+    <string name="2" value="Upon receiving #t4000625#, #p2161003# made you the #t4032832#. Take the key that the ever-so-talented locksmith, #p2161003#, has made for you, use it to unlock the Roof of the First Tower, and eliminate #o8210010#."/>
+  </imgdir>
+  <imgdir name="3166">
+    <string name="name" value="Key to the Second Tower"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Although his brother was rescued, #p2161003# promised to stay behind to help others. In order to defeat #o8210011#, you must have #p2161003#&apos;s key. To obtain the #t4032833#, talk to #b#p2161003##k."/>
+    <string name="1" value="#p2161003# says he already knows what shape key he needs to make, and asks that you bring the materials. Defeat #o8210001# or #o8210002# and find #b#t4000626##k.\n\n#i4000626# #t4000626# #b#c4000626#/25#k"/>
+    <string name="2" value="Upon receiving #t4000626#, #p2161003# made you the #t4032833#. Take the key that the ever-so-talented locksmith, #p2161003#, has made for you, use it to unlock the Roof of the Second Tower, and eliminate #o8210011#."/>
+  </imgdir>
+  <imgdir name="3167">
+    <string name="name" value="Key to the Third Tower"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Although his brother was rescued, #p2161003# promised to stay behind to help others. In order to defeat #o8210012#, you must have #p2161003#&apos;s key. To obtain the #t4032834#, talk to #b#p2161003##k."/>
+    <string name="1" value="#p2161003# says he already knows what shape key he needs to make, and asks that you bring the materials. Defeat #o8210003# and find #t4000627#.\n\n#i4000627# #t4000627# #b#c4000627#/20#k"/>
+    <string name="2" value="Upon receiving #t4000627#, #p2161003# made you the #t4032834#. Take the key that the ever-so-talented locksmith, #p2161003#, has made for you, use it to unlock the Roof of the Third Tower, and eliminate #o8210012#."/>
+  </imgdir>
+  <imgdir name="3168">
+    <string name="name" value="Knight of the Lion King"/>
+    <int name="area" value="33"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="The Lion King&apos;s castle is full of dangerous monsters! What is the owner of such a castle like? And what goes on here? Someone who can answer all these questions is approaching you."/>
+    <string name="1" value="#p2161002# was a knight of a small kingdom a long time ago. Now, he is but a ghost. He is enraged at the corruption of his king, brought on by the Black Mage. If he&apos;s involved, then what is the relationship between the Lion King and the Black Mage? Talk to #p2161002#."/>
+    <string name="2" value="Hundreds of years ago, before the Black Mage appeared, there was a small kingdom that was poor but filled with loyalty and compassion. However, the kingdom crumbled, leaving only the Lion King and monsters.  "/>
+  </imgdir>
+  <imgdir name="3169">
+    <string name="name" value="The Transformed King"/>
+    <int name="area" value="33"/>
+    <string name="0" value="This kingdom, once small yet filled with happiness, has suffered a drastic transformation. #p2161002# says the king, who has been corrupted by the Black Mage, must be stopped. Hear what #p2161002# has to say."/>
+    <string name="1" value="#p2161002# says the current king has changed so much that he isn&apos;t the same king he once served. He asks that you stop the king, and claims that this is the last act of loyalty he will permit himself.
+
+
+
+According to #p2161002#, the Lion King can be found in the Audience Room, located in between the Fourth and Fifth Towers. Before you can enter the Audience Room, however, you must eliminate the nearby #o8210004#. Defeat the #o8210004#.\n\n#o8210004##r #a31691##k
+
+
+"/>
+    <string name="2" value="You have weakened the forces of the Black Mage by eliminating the #o8210004#. Perhaps you can enter the Audience Room now?"/>
+  </imgdir>
+  <imgdir name="3170">
+    <string name="name" value="The Knight&apos;s Magic Scroll"/>
+    <int name="area" value="33"/>
+    <string name="0" value="You have defeated the #o8210004#. Now, all you have to do is find the #t2030021#. Ask #p2161002# about the #t2030021#.
+
+
+
+
+
+(Quest repeatable once a day.)"/>
+    <string name="1" value="#p2161002# said his scroll was used up and disappeared a long time ago, and suggested that you look for other knights who have turned into #r#o8210005##k with the #t2030021# in their possession. Eliminate the #o8210005#s and find a #b#t2030021##k.\n\n#i4032835##t4032835#  #b#c4032835##k/1
+
+
+
+
+
+(Quest repeatable once a day.)"/>
+    <string name="2" value="The #t4032835# has been purified by the power of #p2161002#. Double-click the #t2030021# in the Use tab of your Inventory to be taken to the Lion King&apos;s Audience Room. Gather some friends and eliminate the Lion King. 
+
+
+
+
+
+(Quest repeatable once a day.)"/>
+  </imgdir>
+  <imgdir name="3171">
+    <string name="name" value="Defeat the Lion King"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Preparations are complete. It is time to eliminate the Lion King. Talk to #p2161002#."/>
+    <string name="1" value="Head to the Audience Room and defeat the transformed Lion King. He once was a normal warrior, only skilled with the sword, but no one knows what he&apos;s capable of now under the influence of the Black Mage. If you&apos;re alone, this will be a tough battle.\n\n#o8840012##r #a31711##k
+
+"/>
+    <string name="2" value="You have defeated Von Leon, the Lion King. However, with the power of the Black Mage preserving him, it is impossible to eliminate him entirely. In addition, according to the Lion King, the forces of the Black Mage are looming closer to Maple World."/>
+  </imgdir>
+  <imgdir name="3172">
+    <string name="name" value="The Weeping Queen"/>
+    <int name="area" value="33"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="The sound of a woman weeping is coming from the Fifth Tower of the Lion King&apos;s castle. Could it be...a ghost? Answer the voice."/>
+    <string name="1" value="#p2161001#... She is saddened because her voice isn&apos;t being heard. Who is she? And to whom does she wish to speak? Head to the #bRoof of the Fifth Tower#k and talk to #p2161001#."/>
+    <string name="2" value="The beautiful ghost is #p2161001#, the wife of the Lion King. That means she&apos;s the queen of this castle... But even she can&apos;t see the Lion King. What kind of person is this Lion King?"/>
+  </imgdir>
+  <imgdir name="3173">
+    <string name="name" value="The Mistrustful King"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Queen #p2161001# is weeping in her castle, the castle ruled by the transformed Lion King. Who is the Lion King? Has he forgotten about #p2161001#?"/>
+    <string name="1" value="#p2161001# wants you to go to the Audience Room to meet the Lion King, since he doesn&apos;t seem to hear her voice. She&apos;d like you to deliver her message to him. How will the Lion King react to the news of his wife? Use #t2030021# to get to the Lion King."/>
+    <string name="2" value="The Lion King is furious and tells you not to lie, as Queen #p2161001# died a long time ago. Since he hasn&apos;t forgotten about #p2161001#, he really must not hear her voice. "/>
+  </imgdir>
+  <imgdir name="3174">
+    <string name="name" value="Key to the Rose Garden"/>
+    <int name="area" value="33"/>
+    <string name="0" value="The Lion King doesn&apos;t seem to believe that Queen #p2161001# has become a ghost. Could that be why he doesn&apos;t hear #p2161001#&apos;s voice? What else is there to do? Go back to the Queen and ask for her advice."/>
+    <string name="1" value="When you tell the Queen how the Lion King reacted, she suggests that he may believe she&apos;s a ghost if you bring him a memory that only he and the Queen know. She says to look in the rose garden, which the King made for the Queen. Defeat the #o8210004# and find the key.\n\n#i4032836##t4032836#  #b#c4032836##k/1"/>
+    <string name="2" value="As soon as she sees the #t4032836#, the Queen becomes very happy. She says she was selling flowers at the market when she met the Lion King, who had secretly escaped the castle. Their love began that day, which led to marriage. Based on the Queen&apos;s story, the Lion King seems like a hopeless romantic."/>
+  </imgdir>
+  <imgdir name="3175">
+    <string name="name" value="The Deluded King"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Will #p2161000# change his mind when you remind him of his memory with the Queen? Ask Queen #p2161001#."/>
+    <string name="1" value="#p2161001# found the #t4032837# which she made with #p2161000# in the rose garden a long time ago. She is certain that it will change Von Leon&apos;s mind. She says he will believe #p2161001# then. Go back to the Audience Room."/>
+    <string name="2" value="You showed him the #t4032837#, but #p2161000# is angry that you touched his belongings. It doesn&apos;t seem like he&apos;ll believe anything you say. According to #p2161001#, he was a nice, romantic person. What changed him like this?"/>
+  </imgdir>
+  <imgdir name="3176">
+    <string name="name" value="Why Did the King Change?"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Why did Von Leon, who was once a warmhearted king, change like this? Why did he become the Black Mage&apos;s general? Does #p2161001# know why? Talk to #p2161001#."/>
+    <string name="1" value="#p2161001#, who doesn&apos;t remember much about what happened at the time of her death, doesn&apos;t seem to know why the Lion King changed like this. Perhaps #p2161002# can explain it to you a little better. Talk to #p2161002#."/>
+    <string name="2" value="The only thing Von Leon wanted for his kingdom was to maintain peace. Hence, he refused to cooperate and get involved with the Alliance and, as a result, lost his kingdom. Furious, he sacrificed his soul to the Black Mage and swore to seek revenge on the Alliance. "/>
+  </imgdir>
+  <imgdir name="3177">
+    <string name="name" value="A Frozen Heart"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Ultimately, the reason the kingdom of the Lion King fell was not because of the Black Mage, but because of the Alliance. How could this be? Get the details from #p2161002#."/>
+    <string name="1" value="#p2161002# said you should try hunting the nearby monsters if you don&apos;t believe what happened with the Alliance. Most are the Lion King&apos;s minions, but there are also spies that were sent from the Alliance. He says some of these monsters will drop #t4032838#.\n\n#i4032838##t4032838#  #b#c4032838##k/10"/>
+    <string name="2" value="He was right. You really were able to find #t4032838#s. Does that mean the Red Lion King is the victim here? To that question, #p2161002# shook his head. #p2161002#&apos;s reasoning was that no matter what happened to the kingdom, the king should never have joined the Black Mage. However, the Lion King&apos;s rage doesn&apos;t seem entirely unreasonable..."/>
+  </imgdir>
+  <imgdir name="3178">
+    <string name="name" value="Is There Any Hope?"/>
+    <int name="area" value="33"/>
+    <string name="0" value="The Lion King had been overcome by sadness and rage, which left him no choice but to join the Black Mage and seek revenge. Could his icy cold heart ever return to how it was? Talk to #p2161001#."/>
+    <string name="1" value="#p2161001# seems shocked at the events that occurred at the castle in the past, though she tries to hide it. She is determined to meet the King herself and convince him. Use the Secret Path that only the King and Queen used to confront the Lion King."/>
+    <string name="2" value="Has #p2161001# moved the Lion King&apos;s heart? The King never said he would stop helping the Black Mage. However, #p2161001# said there still is good in the Lion King&apos;s heart, and that she will do everything it takes to turn him back to the way he was."/>
+  </imgdir>
+  <imgdir name="3181">
+    <string name="name" value="Murt&apos;s Letter"/>
+    <int name="area" value="33"/>
+    <string name="0" value="A ghost on the roof of the Lion King&apos;s tower asks that you listen to what he has to say."/>
+    <string name="1" value="#p2161004# says he entered the castle in search of the Lion King&apos;s medal, but was cursed by the Lion King, which turned him into a ghost. He asks that you deliver his letter to Alcaster in El Nath.
+
+
+
+#i4032859##t4032859# #b#c4032859##k/1"/>
+    <string name="2" value="You&apos;ve delivered #t04032859# to Alcaster."/>
+    <string name="demandSummary" value="#i4032859:# #t4032859:# #c4032859# / 1
+"/>
+  </imgdir>
+  <imgdir name="3182">
+    <string name="name" value="Alcaster&apos;s Crystal"/>
+    <int name="area" value="33"/>
+    <string name="0" value="Alcaster says he has a favor to ask of you regarding #p2161004#."/>
+    <string name="1" value="Alcaster has placed his magic power in the Crystal to release #p2161004#&apos;s curse. Alcaster claims that using this Crystal near #p2161004# will break the curse of the Lion King. Go to where #p2161004# is and use Alcaster&apos;s Crystal."/>
+    <string name="2" value="You have broken the curse of the Lion King that was placed on #p2161004#! #p2161004#."/>
+  </imgdir>
+  <imgdir name="3190">
+    <string name="name" value="Storming the First Gate"/>
+    <string name="0" value="Apparently Jenn, the locksmith, knows how I can proceed beyond this tower, and delve further into the castle. He mentioned something about Ani, a gatekeeper, at the top of this tower."/>
+    <string name="1" value="Jenn informed me that in order to go further into the castle, I must first take out Ani, a terrifying Gatekeeper at the top of the First Tower, who watches over the exit. He also, rather dramatically, described the vast power of this monster, and told me to be careful. Well, up I go, I guess!"/>
+    <string name="2" value="I did it! I took down Ani, the Gatekeeper, and Jenn unlocked the door for me. Now I can proceed beyond the First Tower!"/>
+    <int name="area" value="33"/>
+  </imgdir>
+  <imgdir name="3191">
+    <string name="name" value="Storming the Second Gate"/>
+    <string name="0" value="Jenn, the locksmith, knows how to pick the lock to the second tower, which will allow me to delve further into the castle. He mentioned something about Rani, an even fiercer gatekeeper, at the top of the second tower."/>
+    <string name="1" value="Jenn told me that I must take out Rani, who resides at the top of the Second Tower. Up I go, once again!"/>
+    <string name="2" value="I did it! I took down Rani, and Jenn unlocked the door in the second tower. Now I can venture further!"/>
+    <int name="area" value="33"/>
+  </imgdir>
+  <imgdir name="3192">
+    <string name="name" value="Storming the Third Gate"/>
+    <string name="0" value="Jenn, the locksmith, knows how to pick the lock to the third tower, which will allow me to delve even further into the castle. He mentioned something about Elder Ani, the chief gatekeeper, at the top of the third tower."/>
+    <string name="1" value="Jenn told me that I must take out Elder Ani, who trained both Ani and Rani. I shudder at the thought... Welp, don&apos;t have much of a choice if I want to find out what this place is about, do I?"/>
+    <string name="2" value="I did it! I took down the terrible Elder Ani, and Jenn unlocked the exit in the third tower. At this point, I have to be getting close to the heart of the castle, no?"/>
+    <int name="area" value="33"/>
+  </imgdir>
+  <imgdir name="3193">
+    <string name="name" value="Key to the Fourth Tower"/>
+    <string name="0" value="Although his brother was rescued, #p2161003# promised to stay behind to help others. In order to defeat the monsters on the Roof of the Fourth tower, you must have #p2161003#&apos;s key. To obtain the #t4032840#, talk to #b#p2161003##k."/>
+    <string name="1" value="#p2161003# says he already knows what shape key he needs to make, and asks that you bring the materials. Defeat #r#o8210005##k and find #b#t4000629##k.\n\n#i4000629# #t4000629# #b#c4000629#/25#k"/>
+    <string name="2" value="Upon receiving #t4000629#, #p2161003# made you the #t4032840#. Take the key that the ever-so-talented locksmith, #p2161003#, has made for you, use it to unlock the Roof of the Fourth Tower, and eliminate the monsters inside."/>
+    <int name="area" value="33"/>
+  </imgdir>
+  <imgdir name="3194">
+    <string name="name" value="Storming the Fourth Gate"/>
+    <string name="0" value="Jenn, the locksmith, told me he doesn&apos;t actually know what resides at the top of the fourth tower. Only one way to find out..."/>
+    <string name="1" value="Jenn, the locksmith, told me he doesn&apos;t actually know what resides at the top of the fourth tower, but that he&apos;d unlock the doors for me if I can assure him that the coast is clear. Better head on up to the top of the fourth tower!"/>
+    <string name="2" value="I did it! Turns out there was a whole squadron of Gatekeepers lurking at the top of the tower. Jenn insists that they were the minions of Elder Ani. I wonder if I wiped out the entire Gatekeeper company of this castle... Perhaps that means smooth sailing from now on?"/>
+    <int name="area" value="33"/>
+  </imgdir>
 </imgdir>

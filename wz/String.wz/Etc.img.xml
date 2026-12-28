@@ -9999,5 +9999,69 @@
       <string name="name" value="Emperor Toad Wallet"/>
       <string name="desc" value="A wallet that belonged to Emperor Toad. It&apos;s bursting with riches."/>
     </imgdir>
+    <imgdir name="4000625">
+      <string name="name" value="Crocky&apos;s Helmet"/>
+      <string name="desc" value="Helmet worn by Crocky."/>
+    </imgdir>
+    <imgdir name="4000626">
+      <string name="name" value="Reindeer&apos;s Spear"/>
+      <string name="desc" value="Reindeer&apos;s sharp spear."/>
+    </imgdir>
+    <imgdir name="4000627">
+      <string name="name" value="Bearwolf&apos;s Morning Star"/>
+      <string name="desc" value="Morning Star used by Bearwolf."/>
+    </imgdir>
+    <imgdir name="4000629">
+      <string name="name" value="Castle Golem Brick"/>
+      <string name="desc" value="A brick that was once part of the Castle Golem&apos;s body."/>
+    </imgdir>
+    <imgdir name="4032831">
+      <string name="name" value="Jenn&apos;s Brother"/>
+      <string name="desc" value="Jenn&apos;s brother who was trapped in the Lion King&apos;s Castle. Better bring him to Jenn."/>
+    </imgdir>
+    <imgdir name="4032832">
+      <string name="name" value="Key to the First Tower"/>
+      <string name="desc" value="A key that can open the Roof of the First Tower at the Lion King&apos;s Castle."/>
+    </imgdir>
+    <imgdir name="4032833">
+      <string name="name" value="Key to the Second Tower"/>
+      <string name="desc" value="A key that can open the Roof of the Second Tower at the Lion King&apos;s Castle."/>
+    </imgdir>
+    <imgdir name="4032834">
+      <string name="name" value="Key to the Third Tower"/>
+      <string name="desc" value="A key that can open the Roof of the Third Tower at the Lion King&apos;s Castle."/>
+    </imgdir>
+    <imgdir name="4032835">
+      <string name="name" value="Dirty Magic Scroll of the Knight"/>
+      <string name="desc" value="A magic scroll that the Lion King gave to his knights. It&apos;s dirty and doesn&apos;t work anymore."/>
+    </imgdir>
+    <imgdir name="4032836">
+      <string name="name" value="Key to the Rose Garden"/>
+      <string name="desc" value="A key to the Rose Garden that the Lion King made for his queen, Ifia."/>
+    </imgdir>
+    <imgdir name="4032837">
+      <string name="name" value="Flower Book"/>
+      <string name="desc" value="A flower book that the Lion King and Queen Ifia made together."/>
+    </imgdir>
+    <imgdir name="4032838">
+      <string name="name" value="Alliance Badge"/>
+      <string name="desc" value="Proof of Alliance service carried by the soldiers who attacked the Lion King&apos;s Castle."/>
+    </imgdir>
+    <imgdir name="4032839">
+      <string name="name" value="Ifia&apos;s Pendant"/>
+      <string name="desc" value="A pendant with a picture of Lion King&apos;s Queen Ifia."/>
+    </imgdir>
+    <imgdir name="4032840">
+      <string name="name" value="Key to the Fourth Tower"/>
+      <string name="desc" value="A key that can open the Roof of the Fourth Tower at the Lion King&apos;s Castle."/>
+    </imgdir>
+    <imgdir name="4032858">
+      <string name="name" value="Temporary Key to the First Tower"/>
+      <string name="desc" value="A key that can open the Roof of the First Tower at the Lion King&apos;s Castle. It&apos;s easily broken, as it&apos;s only for emergencies."/>
+    </imgdir>
+    <imgdir name="4032859">
+      <string name="name" value="Murt&apos;s Letter"/>
+      <string name="desc" value="A letter that Murt wrote to his far away family. How does a ghost write a letter...?"/>
+    </imgdir>
   </imgdir>
 </imgdir>

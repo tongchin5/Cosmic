@@ -9193,4 +9193,12 @@ When consumed, it permanently increases MaxHP by 50."/>
     <string name="desc" value="With the super-Chinese flavor of the spirit of the four sacred beasts, recover all HP, MP and recover from any abnormal state."/>
   </imgdir>
   </imgdir>
+  <imgdir name="2030021">
+    <string name="name" value="The Knight&apos;s Magic Scroll"/>
+    <string name="desc" value="A scroll that the Lion King gave to his knights. When used, you will move to the Audience Room Coridoor of the Lion King."/>
+  </imgdir>
+  <imgdir name="2430159">
+    <string name="name" value="Alcaster&apos;s Crystal"/>
+    <string name="desc" value="A crystal containing Alcaster&apos;s magic. Use it to lift the Lion King&apos;s curse from the villagers."/>
+  </imgdir>
 </imgdir>

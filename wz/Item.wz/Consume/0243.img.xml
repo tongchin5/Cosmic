@@ -418,4 +418,22 @@
       <int name="npc" value="1013203"/>
     </imgdir>
   </imgdir>
+  <imgdir name="02430159">
+    <imgdir name="info">
+      <canvas name="icon" width="29" height="29">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="29" height="29">
+        <vector name="origin" x="-2" y="30"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="tradeBlock" value="1"/>
+      <int name="notSale" value="1"/>
+      <int name="slotMax" value="1"/>
+    </imgdir>
+    <imgdir name="spec">
+      <string name="script" value="consume_2430159"/>
+      <int name="npc" value="2020005"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

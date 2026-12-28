@@ -5210,4 +5210,16 @@
   <imgdir name="9400409">
     <string name="name" value="Castellan Toad"/>
   </imgdir>
+  <imgdir name="8840000">
+    <string name="name" value="Von Leon"/>
+  </imgdir>
+  <imgdir name="8840010">
+    <string name="name" value="Von Leon"/>
+  </imgdir>
+  <imgdir name="8840011">
+    <string name="name" value="Von Leon"/>
+  </imgdir>
+  <imgdir name="8840012">
+    <string name="name" value="Von Leon"/>
+  </imgdir>
 </imgdir>

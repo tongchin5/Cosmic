@@ -70207,4 +70207,773 @@ Go buy #bHoroscope Boots#k, #bHoroscope Overall#k, and a #bHoroscope Hat#k from 
     <imgdir name="1">
     </imgdir>
   </imgdir>
+  <imgdir name="3162">
+    <imgdir name="0">
+      <string name="0" value="Hey. Let&apos;s go."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="Step on the Crystal Platform to receive a positive buff every 10 seconds.
+
+     #i03800092#          #i03800093#
+
+          #rRed Crystal#k                       #bBlue Crystal#k 
+    Weapon, Magic ATT +30           HP, MP 100% Recovery            
+
+"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3163">
+    <imgdir name="0">
+      <string name="0" value="Help! Is there anyone out there? If you can hear me, please help! I&apos;m trapped in El Nath! I came here to find my younger brother, but now I&apos;m surrounded by monsters! Are there any strong adventurers out there willing to help? "/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Wow, someone can hear me! Please, get here as fast as you can. Where am I? Umm...okay, I don&apos;t know, exactly...but it&apos;s definitely somewhere in El Nath! I think it&apos;s the first tower of the weird castle at El Nath! There are bunch of super strong monsters here! Help!"/>
+        <string name="1" value="Please, bring help with you! The monsters here have incredibly high HP! I doubt you can handle them yourself! Wait, no, that sounded bad...I just mean thaaaaAAAAAAAAHHHH!! NO! HELP ME!!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Ahhh, where are all the strong adventurers of Maple World when I need them? "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ohhh, thank you, thank you! You are my savio...huh? You&apos;re younger than I expected. With less muscles. And no beard. Well, forget the formalities, then. Have I got a story for you!"/>
+      <imgdir name="yes">
+        <string name="0" value="My name is #p2161003#. I&apos;m a locksmith, and I was born in El Nath. I was working in Ludibrium for a while, and came back to El Nath after saving up some money. But when I returned, my brother was missing. "/>
+        <string name="1" value="I asked around everywhere, but no one knew my brother&apos;s whereabouts. I thought he ran away from home, but he&apos;s too much of a pansy to do that. I decided to look for him myself...I figured he got stuck in a snowdrift or something."/>
+        <string name="2" value="But I couldn&apos;t find him anywhere! Eventually, I ended up here. No one comes here...I remember this area used to be blocked, so I thought it was strange that it was open. And guess what I found? My brother was held captive here!"/>
+        <string name="3" value="I couldn&apos;t just leave him, but a weak guy like me couldn&apos;t save him, either. That&apos;s why I needed a strong adventurer. And I finally found one... sniff sniff... My hero."/>
+        <string name="4" value="I bet you&apos;re wondering how I got here if I&apos;m so weak, huh? Well, I used the ultimate weak-guy technique: Play Dead. Yep, I&apos;m a master at it. Sometimes I fall asleep while doing it and get frostbite. I&apos;m that good."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3164">
+    <imgdir name="0">
+      <string name="0" value="My brother is on the Roof of the First Tower. I saw him myself through the keyhole. I couldn&apos;t do anything since #o8210010# would destroy me, but I&apos;m sure you can do it! Right? Please?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I know you can do it! After all, you got here without my incredible Play Dead technique. Now then, go through the gate and rescue my brother! Oh, no, hold on, wait. The gate to the roof is always locked. "/>
+        <string name="1" value="So, make sure you take the key I just gave you! The materials weren&apos;t great, so the key will break after one use. That gives you one chance with the key. I&apos;m counting on you! "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Wait, you can&apos;t either? Then, who can? Do I need to start training?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh, my brother! You rescued my brother! Thank you so much! Okay, hold on... Where is the Return Scroll I&apos;ve been saving? Hm, did I hide it in my sock?"/>
+      <string name="1" value="(Rummaging...) Ah! Found it. Smells funny... Nevermind! I&apos;ll send my brother back to town first!"/>
+      <imgdir name="yes">
+        <string name="0" value="Sigh... Since that was my only Return Scroll, I&apos;ll have to Play Dead all the way home. Hey, how are you going to return to town? Are you going to fight? Or do you need me to teach you my technique?"/>
+        <string name="1" value="Whoa, I&apos;ve never seen someone so bold. Marvelous! Hm, but do you have the keys to the other towers? All the gates are locked, you know. No matter how bold you are, those gates will stop you."/>
+        <string name="2" value="I guess I have no choice but to step in. After all, I am #p2161003#, master locksmith! I&apos;ll make you the keys you need. My brother shouldn&apos;t get into any more trouble...for a while. Yeah, I can spare some time. "/>
+        <string name="3" value="Aw, shucks, don&apos;t look at me all googly-eyed like that! I&apos;m just doing my part, since you helped me."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Haven&apos;t you rescued my brother yet? If you lost the key to the roof, #bforfeit the quest and restart#k. I&apos;ll...find a way to give you the key again."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3165">
+    <imgdir name="0">
+      <string name="0" value="Do you need the #t4032832#? I can make it for you. It&apos;s nothing, really. I examined the lock while I was looking for my brother."/>
+      <string name="1" value="I need the materials to make the key, though. I used up everything I had experimenting with the locks. You can get the stuff I need from #o8210000#s. That&apos;ll be easy for you, yeah? "/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Wonderful! You bring me #b20 #t4000625#s#k, and I&apos;ll whip that key right up for you. I already have the key mold and everything."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Oh? Are you afraid of #o8210000#s, too? No way! How did you even get this far? Are you a master of Play Dead, too?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Looks like... Yep! Those are all the #t4000625#s I requested. You sure are something. Let&apos;s get you that key, huh? "/>
+      <imgdir name="yes">
+        <string name="0" value="Here&apos;s your #t4032832#. I&apos;ll make you another one if you lose it. I might make another anyway. Nothing else to do around here..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Don&apos;t have those #b20 #t4000625#s#k yet? Hey, I&apos;m not saying anything. It&apos;s not like I could defeat #o8210000#."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3166">
+    <imgdir name="0">
+      <string name="0" value="Do you need the #t4032833#? I hear there are #o8210011#s in the Second Tower, which are even stronger than #o8210010#. Will you be okay? Heh, sure you will."/>
+      <string name="1" value="I did get into the Second Tower while looking for my brother, so I know what kind of key you need to unlock the gate. I need different materials for that key, though. Think we can help each other again?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Ah, that&apos;s the answer I expect from a confident adventurer! Defeat #o8210001# and #o8210002#s, and bring me #b25 #t4000626#s#k. Can you handle that? Of course you can!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Then...sorry, but I can&apos;t make the key. Even a legendary locksmith like myself needs the right materials."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You got the #t4000626#s? That was fast! How did you defeat those terrible #o8210001#s? I mean, they didn&apos;t just give you the #t4000626#s, right? Of course not. That&apos;s stupid. Anyway, give me the #t4000626#s, and I&apos;ll make that key."/>
+      <imgdir name="yes">
+        <string name="0" value="Here&apos;s the #t4032833#. I&apos;ll make you another one if you lose it. This is kind of fun, actually. My locksmithing business is usually slow, but helping you here is way more exciting! "/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="You haven&apos;t collected #b25 #t4000626#s#k yet? I guess those #o8210001#s are a tall order..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3167">
+    <imgdir name="0">
+      <string name="0" value="Hm? You want the #t4032834#? There&apos;s an extremely powerful monster in the Third Tower, #o8210012#. But, I&apos;m sure you don&apos;t mind. You wouldn&apos;t want to go if you couldn&apos;t handle it!"/>
+      <string name="1" value="I was in the Third Tower too, looking for my brother, so I know what kind of key to make. I&apos;ll need materials, of course. Whoever made these locks was big on variety, I guess. You can get the stuff I need from Bearwolves. Okay?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Wow. You are just... Wow. Not that I&apos;m, y&apos;know, jealous or anything. I&apos;m pretty useful, too...like when you need keys. Like now! If you defeat #rBearwolves#k and bring me #b20 #t4000627#s#k, I&apos;ll show you what I can do. Again."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Are Bearwolves too much for you to handle? I could try to steal from them with my Play Dead technique... Actually, that sounds too dangerous."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="All right, you brought the #t4000627#s! Very impressive. Give me a moment, and I&apos;ll make your key."/>
+      <imgdir name="yes">
+        <string name="0" value="Here is the #t4032834# you&apos;ve been waiting for. I hope you can defeat #o8210012# and help those in danger. Oh, and come back to see me if you happen to lose the key. I can always make more...with the right materials."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Still fighting those #rBearwolves#k? Still need those #b20 #t4000627#s#k? I understand. Sometimes, even you struggle. I won&apos;t judge you. Good luck!"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3168">
+    <imgdir name="0">
+      <string name="0" value="Isn&apos;t there someone who can stop our mad king? If I were stronger, I could have done something... "/>
+      <string name="1" value="Hm? I sense life... Who&apos;s there? Can you hear me? Please answer me! Please, please... #rsomebody stop the Lion King, servant of the Black Mage#k!"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I can&apos;t leave the Fourth Tower. If you can hear me, please come to the Fourth Tower."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh, you came. Thank you! I haven&apos;t seen a live human in this castle in such a long time. I am #p2161002#. I was once a knight of this kingdom... A long time ago, before the Black Mage appeared. Now, I&apos;m nothing but a ghost."/>
+      <imgdir name="yes">
+        <string name="0" value="Our kingdom, though small and poor, was a peaceful place. Our king was wise and the people were loyal. Life wasn&apos;t easy, but it was filled with happiness. But now..."/>
+        <string name="1" value="Look around you. Can you believe this castle was once filled with laughter? Our wise king and graceful queen are gone, replaced by a vindictive monster and his minions..."/>
+        <string name="2" value="The Black Mage is to blame for everything, for corrupting our king. I tried to convince the king so many times, but he never listened. He couldn&apos;t see anything beyond his thirst for revenge. "/>
+        <string name="3" value="Nothing changed after the heroes sealed the Black Mage. Hundreds of years passed, but the king remains a loyal servant of the Black Mage. I&apos;ve given up. I&apos;m tired of waiting. There is only one thing left to do... "/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3169">
+    <imgdir name="0">
+      <string name="0" value="I lost my life long ago, but I still maintain my loyalty to this kingdom. We can&apos;t bring back the past, but we can&apos;t just sit and watch evil take this place. Please, I beg you... Please defeat my king."/>
+      <string name="1" value="My purpose in life was to guard the king, but he is no longer my king. The Black Mage changed him so much that I no longer recognize him. I&apos;d rather defeat him with my own hands than leave him like this. That is the last act of loyalty I can perform... But I need your help."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="You can find the king in the #bAudience Room#k, located between the Fourth and the Fifth Towers. Only those who have received the #t2030021# from the king can go there, but the power of the #o8210004# is preventing the #t2030021# from functioning properly."/>
+        <string name="1" value="So, defeat the #r#o8210004#s#k that near the Fourth and Fifth Towers. Eliminating 100 of them will diminish the power of the #o8210004#s, allowing the #t2030021# to work again. Please, I need your help. "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I would do it myself, but my body is long gone. Please reconsider. "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You&apos;ve defeated the #o8210004#s. That was...amazing. I should expect nothing less from you..."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="Have you not eliminated #b100 #o8210004#s#k yet? I know it&apos;s not easy, but if you can get this far, you can do it. "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3170">
+    <imgdir name="0">
+      <string name="0" value="You must have the #b#t2030021##k to get to the Audience Room. This scroll has the power to transport you there, where you&apos;ll find the king. I&apos;d give you one myself, but I used mine up, trying many times to see the king after becoming a ghost..."/>
+      <string name="1" value="You&apos;ll find that some of the knights who became #o8210005#s still have their #t2030021#s. So, defeat #r#o8210005#s#k and bring me the #b#t4032835##k. "/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I&apos;ll be waiting. My wish was to receive a scroll from the king as a recognition of my service. Now that I&apos;m trying to obtain the #t2030021# like this, I feel a bit...strange."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="They were once the king&apos;s knights, but they&apos;ve become monsters after losing their minds. You don&apos;t have to feel guilty. If there is no way to turn them back, it would be better to...put them to rest."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You brought the #t2030021#. It&apos;s decaying... As I expected, the power of the Black Mage is slowly destroying it. But don&apos;t worry, I can activate it. One of my powers as a ghost...heh, I guess it&apos;s not all bad."/>
+      <imgdir name="yes">
+        <string name="0" value="You can use the #t2030021# now. #bUse it by double-clicking it, and you will be taken to the Audience Room#k. But don&apos;t use it yet. You won&apos;t be able to defeat the king on your own. You must first gather others to help you."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Where is the #t2030021#? You can get the #b#t2030021##k by defeating the #o8210005#s."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3171">
+    <imgdir name="0">
+      <string name="0" value="With the #t2030021# in your hands, you only have one thing left to do. Go to the Audience Room and eliminate the monster who was once my king. This is for him..."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="The king I knew was a normal warrior who was skilled with a sword, but not much else. Under the Black Mage&apos;s influence, I don&apos;t know what he&apos;s capable of. I doubt you can defeat him on your own. I recommend you gather some people to help you. "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="There is no other way. It&apos;s been hundreds of years since the Black Mage disappeared, but he hasn&apos;t recovered. I&apos;m tired of waiting."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Did you defeat him? I see... I&apos;m sorry. It&apos;s what I wanted... But I&apos;m still sad to hear my king has fallen. I don&apos;t know how it came to this point. I used to serve the king with utmost loyalty..."/>
+      <imgdir name="yes">
+        <string name="0" value="This is all because of the Black Mage. You haven&apos;t completely defeated the king, you know. With the power of the Black Mage, he is only temporarily weakened. The source of his power is tied to the Black Mage, so he will not truly fall until that power has been driven from his body."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="Have you not gone to face him yet? His skilled swordmanship was recognized by all. If the Black Mage has made him stronger, he won&apos;t be an easy opponent. Gather some people to help you fight him."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3172">
+    <imgdir name="0">
+      <string name="0" value="Sniff sniff... Why won&apos;t he answer? He wasn&apos;t like this before. Does he not hear my voice? Does he not care for a ghost like me? Sniff sniff... Please help me. Please let him hear my words. "/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="My goodness! There really is a human here. Are you an adventurer? If you can help me, please come see me. I&apos;m on the Roof of the Fifth Tower. "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Am I hearing things now? There couldn&apos;t be a human in this castle. None have come for hundreds of years... Sniff sniff."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Oh, you came! You&apos;re...real, aren&apos;t you? I&apos;m sorry... I&apos;ve been talking to myself for hundreds of years here. I&apos;m just so happy to be talking to someone else. "/>
+      <imgdir name="yes">
+        <string name="0" value="Oh, I&apos;m sorry. I should have introduced myself. My name is #p2161001#... #p2161001#, the wife of #p2161000# the Lion King. That would make me the Queen... Only if he still remembers me..."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3173">
+    <imgdir name="0">
+      <string name="0" value="I&apos;ve been watching this castle for hundreds of years, but I still can&apos;t believe my eyes. It used to be so beautiful. Seeing this place in all its glory used to warm my heart... "/>
+      <string name="1" value="And the same goes for the king. Leon... He was a master swordsman, but he was still so warm-hearted and kind. He didn&apos;t speak much, but I could feel his generous heart. How could he have changed like that..."/>
+      <string name="2" value="What has the #rBlack Mage#k done to him? Why has he become so...? Has he forgotten about me?  Please...could you speak to Leon for me?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="He&apos;s not answering my voice, but I&apos;m certain that he&apos;s in the Audience Room. Please find out whether Leon remembers me or not, and if he does, why he isn&apos;t answering me. "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I&apos;m sorry... He&apos;ll probably attack anyone who enters the Audience Room. That&apos;s a lot to ask of you, I&apos;m sure."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="What are you doing here? Are you here to fight? No? What is it that you want then? Hm? Do I remember Queen #p2161001#? How dare you! I&apos;ll not permit you to speak her name.\r\n#L0##bI met her. #p2161001# has become a ghost, and she&apos;s been calling you. But she is saddened that you&apos;re not answering her.#l\n#k"/>
+      <string name="1" value="Silence! Don&apos;t you lie to me! If she were a ghost, I would know. Speak her name again, and I will destroy you. Do you really wish to fight me? "/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Haven&apos;t you seen Leon yet? You can find him in the Audience Room. It&apos;s dangerous to go alone... Maybe you should bring friends."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3174">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="Have you gone to see him? Did you tell him about me? Has he...forgotten? If not, tell me why he doesn&apos;t answer.\r\n#L0##b(You told her how the Lion King reacted. Everything from the fact that he certainly remembers #p2161001# but that he doesn&apos;t believe that she&apos;s a ghost, to that he doesn&apos;t seem to hear #p2161001#&apos;s voice at all...)#l\n#k"/>
+      <string name="1" value="I see... Well, I&apos;m glad that he still remembers me. As long as I haven&apos;t been forgotten, I can find a way to make him believe that I&apos;m still here. Can you help me again?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="He&apos;ll believe that I&apos;m still here if you show him a memory that only he and I know. Let&apos;s see... Oh, how about this? "/>
+        <string name="1" value="When I was alive, Leon had a rose garden made for me. There, you&apos;ll find a #breminder of our memory#k... If you find it and show it to him, he&apos;ll believe you."/>
+        <string name="2" value="First, you must find the #t4032836#. I remember seeing the #o8210004#s swallow it a long time ago. Please defeat the #r#o8210004#s#k and find the #b#t4032836##k. "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="This is the only thing I can do to change his cold heart. Consider my plea."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You&apos;ve brought the #t4032836#! Thank you so much. I thought it might have worn away since it&apos;s so old, but it&apos;s still here! Hee hee hee... Did you know I was a commoner? It would have been impossible for me to marry the king if we had met under normal circumstances."/>
+      <string name="1" value="One day, long ago, there was a festival. He disguised himself as a commoner and left the castle. At the time, I was selling flowers at the market. When I saw him, I mentioned how strange he seemed for not having a single flower on him during the festival."/>
+      <string name="2" value="Flowers brought us together, and we eventually married. For us, flowers always played an important role. He gave me a snow rose when he proposed, and gave me a rose garden."/>
+      <string name="3" value="I can&apos;t believe my Leon, who was so romantic and kind, has changed like this. We swore eternal love to each other, and promised that we&apos;d always be together no matter what."/>
+      <imgdir name="yes">
+        <string name="0" value="I&apos;m sorry. I lost myself for a moment. I&apos;ll bring the memento from the rose garden. Please wait a moment."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+        <imgdir name="3">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Have you not found the #b#t4032836##k yet? You can get it from the #o8210004#s..."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3175">
+    <imgdir name="0">
+      <string name="0" value="I found the Flower Book from my memories with Leon in the rose garden. Neither of us was talented enough to make it pretty, but we had fun making it. Please give this to Leon."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="If you show him the #t4032837# Leon and I made so long ago, he will know that I am still waiting for him as a ghost. Please, I&apos;m counting on you. Return to the Audience Room..."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I&apos;m sorry...is it too much to ask?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="You again! Why would you return? That... That&apos;s the #t4032837# I made with #p2161001#! Where did you get that!\r\n#L0##bI told you. I met #p2161001#. She&apos;s a ghost, but she&apos;s still waiting for you. She asked me to find the #t4032837# in the rose garden and show it to you.#l\n#k"/>
+      <string name="1" value="Don&apos;t lie! She&apos;s dead. She passed away long ago. If you can hear her voice, why can&apos;t I? Do not speak #p2161001#&apos;s name. Ever!"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Have you not gone to see him yet? You&apos;ll find him in the Audience Room. All alone..."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="You again? What is it this time? If it&apos;s about #b#p2161001##k, keep your mouth shut. I won&apos;t tolerate any more of your lies."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3176">
+    <imgdir name="0">
+      <string name="0" value="What did he say when you gave him the #t4032837#? Did he believe you this time? Judging from the look on your face, I suspect it didn&apos;t go so well. Leon&apos;s heart has frozen, and no truth can melt it..."/>
+      <string name="1" value="What made him change like this? I don&apos;t know... To tell you the truth, I don&apos;t remember much about those dark times. Every time I try, I see flames and hear screams..."/>
+      <string name="2" value="I...was...timid by nature, so I probably blocked everything out. But, perhaps someone braver than I...perhaps one of the knights might remember more. Could you go find someone like that and ask him if he knows what made Leon change?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I&apos;m sure none of the knights are alive. But I&apos;m sure there is at least one who is guarding the castle as a ghost like me. "/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I&apos;m sorry. I&apos;ve asked you for so much already. You&apos;re not even related to Leon... "/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="I will remain until the king is free of the Black Mage&apos;s control. Hm? Why did the king change? It&apos;s a long story. Would you like to hear it?"/>
+      <imgdir name="yes">
+        <string name="0" value="As you can see, our kingdom is in a cold, snowy region. Because of our location, we weren&apos;t a wealthy kingdom. Instead, we were modest... And perhaps that&apos;s why the people here had warm hearts. We didn&apos;t care about grander things."/>
+        <string name="1" value="And that was probably why we remained calm when the rumor came that the Black Mage had appeared. Whatever the Black Mage&apos;s plan was, we figured he wouldn&apos;t attack our kingdom. The kingdom had not a single thing worth taking."/>
+        <string name="2" value="Even when the Alliance was formed, our kingdom wanted to stay out of it. We wanted nothing to do with the Black Mage, as every single person was important to our kingdom. So, our consensus was to decline the request from the Alliance."/>
+        <string name="3" value="However, the Alliance did not accept our response. They called us minions of the Black Mage, and attacked our kingdom. We held out as long as we could, but our kingdom was too small and weak... Our kingdom fell soon after the attacks had begun."/>
+        <string name="4" value="When the king returned after trying to negotiate with the Alliance, only the castle was left, ravaged by flames. I can&apos;t even imagine what he must have been going through. In that moment, he lost everything. Driven to despair and fury, the King decided to join the Black Mage."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="I&apos;m sure there is another ghost here somewhere. A knight...he would know. Please search the castle. "/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3177">
+    <imgdir name="0">
+      <string name="0" value="Although the Black Mage had driven the world to darkness, our kingdom fell because of the Alliance against him. "/>
+      <string name="1" value="It&apos;s a tragedy that shows what fear and pain can do to a person&apos;s judgment. Even so, I don&apos;t fully understand the Alliance&apos;s actions..."/>
+      <string name="2" value="You find this hard to believe, don&apos;t you? But there is proof. Try hunting the nearby monsters. You&apos;ll find something...interesting. "/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Most of the nearby monsters were once the king&apos;s knights and soldiers, but some weren&apos;t. Some are spies from the Alliance. If you find #b10 #t4032838#s#k, I think you&apos;ll understand."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Do you need more time to think? Take all you need, and come back when you&apos;re ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Have you found the #t4032838#s? Sigh... Looking at them makes me feel more sad than angry. All we can do is lay the king to rest..."/>
+      <imgdir name="yes">
+        <string name="0" value="I can tell you feel sorry for the Lion King. But don&apos;t. I understand his rage and sadness, but it was worse to sell his soul to the Black Mage."/>
+        <string name="1" value="I served him as my king because I believed he had the strength to lead his people to a better life. I never wanted him to throw his soul away for revenge. "/>
+        <string name="2" value="Besides, he had his revenge. He attacked the Alliance using the power he gained from the Black Mage. But even now, his rage remains. It&apos;s time to break the cycle of hatred and revenge."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Have you found the #b10 #t4032838#s#k yet? Keep looking for #t4032838#s by hunting the nearby monsters."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3178">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="Have you met someone who remembers the details of what happened? Who? #p2161002#... He was the captain of the king&apos;s knights. I didn&apos;t know he was still here... So, what did #p2161002# have to say? Did you learn what made Leon change so drastically?\r\n#L0##b(You explained everything you heard from #p2161002#.)#l\n#k"/>
+      <string name="1" value="Yes...that&apos;s right. That day, thick, black clouds covered the sky, and a group of soldiers marched into our kingdom and attacked us. The castle walls crumbled and everything was in flames. And I was in the tower...filled with smoke...and that&apos;s what happened.\r\n#L0##b(Judging from #p2161001#&apos;s reaction, #p2161002#&apos;s story seems to be true.)#l\n#k"/>
+      <string name="2" value="So that&apos;s why Leon changed. I resented Leon for everything that happened. But I know better now. I won&apos;t let him stay like this any longer.\r\n#L0##bDo you have a solution?#l\n#k"/>
+      <string name="3" value="I am going to visit him myself. I couldn&apos;t go to him because of the monsters, but I can go now if you&apos;re willing to help me. Please, come with me to the Audience Room. I need your help!"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+        <imgdir name="3">
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="I couldn&apos;t get him to abandon the Black Mage. He&apos;s changed so much... His cold eyes, and the way he spoke... He&apos;s nothing like the old Leon I knew. Revenge has taken his heart... Oh, isn&apos;t that...? Could I take a look at that pendant?"/>
+      <imgdir name="yes">
+        <string name="0" value="This is the pendant I gave Leon as a gift. It was from my heart, in hope of seeing his wisdom grow as a king. He still had it. He is still a kind person, deep down."/>
+        <string name="1" value="He&apos;s changed so much... And it may be too late for him to be forgiven. But I don&apos;t want to believe that it&apos;s hopeless. I&apos;m going to believe that Leon will one day return to his old self.  "/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Isn&apos;t there any way I can change his mind? If we leave him alone, he&apos;ll be forever lost in hatred towards humans as the Black Mage&apos;s servant. I can&apos;t allow that. Please, #bforfeit the quest and restart#k so we can meet him again."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3181">
+    <imgdir name="0">
+      <string name="0" value="Please... If there is anyone who can hear my voice... Listen. Even if it&apos;s just for a moment... Listen to what I have to say..."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Can you hear me? Oh, what a relief! I was terrified that no one could hear me."/>
+        <string name="1" value="My name is #b#p2161004##k. I came here looking for the legendary #bLion King&apos;s Medal#k. I was searching the entire castle for the medal, but then everything started shaking, and monsters appeared! I tried to run, when a man appeared in front of me out of nowhere."/>
+        <string name="2" value="That man claimed that he was #bVon Leon the Lion King#k, the king of this castle. He then turned me into a ghost to trap me here...to punish me. It must be a curse or something. I can still feel my body...and it hurts a lot! I can&apos;t move much, and it even hurts to talk like this."/>
+        <string name="3" value="I want to deliver this letter to my family. Could you take this letter to #bAlcaster#k in El Nath? Alcaster will then send it to my family."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Isn&apos;t there anyone who can hear me...?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Hm? A letter for me? From whom?"/>
+      <imgdir name="yes">
+        <string name="0" value="Hm... So that&apos;s what happened to him. I warned him but he didn&apos;t listen. Tsk tsk..."/>
+        <string name="1" value="A few days ago, #p2161004# stopped by on his way to the castle, in search of the Lion King&apos;s Medal. I tried to stop him...I felt a strange energy from within the castle, but he didn&apos;t listen and entered the castle at night."/>
+        <string name="2" value="I sent a rescue team to the castle, but the monsters that appeared scared them away."/>
+        <string name="3" value="I&apos;ll deliver his letter to his family."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Take this letter to Alcaster. I can trust him to deliver it to my family."/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="What letter? Stop fooling around."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="You lost the letter? Unbelievable... Good thing I kept a copy, just in case! Here, take this."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3182">
+    <imgdir name="0">
+      <string name="0" value="I&apos;ve delivered #b#p2161004##k&apos;s letter to his family. Now, could you do me a favor?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="The reason why #p2161004#&apos;s ghost is in pain is because the Lion King placed a curse on #p2161004#. To break the curse, the link connecting the Lion King and #p2161004# must be destroyed."/>
+        <string name="1" value="Here, take this crystal. I&apos;ve placed my magic power in this crystal. If you use this crystal near #p2161004#, the Lion King&apos;s curse will be broken."/>
+        <string name="2" value="I&apos;ll give you this crystal at no cost, but should you lose it, I&apos;ll need #r10,000,000 mesos#k to make another one. Do be careful with it."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="It&apos;s not that big a favor... Aren&apos;t you a selfish person! Tsk tsk..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="It&apos;s you... Did you deliver my letter to Alcaster?"/>
+      <imgdir name="yes">
+        <string name="0" value="What? The curse has been broken? Amazing..."/>
+        <string name="1" value="You weren&apos;t kidding... I&apos;m not cold anymore. I&apos;m not in pain either! I can move freely! Ha ha ha ha! Thanks a lot!"/>
+        <string name="2" value="I owe Alcaster big! And you, too. As a token of my gratitude, I&apos;ll give you a #bpiece of equipment#k or a #bweapon#k I found in this castle, if you bring me the #b#t4310009##k or #b#t4310010##k."/>
+        <string name="3" value="What? You want it for free? Nonsense!"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="default">
+          <string name="0" value="When will this pain end...?"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="Use the crystal near #p2161004#, and the curse will be destroyed. Now, hurry to the castle and break the curse on #p2161004#."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3190">
+    <imgdir name="1">
+      <string name="0" value="Wow! Nice work, you managed to defeat Ani, the terrible? Actually that&apos;s just a name I came up with now, but quite fitting, don&apos;t you think? Either way, with Ani out of the picture, you should be able to pass through the gate!"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="You haven&apos;t killed Ani yet..."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Got it! Easy as pie. You can move on now! Good luck in there, I don&apos;t expect the monsters to be any easier, so stay frosty! Oh, and... thanks for saving my brother. Please be careful!"/>
+      </imgdir>
+      <string name="1" value="Aha! Easy lock, this one. Shouldn&apos;t take me long at all... If I just... put this here, and turn that one... and..."/>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Before you can proceed beyond this tower, you&apos;ll need to defeat Ani, who watches over the gate. But uhh... be careful, because if you thought the monsters you encountered up until this point were tough, you haven&apos;t seen Ani the Gatekeeper..."/>
+      <imgdir name="no">
+        <string name="0" value="Not ready to do it? Okay come back when you are ready."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Okay, then go and face Ani, who resides at the top of this tower. And if you... I mean, WHEN you&apos;re done with him, come back to me, and I&apos;ll see if I can unlock the door so you can proceed!"/>
+      </imgdir>
+      <string name="1" value="Not to scare you, but I must confess I&apos;ve lost count of how many adventurers like yourself he&apos;s flung over the castle walls as if they were feathers. So uh... bring some friends! Now, do you still wish to proceed, heh?"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3191">
+    <imgdir name="0">
+      <string name="0" value="Now, err, before you can proceed beyond the second tower, you&apos;ll need to defeat Rani, who watches over the gate to that tower. At this point, I suppose it should come as no surprise that... Rani is even stronger than Ani, so you should REALLY bring your friends this time!"/>
+      <imgdir name="no">
+        <string name="0" value="Not ready to do it? Okay come back when you are ready."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Okay, then go and face Rani, who resides at the top of the second tower. When you&apos;re done with him, come back to me, and I&apos;ll see if I can pick the lock to the gate so you can proceed!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Wow! Nice work, you managed to defeat Rani!! Now that he&apos;s gone, no one is watching over the gate, and you should be able to proceed further into the castle."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="You haven&apos;t killed Rani yet..."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Hey, before you go... if you need to pick any more locks, just come see me, alright? This is quite exciting, I can&apos;t lie. But please be careful in the meantime!"/>
+      </imgdir>
+      <string name="1" value="I took a look at the lock whilst you were busy up there, and managed to unlock it. So you can probably just waltz on right through. Or maybe not waltz.. that would be stupid. You know what? Don&apos;t mind me..."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3192">
+    <imgdir name="0">
+      <string name="0" value="Well then, forgive me for my boldness, but I&apos;m surprised you got this far! The third tower... whose gate is unsurprisingly guarded by a Gatekeeper, and this time the meanest of them all, Elder Ani. You&apos;ll need to defeat him before you can pass through the tower. Although I haven&apos;t really seen Elder Ani myself, he trained both Ani and Rani, so surely he must be strong!"/>
+      <imgdir name="no">
+        <string name="0" value="Not ready to do it? Okay come back when you are ready."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Okay, you must face Elder Ani... As before, you can find him at the top of the third tower. Please bring your friends, and make sure to consider that you can take a hit! Should you manage to best Elder Ani, come back to me, and I&apos;ll get the gate of the third tower open for you!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Whew, you&apos;re back in one piece! Did you really manage to defeat Elder Ani?! Tell me, how was he?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="You haven&apos;t killed Elder Ani yet..."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="I&apos;ve unlocked the gate to the exit of the third tower, and with Elder Ani no longer in a position to watch over it, you should be free to pass right through! Good luck in there, I&apos;ve never ventured that far myself!!"/>
+      </imgdir>
+      <string name="1" value="Ahhh, okay, enough, enough! The very thought of him is enough to knock me on my rear-end, that&apos;s for sure! Well, luckily you took care of him, so I don&apos;t have to! Hehehe!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3193">
+    <imgdir name="0">
+      <string name="0" value="Hm? You want the #t4032840#? There are some extremely powerful monsters in the Fourth Tower, though I&apos;m not sure what, exactly. But, I&apos;m sure you don&apos;t mind. You wouldn&apos;t want to go if you couldn&apos;t handle it!"/>
+      <string name="1" value="I was in the Fourth Tower too, looking for my brother, so I know what kind of key to make. I&apos;ll need materials, of course. Whoever made these locks was big on variety, I guess. You can get the stuff I need from Castle Golems. Okay?"/>
+      <imgdir name="no">
+        <string name="0" value="Are Castle Golems too much for you to handle? I could try to steal from them with my Play Dead technique... Actually, that sounds too dangerous."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Wow. You are just... Wow. Not that I&apos;m, y&apos;know, jealous or anything. I&apos;m pretty useful, too...like when you need keys. Like now! If you defeat #rCastle Golems#k and bring me #b25 #t4000629#s#k, I&apos;ll show you what I can do. Again."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="All right, you brought the #t4000629#s! Very impressive. Give me a moment, and I&apos;ll make your key."/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="Still fighting those #rCastle Golems#k? Still need those #b25 #t4000629#s#k? I understand. Sometimes, even you struggle. I won&apos;t judge you. Good luck!"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Here is the #t4032840# you&apos;ve been waiting for. I hope you can defeat whatever mobs are in that tower and help those in danger. Oh, and come back to see me if you happen to lose the key. I can always make more... with the right materials."/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="3194">
+    <imgdir name="0">
+      <string name="0" value="Well #h #, I&apos;m beginning to suspect that you&apos;re approaching the very heart of this castle. I mean, you have to be, right? How many more towers and walls can there be? Anyway, you&apos;re telling me you reached a fourth tower, but I&apos;m afraid I have no idea what, if anything, may watch the inner courtyard. What lurks up there, in the tower? I suppose there&apos;s only one way to find out, and you best believe I&apos;m not going up there myself to find out! This one&apos;s on you, pal, I&apos;m afraid."/>
+      <imgdir name="no">
+        <string name="0" value="Not ready to do it? Okay come back when you are ready."/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Okey-dokey! Head up through the fourth tower, and find out what, if anything, is up there. Once you know for sure that the coast is clear, I&apos;ll get the gate open for you!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Hey, there you are! I was beginning to grow worried about you! So? How did it go? Did you find anything in the fourth tower?"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="You haven&apos;t made your way to the top of the fourth tower and defeated what lurks inside."/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="Anywho, whilst you were busy exploring the fourth tower, I went ahead and unlocked the various doors leading out to the other side. What lurks beyond those doors, I have no clue. If you ever find out, maybe consider stopping by and letting me know? Until then, be careful out there!"/>
+      </imgdir>
+      <string name="1" value="A whole platoon of Gatekeepers? Well, now that you mention it... it makes sense! Elder Ani, and his underlings Ani and Rani, did have a bunch of henchmen doing the dirty work. I hadn&apos;t seen them around and wondered where they might be, but I suppose now we know."/>
+    </imgdir>
+  </imgdir>
 </imgdir>
