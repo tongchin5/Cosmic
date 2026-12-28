@@ -5270,4 +5270,34 @@
   <imgdir name="9700066">
     <string name="name" value="Invisible Item Dropper"/>
   </imgdir>
+  <imgdir name="9500401">
+    <string name="name" value="6th Anniversary Balloon"/>
+  </imgdir>
+  <imgdir name="9500402">
+    <string name="name" value="Mischievous Orange Mushroom"/>
+  </imgdir>
+  <imgdir name="9500403">
+    <string name="name" value="Mischievous Ribbon Pig"/>
+  </imgdir>
+  <imgdir name="9500405">
+    <string name="name" value="Ad Balloon Attack"/>
+  </imgdir>
+  <imgdir name="9500554">
+    <string name="name" value="Masked Gentleman"/>
+  </imgdir>
+  <imgdir name="9500579">
+    <string name="name" value="Whipped Cream Wight"/>
+  </imgdir>
+  <imgdir name="9700060">
+    <string name="name" value="Xmas Event Slime"/>
+  </imgdir>
+  <imgdir name="9700061">
+    <string name="name" value="Xmas Event Pig"/>
+  </imgdir>
+  <imgdir name="9700062">
+    <string name="name" value="Xmas Event Wraith"/>
+  </imgdir>
+  <imgdir name="9700063">
+    <string name="name" value="Xmas Event Flyeye"/>
+  </imgdir>
 </imgdir>

@@ -37197,4 +37197,7 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="n1" value="Not many people pass through this way, so it can get lonely sometimes."/>
     <string name="name" value="Wobbles"/>
   </imgdir>
+  <imgdir name="1033110">
+    <string name="name" value="Music Box"/>
+  </imgdir>
 </imgdir>
