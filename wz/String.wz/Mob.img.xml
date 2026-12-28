@@ -5168,4 +5168,25 @@
   <imgdir name="9400294">
     <string name="name" value="Dunas"/>
   </imgdir>
+  <imgdir name="9700047">
+    <string name="name" value="Green Snail"/>
+  </imgdir>
+  <imgdir name="9700048">
+    <string name="name" value="Purple Snail"/>
+  </imgdir>
+  <imgdir name="9700049">
+    <string name="name" value="Yellow Snail"/>
+  </imgdir>
+  <imgdir name="9700050">
+    <string name="name" value="Candle"/>
+  </imgdir>
+  <imgdir name="9700051">
+    <string name="name" value="Guardsman"/>
+  </imgdir>
+  <imgdir name="9700052">
+    <string name="name" value="Cake"/>
+  </imgdir>
+  <imgdir name="9700053">
+    <string name="name" value="Candle"/>
+  </imgdir>
 </imgdir>

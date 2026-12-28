@@ -17308,6 +17308,50 @@
       <string name="mapName" value="Birthday Challenge"/>
       <string name="streetName" value="Maple Festival"/>
     </imgdir>
+    <imgdir name="970200000">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Six Paths"/>
+    </imgdir>
+    <imgdir name="970200100">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Treading Lightly &lt;Stage 1&gt;"/>
+    </imgdir>
+    <imgdir name="970200200">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="All Hands On Deck &lt;Stage 2&gt;"/>
+    </imgdir>
+    <imgdir name="970200300">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Who Turned Off The Lights? &lt;Stage 3&gt;"/>
+    </imgdir>
+    <imgdir name="970200400">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Snail Shell Shuffle &lt;Stage 4&gt;"/>
+    </imgdir>
+    <imgdir name="970200500">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Octopuzzle &lt;Stage 5&gt;"/>
+    </imgdir>
+    <imgdir name="970200600">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Portal Problems &lt;Stage 6&gt;"/>
+    </imgdir>
+    <imgdir name="970200700">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="On The Way Out &lt;Bonus&gt;"/>
+    </imgdir>
+    <imgdir name="970201000">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Lobby"/>
+    </imgdir>
+    <imgdir name="970202000">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Exit"/>
+    </imgdir>
+    <imgdir name="970203000">
+      <string name="streetName" value="Maple Street"/>
+      <string name="mapName" value="Exit"/>
+    </imgdir>
   </imgdir>
   <imgdir name="singapore">
     <imgdir name="540000000">
