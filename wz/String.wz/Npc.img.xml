@@ -37141,4 +37141,18 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="n0" value="Where are my bros?"/>
     <string name="name" value="Billy"/>
   </imgdir>
+  <imgdir name="9220011">
+    <string name="name" value="Ben"/>
+    <string name="n0" value="What am I going to do?"/>
+    <string name="n1" value="I can&apos;t go to see Charles because of my broken arm.."/>
+    <string name="d0" value="What am I going to do?"/>
+    <string name="d1" value="Thanks for all your help, I can make some great grape juice!"/>
+  </imgdir>
+  <imgdir name="9220014">
+    <string name="name" value="Ben"/>
+    <string name="n0" value="What am I going to do?"/>
+    <string name="n1" value="I can&apos;t go to see Charles because of my broken arm.."/>
+    <string name="d0" value="What am I going to do?"/>
+    <string name="d1" value="Thanks for all your help, I can make some great grape juice!"/>
+  </imgdir>
 </imgdir>

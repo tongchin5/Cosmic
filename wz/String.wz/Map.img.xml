@@ -18421,5 +18421,25 @@
       <string name="streetName" value="Hidden Street"/>
       <string name="mapName" value="The Beer Tent"/>
     </imgdir>
+    <imgdir name="674012000">
+      <string name="streetName" value="Hidden Street"/>
+      <string name="mapName" value="Tomato Farm 1(Waiting Room)"/>
+    </imgdir>
+    <imgdir name="674012001">
+      <string name="streetName" value="Hidden Street"/>
+      <string name="mapName" value="Tomato Farm 2(Waiting Room)"/>
+    </imgdir>
+    <imgdir name="674012010">
+      <string name="streetName" value="Hidden Street"/>
+      <string name="mapName" value="Tomato Farm 1-1"/>
+    </imgdir>
+    <imgdir name="674012011">
+      <string name="streetName" value="Hidden Street"/>
+      <string name="mapName" value="Tomato Farm 1-2"/>
+    </imgdir>
+    <imgdir name="674012020">
+      <string name="streetName" value="Hidden Street"/>
+      <string name="mapName" value="Tomato Farm 2"/>
+    </imgdir>
   </imgdir>
 </imgdir>
