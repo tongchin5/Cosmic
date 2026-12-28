@@ -1562,6 +1562,9 @@
     <imgdir name="Cap">
       <imgdir name="1002859">
         <string name="name" value="MV&apos;s Hat (DEX)"/>
+      <imgdir name="1002671">
+        <string name="name" value="German Sausage"/>
+      </imgdir>
       </imgdir>
       <imgdir name="1002860">
         <string name="name" value="MV&apos;s Hat (INT)"/>

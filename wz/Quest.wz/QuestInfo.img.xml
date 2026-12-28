@@ -27236,4 +27236,32 @@ Herb Garden"/>
     <string name="2" value="Pink Bean Santa has some meat, but no fire to cook it on. It seems like the heat of fire element monsters might cook the meat, if I carry it with me while I hunt them."/>
     <int name="area" value="50"/>
   </imgdir>
+  <imgdir name="5000">
+    <string name="name" value="Bringing the Ingredients of the Non-Alcoholic Beer to Charles"/>
+    <string name="0" value="Charles has prepared another event for Maplers in Europe… What would it be this time?"/>
+    <string name="1" value="Charles asked me to get 50 malts. He said monsters in Victoria Island will drop it. Let&apos;s hurry up. \n\n#t4031748#  #r#c4031748##k/50"/>
+    <string name="2" value="You accomplished your job and gained some EXP and a ticket to the beer tent. Now you are ready to move to the beer tent."/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="5002">
+    <string name="name" value="Eliminate Drunken Monsters "/>
+    <string name="0" value="Milla in the beer tent seems to be in need of help. Let&apos;s go see her."/>
+    <string name="1" value="A group of drunken monsters ruined the beer tent. Let&apos;s get rid of them and return to Milla. \n\n#o9400701#  #r#a50021##k\n#o9400702#  #r#a50022##k\n#o9400703#  #r#a50023##k\n#o9400737#  #r#a50024##k\n#o9400738#  #r#a50025##k"/>
+    <string name="2" value="You accomplished your job and gained some EXP and The German sausage hat."/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="5003">
+    <string name="name" value="Eliminate Drunken Monsters 2"/>
+    <string name="0" value="There are still so many drunken monsters ruining the beer tent. Let&apos;s go see Milla again. "/>
+    <string name="1" value="A group of drunken monsters ruined the beer tent. Let&apos;s get rid of them and return to Milla. \n\nAn Empty Beer Mug  #r#c4031803# / 50#k\n#o9400701#  #r#a50031##k\n#o9400702#  #r#a50032##k\n#o9400703#  #r#a50033##k\n#o9400737#  #r#a50034##k\n#o9400738#  #r#a50035##k"/>
+    <string name="2" value="You accomplished your job and gained some EXP, mesos and non-alcoholic beers."/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="5004">
+    <string name="name" value="The lost ticket to the beer tent"/>
+    <string name="0" value="I think I lost the ticket to the beer tent. I better go see Charles again."/>
+    <string name="1" value="I went to see Charles to get another beer tent ticket that I lost."/>
+    <string name="2" value="I got a new beer tent ticket from Charles."/>
+    <int name="area" value="50"/>
+  </imgdir>
 </imgdir>

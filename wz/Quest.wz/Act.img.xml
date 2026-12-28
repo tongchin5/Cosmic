@@ -60995,4 +60995,77 @@
     <imgdir name="1">
     </imgdir>
   </imgdir>
+  <imgdir name="5000">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="2000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031748"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="4031749"/>
+          <int name="count" value="1"/>
+          <string name="dateExpire" value="2024101800"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="50"/>
+          <int name="id" value="2022254"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5002">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1002671"/>
+          <int name="count" value="1"/>
+          <int name="gender" value="2"/>
+          <int name="period" value="21600"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5003">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="800"/>
+      <int name="money" value="1500"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="2022241"/>
+          <int name="count" value="50"/>
+          <int name="prop" value="3"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2022254"/>
+          <int name="count" value="50"/>
+          <int name="prop" value="7"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="-50"/>
+          <int name="id" value="4031803"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5004">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4031749"/>
+          <int name="count" value="1"/>
+          <string name="dateExpire" value="2024101800"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

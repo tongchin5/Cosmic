@@ -83,4 +83,8 @@
         <sqlFile path="db/data/169-long-road-quest-drops.sql"/>
     </changeSet>
 
+    <changeSet id="170" author="custom">
+        <sqlFile path="db/data/170-beer-tent-quest-drops.sql"/>
+    </changeSet>
+
 </databaseChangeLog>

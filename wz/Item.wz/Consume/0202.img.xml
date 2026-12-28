@@ -18659,4 +18659,36 @@
       <int name="curse" value="1"/>
     </imgdir>
   </imgdir>
+  <imgdir name="02022241">
+    <imgdir name="info">
+      <canvas name="icon" width="28" height="31">
+        <vector name="origin" x="-2" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="27" height="30">
+        <vector name="origin" x="-3" y="31"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+    <imgdir name="spec">
+      <int name="hp" value="7500"/>
+      <int name="mp" value="7500"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="02022254">
+    <imgdir name="info">
+      <canvas name="icon" width="26" height="30">
+        <vector name="origin" x="-5" y="30"/>
+      </canvas>
+      <canvas name="iconRaw" width="25" height="29">
+        <vector name="origin" x="-5" y="30"/>
+      </canvas>
+      <int name="price" value="1"/>
+      <int name="slotMax" value="200"/>
+    </imgdir>
+    <imgdir name="spec">
+      <int name="hp" value="5000"/>
+      <int name="mp" value="5000"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

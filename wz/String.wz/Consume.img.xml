@@ -9207,4 +9207,12 @@ When consumed, it permanently increases MaxHP by 50."/>
 
 Open it to see what&apos;s inside."/>
   </imgdir>
+  <imgdir name="2022241">
+    <string name="name" value="Full Mug of Non-Alcoholic Beer"/>
+    <string name="desc" value="A mug filled with cold beer. 100% free of alcohol. \nRecovers 7000 HP and MP."/>
+  </imgdir>
+  <imgdir name="2022254">
+    <string name="name" value="Mug of Non-Alcoholic Beer"/>
+    <string name="desc" value="A cold beer which is completely free of alcohol. \nRecovers 5000 HP and MP."/>
+  </imgdir>
 </imgdir>

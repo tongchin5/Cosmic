@@ -10095,5 +10095,17 @@
       <string name="desc" value="A small shard of what looks almost like ice. It feels very heavy and glows dimly in the dark."/>
       <string name="name" value="Dragonglass Shard"/>
     </imgdir>
+    <imgdir name="4031748">
+      <string name="name" value="Malt"/>
+      <string name="desc" value="One of the most important ingredients of the German Beer."/>
+    </imgdir>
+    <imgdir name="4031749">
+      <string name="name" value="Ticket to the Beer Tent"/>
+      <string name="desc" value="The ticket that allows you to enter the Beer tent."/>
+    </imgdir>
+    <imgdir name="4031803">
+      <string name="name" value="An Empty Beer Mug"/>
+      <string name="desc" value="A mug that has no beer in it."/>
+    </imgdir>
   </imgdir>
 </imgdir>
