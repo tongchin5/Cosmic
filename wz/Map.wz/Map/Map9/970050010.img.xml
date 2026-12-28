@@ -1,0 +1,1353 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="970050010.img">
+  <imgdir name="0">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="1">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="2">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="3">
+    <imgdir name="info">
+      <string name="tS" value="grassySoil"/>
+      <int name="tSMag" value="1"/>
+    </imgdir>
+    <imgdir name="tile">
+      <imgdir name="17">
+        <int name="x" value="-630"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="40">
+        <int name="x" value="-540"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="45">
+        <int name="x" value="-180"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="41">
+        <int name="x" value="-450"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="42">
+        <int name="x" value="-360"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="34">
+        <int name="x" value="-270"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="43">
+        <int name="x" value="0"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="32">
+        <int name="x" value="-720"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="37">
+        <int name="x" value="-630"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="33">
+        <int name="x" value="-540"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="36">
+        <int name="x" value="-450"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="35">
+        <int name="x" value="-270"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="46">
+        <int name="x" value="-180"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="47">
+        <int name="x" value="-90"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="44">
+        <int name="x" value="360"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="39">
+        <int name="x" value="540"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="38">
+        <int name="x" value="630"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="1">
+        <int name="x" value="180"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="14">
+        <int name="x" value="-720"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="28">
+        <int name="x" value="540"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="29">
+        <int name="x" value="630"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="26">
+        <int name="x" value="360"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="27">
+        <int name="x" value="90"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="24">
+        <int name="x" value="90"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="25">
+        <int name="x" value="270"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="22">
+        <int name="x" value="0"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="23">
+        <int name="x" value="450"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="20">
+        <int name="x" value="450"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="18">
+        <int name="x" value="180"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="19">
+        <int name="x" value="270"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="31">
+        <int name="x" value="-90"/>
+        <int name="y" value="120"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="30">
+        <int name="x" value="-360"/>
+        <int name="y" value="180"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="50">
+        <int name="x" value="630"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="52">
+        <int name="x" value="540"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="53">
+        <int name="x" value="450"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="54">
+        <int name="x" value="360"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="55">
+        <int name="x" value="270"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="56">
+        <int name="x" value="180"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="48">
+        <int name="x" value="0"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="49">
+        <int name="x" value="90"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="57">
+        <int name="x" value="-90"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="58">
+        <int name="x" value="-180"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="59">
+        <int name="x" value="-270"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="60">
+        <int name="x" value="-360"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="61">
+        <int name="x" value="-450"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="62">
+        <int name="x" value="-540"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="63">
+        <int name="x" value="-630"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="51">
+        <int name="x" value="-720"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enH0"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="0">
+        <int name="x" value="450"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="65">
+        <int name="x" value="720"/>
+        <int name="y" value="300"/>
+        <string name="u" value="enV1"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="15">
+        <int name="x" value="630"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="74">
+        <int name="x" value="720"/>
+        <int name="y" value="240"/>
+        <string name="u" value="enV1"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="16">
+        <int name="x" value="540"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="71">
+        <int name="x" value="450"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="66">
+        <int name="x" value="540"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="73">
+        <int name="x" value="630"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="2">
+        <int name="x" value="360"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="4">
+        <int name="x" value="270"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="78">
+        <int name="x" value="270"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="67">
+        <int name="x" value="360"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="8">
+        <int name="x" value="-270"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="6">
+        <int name="x" value="-180"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="3">
+        <int name="x" value="90"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="5">
+        <int name="x" value="180"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="7">
+        <int name="x" value="-90"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="87">
+        <int name="x" value="-90"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="86">
+        <int name="x" value="90"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="84">
+        <int name="x" value="180"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="79">
+        <int name="x" value="0"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="89">
+        <int name="x" value="-180"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="83">
+        <int name="x" value="-270"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="9">
+        <int name="x" value="-360"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="81">
+        <int name="x" value="-360"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="103">
+        <int name="x" value="-450"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="100">
+        <int name="x" value="-540"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="11">
+        <int name="x" value="-540"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="10">
+        <int name="x" value="-450"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="12">
+        <int name="x" value="-630"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="101">
+        <int name="x" value="-630"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="13">
+        <int name="x" value="-720"/>
+        <int name="y" value="300"/>
+        <string name="u" value="enV0"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="102">
+        <int name="x" value="-720"/>
+        <int name="y" value="300"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="106">
+        <int name="x" value="-720"/>
+        <int name="y" value="240"/>
+        <string name="u" value="enV0"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="104">
+        <int name="x" value="-720"/>
+        <int name="y" value="180"/>
+        <string name="u" value="enV0"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="105">
+        <int name="x" value="-720"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="108">
+        <int name="x" value="-720"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enV0"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="107">
+        <int name="x" value="-720"/>
+        <int name="y" value="120"/>
+        <string name="u" value="edU"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="72">
+        <int name="x" value="720"/>
+        <int name="y" value="180"/>
+        <string name="u" value="enV1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="110">
+        <int name="x" value="720"/>
+        <int name="y" value="120"/>
+        <string name="u" value="edU"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="109">
+        <int name="x" value="720"/>
+        <int name="y" value="120"/>
+        <string name="u" value="enV1"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="70">
+        <int name="x" value="540"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="115">
+        <int name="x" value="540"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="112">
+        <int name="x" value="630"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="64">
+        <int name="x" value="630"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="111">
+        <int name="x" value="720"/>
+        <int name="y" value="420"/>
+        <string name="u" value="edD"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="75">
+        <int name="x" value="720"/>
+        <int name="y" value="360"/>
+        <string name="u" value="enV1"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="69">
+        <int name="x" value="450"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="114">
+        <int name="x" value="450"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="80">
+        <int name="x" value="180"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="76">
+        <int name="x" value="360"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="116">
+        <int name="x" value="180"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="113">
+        <int name="x" value="270"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="77">
+        <int name="x" value="270"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="117">
+        <int name="x" value="360"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="92">
+        <int name="x" value="-180"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="120">
+        <int name="x" value="-180"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="121">
+        <int name="x" value="-90"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="93">
+        <int name="x" value="-90"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="91">
+        <int name="x" value="0"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="68">
+        <int name="x" value="90"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="118">
+        <int name="x" value="0"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="119">
+        <int name="x" value="90"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="123">
+        <int name="x" value="-360"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="82">
+        <int name="x" value="-360"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="94">
+        <int name="x" value="-270"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="122">
+        <int name="x" value="-270"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="95">
+        <int name="x" value="-450"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="96">
+        <int name="x" value="-630"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="99">
+        <int name="x" value="-540"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="125">
+        <int name="x" value="-630"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="124">
+        <int name="x" value="-720"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="3"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="97">
+        <int name="x" value="-720"/>
+        <int name="y" value="360"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="98">
+        <int name="x" value="-720"/>
+        <int name="y" value="360"/>
+        <string name="u" value="enV0"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="21">
+        <int name="x" value="0"/>
+        <int name="y" value="240"/>
+        <string name="u" value="bsc"/>
+        <int name="no" value="4"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="90">
+        <int name="x" value="-720"/>
+        <int name="y" value="420"/>
+        <string name="u" value="edD"/>
+        <int name="no" value="0"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="85">
+        <int name="x" value="-540"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="2"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+      <imgdir name="88">
+        <int name="x" value="-450"/>
+        <int name="y" value="420"/>
+        <string name="u" value="enH1"/>
+        <int name="no" value="1"/>
+        <int name="zM" value="0"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="obj">
+      <imgdir name="0">
+        <string name="oS" value="acc1"/>
+        <string name="l0" value="midForest"/>
+        <string name="l1" value="nature"/>
+        <string name="l2" value="0"/>
+        <int name="x" value="562"/>
+        <int name="y" value="-78"/>
+        <int name="z" value="3"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="0"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="0"/>
+      </imgdir>
+      <imgdir name="1">
+        <string name="oS" value="acc1"/>
+        <string name="l0" value="midForest"/>
+        <string name="l1" value="nature"/>
+        <string name="l2" value="3"/>
+        <int name="x" value="-520"/>
+        <int name="y" value="-63"/>
+        <int name="z" value="9"/>
+        <int name="f" value="1"/>
+        <int name="zM" value="0"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="1"/>
+      </imgdir>
+      <imgdir name="2">
+        <string name="oS" value="acc1"/>
+        <string name="l0" value="heneFarmFD"/>
+        <string name="l1" value="nature"/>
+        <string name="l2" value="2"/>
+        <int name="x" value="-1"/>
+        <int name="y" value="29"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="0"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="2"/>
+      </imgdir>
+      <imgdir name="3">
+        <string name="oS" value="acc1"/>
+        <string name="l0" value="heneFarmFD"/>
+        <string name="l1" value="nature"/>
+        <string name="l2" value="3"/>
+        <int name="x" value="270"/>
+        <int name="y" value="62"/>
+        <int name="z" value="8"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="0"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="3"/>
+      </imgdir>
+      <imgdir name="4">
+        <string name="oS" value="acc1"/>
+        <string name="l0" value="heneFarmFD"/>
+        <string name="l1" value="nature"/>
+        <string name="l2" value="2"/>
+        <int name="x" value="428"/>
+        <int name="y" value="36"/>
+        <int name="z" value="9"/>
+        <int name="f" value="0"/>
+        <int name="zM" value="0"/>
+        <int name="r" value="0"/>
+        <int name="move" value="0"/>
+        <int name="dynamic" value="0"/>
+        <int name="piece" value="4"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="4">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="5">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="6">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="7">
+    <imgdir name="info">
+    </imgdir>
+    <imgdir name="tile">
+    </imgdir>
+    <imgdir name="obj">
+    </imgdir>
+  </imgdir>
+  <imgdir name="back">
+    <imgdir name="0">
+      <string name="bS" value="grassySoil"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="0"/>
+      <int name="x" value="141"/>
+      <int name="y" value="12"/>
+      <int name="rx" value="0"/>
+      <int name="ry" value="0"/>
+      <int name="type" value="3"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+      <int name="f" value="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="bS" value="grassySoil"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="1"/>
+      <int name="x" value="-50"/>
+      <int name="y" value="-136"/>
+      <int name="rx" value="-5"/>
+      <int name="ry" value="-4"/>
+      <int name="type" value="4"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+      <int name="f" value="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="bS" value="grassySoil"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="18"/>
+      <int name="f" value="0"/>
+      <int name="x" value="-124"/>
+      <int name="y" value="-21"/>
+      <int name="rx" value="-5"/>
+      <int name="ry" value="-20"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="bS" value="grassySoil"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="4"/>
+      <int name="x" value="16"/>
+      <int name="y" value="44"/>
+      <int name="rx" value="-30"/>
+      <int name="ry" value="-50"/>
+      <int name="type" value="1"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+      <int name="f" value="0"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="bS" value="grassySoil"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="20"/>
+      <int name="f" value="0"/>
+      <int name="x" value="-342"/>
+      <int name="y" value="-25"/>
+      <int name="rx" value="-90"/>
+      <int name="ry" value="-90"/>
+      <int name="type" value="0"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="bS" value="grassySoil"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="21"/>
+      <int name="f" value="0"/>
+      <int name="x" value="20"/>
+      <int name="y" value="-23"/>
+      <int name="rx" value="-90"/>
+      <int name="ry" value="-90"/>
+      <int name="type" value="0"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="bS" value="grassySoil"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="22"/>
+      <int name="f" value="0"/>
+      <int name="x" value="382"/>
+      <int name="y" value="-40"/>
+      <int name="rx" value="-90"/>
+      <int name="ry" value="-90"/>
+      <int name="type" value="0"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="bS" value="grassySoil"/>
+      <int name="front" value="0"/>
+      <int name="ani" value="0"/>
+      <int name="no" value="23"/>
+      <int name="f" value="0"/>
+      <int name="x" value="744"/>
+      <int name="y" value="-51"/>
+      <int name="rx" value="-90"/>
+      <int name="ry" value="-90"/>
+      <int name="type" value="0"/>
+      <int name="cx" value="0"/>
+      <int name="cy" value="0"/>
+      <int name="a" value="255"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="foothold">
+    <imgdir name="3">
+      <imgdir name="0">
+        <imgdir name="1">
+          <int name="x1" value="0"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="90"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="10"/>
+          <int name="next" value="2"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="x1" value="90"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="180"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="1"/>
+          <int name="next" value="9"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="x1" value="630"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="720"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="5"/>
+          <int name="next" value="0"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="x1" value="-720"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="-630"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="0"/>
+          <int name="next" value="16"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="x1" value="540"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="630"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="6"/>
+          <int name="next" value="3"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="x1" value="450"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="540"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="7"/>
+          <int name="next" value="5"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="x1" value="360"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="450"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="8"/>
+          <int name="next" value="6"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="x1" value="270"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="360"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="9"/>
+          <int name="next" value="7"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="x1" value="180"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="270"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="2"/>
+          <int name="next" value="8"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="x1" value="-90"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="0"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="11"/>
+          <int name="next" value="1"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="x1" value="-180"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="-90"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="12"/>
+          <int name="next" value="10"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="12">
+          <int name="x1" value="-270"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="-180"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="13"/>
+          <int name="next" value="11"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="13">
+          <int name="x1" value="-360"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="-270"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="14"/>
+          <int name="next" value="12"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="14">
+          <int name="x1" value="-450"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="-360"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="15"/>
+          <int name="next" value="13"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="15">
+          <int name="x1" value="-540"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="-450"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="16"/>
+          <int name="next" value="14"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+        <imgdir name="16">
+          <int name="x1" value="-630"/>
+          <int name="y1" value="95"/>
+          <int name="x2" value="-540"/>
+          <int name="y2" value="95"/>
+          <int name="prev" value="4"/>
+          <int name="next" value="15"/>
+          <int name="piece" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="info">
+    <int name="version" value="10"/>
+    <int name="cloud" value="0"/>
+    <int name="town" value="0"/>
+    <int name="swim" value="0"/>
+    <int name="returnMap" value="970050020"/>
+    <int name="forcedReturn" value="999999999"/>
+    <float name="mobRate" value="1.0"/>
+    <string name="bgm" value="Bgm00/GoPicnic"/>
+    <string name="onFirstUserEnter" value=""/>
+    <string name="onUserEnter" value="Balloon_F_Enter"/>
+    <string name="mapMark" value="Henesys"/>
+    <int name="fly" value="0"/>
+    <int name="noMapCmd" value="0"/>
+    <int name="hideMinimap" value="1"/>
+    <int name="fieldLimit" value="271104"/>
+  </imgdir>
+  <imgdir name="ladderRope">
+  </imgdir>
+  <imgdir name="life">
+    <imgdir name="0">
+      <string name="type" value="n"/>
+      <string name="id" value="9000021"/>
+      <int name="x" value="262"/>
+      <int name="y" value="95"/>
+      <int name="f" value="0"/>
+      <int name="hide" value="0"/>
+      <int name="fh" value="9"/>
+      <int name="cy" value="95"/>
+      <int name="rx0" value="212"/>
+      <int name="rx1" value="312"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="miniMap">
+    <canvas name="canvas" width="99" height="55" basedata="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">
+    </canvas>
+    <int name="width" value="1598"/>
+    <int name="height" value="892"/>
+    <int name="centerX" value="801"/>
+    <int name="centerY" value="398"/>
+    <int name="mag" value="4"/>
+  </imgdir>
+  <imgdir name="portal">
+    <imgdir name="0">
+      <string name="pn" value="sp"/>
+      <int name="pt" value="0"/>
+      <int name="x" value="0"/>
+      <int name="y" value="0"/>
+      <int name="tm" value="999999999"/>
+      <string name="tn" value=""/>
+      <int name="horizontalImpact" value="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="reactor">
+  </imgdir>
+</imgdir>
