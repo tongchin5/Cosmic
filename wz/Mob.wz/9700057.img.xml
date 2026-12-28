@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9700057.img">
+  <imgdir name="info">
+    <int name="acc" value="999"/>
+    <int name="bodyAttack" value="1"/>
+    <string name="elemAttr" value="S3F2"/>
+    <int name="eva" value="12"/>
+    <int name="exp" value="55"/>
+    <float name="fs" value="10.0"/>
+    <int name="level" value="200"/>
+    <int name="MADamage" value="0"/>
+    <int name="maxHP" value="900"/>
+    <int name="maxMP" value="50"/>
+    <int name="MDDamage" value="40"/>
+    <int name="mobType" value="3"/>
+    <int name="PADamage" value="100"/>
+    <int name="PDDamage" value="40"/>
+    <int name="pushed" value="1"/>
+    <int name="speed" value="-20"/>
+    <int name="summonType" value="1"/>
+    <int name="undead" value="0"/>
+    <imgdir name="ban">
+      <string name="banMsg" value="You were ambushed by a fish and returned to the beginning."/>
+      <imgdir name="banMap">
+        <imgdir name="0">
+          <int name="field" value="960000059"/>
+          <string name="portal" value="in00"/>
+        </imgdir>
+      </imgdir>
+      <int name="banType" value="1"/>
+    </imgdir>
+    <int name="invincible" value="1"/>
+    <int name="boss" value="1"/>
+    <int name="firstAttack" value="1"/>
+  </imgdir>
+  <imgdir name="die1">
+    <uol name="0" value="../../3000006/die1/0"/>
+    <canvas name="1" width="75" height="79" basedata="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">
+      <vector name="origin" x="27" y="80"/>
+      <vector name="head" x="14" y="-68"/>
+      <int name="delay" value="180"/>
+    </canvas>
+    <canvas name="2" width="74" height="77" basedata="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">
+      <vector name="origin" x="26" y="79"/>
+      <vector name="head" x="14" y="-66"/>
+      <int name="delay" value="180"/>
+    </canvas>
+    <canvas name="3" width="74" height="77" basedata="iVBORw0KGgoAAAANSUhEUgAAAEoAAABNCAYAAAAB1fLJAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAbSSURBVHhe7ZuNcepADITTEy28FtICLdACtaSWtJAW0gJvVr4Ve7LOd4DJxCaa0fjfJ31ZyeYgb2/btEPc8Wdt+4OVWAYF+7L9L28RyuHy8fEHK7EI5XA5Hg9f8/0vbVE9tn15ezt8/oGqLAVFSJd//14e1gQC6jmdCGPaPh7/QBWbgBSvto9HKzvb9/7+0qCuUE6nyQmoQFI1vSKoWjmEBCckVdOrQtJSc0AoLQIqYCp/oaderaLzOVcSwZSe9HKQvP/coaRXADWpSBt1pqJMSQXQS0CqoERAS0oqgL5fAlLsQdhWBUVIACcq2quSmFRdalmJUUkLKqLvDdQER9+ml1yfZqEXAc6eS86nQAACSWK76kEZoATSHpVUlRrhcB0fOxyQ9qAFSFxueTqlgmLKCcpAckyS7pBYkguQ6FuGRJs35qAUByTvQXZdgUTVZK6QtwRK1VPtr55ksZSiFwhUIFUTAW0VEmxSzOWSAbuWX0NZEZTDaoAipC3OibsK2F8UkP71K1ABApy9i+tWmomStqgm2pQslcLPaMejw/JzqKwElAIipN2BqmCJR1VVCkxARc8gfWwYFGyWpMKiI0km2oNFSHD0pK2riTZLUGEptJOCWoC1RzXBZgk6LHGCIqxUieH63YGKCmgBIyAFlkHao5pgVWLaUyKoDFoExaXebw+gZolFX4IVPVOUPgTi4FuyIVCjsCIkgtoFpFaCt4LavZpiolmPugUU1vcEapaoJhs9nhc9U9OuQd3rqrxdQRpRyS2eKeoJoHgvvWe27ybLbuDbl695so+4QuJ708qgDpfv4hfMppY86OXLjnvGuk6ZEE7ZPtr6PNl7fUlNK4G6QoLjj8z4y9SPjn/LeB4wQWHdAHGJgVZSFYPE+lNBXT4clLcOTleH8bV64s3Uqgu5BCAs37HvCaCeriiC+hRQUJSIwfJV5X11xgcUgtGewf0OamVYcbyngKKiZMaVY1fnSZn2YnAwcCgp2360X/2AomBXAIxXfuzxMCiTZfajLs6Rq8ru9KUe9X3uBzlo09NOG7mMb5BwHJBEeXbuACiYB99yDnSvulqKAqRVQUny2ZgOKQHFL0t6sfhJ/0rJYQkHHP1sV/WvAkLLtaU+DRr3I6RVQbGnCiiO5yVnLued8fut0s/KNSPxGByWhT39vqbEtacoLFvHIPK7AgeqLknQnwLqY14RiLmlJIuBOZRWMwLLLiQsJjzqBqT0N4eFoORRXMFaG1S5bwrJFBViUEjhCdmLyUFxIErYIKDBs9lr8y9gcB1h+TYC0idMoqpeUIM2A8UKqJQkJeeQyhe62iZ6MXnNKizrKQpMHPvYwxzU+VyDwl+yparBJ86AeSnre1oERCVZnPIyqvlg2YuparJs6HR9z4rHtFwxUKqo58KymLWXpv2ISoILJAoBjth78fjNNImWAxyD0r5A2ftHIUJaUFYvsAEzpTikcH9WSoQUAY1Agk2gTuOwqCSFhfVUTQvKGgmuY7xHFZ/mo+0jwmHco3FcyQ+CgsdSbCop2y6wEPRokIlN9/me4tbKsDyCctgaCEcA3TR+PUgCZsijgpa8BnVTsAaJwOUpqkrJlPMIINo12RYwLRt6VMot2+wbxW8I/HqvEi/2KYjMBc7oOKkZ9ZlCFNBngKTbCmLUAyiB1UrEjnkplfiopgF/yKqbNWG1FFVc39StoQNES0kNSO7fswTNedxBFdWvAaFnXseUJpaLsBJgUxOXqRrCaiktgslcz8d9QmNm30E8zwZVQdI6HoJV3D7XyZcVdFzvsNQjkOJ8Ks1A4ZryWS02Z/izIcFaTa4C1wNmoMpnPL7BMwkFhf36hq/q4D5O8xg0XKc9sDE78GOgGgNVsAjM5ncyUJwxKNMVSJbgCMJUx//fk1kHgyIlGwETElznxxZiX9VGBpvBio57UEFUFmYUCApLLU0qh0B8W47xfv6GL86YOfZC7KtZDxJsVoYt94TLBB5LSAESEI5XcGWpACMoPN1+GhKsB8pKgudEMJkrKCSJ33E6jALHYBTVEYarR48XsFa68vL705BgvcEcwKiyDAR6kIDifgKzHicwAALHCMteM3i89DQCxb1wfSfuH7UKkO5fAsYSi6DgBEJoNmNa+hZVxXOxzX0GTc77TZBgCiqzGbDYYwCGP6PWc+gGQaDqsUmZVxVRYQXUr7IlSGp2HhNXp6IU1Axq+e8G9h8Zt3K+NgzG9KusSgTJExB7iIJRgITEbSiv84fx8xfO+ZU2Uwg99JAKJl2hdQDB/N6d836tWeACRpURzfYr0AFAsHj+pq2X+D2AYPGaXdhSMgqndU60e65Z3f4Dnmm0xLSXdEoAAAAASUVORK5CYII=">
+      <vector name="origin" x="26" y="77"/>
+      <vector name="head" x="14" y="-64"/>
+      <int name="delay" value="180"/>
+    </canvas>
+    <canvas name="4" width="45" height="64" basedata="iVBORw0KGgoAAAANSUhEUgAAAC0AAABACAYAAACOcP4eAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAlSURBVGhD7cEBDQAADMOgWph/s/fxAFULAAAAAAAAAAAAAOC9HS56ACNuDebiAAAAAElFTkSuQmCC">
+      <vector name="origin" x="28" y="80"/>
+      <int name="delay" value="300"/>
+      <int name="a0" value="255"/>
+      <int name="a1" value="0"/>
+    </canvas>
+  </imgdir>
+  <imgdir name="hit1">
+    <uol name="0" value="../../3000006/hit1/0"/>
+  </imgdir>
+  <imgdir name="move">
+    <uol name="0" value="../../3000006/move/0"/>
+    <uol name="1" value="../../3000006/move/1"/>
+    <uol name="2" value="../../3000006/move/2"/>
+    <uol name="3" value="../../3000006/move/3"/>
+    <uol name="4" value="../../3000006/move/4"/>
+    <uol name="5" value="../../3000006/move/5"/>
+  </imgdir>
+  <imgdir name="stand">
+    <uol name="0" value="../../3000006/stand/0"/>
+    <uol name="1" value="../../3000006/stand/1"/>
+    <uol name="2" value="../../3000006/stand/2"/>
+    <uol name="3" value="../../3000006/stand/3"/>
+    <uol name="4" value="../../3000006/stand/4"/>
+    <uol name="5" value="../../3000006/stand/5"/>
+  </imgdir>
+</imgdir>

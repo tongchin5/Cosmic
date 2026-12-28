@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9700066.img">
+  <imgdir name="info">
+    <string name="link" value="5251011"/>
+    <int name="acc" value="0"/>
+    <int name="dropItemPeriod" value="1"/>
+    <int name="eva" value="0"/>
+    <int name="exp" value="0"/>
+    <float name="fs" value="10.0"/>
+    <int name="level" value="30"/>
+    <int name="MADamage" value="0"/>
+    <int name="maxHP" value="25000"/>
+    <int name="maxMP" value="200"/>
+    <int name="MDDamage" value="0"/>
+    <int name="PADamage" value="0"/>
+    <int name="PDDamage" value="0"/>
+    <int name="pushed" value="0"/>
+    <int name="speed" value="5"/>
+    <int name="summonType" value="1"/>
+    <int name="undead" value="0"/>
+    <int name="invincible" value="1"/>
+    <int name="damagedByMob" value="1"/>
+  </imgdir>
+</imgdir>
