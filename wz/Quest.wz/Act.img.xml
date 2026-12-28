@@ -59205,4 +59205,352 @@
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="5110">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1072004"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="2040707"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000002"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000012"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000018"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000015"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000011"/>
+        </imgdir>
+      </imgdir>
+      <int name="exp" value="3000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5111">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="6000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="1072055"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="2040704"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000127"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000087"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000098"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000085"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000101"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5112">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="25000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1072238"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000164"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000165"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000163"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000166"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="count" value="-1"/>
+          <int name="id" value="4000154"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5120">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5121">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="50000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5122">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4011008"/>
+        </imgdir>
+      </imgdir>
+      <int name="exp" value="55000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5123">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="88000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4021002"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5124">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5125">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5126">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5127">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5128">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000117"/>
+          <int name="count" value="-50"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5129">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5130">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="130000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4021000"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5137">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="500000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="4021006"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2022145"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="-1"/>
+          <int name="id" value="2022146"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="2022147"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="id" value="2022148"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="2022149"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="id" value="2022150"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="id" value="2050004"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="count" value="-1"/>
+          <int name="id" value="4031554"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5138">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="600000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5139">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="50000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5140">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4021003"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5141">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+      <int name="exp" value="1000000"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="1082168"/>
+          <int name="job" value="2"/>
+          <int name="count" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="count" value="1"/>
+          <int name="id" value="1082164"/>
+          <int name="job" value="4"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="count" value="1"/>
+          <int name="job" value="8"/>
+          <int name="id" value="1082163"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="id" value="1082167"/>
+          <int name="count" value="1"/>
+          <int name="job" value="16"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="job" value="32"/>
+          <int name="count" value="1"/>
+          <int name="id" value="1082216"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="id" value="2040815"/>
+          <int name="count" value="2"/>
+          <int name="prop" value="-1"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="prop" value="-1"/>
+          <int name="count" value="2"/>
+          <int name="id" value="2040811"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="id" value="4011008"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="id" value="4021002"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="id" value="4021000"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="id" value="4010003"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="id" value="4021006"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+        <imgdir name="12">
+          <int name="id" value="4021003"/>
+          <int name="count" value="-1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

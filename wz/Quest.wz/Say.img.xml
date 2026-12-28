@@ -69508,4 +69508,380 @@ I think she could get me some fresh fruit! Something sweet AND sour, to satisfy 
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="5110">
+    <imgdir name="0">
+      <string name="0" value="Hello #h #. Are you looking to get in shape?"/>
+      <string name="1" value="I suppose I could give you some advice. You look a bit flimsy, so let&apos;s start your workout routine with something simple."/>
+      <string name="2" value="I want you to go for a walk all the way around Victoria Island. Hunt any monsters you see along the way, it will help make the road safer for others."/>
+      <string name="3" value="So, are you up for it?"/>
+      <imgdir name="yes">
+        <string name="0" value="The journey to fitness begins with a single step!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I thought you came to me for help?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You look stronger already! I hope you enjoyed your walk. When you&apos;ve rested up, come back and we can start your next level of training."/>
+      <string name="1" value="My legs are killing me, but I also feel stronger than ever."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="How&apos;s that walk going?"/>
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="How&apos;s that walk going?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5111">
+    <imgdir name="0">
+      <string name="0" value="You&apos;re back! Good, you still have a lot of work to do if you want to get in shape."/>
+      <string name="1" value="Now it&apos;s time for something more serious. To build more muscle, I want you to climb the Eos and Orbis towers."/>
+      <string name="2" value="Be careful on your journey, and please hunt any monsters you see along the way to make the road safer for others."/>
+      <string name="3" value="So, #h # are you still up for it?"/>
+      <imgdir name="yes">
+        <string name="0" value="Excellent! With that attitude, you&apos;ll be in shape in no time."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Still tired from your last journey? Come back when you&apos;re ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="I can see it in your eyes, you are stronger already. Why, you look like you could jump all day long!"/>
+      <string name="1" value="Don&apos;t think you&apos;re done yet, though. I still have one more challenge for you, when you&apos;re ready. Come back when you think you can handle a true challenge."/>
+      <string name="2" value="I return again, tired and weary, but successful in my training."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5112">
+    <imgdir name="0">
+      <string name="0" value="You&apos;ve returned. I can see that you are stronger, and perhaps more worldly as well."/>
+      <string name="1" value="For your final fitness challenge, I want you to swim through Aqua Road. This will be a challenging task, and there are some very dangerous creatures along the way."/>
+      <string name="2" value="Still, I know you can do it. Come back when you&apos;ve seen the denizens of the deep. Especially those Gobies! They sure know how to swim."/>
+      <imgdir name="yes">
+        <string name="0" value="I knew you were up for any challenge. Be safe."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="You should believe in yourself."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="You&apos;ve come back, stronger than ever. I think you are near peak physical fitness."/>
+      <string name="1" value="I have no more challenges for you, but don&apos;t think that means you can rest! Staying fit takes constant effort."/>
+      <string name="2" value="I&apos;ve seen much of this world and its challenges. Betty thinks I am near my peak, but I think I can go even higher. I won&apos;t know until I try."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5120">
+    <imgdir name="0">
+      <string name="0" value="Traveller... I have been waiting for your arrival..."/>
+      <string name="1" value="I have been having nightmares of the end of the Maple world, and it will be caused by the disruption in the 6 aspects that maintains the balance of the world..."/>
+      <string name="2" value="These 6 aspects are Power, Space, Reality, Soul, Mind and Time. If even one of these aspects are disrupted, it could cause major unbalance in the Maple world. BUT... this can be stopped if we take action against it soon enough... Will you help restore the balance of the Maple World young one?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you young one, you should start by paying a visit to Olaf in Lith Harbor to ask about Power."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="The world of Maple is over..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Howdy! It&apos;s been awhile since we last met! You look stronger than before!"/>
+      <string name="1" value="But I know why you came here to look for me, Alcaster has given me the information."/>
+      <string name="2" value="Please speak to me again while I get prepared."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Go see Olaf in Lith Harbor."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5121">
+    <imgdir name="0">
+      <string name="0" value="Alrighty, in order to restore Power to Maple World, we have to get rid of the evil energy lingering in Maple World."/>
+      <string name="1" value="I have made a list of monsters that you have to defeat in Sleepywood, and it is going to be tough. Please defeat 70 Tauromacis, 70 Taurospear and Jr. Balrog in the deepest part of the Dungeon and get back to me."/>
+      <string name="2" value="You will do that for Maple World won&apos;t you?"/>
+      <imgdir name="yes">
+        <string name="0" value="Great! I expect good news from you soon!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I was confident in you..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Looks like you managed to get rid of the evil energy in Sleepywood! Good Job..."/>
+      <string name="1" value="But there&apos;s one more thing I need you to do, speak to me again after I&apos;m done with preparations."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you defeated the monsters yet?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5122">
+    <imgdir name="0">
+      <string name="0" value="Hello there, I have been waiting for you to come back!"/>
+      <string name="1" value="Good job eliminating monsters in Sleepywood, but that was not all the evil energy, there is more to it!"/>
+      <string name="2" value="Please take the ship from Ellinia and eliminate 2 Crimson Balrog that you encounter on the way, you will do that for Maple World won&apos;t you?"/>
+      <imgdir name="yes">
+        <string name="0" value="Awesome! I will be waiting here for you!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I was confident in you..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Olaf: Wow! You&apos;ve managed to defeat 2 Crimson Balrog, incredible! Now the disruption to the Power in Maple World will be restored!"/>
+      <string name="1" value="Olaf: Your efforts will not be in vain, you should pay a visit to Omega Sector next."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you defeated the monsters yet?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5123">
+    <imgdir name="0">
+      <string name="0" value="I have been expecting you, #r#h ##k. I have heard so much about you from Olaf."/>
+      <string name="1" value="I understand you are here due to Alcaster&apos;s concerns on the Space aspect, but you need not worry and I have appointed the Mesorangers to maintain Space and prevent distortions in Omega Sector."/>
+      <string name="2" value="Speaking of which, I haven&apos;t heard from them recently, since you&apos;re here, how about you check on them for me?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you very much, I will be waiting."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I was confident in you..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="I knew I could count on you, but the Mesorangers did not disappoint did they?"/>
+      <string name="1" value="What..? I need to have a discussion with the Mesorangers about this... How about you go back to Alcaster for a routine report to ease his worries?"/>
+      <imgdir name="stop">
+        <imgdir name="quest">
+          <string name="0" value="Go help out the Mesorangers."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5124">
+    <imgdir name="0">
+      <string name="0" value="So you&apos;re the guy Dr. Kim was talking about huh? Go help me defeat 100 Mateons, I&apos;ll be waiting!"/>
+      <imgdir name="no">
+        <string name="0" value="Didn&apos;t you come here to help me?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Nice! You sure took care of those Mateons quickly... Thanks for the assistance!"/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you truly defeated all the monsters?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5125">
+    <imgdir name="0">
+      <string name="0" value="Dr. Kim told me you&apos;re coming, go get rid of 100 Plateons, be quick!"/>
+      <imgdir name="no">
+        <string name="0" value="Didn&apos;t you come here to help me?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Alrighty! Plateons down! I repeat, the Plateons are down! Thanks for the help!"/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you truly defeated all the monsters?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5126">
+    <imgdir name="0">
+      <string name="0" value="Dr. Kim sent you to help right? Eliminate 100 Mecaton for me, that will do for now."/>
+      <imgdir name="no">
+        <string name="0" value="Didn&apos;t you come here to help me?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Whew! Mecateons are tough foes! Great job on taking care of them!"/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you truly defeated all the monsters?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5127">
+    <imgdir name="0">
+      <string name="0" value="Dr. Kim didn&apos;t have to get additional help... But since you&apos;re here can you defeat 100 Barnard Gray for me?"/>
+      <imgdir name="no">
+        <string name="0" value="Didn&apos;t you come here to help me?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="100 Barnard Grays! In record time, too! Dang, you&apos;re quick! Thanks so much for the help!"/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you truly defeated all the monsters?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5128">
+    <imgdir name="0">
+      <string name="0" value="I have done my schedule for the day, but could you get me something to eat? I&apos;m starving... (give her 50 space food)"/>
+      <imgdir name="no">
+        <string name="0" value="Didn&apos;t you come here to help me?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Yum! Space food is the best! You should try it some time! Thanks for this!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="I&apos;m starving, hurry get me 50 Space Food."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5129">
+    <imgdir name="0">
+      <string name="0" value="... You&apos;re late... go defeat 30 Zeta Gray, 30 Ultra Gray and 30 Chief Gray..."/>
+      <imgdir name="no">
+        <string name="0" value="Didn&apos;t you come here to help me?"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Hostiles down! Reports are coming in of 30 defeated Zeta Grays, Ultra Grays and Chief Grays.. You&apos;ve done truly remarkably well!"/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Have you truly defeated all the monsters?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5130">
+    <imgdir name="0">
+      <string name="0" value="Young one, I heard you have restored Power and Space, well done..."/>
+      <string name="1" value="Now, I have clues on how to restore reality, I will need a flame... An undying flame that will burn away illusions and restore Reality to Maple world..."/>
+      <string name="2" value="Unfortunately, that is all I can say... I do not know where you can find a flame with such strength..."/>
+      <string name="3" value="But I believe you already have an idea of where you should go, will you continue to go down this path?"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you young one, I will be awaiting your good news..."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Dread it, run from it, destiny will still arrive..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="I knew you had the means to do it young one..."/>
+      <string name="1" value="Now we will be able to restore Reality."/>
+      <string name="2" value="Alcaster: With this we&apos;re halfway there, now you should visit &quot;the one who has given you strength&quot; and search your soul..."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5137">
+    <imgdir name="0">
+      <string name="0" value="You&apos;re finally here! Let&apos;s not waste anymore time shall we?"/>
+      <string name="1" value="All you need to do to restore the state of Mind is to follow my Mr. Do&apos;s Book of Herbal Medicine."/>
+      <string name="2" value="Bring me all the items listed in my book, I will be waiting right here alright?"/>
+      <imgdir name="yes">
+        <string name="0" value="Awesome, I will be expecting you in a bit!."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="I just wanted some extra Peach Juice..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ahh.. The peac... I mean, the required items are here."/>
+      <string name="1" value="Now we can begin..."/>
+      <string name="2" value="There, I have restored a peaceful state of Mind to the Maple world. Unfortunately I have no clues for you to follow, good luck on your journey!"/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Did you bring all the items I requested?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5138">
+    <imgdir name="0">
+      <string name="0" value="We&apos;re running out of time! We&apos;re running out of time!"/>
+      <string name="1" value="Can you get rid of 99 Memory Monk, Memory Monk Trainee, Memory Guardian, Chief Memory Guardian and 1 Dodo for me?!!"/>
+      <imgdir name="yes">
+        <string name="0" value="Thank you so much, please be quick!!!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="What? You will not help? Then get lost!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Hmm, you&apos;re looking to restore the Time in Maple world?"/>
+      <string name="1" value="I&apos;m sorry but you might have come to the wrong place."/>
+      <string name="2" value="I might have an idea where you should be heading to, give me a second."/>
+      <imgdir name="stop">
+        <imgdir name="mob">
+          <string name="0" value="Speak to me once you have defeated the monsters."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5139">
+    <imgdir name="0">
+      <string name="0" value="I&apos;m sorry but you may have come to the wrong place for you search..."/>
+      <string name="1" value="The Temple of Time itself is Timeless, there isn&apos;t a need to restore it&apos;s time."/>
+      <string name="2" value="Perhaps you should look for Rolonay in Nautilus, he may have a clue on what you&apos;re looking for."/>
+      <imgdir name="yes">
+        <string name="0" value="I wish you the best of luck."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Then why did you even ask..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Ooof, it seems like Mr. Do forgot to tell you to look for me..."/>
+      <string name="1" value="No matter, let&apos;s not waste anymore time."/>
+      <string name="2" value="I&apos;ll prepare the detail, speak to me when you&apos;re ready."/>
+      <imgdir name="stop">
+        <imgdir name="npc">
+          <string name="0" value="Speak to Rolonay in Nautilus"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5140">
+    <imgdir name="0">
+      <string name="0" value="Alright, my friend. This is it, the last step to restoring balance in Maple world."/>
+      <string name="1" value="Go to the deepest part of Ludibrium and defeat Papulatus, bring back a Certificate of Papulatus while you&apos;re at it, alright?"/>
+      <imgdir name="yes">
+        <string name="0" value="The fate of the Maple world rests on your shoulders."/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Please reconsider, we&apos;re so close to saving Maple world..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Welcome back hero! You have done it!"/>
+      <string name="1" value="Quick! Show me the certficate!"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="5141">
+    <imgdir name="0">
+      <string name="0" value="My friend, you have gathered all 6 of these stones, you should now bring them to Alcaster."/>
+      <string name="1" value="It is best that you bring them over to him with minimal delay, I shall send you over immediately"/>
+      <string name="2" value="Are you ready to go?"/>
+      <imgdir name="yes">
+        <string name="0" value="Off you go!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Speak to me when you&apos;re ready."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Young one, you have returned..."/>
+      <string name="1" value="I see you have brought back 6 stones"/>
+      <string name="2" value="They each represent Power, Space, Reality, Soul, Mind and Time. Now, balance in Maple world shall be restored."/>
+      <string name="3" value="You should take this Gauntlet, it is the only gift I can give to you in return of saving the Maple world, hopefully it will aid you in your future battles."/>
+      <string name="4" value="It seems like the aspects of Maple world are resonating with your will to restore it&apos;s balance. It&apos;s safe to say that this restored balance will be nothing short of Infinity."/>
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="Have you not gathered the stones?"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

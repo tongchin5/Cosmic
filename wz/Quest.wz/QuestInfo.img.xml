@@ -25496,4 +25496,328 @@ Return to Altaire Camp."/>
     <int name="area" value="48"/>
     <int name="order" value="5"/>
   </imgdir>
+  <imgdir name="5110">
+    <string name="0" value="This adventuring life is exhausting! I should speak to Dr. Betty in Ellinia to see if she has any fitness advice for me.
+
+#eQuest was created by#n#b RazumDar#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Long Walks are Good for Your Health!"/>
+    <int name="area" value="30"/>
+    <string name="1" value="I need to hunt a Blue Snail, a Slime, an Orange Mushroom, and an Octopus, I must also collect a Pig Ribbon, a Green Mushroom Cap, a Firewood, a Horny Mushroom Cap, and a Spore.
+
+#o100101# #r#a51101##k
+#o210100# #r#a51102##k
+#o1210102# #r#a51103##k
+#o1120100# #r#a51104##k
+#o2230102# #r#a51105##k
+#i4000002##t4000002#  #b#c4000002#/1#k
+#i4000012##t4000012#  #b#c4000012#/1#k
+#i4000018##t4000018#  #b#c4000018#/1#k
+#i4000015##t4000015#  #b#c4000015#/1#k
+#i4000011##t4000011#  #b#c4000011#/1#k"/>
+    <string name="2" value="I went for a long walk and hunted monsters along the way. I feel better already!
+
+#eQuest was created by#n#b RazumDar#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="parent" value="Long Walks are Good for Your Health!"/>
+    <int name="order" value="1"/>
+  </imgdir>
+  <imgdir name="5111">
+    <string name="0" value=" I feel stronger after my walk, but there is still a long way to go. Betty said to see her again for more training.
+
+#eQuest was created by#n#b RazumDar#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Betty suggested that I climb two of the giant towers of Ossyria.
+
+
+#o3000000# #r#a51111##k
+#o5400000# #r#a51112##k
+#o3230302# #r#a51113##k
+#o3110102# #r#a51114##k
+#o3230308# #r#a51115##k
+#i4000127##t4000127#  #b#c4000127#/1#k
+#i4000087##t4000087#  #b#c4000087#/1#k
+#i4000098##t4000098#  #b#c4000098#/1#k
+#i4000085##t4000085#  #b#c4000085#/1#k
+#i4000101##t4000101#  #b#c4000101#/1#k"/>
+    <string name="2" value="I went for another long journey. I feel exhausted, but accomplished.
+
+#eQuest was created by#n#b RazumDar#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Climbing stairs is good for your health!"/>
+    <int name="area" value="30"/>
+    <int name="order" value="2"/>
+    <string name="parent" value="Long Walks are Good for Your Health!"/>
+  </imgdir>
+  <imgdir name="5112">
+    <string name="0" value="I can feel it. I&apos;m ready for Betty&apos;s final fitness challenge!
+
+#eQuest was created by#n#b RazumDar#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Betty has challenged me to swim Aqua Road.
+
+#o3210450# #r#a51121##k
+#o4230124# #r#a51122##k
+#o3000006# #r#a51123##k
+#o2230108# #r#a51124##k
+#o7130020# #r#a51125##k
+#i4000164##t4000164#  #b#c4000164#/1#k
+#i4000165##t4000165#  #b#c4000165#/1#k
+#i4000163##t4000163#  #b#c4000163#/1#k
+#i4000166##t4000166#  #b#c4000166#/1#k
+#i4000154##t4000154#  #b#c4000154#/1#k"/>
+    <string name="2" value="I survived my final challenge. I feel like I can accomplish anything!
+
+#eQuest was created by#n#b RazumDar#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Swimming is good for your health!"/>
+    <int name="area" value="30"/>
+    <int name="order" value="3"/>
+    <string name="parent" value="Long Walks are Good for Your Health!"/>
+  </imgdir>
+  <imgdir name="5120">
+    <string name="0" value="Alcaster has been having nightmares of the end of Maple world, I should pay him a visit to find out more...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Alcaster does have reasons to suspect that his dream will come true in the near future, I should listen to him and do what he asks of me for now. I should look for clues on the 6 aspects of the world he spoke of: Power, Space, Reality, Soul, Mind and Time."/>
+    <string name="2" value="I spoke with Olaf to look for clues on Power, looks like this may not be that simple afterall...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Elder&apos;s Concerns"/>
+    <string name="area" value="33"/>
+    <string name="parent" value="The Stones of Reality"/>
+  </imgdir>
+  <imgdir name="5121">
+    <string name="name" value="Restoring Power 1"/>
+    <string name="0" value="Olaf told me to speak to him again after he made preparations, hopefully he will have a clue on how to restore Power...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Olaf told me to eliminate monsters in Sleepywood that possess evil energy to help restore Power in Maple world. I should defeat 70 Tauromacis, 70 Taurospear and Jr. Balrog and go back to Olaf.
+
+#o7130100#  #r#a51211##k
+#o7130101#  #r#a51212##k
+#o8130100#  #r#a51213##k"/>
+    <string name="2" value="I defeated Tauromacis, Taurospear and Jr. Balrog in sleepywood, hopefully this will help in restoring power to Maple World...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="area" value="33"/>
+    <int name="order" value="2"/>
+    <string name="parent" value="The Stones of Reality"/>
+  </imgdir>
+  <imgdir name="5122">
+    <string name="0" value="Olaf says that removing the evil energy in Sleepywood wasn&apos;t enough, it seems like there might be more to this...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Olaf needs my help once more to help restore Power in Maple World, I should hunt down 2 Crimson Balrog to remove evil energy.
+
+#o8150000#  #r#a51221##k"/>
+    <string name="2" value="I have defeated 2 Crimson Balrog, this should be enough to restore power to Maple World... Olaf says I should go to Omega Sector next, what clues will I find there?
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <int name="area" value="33"/>
+    <string name="name" value="Restoring Power 2"/>
+    <int name="order" value="3"/>
+    <string name="parent" value="The Stones of Reality"/>
+  </imgdir>
+  <imgdir name="5123">
+    <string name="0" value="I have successfully restored Power to Maple world according to Olaf, I should pay a visit to Dr. Kim in Omega Sector for more details on how to restore Space.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Dr. Kim says that the Mesorangers in Omega Sector should be vigilantly maintaining the Space aspect of the Maple world, he tells me to check on all the Mesorangers.
+
+#y5124# #b (#u5124#)#k
+#y5125# #b (#u5125#)#k
+#y5126# #b (#u5126#)#k
+#y5127# #b (#u5127#)#k
+#y5128# #b (#u5128#)#k
+#y5129# #b (#u5129#)#k"/>
+    <string name="2" value="I have assisted the Mesorangers in maintaining Space in Maple world, they should be able to handle the rest by themselves. Dr. Kim tells me to go back to Alcaster who should have some clues on Reality.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Not enough Space!"/>
+    <int name="order" value="4"/>
+    <int name="area" value="33"/>
+    <string name="parent" value="The Stones of Reality"/>
+  </imgdir>
+  <imgdir name="5124">
+    <string name="0" value="Dr. Kim asked me to go check on Chury! I should head over to them ASAP!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Chury asked me to help them out. The aliens around these parts are truly pestering. I&apos;ll see what I can do to help!
+
+#o4230119# #r#a51241##k"/>
+    <string name="2" value="Phew! I did what Chury asked for! Time to report back to Dr. Kim...!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Check on Chury"/>
+    <int name="area" value="37"/>
+  </imgdir>
+  <imgdir name="5125">
+    <string name="0" value="Dr. Kim asked me to go check on Hoony! I should head over to them ASAP!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Hoony asked me to help them out. The aliens around these parts are truly pestering. I&apos;ll see what I can do to help!
+
+#o4230120# #r#a51251##k"/>
+    <string name="2" value="Phew! I did what Hoony asked for! Time to report back to Dr. Kim...!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Check on Hoony"/>
+    <int name="area" value="37"/>
+  </imgdir>
+  <imgdir name="5126">
+    <string name="0" value="Dr. Kim asked me to go check on Gunny! I should head over to them ASAP!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Gunny asked me to help them out. The aliens around these parts are truly pestering. I&apos;ll see what I can do to help!
+
+#o4230121# #r#a51261##k"/>
+    <string name="2" value="Phew! I did what Gunny asked for! Time to report back to Dr. Kim...!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Check on Gunny"/>
+    <int name="area" value="37"/>
+  </imgdir>
+  <imgdir name="5127">
+    <string name="0" value="Dr. Kim asked me to go check on Pink Mesoranger! I should head over to them ASAP!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Pink Mesoranger asked me to help them out. The aliens around these parts are truly pestering. I&apos;ll see what I can do to help!
+
+#o4230116# #r#a51271##k"/>
+    <string name="2" value="Phew! I did what Pink Mesoranger asked for! Time to report back to Dr. Kim...!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Check on Pink Mesoranger"/>
+    <int name="area" value="37"/>
+  </imgdir>
+  <imgdir name="5128">
+    <string name="0" value="Dr. Kim asked me to go check on Yellow Mesoranger! I should head over to them ASAP!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Yellow Mesoranger asked me to help them out. The aliens around these parts are truly pestering. I&apos;ll see what I can do to help!
+
+#i4000117##t4000117#  #b#c4000117#/50#k"/>
+    <string name="2" value="Phew! I did what Yellow Mesoranger asked for! Time to report back to Dr. Kim...!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Check on Yellow Mesoranger"/>
+    <int name="area" value="37"/>
+  </imgdir>
+  <imgdir name="5129">
+    <string name="0" value="Dr. Kim asked me to go check on Green Mesoranger! I should head over to them ASAP!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Dr. Kim says that the Mesorangers in Omega Sector should be vigilantly maintaining the Space aspect of the Maple world, he tells me to check on all the Mesorangers.
+
+#o4230117# #r#a51291##k
+#o4230118# #r#a51292##k
+#o4240000# #r#a51293##k"/>
+    <string name="2" value="Dr. Kim asked me to go check on Green Mesoranger! I should head over to them ASAP!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="name" value="Check on Green Mesoranger"/>
+    <int name="area" value="37"/>
+  </imgdir>
+  <imgdir name="5130">
+    <string name="name" value="Restoring Reality"/>
+    <string name="parent" value="The Stones of Reality"/>
+    <int name="area" value="33"/>
+    <int name="order" value="5"/>
+    <string name="0" value="Alcaster has clues on how to restore Reality, I should probably go back to him in El Nath.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Alcaster says that a strong flame will be needed to keep the evil energy away and burn away illusions, and that is the only way to restore Reality. And I know just the things I need for a strong flame, I should be able to get the required materials by helping Adobis with his first and second missions.
+
+
+#i4031062##t4031062#  #b#c4031062#/1#k
+#i4031061##t4031061#  #b#c4031061#/1#k"/>
+    <string name="2" value="I helped Alcaster light a flame to keep the evil energy out, hopefully this will restore Reality to Maple World. Next I should visit &quot;those who have given me strength&quot; to search for my soul who could it be...
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+  </imgdir>
+  <imgdir name="5137">
+    <string name="name" value="Peace of Mind"/>
+    <int name="order" value="5"/>
+    <int name="area" value="33"/>
+    <string name="parent" value="The Stones of Reality"/>
+    <string name="0" value="Mr. Do in Mu Lung has clues on how to restore the mind, I should go look for him next.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Mr. Do asks me to refer to his Mr. Do&apos;s Book of Herbal Medicine, what does Canned peach have got to do with restoring the mind...?
+
+#i2022145##t2022145#  #b#c2022145#/1#k
+#i2022146##t2022146#  #b#c2022146#/1#k
+#i2022147##t2022147#  #b#c2022147#/1#k
+#i2022148##t2022148#  #b#c2022147#/1#k
+#i2022149##t2022149#  #b#c2022147#/1#k
+#i2022150##t2022150#  #b#c2022147#/1#k
+#i2050004##t2050004#  #b#c2050004#/1#k
+#i4031554##t4031554#  #b#c4031554#/1#k"/>
+    <string name="2" value="I have followed the recipes given by Mr. Do, it should be enough to restore the Mind, last but not the least, I should seek to restore Time. This time there are no clues... maybe Temple of Time holds the key?
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+  </imgdir>
+  <imgdir name="5138">
+    <string name="parent" value="The Stones of Reality"/>
+    <int name="area" value="33"/>
+    <string name="0" value="I do not have a clue where to start searching to restore Time, perhaps I should go to the obvious place, Temple of Time.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="The temple keeper says we&apos;re running out of time, I should defeat 99 Memory Monk, Memory Monk Trainee, Memory Guardian, Chief Memory Guardian and 1 Dodo immediately.
+
+#o8200001# #r#a51381##k
+#o8200002# #r#a51382##k
+#o8200003# #r#a51383##k
+#o8200004# #r#a51384##k
+#o8220004# #r#a51385##k"/>
+    <string name="2" value="It appears that temple of time isn&apos;t related to restoring time. The Temple Keeper says he has information on where to look. I should speak to him again.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <int name="order" value="6"/>
+    <string name="name" value="Running out of Time"/>
+  </imgdir>
+  <imgdir name="5139">
+    <string name="parent" value="The Stones of Reality"/>
+    <int name="area" value="33"/>
+    <string name="name" value="The Temple is Timeless"/>
+    <int name="order" value="7"/>
+    <string name="0" value="The Temple keeper says he has information on how to restore time, I should speak to him again.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="It seems like Rolonay might hold the key to restoring time. I have a bad feeling when it comes to Rolonay to be honest..."/>
+    <string name="2" value="My intuition was right, Rolonay DOES intend to put me in danger once again..
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+  </imgdir>
+  <imgdir name="5140">
+    <int name="area" value="33"/>
+    <string name="parent" value="The Stones of Reality"/>
+    <int name="order" value="8"/>
+    <string name="name" value="The Crack in Time"/>
+    <string name="0" value="Rolonay has the clue to restoring time, but this doesn&apos;t bode well for me once again... Whatever, I should speak to Rolonay once I&apos;m ready.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="Rolonay says I have to defeat Papulatus to resore the crack in Time. I should defeat Papulatus as soon as possible and restore the crack in Time to restore balance in the Maple world.
+
+#o8500002# #r#a51401##k
+#i4001084# #t4001084#  #b#c4001084#/1#k"/>
+    <string name="2" value=" I listened to Rolonay and defeated Papulatus. Now I should bring the ores and minerals given to me back to Alcaster and see what he has to say.
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+  </imgdir>
+  <imgdir name="5141">
+    <string name="parent" value="The Stones of Reality"/>
+    <int name="area" value="33"/>
+    <string name="name" value="Infinite Balance"/>
+    <int name="order" value="9"/>
+    <string name="0" value="I have successfully restored balance to Maple world, now all I have to do is bring these stones to Alcaster in El nath. I should speak to Rolonay first before proceeding
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+    <string name="1" value="According to Rolonay I should bring these 6 stones to Alcaster as soon as possible with minimal delay, I should hurry up and do so.
+
+#i4011008##t4011008#  #b#c4011008#/1#k
+#i4021002##t4021002#  #b#c4021002#/1#k
+#i4021000##t4021000#  #b#c4021000#/1#k
+#i4010003##t4010003#  #b#c4010003#/1#k
+#i4021006##t4021006#  #b#c4021006#/1#k
+#i4021003##t4021003#  #b#c4021003#/1#k"/>
+    <string name="2" value="You have successfully restored balance to the Maple World, your adventures continue from here!
+
+#eQuest was created by#n#b Shck#k#e and it won second place in the 2018 Design a Quest Forum Event!"/>
+  </imgdir>
 </imgdir>
