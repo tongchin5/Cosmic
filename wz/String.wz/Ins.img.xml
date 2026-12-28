@@ -1174,4 +1174,64 @@
     <string name="name" value="MISSING NAME"/>
     <string name="desc" value="MISSING INFO"/>
   </imgdir>
+  <imgdir name="3015015">
+    <string name="name" value="Aries Chair"/>
+    <string name="desc" value="Birks escaped the scary forests and became a constellation, living happily and frolicking forevermore.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015016">
+    <string name="name" value="Taurus Chair
+"/>
+    <string name="desc" value="The earnest wish of Lyka the temple guardian, who wanted to cherish their most beloved as a constellation.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015017">
+    <string name="name" value="Pisces Chair
+"/>
+    <string name="desc" value="A shark who was big and miserable slimmed down to become a constellation of the sea.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015018">
+    <string name="name" value="Gemini Chair
+"/>
+    <string name="desc" value="Natalie and Ms.Tan are different, but they are both beautiful in their own ways.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015019">
+    <string name="name" value="Cancer Chair
+"/>
+    <string name="desc" value="Clang had big dreams and became the warrior of the skies, watching over the ocean.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015020">
+    <string name="name" value="Leo Chair
+"/>
+    <string name="desc" value="Scarboss accomplished its dream of becoming a real lion, and roars over the night sky.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015021">
+    <string name="name" value="Libra Chair
+"/>
+    <string name="desc" value="There is nothing more valuable than honesty. Gold Richie&apos;s call of conscience has made the Libra constellation rise in the sky.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015022">
+    <string name="name" value="Scorpio Chair
+"/>
+    <string name="desc" value="Scorpion wanted to live in a higher place, and has made it all the way into space.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015023">
+    <string name="name" value="Virgo Chair
+"/>
+    <string name="desc" value="If you desire something, you must work for it! Just like Malady!\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015024">
+    <string name="name" value="Sagittarius Chair"/>
+    <string name="desc" value="Have a talent like Skeleton? Show the world what you can do, and maybe you&apos;ll end up like Sagittarius!\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015025">
+    <string name="name" value="Capricorn Chair
+"/>
+    <string name="desc" value="Typhon&apos;s kind heart helped him become children&apos;s dreams in the night sky.\r\nRecovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
+  <imgdir name="3015026">
+    <string name="name" value="Aquarius Chair
+
+"/>
+    <string name="desc" value="A little abandoned bottle has become the source of the eternal Water of Life.\r\n
+Recovers 60 HP and MP every 10 seconds. "/>
+  </imgdir>
 </imgdir>

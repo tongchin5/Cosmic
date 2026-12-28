@@ -9201,4 +9201,10 @@ When consumed, it permanently increases MaxHP by 50."/>
     <string name="name" value="Alcaster&apos;s Crystal"/>
     <string name="desc" value="A crystal containing Alcaster&apos;s magic. Use it to lift the Lion King&apos;s curse from the villagers."/>
   </imgdir>
+  <imgdir name="2430017">
+    <string name="name" value="New Year&apos;s Present"/>
+    <string name="desc" value="A New Year&apos;s present the Maple Admin lost while delivering it.
+
+Open it to see what&apos;s inside."/>
+  </imgdir>
 </imgdir>

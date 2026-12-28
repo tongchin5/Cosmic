@@ -84982,4 +84982,976 @@
       <int name="endmeso" value="1000000"/>
     </imgdir>
   </imgdir>
+  <imgdir name="9061">
+    <imgdir name="1">
+      <int name="npc" value="9250051"/>
+      <int name="infonumber" value="9060"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="2101009"/>
+      <int name="lvmin" value="30"/>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002458"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9062">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002457"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <int name="npc" value="9250051"/>
+      <int name="infonumber" value="9060"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9063">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002456"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9064">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002459"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9065">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002460"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9066">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002461"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9067">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002462"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9068">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002463"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9069">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002464"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9070">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002465"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9071">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002466"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9072"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9072">
+    <imgdir name="0">
+      <imgdir name="equipAllNeed">
+        <int name="0" value="1002467"/>
+        <int name="1" value="1072250"/>
+      </imgdir>
+      <imgdir name="equipSelectNeed">
+        <int name="0" value="1051128"/>
+        <int name="1" value="1050120"/>
+      </imgdir>
+      <int name="lvmin" value="30"/>
+      <int name="npc" value="2101009"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="9060"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="state" value="0"/>
+          <int name="id" value="9061"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="state" value="0"/>
+          <int name="id" value="9071"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="state" value="0"/>
+          <int name="id" value="9062"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="state" value="0"/>
+          <int name="id" value="9063"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="state" value="0"/>
+          <int name="id" value="9064"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="state" value="0"/>
+          <int name="id" value="9065"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="state" value="0"/>
+          <int name="id" value="9066"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="state" value="0"/>
+          <int name="id" value="9067"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="state" value="0"/>
+          <int name="id" value="9068"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="state" value="0"/>
+          <int name="id" value="9069"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="state" value="0"/>
+          <int name="id" value="9070"/>
+        </imgdir>
+      </imgdir>
+      <string name="end" value="2027010600"/>
+      <string name="start" value="2026123000"/>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="notused"/>
+        </imgdir>
+      </imgdir>
+      <int name="infonumber" value="9060"/>
+      <int name="npc" value="9250051"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="count" value="1"/>
+          <int name="id" value="2430017"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
 </imgdir>

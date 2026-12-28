@@ -72126,4 +72126,280 @@ Go buy #bHoroscope Boots#k, #bHoroscope Overall#k, and a #bHoroscope Hat#k from 
       </imgdir>
     </imgdir>
   </imgdir>
+  <imgdir name="9061">
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... an Aries. Welcome! And Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9062">
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Pisces. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9063">
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... an Aquarius. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9064">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Taurus. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9065">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Gemini. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9066">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Cancer. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9067">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Leo. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9068">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Virgo. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9069">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Libra. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9070">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Scorpius the finest of creatures. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9071">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Sagittarius. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="9072">
+    <imgdir name="0">
+      <string name="0" value="Ahhh.... a Capricorn. Welcome and Happy New Year!"/>
+      <imgdir name="no">
+      </imgdir>
+      <imgdir name="yes">
+      </imgdir>
+      <string name="1" value="I figured it would not take long before the Maple Admin requested my help...
+
+Normally I would have my guards throw you out of here, but since it means bad luck to throw out guests dressed as one of the Zodiacs during New Year, I will instead give you a hint."/>
+      <string name="2" value=".... Not even I am certain where this item disappeared to, however if you travel to one of the following areas and hunt monsters I am sure it will turn up eventually!
+
+
+#bOmega Sector
+Deep Inside the Clock Tower
+Kentaur&apos;s Battlefield
+Herb Garden"/>
+      <string name="3" value="... I hope that will satisfy you. Now please leave me... I am so very tired..."/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="....."/>
+    </imgdir>
+  </imgdir>
 </imgdir>
