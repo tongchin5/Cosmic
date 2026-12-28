@@ -159,6 +159,10 @@
       <string name="streetName" value="Victoria Road"/>
       <string name="mapName" value="Henesys"/>
       <string name="mapDesc" value="It&apos;s a bowman town on a wide prairie, and you can choose to become a bowman here."/>
+    <imgdir name="180000004">
+      <string name="mapName" value="GM Aggro"/>
+      <string name="streetName" value="Hidden Street"/>
+    </imgdir>
     </imgdir>
     <imgdir name="100000001">
       <string name="streetName" value="Victoria Road"/>
