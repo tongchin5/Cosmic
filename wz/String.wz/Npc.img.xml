@@ -37155,4 +37155,10 @@ Please protect Zipangu! Defeat the final enemy!"/>
     <string name="d0" value="What am I going to do?"/>
     <string name="d1" value="Thanks for all your help, I can make some great grape juice!"/>
   </imgdir>
+  <imgdir name="9001131">
+    <string name="name" value="Pink Bean Santa"/>
+    <string name="n0" value="Merry Christmas!"/>
+    <string name="n1" value="Pink Bean Santa brought a lot of presents."/>
+    <string name="d0" value="Merry Christmas! Hehe! Pink Bean Santa prepared a ton of presents for everyone!"/>
+  </imgdir>
 </imgdir>

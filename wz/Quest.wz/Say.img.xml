@@ -72402,4 +72402,44 @@ Herb Garden"/>
       <string name="0" value="....."/>
     </imgdir>
   </imgdir>
+  <imgdir name="15272">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="15273">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="15274">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="15275">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="15312">
+    <imgdir name="0">
+      <string name="0" value="Merry Christmas! Hehe! Pink Bean Santa came all the way to Maple World with a bag full of presents for everyone!"/>
+      <string name="1" value="But Pink Bean Santa is sooo hungry after the long trip... Bring Pink Bean Santa some #b#t3996072##k and get a #bPink Bean Santa Stamp#k and #b1 Fame#k! You can get one of Pink Bean Santa&apos;s presents when you collect #b4 stamps#k! Will you help?"/>
+      <imgdir name="yes">
+        <string name="0" value="Yay! Talk to Pink Bean Santa again to hear what to do!"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="Aww... Pink Bean Santa&apos;s tummy is rumbling..."/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="Pink Bean Santa only has this #b#t3996071##k, and it&apos;s far too raw, even for Pink Bean Santa. There&apos;s no fire to cook it on, either... But Pink Bean Santa heard there are monsters out there that #bburn with fire#k. If you carry the meat while you hunt them, their heat just might cook it!"/>
+      <string name="1" value="Look for ones around your level, or level 90 and above. Pink Bean Santa will have more meat for you to cook every day of the event. If you miss a day, don&apos;t worry! Pink Bean Santa will save that meat for you!"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

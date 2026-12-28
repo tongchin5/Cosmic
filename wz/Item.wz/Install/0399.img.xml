@@ -3672,4 +3672,32 @@
       <int name="tradeBlock" value="1"/>
     </imgdir>
   </imgdir>
+  <imgdir name="03996071">
+    <imgdir name="info">
+      <canvas name="icon" width="32" height="31">
+        <vector name="origin" x="0" y="31"/>
+      </canvas>
+      <canvas name="iconRaw" width="32" height="30">
+        <vector name="origin" x="0" y="31"/>
+      </canvas>
+      <int name="slotMax" value="1"/>
+      <int name="tradeBlock" value="1"/>
+      <int name="notSale" value="1"/>
+      <int name="only" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="03996072">
+    <imgdir name="info">
+      <canvas name="icon" width="32" height="32">
+        <vector name="origin" x="0" y="32"/>
+      </canvas>
+      <canvas name="iconRaw" width="32" height="32">
+        <vector name="origin" x="0" y="32"/>
+      </canvas>
+      <int name="slotMax" value="1"/>
+      <int name="tradeBlock" value="1"/>
+      <int name="notSale" value="1"/>
+      <int name="only" value="1"/>
+    </imgdir>
+  </imgdir>
 </imgdir>

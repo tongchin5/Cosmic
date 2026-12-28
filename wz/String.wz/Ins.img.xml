@@ -1234,4 +1234,12 @@
     <string name="desc" value="A little abandoned bottle has become the source of the eternal Water of Life.\r\n
 Recovers 60 HP and MP every 10 seconds. "/>
   </imgdir>
+  <imgdir name="3996071">
+    <string name="name" value="Too Rare Meat"/>
+    <string name="desc" value="Meat that is still far too rare to eat. It seems like hunting #cfire element monsters# while carrying it will help to cook it."/>
+  </imgdir>
+  <imgdir name="3996072">
+    <string name="name" value="Yummy Meat"/>
+    <string name="desc" value="Fully cooked, delicious-smelling meat. Pink Bean Santa would probably love it."/>
+  </imgdir>
 </imgdir>

@@ -27194,4 +27194,46 @@ Herb Garden"/>
     <string name="2" value="I tracked down the missing present and the Maple Team wished me a very Happy New Year."/>
     <string name="name" value="The Missing New Year&apos;s Present"/>
   </imgdir>
+  <imgdir name="15272">
+    <string name="name" value="Pink Bean Santa&apos;s First Present"/>
+    <string name="0" value="Merry Christmas! You collected 4 Pink Bean Santa Stamps! Check the first Christmas present prepared by Pink Bean Santa!\r\n\r\n#i1009001# #t1009001#"/>
+    <string name="1" value="Merry Christmas! You collected 4 Pink Bean Santa Stamps! Check the first Christmas present prepared by Pink Bean Santa!\r\n\r\n#i1009001# #t1009001#"/>
+    <string name="2" value="I collected 4 Pink Bean Santa Stamps and received the first Christmas present prepared by Pink Bean Santa.\r\n\r\n#i1009001# #t1009001#"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="15273">
+    <string name="name" value="Pink Bean Santa&apos;s Second Present"/>
+    <string name="0" value="Merry Christmas! You collected 8 Pink Bean Santa Stamps! Check the second Christmas present prepared by Pink Bean Santa!\r\n\r\n#i1115572# #t1115572#"/>
+    <string name="1" value="Merry Christmas! You collected 8 Pink Bean Santa Stamps! Check the second Christmas present prepared by Pink Bean Santa!\r\n\r\n#i1115572# #t1115572#"/>
+    <string name="2" value="I collected 8 Pink Bean Santa Stamps and received the second Christmas present prepared by Pink Bean Santa.\r\n\r\n#i1115572# #t1115572#"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="15274">
+    <string name="name" value="Pink Bean Santa&apos;s Third Present"/>
+    <string name="0" value="Merry Christmas! You collected 12 Pink Bean Santa Stamps! Check the third Christmas present prepared by Pink Bean Santa!\r\n\r\n#i1115470# #t1115470#"/>
+    <string name="1" value="Merry Christmas! You collected 12 Pink Bean Santa Stamps! Check the third Christmas present prepared by Pink Bean Santa!\r\n\r\n#i1115470# #t1115470#"/>
+    <string name="2" value="I collected 12 Pink Bean Santa Stamps and received the third Christmas present prepared by Pink Bean Santa.\r\n\r\n#i1115470# #t1115470#"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="15275">
+    <string name="name" value="Pink Bean Santa&apos;s Fourth Present"/>
+    <string name="0" value="Merry Christmas! You collected 16 Pink Bean Santa Stamps! Check the fourth Christmas present prepared by Pink Bean Santa!\r\n\r\n#i4009998# #t4009998#\r\n\r\n#rThe coupon only lasts for 14 days once you receive it.#k Pink Bean Santa will keep it for you until you want it."/>
+    <string name="1" value="Merry Christmas! You collected 16 Pink Bean Santa Stamps! Check the fourth Christmas present prepared by Pink Bean Santa!\r\n\r\n#i4009998# #t4009998#\r\n\r\n#rThe coupon only lasts for 14 days once you receive it.#k Pink Bean Santa will keep it for you until you want it."/>
+    <string name="2" value="I collected 16 Pink Bean Santa Stamps and received the fourth Christmas present prepared by Pink Bean Santa.\r\n\r\n#i4009998# #t4009998#"/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="15286">
+    <string name="name" value="Yummy Meat for Pink Bean Santa"/>
+    <string name="0" value="Merry Christmas! Bring Pink Bean Santa some tasty meat and get a #i3996073# Pink Bean Santa Stamp and 1 Fame! You can get Pink Bean Santa&apos;s Present when you collect 4 stamps. Pink Bean Santa will have more meat for you to cook every day of the event."/>
+    <string name="1" value="Pink Bean Santa gave me some #t3996071# to cook. It seems like hunting #bfire element monsters#k while I carry it will help to cook this meat.\r\nThey should be around my level, or level 90 or higher. The meat cools down if I stop hunting for too long.\r\n\r\n#i3996072# #t3996072# #b#c3996072# / 1#k"/>
+    <string name="2" value="I brought Pink Bean Santa some #t3996072# and received a Pink Bean Santa Stamp and 1 Fame. Pink Bean Santa will have more meat for me to cook every day of the event."/>
+    <int name="area" value="50"/>
+  </imgdir>
+  <imgdir name="15312">
+    <string name="name" value="Pink Bean Christmas"/>
+    <string name="0" value="Merry Christmas! Bring Pink Bean Santa some tasty meat and get a Pink Bean Santa Stamp! You can get Pink Bean Santa&apos;s Present when you collect 4 stamps."/>
+    <string name="1" value="Pink Bean Santa came to Maple World with a bag full of presents, and is very hungry after the long trip. Let&apos;s talk to Pink Bean Santa again to find out how to help."/>
+    <string name="2" value="Pink Bean Santa has some meat, but no fire to cook it on. It seems like the heat of fire element monsters might cook the meat, if I carry it with me while I hunt them."/>
+    <int name="area" value="50"/>
+  </imgdir>
 </imgdir>
